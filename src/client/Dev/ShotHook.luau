@@ -16,6 +16,7 @@
 --   reveal                   the floor mapped, as a scroll of magic mapping maps it
 --   zoom <n>                 the camera's zoom step, as the settings set it
 --   wipe                     the game log emptied
+--   wnd <ClassName>          a window of the game opened over the scene
 --   strong [lvl]             the hero raised to a level (20), full health
 -- On a live server nothing is made.
 
@@ -192,6 +193,25 @@ function ShotHook.start(J: any)
 		J.SPDSettings.zoom(tonumber(n))
 		J.ShatteredPixelDungeon.seamlessResetScene()
 		return "zoom " .. n
+	end
+
+	-- every page of the adventurer's guide found, as picking up its torn pages does
+	function commands.pages(): string
+		local doc = J.Document.ADVENTURERS_GUIDE
+		local n = 0
+		for _, page in doc:pageNames() do
+			if doc:findPage(page) then
+				n += 1
+			end
+		end
+		return "found " .. n
+	end
+
+	-- a window of the game opened over the scene, by class name (WndJournal, WndHeroInfo...)
+	function commands.wnd(name: string): string
+		local scene = J.Game.scene()
+		scene:addToFront(Class.make(J[name]))
+		return "opened " .. name
 	end
 
 	-- the game log emptied (the setup's own lines gone before a frame)

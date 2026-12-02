@@ -1938,6 +1938,30 @@ local function rebrandChanges(screen: string)
 	sameLines(`changes {screen}`, withContent(off, on, -1, 1, h, dh), on)
 end
 
+-- HeroSelectScene in portrait: the hero row and the title above it raised by HeroBtn.BOTTOM_LIFT,
+-- the row's frames ending inside the screen (#190); in landscape nothing moves
+local function rebrandHeroRow(screen: string)
+	local HeroBtn = J.HeroSelectScene.HeroBtn
+	J.GamesInProgress.selectedClass = nil
+	local at = {}
+	for i, on in { false, true } do
+		J.Rebrand.ON = on
+		local hs = show(Class.make(J.HeroSelectScene))
+		local btn = hs.heroBtns:get(0)
+		at[i] = { btn:top(), hs.title:top(), btn:bottom() }
+	end
+	J.Rebrand.ON = true
+	local lift = if J.PixelScene.landscape() then 0 else HeroBtn.BOTTOM_LIFT
+	for k, what in { "hero row", "title" } do
+		if at[1][k] - at[2][k] ~= lift then
+			fail(`hero select {screen}: the {what} moved {at[1][k] - at[2][k]}, want {lift}`)
+		end
+	end
+	if lift > 0 and at[2][3] > J.Camera.main.height then
+		fail(`hero select {screen}: the row ends at {at[2][3]}, past the screen's {J.Camera.main.height}`)
+	end
+end
+
 -- the title's own layout under more screens than the oracle's: phones and tablets either way up,
 -- each interface size
 local TITLE_SCREENS = {
@@ -1973,6 +1997,7 @@ local function rebrandAll()
 		rebrandWelcome(screen)
 		rebrandAbout(screen)
 		rebrandChanges(screen)
+		rebrandHeroRow(screen)
 	end
 	if current ~= nil then
 		current:destroy()

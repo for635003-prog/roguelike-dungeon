@@ -13,7 +13,8 @@
 -- - Orientation: the landscape setting asks for a landscape screen on phones
 --   (PlayerGui.ScreenOrientation), as Android's updateDisplaySize does; full screen is Roblox's,
 --   so supportsFullScreen is false and updateSystemUI does nothing.
--- - Safe insets: Roblox's top bar (GuiService:GetGuiInset), which the game is drawn under.
+-- - Safe insets: the device's safe area (a probe ScreenGui with DeviceSafeInsets) and Roblox's top bar
+--   (GuiService.TopbarInset, inside that area), which the game is drawn under.
 -- - Haptics: none (no vibration), links: not opened (a log line), the quit button: nothing, as
 --   on the web build.
 -- - The locale (Locale.getDefault(), which picks the language on a first run): the player's Roblox
@@ -103,12 +104,62 @@ function RobloxPlatform:supportsFullScreen(): boolean
 	return false
 end
 
-function RobloxPlatform:getSafeInsets(level: number): any
-	if level == PlatformSupport.INSET_BLK or self.guiService == nil then
-		return Class.make(J.RectF, 0, 0, 0, 0)
+-- A full-screen frame in a ScreenGui with the device's safe insets: where it sits against our own
+-- full-screen root gives the notch, the rounded corners and the home bar, in the root's pixels.
+function RobloxPlatform:safeProbe(): Frame?
+	if self.probe ~= nil then
+		return self.probe
 	end
-	local topLeft, bottomRight = self.guiService:GetGuiInset()
-	return Class.make(J.RectF, topLeft.X, topLeft.Y, bottomRight.X, bottomRight.Y)
+	if self.playerGui == nil or self.root == nil then
+		return nil
+	end
+	local sg = Instance.new("ScreenGui")
+	sg.Name = "SafeAreaProbe"
+	sg.IgnoreGuiInset = true
+	sg.ScreenInsets = Enum.ScreenInsets.DeviceSafeInsets
+	sg.ResetOnSpawn = false
+	local f = Instance.new("Frame")
+	f.Name = "Probe"
+	f.BackgroundTransparency = 1
+	f.Size = UDim2.fromScale(1, 1)
+	f.Parent = sg
+	sg.Parent = self.playerGui
+	self.probe = f
+	return f
+end
+
+-- the device's safe insets (left, top, right, bottom) against our root
+function RobloxPlatform:deviceInsets(): (number, number, number, number)
+	local probe, root = self:safeProbe(), self.root
+	if probe == nil or root == nil then
+		return 0, 0, 0, 0
+	end
+	local p, s = probe.AbsolutePosition, probe.AbsoluteSize
+	local rp, rs = root.AbsolutePosition, root.AbsoluteSize
+	if s.X <= 0 or s.Y <= 0 then
+		return 0, 0, 0, 0
+	end
+	return math.max(0, p.X - rp.X),
+		math.max(0, p.Y - rp.Y),
+		math.max(0, (rp.X + rs.X) - (p.X + s.X)),
+		math.max(0, (rp.Y + rs.Y) - (p.Y + s.Y))
+end
+
+-- INSET_BLK, what blocks drawing and touch: the device's safe area (notch, home bar). INSET_ALL and
+-- INSET_LRG also keep clear of Roblox's own buttons along the top: GuiService.TopbarInset is
+-- measured inside the device's safe area, so its bottom is moved down by the device's top inset (on
+-- the owner's phone, 2026-12-02, the hero's health was under Roblox's buttons and the hero list was
+-- cut by the bottom edge while these were zero).
+function RobloxPlatform:getSafeInsets(level: number): any
+	local l, t, r, b = self:deviceInsets()
+	local gs = self.guiService
+	if level ~= PlatformSupport.INSET_BLK and gs ~= nil then
+		local band = gs.TopbarInset
+		local top = if band.Max.Y > 0 then t + band.Max.Y else t
+		local topLeft = gs:GetGuiInset()
+		t = math.max(top, topLeft.Y)
+	end
+	return Class.make(J.RectF, l, t, r, b)
 end
 
 function RobloxPlatform:supportsVibration(): boolean

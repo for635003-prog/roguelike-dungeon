@@ -52,6 +52,7 @@ function HeroSelectScene:init()
 	self.btnExit = nil
 
 	self.insets = nil
+	self.bottomLift = 0
 	self.uiAlpha = 0
 end
 
@@ -304,7 +305,11 @@ function HeroSelectScene:create()
 			btnWidth = Jm.toInt(f32(btnWidth + math.min(f32(curX / f32(heroBtns:size() / 2)), 15)))
 			curX = f32(insets.left + f32(f32(w - btnWidth * heroBtns:size()) / 2))
 		end
-		local curY = f32(f32(f32(insets.top + h) - HeroBtn.HEIGHT) + 3)
+		-- Roblox: the original runs the row 3 px past the bottom edge, which on a phone with no bottom
+		-- inset cuts the buttons' frames (owner, 2026-12-02); lifted to show them whole (#190)
+		local lift = if insets.bottom > 0 or not J.Rebrand.ON then 0 else HeroBtn.BOTTOM_LIFT
+		self.bottomLift = lift
+		local curY = f32(f32(f32(f32(insets.top + h) - HeroBtn.HEIGHT) + 3) - lift)
 
 		for _, button in heroBtns do
 			button:setRect(curX, curY, btnWidth, f32(HeroBtn.HEIGHT + insets.bottom))
@@ -325,10 +330,10 @@ function HeroSelectScene:create()
 
 		title:setPos(
 			f32(insets.left + f32(f32(w - title:width()) / 2)),
-			f32(insets.top + f32(f32(f32(h - HeroBtn.HEIGHT) - title:height()) - 4))
+			f32(f32(insets.top + f32(f32(f32(h - HeroBtn.HEIGHT) - title:height()) - 4)) - lift)
 		)
 
-		btnOptions:setRect(f32(heroBtns:get(0):left() + 16), Camera.main.height - HeroBtn.HEIGHT - 16, 20, 21)
+		btnOptions:setRect(f32(heroBtns:get(0):left() + 16), Camera.main.height - HeroBtn.HEIGHT - 16 - lift, 20, 21)
 		optionsPane:setPos(heroBtns:get(0):left(), 0)
 	end
 
@@ -451,7 +456,10 @@ function HeroSelectScene:setSelectedHero(cl: any)
 
 		startBtn:setPos(
 			f32(f32(Camera.main.width - startBtn:width()) / 2),
-			f32(f32(f32(f32(Camera.main.height - insets.bottom) - HeroBtn.HEIGHT) + 2) - startBtn:height())
+			f32(
+				f32(f32(f32(f32(Camera.main.height - insets.bottom) - HeroBtn.HEIGHT) + 2) - startBtn:height())
+					- self.bottomLift
+			)
 		)
 		PixelScene.align(startBtn)
 
@@ -562,6 +570,8 @@ HeroSelectScene.HeroBtn = HeroBtn
 
 HeroBtn.MIN_WIDTH = 20
 HeroBtn.HEIGHT = 24
+-- Roblox: how far the portrait row is raised from the original's place (#190)
+HeroBtn.BOTTOM_LIFT = 5
 
 -- new HeroBtn(cl), an inner class of the scene that makes it
 function HeroBtn:init(scene: any, cl: any)

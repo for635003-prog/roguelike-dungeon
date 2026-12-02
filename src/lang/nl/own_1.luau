@@ -21,4 +21,5 @@ return {
 	["roguelike.revive.revived"] = "Je staat weer op, vol leven!",
 	["roguelike.heroes.unlock"] = "Ontgrendelen - %d R$",
 	["roguelike.heroes.all"] = "Alle helden - %d R$",
+	["items.wands.wandofcorrosion.upgrade_stat_name_2"] = "Gasvolume",
 }

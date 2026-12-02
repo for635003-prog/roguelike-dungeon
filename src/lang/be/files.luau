@@ -13,5 +13,5 @@ return {
 	["messages/scenes/scenes_be"] = { "scenes_1" },
 	["messages/ui/ui_be"] = { "ui_1" },
 	["messages/windows/windows_be"] = { "windows_1" },
-	["messages/own/own_be"] = { "own_1" },
+	["messages/own/own_be"] = { "own_1", "own_2" },
 }

@@ -243,6 +243,39 @@ local function resize()
 	local size = root.AbsoluteSize
 	app:resize(math.floor(size.X), math.floor(size.Y))
 end
+
+-- The safe insets (the device's safe area and Roblox's top bar) can settle or move after the scene
+-- was made, without the screen's size changing: the scene is made again with them, as a resize does.
+do
+	local platform = J.Game.platform
+	local last = ""
+	local function insetsKey(): string
+		if platform == nil or platform.getSafeInsets == nil then
+			return ""
+		end
+		local r = platform:getSafeInsets(J.PlatformSupport.INSET_ALL)
+		local b = platform:getSafeInsets(J.PlatformSupport.INSET_BLK)
+		return string.format("%d %d %d %d %d", r.left, r.top, r.right, r.bottom, b.bottom)
+	end
+	local function insetsMoved()
+		local key = insetsKey()
+		if key == last then
+			return
+		end
+		local first = last == ""
+		last = key
+		if not first and J.Game.scene() ~= nil and J.ShatteredPixelDungeon.seamlessResetScene ~= nil then
+			J.ShatteredPixelDungeon.seamlessResetScene()
+		end
+	end
+	last = insetsKey()
+	GuiService:GetPropertyChangedSignal("TopbarInset"):Connect(insetsMoved)
+	local probe = platform ~= nil and platform.safeProbe ~= nil and platform:safeProbe() or nil
+	if probe ~= nil then
+		probe:GetPropertyChangedSignal("AbsolutePosition"):Connect(insetsMoved)
+		probe:GetPropertyChangedSignal("AbsoluteSize"):Connect(insetsMoved)
+	end
+end
 root:GetPropertyChangedSignal("AbsoluteSize"):Connect(resize)
 resize()
 

@@ -31,14 +31,15 @@ local abs, atan2, sqrt, deg, floor = math.abs, math.atan2, math.sqrt, math.deg, 
 -- texture up to that size). A quad that crosses a tile edge is drawn as one piece per tile.
 local TILE = 1024
 
--- a tile's pixels in one of eight variants: plain, mirrored in x, in y, or both, each also as a
--- silhouette (every pixel white, keeping its alpha). A mirrored tile is the tile's own region
--- mirrored, so the tiles of a mirrored texture stay where the plain ones are.
+-- a tile's pixels in one of twelve variants: plain, mirrored in x, in y, or both, each also as a
+-- silhouette (`silhouette` true: every pixel white, keeping its alpha) or inverted ("invert": each
+-- colour channel c becomes 1 - c, keeping alpha, for Visual.invert). A mirrored tile is the tile's
+-- own region mirrored, so the tiles of a mirrored texture stay where the plain ones are.
 local function pixelsOf(
 	pixmap: any,
 	flipX: boolean,
 	flipY: boolean,
-	silhouette: boolean,
+	silhouette: any,
 	ox: number,
 	oy: number,
 	w: number,
@@ -55,7 +56,9 @@ local function pixelsOf(
 		for x = 0, w - 1 do
 			local sx = ox + (if flipX then w - 1 - x else x)
 			local px = buffer.readu32(src, (sy * pw + sx) * 4)
-			if silhouette then
+			if silhouette == "invert" then
+				px = bit32.bor(bit32.band(px, 0xFF000000), bit32.bxor(bit32.band(px, 0x00FFFFFF), 0x00FFFFFF))
+			elseif silhouette then
 				px = bit32.bor(bit32.band(px, 0xFF000000), 0x00FFFFFF)
 			end
 			buffer.writeu32(out, (y * w + x) * 4, px)
@@ -64,9 +67,11 @@ local function pixelsOf(
 	return out
 end
 
--- variant bits 0-2, then the tile's column and row
-local function variantKey(flipX: boolean, flipY: boolean, silhouette: boolean, ti: number, tj: number): number
-	return (if flipX then 1 else 0) + (if flipY then 2 else 0) + (if silhouette then 4 else 0) + 8 * (ti + 64 * tj)
+-- variant bits 0-3 (mirror x, mirror y, then 0 plain, 1 silhouette, 2 inverted), then the tile's
+-- column and row
+local function variantKey(flipX: boolean, flipY: boolean, silhouette: any, ti: number, tj: number): number
+	local mode = if silhouette == "invert" then 2 elseif silhouette then 1 else 0
+	return (if flipX then 1 else 0) + (if flipY then 2 else 0) + 4 * mode + 16 * (ti + 64 * tj)
 end
 
 local function destroyVariants(gpu: any)
@@ -77,14 +82,16 @@ local function destroyVariants(gpu: any)
 end
 
 local function writeTile(img: EditableImage, pixmap: any, key: number)
-	local fx, fy, sil = key % 2 == 1, (key // 2) % 2 == 1, (key // 4) % 2 == 1
-	local t = key // 8
+	local mode = (key // 4) % 4
+	local fx, fy = key % 2 == 1, (key // 2) % 2 == 1
+	local sil: any = if mode == 2 then "invert" else mode == 1
+	local t = key // 16
 	local ox, oy = (t % 64) * TILE, (t // 64) * TILE
 	local w, h = math.min(TILE, pixmap.width - ox), math.min(TILE, pixmap.height - oy)
 	img:WritePixelsBuffer(Vector2.zero, Vector2.new(w, h), pixelsOf(pixmap, fx, fy, sil, ox, oy, w, h))
 end
 
-local function gpuOf(tex: any, flipX: boolean, flipY: boolean, silhouette: boolean, ti: number, tj: number): any
+local function gpuOf(tex: any, flipX: boolean, flipY: boolean, silhouette: any, ti: number, tj: number): any
 	local gpu = tex.gpu
 	local pixmap = tex._bitmap
 	if gpu ~= nil and (gpu.pixmap ~= pixmap or gpu.w ~= pixmap.width or gpu.h ~= pixmap.height) then
@@ -217,7 +224,7 @@ local function place(
 	c: any,
 	z: number,
 	parent: Instance,
-	silhouette: boolean,
+	silhouette: any,
 	r: number,
 	g: number,
 	b: number,
@@ -446,11 +453,14 @@ function Presenter.present(list: { any }, count: number, width: number, height: 
 		for pi = 1, n do
 			local p = pieces[pi]
 			if maxM < 0.004 and maxA > 0 then
-				-- a solid colour: the silhouette in A
+				-- a solid colour: the silhouette in A; with a negative multiplier (Visual.invert, M -1 and
+				-- A 1, as WndStory draws dark text on parchment) the texture inverted, 1 - texel, tinted by A:
+				-- the silhouette made the guide's pages read blank (white text), owner's phone 2026-12-02
 				used += 1
 				local l = pool[used] or newLabel()
 				pool[used] = l
-				if not place(l, p, z, parent, true, clamp01(c.ra), clamp01(c.ga), clamp01(c.ba), alpha) then
+				local mode: any = if math.min(c.rm, c.gm, c.bm) < -0.004 then "invert" else true
+				if not place(l, p, z, parent, mode, clamp01(c.ra), clamp01(c.ga), clamp01(c.ba), alpha) then
 					used -= 1
 				end
 			else

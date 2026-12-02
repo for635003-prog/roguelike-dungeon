@@ -21,4 +21,5 @@ return {
 	["roguelike.revive.revived"] = "Újra felkelsz, tele élettel!",
 	["roguelike.heroes.unlock"] = "Feloldás - %d R$",
 	["roguelike.heroes.all"] = "Minden hős - %d R$",
+	["items.weapon.enchantments.vorpal.name"] = "gyilkos %s",
 }

@@ -544,4 +544,85 @@ tests["this game's own texts are translated into every language"] = function()
 	end
 end
 
+-- Every language is complete (issue #188): with this game's own bundle read, every English key of
+-- the nine bundles reads in the language, not in English. The original's translators left some
+-- texts out or in English; the own bundle (assets/messages/own/own_<code>.properties) fills them.
+-- A text may read as the English only when it has no letters (DM-300, "...", "???") or when the
+-- language writes it the same (tests/fixtures/translations_same_as_english.txt: names, shared
+-- words, the bundle's own loanwords); a listed text that no longer reads as the English is
+-- reported too, so the list cannot go stale.
+tests["every English text reads in every language"] = function()
+	local same: { [string]: { [string]: boolean } } = {}
+	for line in string.gmatch(fs.readFile("tests/fixtures/translations_same_as_english.txt"), "[^\n]+") do
+		if string.sub(line, 1, 1) ~= "#" then
+			local f = string.split(line, "\t")
+			same[f[1]] = same[f[1]] or {}
+			same[f[1]][f[2]] = true
+		end
+	end
+	local function noLetters(s: string): boolean
+		local rest = string.gsub(string.gsub(s, "DM%-%d+", ""), "%%%d*%$?[sd]", "")
+		return string.find(rest, "%a") == nil
+	end
+	Rebrand.ON = true
+	local ok, err = pcall(function()
+		Messages.setup(Languages.ENGLISH)
+		local english = {}
+		for _, keys in englishKeys do
+			for _, k in keys do
+				english[k] = Messages.get(k)
+			end
+		end
+		local bad, checked = {}, 0
+		for _, code in CODES do
+			Messages.setup(Languages.matchCode(code))
+			local listed = same[code] or {}
+			for _, keys in englishKeys do
+				for _, k in keys do
+					local text = Messages.get(k)
+					checked += 1
+					if text == english[k] and not noLetters(text) and not listed[k] then
+						table.insert(bad, `{code} {k}: reads in English`)
+					elseif text ~= english[k] and listed[k] then
+						table.insert(bad, `{code} {k}: listed as the same as English, but translated`)
+					end
+				end
+			end
+		end
+		check(#bad == 0, table.concat(bad, "\n"))
+		local total = 0
+		for _, keys in englishKeys do
+			total += #keys
+		end
+		check(total > 4900 and checked == 23 * total, `{checked} texts checked`)
+	end)
+	Messages.setup(Languages.ENGLISH)
+	Rebrand.ON = false
+	if not ok then
+		error(err, 0)
+	end
+end
+
+-- With every text filled in, the language window shows every language as complete; the
+-- original's statuses (X_UNFINISH, __UNREVIEW for the community bundles alone) stay in
+-- Languages and are what it returns while a spec compares the port with the original.
+tests["every language is shown complete"] = function()
+	local original = {}
+	for _, l in Languages.values() do
+		original[l:name()] = l:status()
+	end
+	check(original.RUSSIAN == Languages.Status.X_UNFINISH, "the original's Russian status")
+	Rebrand.ON = true
+	local bad, n = {}, 0
+	for _, l in Languages.values() do
+		n += 1
+		if l:status() ~= Languages.Status.O_COMPLETE then
+			table.insert(bad, l:name())
+		end
+	end
+	Rebrand.ON = false
+	check(#bad == 0, "not complete: " .. table.concat(bad, ", "))
+	check(n == 24, `{n} languages`)
+end
+
 return tests

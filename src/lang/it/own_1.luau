@@ -21,4 +21,10 @@ return {
 	["roguelike.revive.revived"] = "Ti rialzi, pieno di vita!",
 	["roguelike.heroes.unlock"] = "Sblocca - %d R$",
 	["roguelike.heroes.all"] = "Tutti gli eroi - %d R$",
+	["actors.hero.hero.level_up"] = "Sei salito di livello!",
+	["items.artifacts.hornofplenty.ac_snack"] = "SPILUCCA",
+	["scenes.surfacescene.exit"] = "Fine della partita",
+	["windows.wndsettings$displaytab.off"] = "Disattivato",
+	["windows.wndsettings$uitab.off"] = "Disattivato",
+	["windows.wndsettings$inputtab.off"] = "Disattivato",
 }

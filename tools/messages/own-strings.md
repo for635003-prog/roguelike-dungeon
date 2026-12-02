@@ -8,7 +8,9 @@ original's bundles (src/shared/Rebrand), in the chosen language with English und
 key is translated, a player in another language sees its English text.
 
 20 keys: 10 override the original's keys, 10 are the port's own (`roguelike.*`); 17 are to be
-translated, 3 are shown as they are in every language.
+translated, 3 are shown as they are in every language. The translations also carry 1,393 texts
+of the original that its translators left out or in English (issue #188, below), which have no
+English line here: their English is the original's.
 
 ## How to translate
 
@@ -125,3 +127,41 @@ bake).
   (Italian) in the same note; typos (German "größe", "Steuseln"; French "à été"; Czech
   "hodnocen í"; Vietnamese "dã chơi"; Greek "γεννέθλια"); and Belarusian, whose update text and
   thanks the original left in English.
+
+## The texts the original's translators left out (2026-12-02, issue #188)
+
+The original marks 15 of its 23 translations unfinished or unreviewed, and the language window
+said so ("translation incomplete" for Russian). Measured against the 4,996 English keys of the
+nine bundles: 7 languages lack keys outright (16 each, the Android backup window; Belarusian 18),
+and every language keeps some keys with the English text unchanged. Each such text was looked at:
+1,393 are translated into the own bundles, in a section of their own at the end of each file, and
+355 stay as they are because the language writes them the same (names such as Tengu and
+Yog-Dzewa, weapons such as katana, shared words such as French "Journal", the loanwords the
+language's own bundle uses), listed in `tests/fixtures/translations_same_as_english.txt`. Texts
+with no letters (DM-300, "...", "???") are the same in every language and are not listed.
+
+| Language | Translated | Language | Translated |
+| --- | --- | --- | --- |
+| Belarusian (`be`) | 815 | Portuguese (`pt`) | 12 |
+| Swedish (`sv`) | 212 | Russian (`ru`) | 12 |
+| Greek (`el`) | 97 | Turkish (`tr`) | 9 |
+| German (`de`) | 47 | Italian (`it`) | 6 |
+| Korean (`ko`) | 47 | Indonesian (`in`) | 5 |
+| Ukrainian (`uk`) | 47 | French (`fr`) | 2 |
+| Spanish (`es`) | 44 | Dutch (`nl`), Hungarian (`hu`) | 1 each |
+| Polish (`pl`) | 36 | the other 7 | 0 |
+
+- The rules above hold: each term is the one the language's own bundle uses for the same item,
+  monster or mechanic (looked up key by key), the person and formality are the bundle's for that
+  place, placeholders and highlight markers are kept exactly.
+- Where the bundle had no word for a term (Belarusian, whose bundle left most of the Cleric and
+  the vault quest in English), one word was chosen and used in every text: Belarusian Priest
+  "Жрэц", greater elemental "вышэйшы элементаль", the Cleric's spells "загавор", and the spell
+  names in the talents the same as in the spells.
+- Texts that name Shattered Pixel Dungeon (the Android backup window, not shown on Roblox) name it
+  as their English does; the 10 texts this game renames keep their own translations above.
+- With this, every language is complete, and the language window shows each one as complete
+  (`Languages:status()`, docs/PORTING.md section 9). `tests/spec/translations.spec.luau` checks
+  that every English key reads in every language, except the listed texts, and that a listed
+  text still reads as the English. The new Belarusian quotation marks « » were baked into the
+  font's Belarusian set.

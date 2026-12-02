@@ -21,4 +21,9 @@ return {
 	["roguelike.revive.revived"] = "Kamu bangkit lagi, penuh kehidupan!",
 	["roguelike.heroes.unlock"] = "Buka - %d R$",
 	["roguelike.heroes.all"] = "Semua pahlawan - %d R$",
+	["scenes.surfacescene.exit"] = "Permainan Berakhir",
+	["scenes.titlescene.install"] = "Instal",
+	["windows.wndgameinprogress.title"] = "%2$s Level %1$d",
+	["windows.wndhero$statstab.title"] = "%2$s Level %1$d",
+	["windows.wndranking$statstab.title"] = "%2$s Level %1$d",
 }

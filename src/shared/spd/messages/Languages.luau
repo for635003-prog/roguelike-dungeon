@@ -17,6 +17,7 @@
 
 local JArray = require(script.Parent.Parent.Parent.java.JArray)
 local JEnum = require(script.Parent.Parent.Parent.java.JEnum)
+local Rebrand = require(script.Parent.Parent.Parent.Rebrand)
 
 local Status = JEnum.new("com.shatteredpixel.shatteredpixeldungeon.messages.Languages$Status", {
 	--below 80% translated languages are not added or removed
@@ -758,7 +759,15 @@ function Languages:code(): string
 	return self._code
 end
 
+-- The statuses above are the original's: they describe its community bundles alone. Here every
+-- text those bundles miss or left in English is filled by this game's own bundle (issue #188;
+-- tools/messages/own-strings.md), so every language is complete and, while Rebrand.ON is set, the
+-- language window shows each one as complete (docs/PORTING.md section 9). Specs that compare the
+-- port with the original turn ON off and read the original's status.
 function Languages:status(): any
+	if Rebrand.ON then
+		return Status.O_COMPLETE
+	end
 	return self._status
 end
 

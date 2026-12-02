@@ -802,6 +802,10 @@ local function settings()
 	Dungeon.challenges = 0
 	clear()
 
+	-- the languages tab greys the languages the original marks unfinished; this game shows every
+	-- language complete (issue #188, Languages:status()), so the comparison reads the original's
+	-- statuses with Rebrand off, as the specs that compare with the original do
+	J.Rebrand.ON = false
 	WndSettings.last_index = 0
 	local w = Class.make(WndSettings)
 	dump("settings", w)
@@ -843,6 +847,7 @@ local function settings()
 	close(w)
 	after("settings closed", nil)
 	WndSettings.last_index = 0
+	J.Rebrand.ON = true
 	clear()
 
 	-- WndKeyBindings: P bound as the first key of the second action, then confirmed

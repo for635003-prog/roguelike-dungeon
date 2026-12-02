@@ -21,4 +21,6 @@ return {
 	["roguelike.revive.revived"] = "Vous vous relevez, plein de vie !",
 	["roguelike.heroes.unlock"] = "Débloquer - %d R$",
 	["roguelike.heroes.all"] = "Tous les héros - %d R$",
+	["journal.document.intros.caves.title"] = "Cavernes",
+	["windows.wndhero.buffs"] = "Effets",
 }
