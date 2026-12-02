@@ -21,4 +21,6 @@ return {
 	["roguelike.revive.revived"] = "Bạn đứng dậy lần nữa, tràn đầy sức sống!",
 	["roguelike.heroes.unlock"] = "Mở khóa - %d R$",
 	["roguelike.heroes.all"] = "Tất cả anh hùng - %d R$",
+	["windows.wndsettings$langstab.transifex"] = "Bản dịch do các tình nguyện viên trên _Transifex_ thực hiện, được bổ sung cho trò chơi này.",
+	["windows.wndsettings$langstab.completed"] = "Ngôn ngữ này đã được dịch đầy đủ.",
 }

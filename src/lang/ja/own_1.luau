@@ -21,4 +21,6 @@ return {
 	["roguelike.revive.revived"] = "あなたは生命力に満ちて再び立ち上がった！",
 	["roguelike.heroes.unlock"] = "解放 - %d R$",
 	["roguelike.heroes.all"] = "すべてのヒーロー - %d R$",
+	["windows.wndsettings$langstab.transifex"] = "_Transifex_ の有志による翻訳を、このゲーム用に補完しました。",
+	["windows.wndsettings$langstab.completed"] = "この言語は完全に翻訳されています。",
 }

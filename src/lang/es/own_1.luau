@@ -65,4 +65,6 @@ return {
 	["windows.wndandroidlocalbackuprestore.restore_file_error"] = "No se pudo leer el archivo backup.dat. ¿Estás seguro de que existe uno creado por Shattered en la carpeta asignada?",
 	["windows.wndcombo.combo_req"] = "(combo de %d)",
 	["windows.wndsettings$datatab.backup_main_menu"] = "Respaldar y recuperar solo es posible desde el menú principal.",
+	["windows.wndsettings$langstab.transifex"] = "Traducción de voluntarios a través de _Transifex_, completada para este juego.",
+	["windows.wndsettings$langstab.completed"] = "Este idioma ha sido completamente traducido.",
 }

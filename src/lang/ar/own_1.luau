@@ -21,4 +21,6 @@ return {
 	["roguelike.revive.revived"] = "تنهض من جديد وقد امتلأت بالحياة!",
 	["roguelike.heroes.unlock"] = "فتح - %d R$",
 	["roguelike.heroes.all"] = "كل الأبطال - %d R$",
+	["windows.wndsettings$langstab.transifex"] = "ترجمها متطوعون عبر _Transifex_، واستُكملت لهذه اللعبة.",
+	["windows.wndsettings$langstab.completed"] = "هذه اللغة مترجمة بالكامل.",
 }

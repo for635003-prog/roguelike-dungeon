@@ -26,4 +26,6 @@ return {
 	["windows.wndgameinprogress.title"] = "%2$s Level %1$d",
 	["windows.wndhero$statstab.title"] = "%2$s Level %1$d",
 	["windows.wndranking$statstab.title"] = "%2$s Level %1$d",
+	["windows.wndsettings$langstab.transifex"] = "Diterjemahkan oleh para relawan melalui _Transifex_, dilengkapi untuk game ini.",
+	["windows.wndsettings$langstab.completed"] = "Bahasa ini telah sepenuhnya diterjemahkan.",
 }

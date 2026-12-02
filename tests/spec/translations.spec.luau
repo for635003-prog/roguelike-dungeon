@@ -499,7 +499,7 @@ tests["this game's own texts are translated into every language"] = function()
 		table.insert(KEYS, k)
 	end
 	table.sort(KEYS)
-	check(#KEYS == 14, `{#KEYS} own texts to translate`)
+	check(#KEYS == 16, `{#KEYS} own texts to translate`)
 	local ORIGINAL_NAMES = { "Shattered", "破碎", "섀터드", "녹픽던" }
 	Rebrand.ON = true
 	local ok, err = pcall(function()

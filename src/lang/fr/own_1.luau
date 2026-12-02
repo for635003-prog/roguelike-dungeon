@@ -23,4 +23,6 @@ return {
 	["roguelike.heroes.all"] = "Tous les héros - %d R$",
 	["journal.document.intros.caves.title"] = "Cavernes",
 	["windows.wndhero.buffs"] = "Effets",
+	["windows.wndsettings$langstab.transifex"] = "Traduit par des volontaires à l'aide de _Transifex_, complété pour ce jeu.",
+	["windows.wndsettings$langstab.completed"] = "Cette langue a été entièrement traduite.",
 }

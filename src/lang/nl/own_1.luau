@@ -22,4 +22,6 @@ return {
 	["roguelike.heroes.unlock"] = "Ontgrendelen - %d R$",
 	["roguelike.heroes.all"] = "Alle helden - %d R$",
 	["items.wands.wandofcorrosion.upgrade_stat_name_2"] = "Gasvolume",
+	["windows.wndsettings$langstab.transifex"] = "Vertaald door vrijwilligers via _Transifex_, aangevuld voor dit spel.",
+	["windows.wndsettings$langstab.completed"] = "Deze taal is volledig vertaald.",
 }

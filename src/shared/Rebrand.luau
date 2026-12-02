@@ -14,6 +14,8 @@
 -- - WndSettings.WndArabicWarn: its two texts name this game (own bundle);
 -- - AboutScene: the port's entry above the original's credits;
 -- - ChangesScene: a notice above the original's change history saying whose it is;
+-- - WndSettings.LangsTab: every language complete (Languages:status), the Transifex credit and the
+--   "completed" line saying the translations were completed for this game (own bundle, #194);
 -- - HeroSelectScene: in portrait with no bottom inset the hero row and what sits on it are raised
 --   by HeroBtn.BOTTOM_LIFT, so the buttons' frames end on the screen (#190);
 -- - the client sets Game.version to VERSION (Game.versionCode stays the original's).

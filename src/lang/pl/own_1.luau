@@ -57,4 +57,6 @@ return {
 	["windows.wndandroidlocalbackuprestore.restore_file_error"] = "Nie udało się odczytać pliku backup.dat. Czy na pewno w przypisanym folderze jest plik utworzony przez Shattered?",
 	["windows.wndsettings$datatab.backup"] = "Kopia zapasowa i przywracanie",
 	["windows.wndsettings$datatab.backup_main_menu"] = "Kopię zapasową można utworzyć i przywrócić tylko z menu głównego.",
+	["windows.wndsettings$langstab.transifex"] = "Przetłumaczone przez wolontariuszy na platformie _Transifex_, uzupełnione dla tej gry.",
+	["windows.wndsettings$langstab.completed"] = "Ten język został w pełni przetłumaczony.",
 }

@@ -33,4 +33,6 @@ return {
 	["windows.wndhero.buffs"] = "Efeitos",
 	["windows.wndranking.stats"] = "Dados",
 	["windows.wndsettings$datatab.backup_main_menu"] = "O backup e a restauração só são possíveis a partir do menu principal.",
+	["windows.wndsettings$langstab.transifex"] = "Tradução feita por voluntários através do _Transifex_, completada para este jogo.",
+	["windows.wndsettings$langstab.completed"] = "Este idioma foi totalmente traduzido.",
 }

@@ -21,4 +21,6 @@ return {
 	["roguelike.revive.revived"] = "Znovu povstáváš, plný života!",
 	["roguelike.heroes.unlock"] = "Odemknout - %d R$",
 	["roguelike.heroes.all"] = "Všichni hrdinové - %d R$",
+	["windows.wndsettings$langstab.transifex"] = "Přeložili dobrovolníci prostřednictvím služby _Transifex_, doplněno pro tuto hru.",
+	["windows.wndsettings$langstab.completed"] = "Tento jazyk byl plně přeložen.",
 }

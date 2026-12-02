@@ -7,7 +7,7 @@ and the few texts the port adds. They live in one bundle of their own,
 original's bundles (src/shared/Rebrand), in the chosen language with English under it: until a
 key is translated, a player in another language sees its English text.
 
-20 keys: 10 override the original's keys, 10 are the port's own (`roguelike.*`); 17 are to be
+22 keys: 12 override the original's keys, 10 are the port's own (`roguelike.*`); 19 are to be
 translated, 3 are shown as they are in every language. The translations also carry 1,393 texts
 of the original that its translators left out or in English (issue #188, below), which have no
 English line here: their English is the original's.
@@ -165,3 +165,13 @@ with no letters (DM-300, "...", "???") are the same in every language and are no
   that every English key reads in every language, except the listed texts, and that a listed
   text still reads as the English. The new Belarusian quotation marks « » were baked into the
   font's Belarusian set.
+
+## The language window (issue #194, 2026-12-02)
+
+Since #188 every language is complete through this bundle, so two texts of the language window
+are changed in all 23 languages, each written from the original translators' own sentence:
+
+| Key | English | Why |
+| --- | --- | --- |
+| `windows.wndsettings$langstab.transifex` | Translated by volunteers through _Transifex_, completed for this game. | the volunteers' work stays credited; the texts this game filled in are said to be added, with no name (the owner: no credit to us) |
+| `windows.wndsettings$langstab.completed` | This language has been fully translated. | "and reviewed" dropped: the added texts had no native review |

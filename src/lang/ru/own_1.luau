@@ -33,4 +33,6 @@ return {
 	["windows.wndandroidlocalbackuprestore.restore_fail"] = "При восстановлении возникли ошибки со следующими данными:",
 	["windows.wndandroidlocalbackuprestore.restore_file_error"] = "Не удалось прочитать файл backup.dat. Вы уверены, что в назначенной папке есть файл, созданный Shattered?",
 	["windows.wndsettings$datatab.backup_main_menu"] = "Резервное копирование и восстановление доступны только из главного меню.",
+	["windows.wndsettings$langstab.transifex"] = "Перевод выполнен добровольцами на _Transifex_ и дополнен для этой игры.",
+	["windows.wndsettings$langstab.completed"] = "Перевод полностью завершён.",
 }

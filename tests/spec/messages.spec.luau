@@ -51,6 +51,12 @@ local REBRANDED = {
 	"windows.wndranking$statstab.copy_seed_desc",
 	"windows.wndvictorycongrats.thank_you",
 }
+-- texts of the original this game changes without naming itself: the language window says every
+-- language is complete, through this game's own bundle (issue #194)
+local CHANGED = {
+	"windows.wndsettings$langstab.completed",
+	"windows.wndsettings$langstab.transifex",
+}
 
 local reported: string? = nil
 local function reporting(test: () -> ()): () -> ()
@@ -288,9 +294,11 @@ return {
 
 	["this game's own name changes exactly the listed texts"] = function()
 		local listed = {}
-		for _, k in REBRANDED do
-			listed[k] = true
-			check(Rebrand.TEXTS[k] ~= nil, k .. " has no text of this game's")
+		for _, list in { REBRANDED, CHANGED } do
+			for _, k in list do
+				listed[k] = true
+				check(Rebrand.TEXTS[k] ~= nil, k .. " has no text of this game's")
+			end
 		end
 		for k in Rebrand.TEXTS do
 			check(listed[k], k .. " is changed but not listed here")

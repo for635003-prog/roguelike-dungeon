@@ -120,4 +120,6 @@ return {
 	["windows.wndandroidlocalbackuprestore.restore_file_error"] = "Δεν ήταν δυνατή η ανάγνωση του αρχείου backup.dat. Υπάρχει σίγουρα στον ορισμένο φάκελο ένα τέτοιο αρχείο, δημιουργημένο από το Shattered;",
 	["windows.wndsettings$datatab.backup"] = "Αντίγραφο ασφαλείας & επαναφορά",
 	["windows.wndsettings$datatab.backup_main_menu"] = "Η δημιουργία και η επαναφορά αντιγράφων ασφαλείας είναι δυνατή μόνο από το κύριο μενού.",
+	["windows.wndsettings$langstab.transifex"] = "Μετάφραση από εθελοντές μέσω του _Transifex_, συμπληρωμένη για αυτό το παιχνίδι.",
+	["windows.wndsettings$langstab.completed"] = "Αυτή η γλώσσα έχει μεταφραστεί πλήρως.",
 }

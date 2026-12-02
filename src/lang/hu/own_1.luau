@@ -22,4 +22,6 @@ return {
 	["roguelike.heroes.unlock"] = "Feloldás - %d R$",
 	["roguelike.heroes.all"] = "Minden hős - %d R$",
 	["items.weapon.enchantments.vorpal.name"] = "gyilkos %s",
+	["windows.wndsettings$langstab.transifex"] = "Önkéntesek fordították a _Transifexen_, ehhez a játékhoz kiegészítve.",
+	["windows.wndsettings$langstab.completed"] = "Erre a nyelvre teljesen elkészült a fordítás.",
 }

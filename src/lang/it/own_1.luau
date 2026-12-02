@@ -27,4 +27,6 @@ return {
 	["windows.wndsettings$displaytab.off"] = "Disattivato",
 	["windows.wndsettings$uitab.off"] = "Disattivato",
 	["windows.wndsettings$inputtab.off"] = "Disattivato",
+	["windows.wndsettings$langstab.transifex"] = "Tradotto da volontari attraverso _Transifex_, completato per questo gioco.",
+	["windows.wndsettings$langstab.completed"] = "Questa lingua è stata interamente tradotta.",
 }

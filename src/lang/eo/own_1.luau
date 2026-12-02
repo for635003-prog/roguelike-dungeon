@@ -21,4 +21,6 @@ return {
 	["roguelike.revive.revived"] = "Vi releviĝas, plena de vivo!",
 	["roguelike.heroes.unlock"] = "Malŝlosi - %d R$",
 	["roguelike.heroes.all"] = "Ĉiuj herooj - %d R$",
+	["windows.wndsettings$langstab.transifex"] = "Tradukita de kontribuintoj per _Transifex_, kompletigita por ĉi tiu ludo.",
+	["windows.wndsettings$langstab.completed"] = "Tiu ĉi lingvo estas plene tradukita.",
 }
