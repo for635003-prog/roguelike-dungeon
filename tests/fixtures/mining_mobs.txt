@@ -1,0 +1,473 @@
+mob 1 CrystalWisp HP=30 HT=30 def=16 EXP=7 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC imm= res= baseSpeed=1.0 flying=true state=SLEEPING sprite=CrystalWispSprite$Blue prio=-20 view=8 next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":30,"HT":30,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalWispSprite$Blue","time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 CrystalGuardian HP=100 HT=100 def=14 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC,MINIBOSS imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=CrystalGuardianSprite$Blue prio=-20 view=8 next=391 bundle={"recovering":false,"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalGuardianSprite$Blue","time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 CrystalSpire HP=300 HT=300 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE,INORGANIC,STATIC imm=Blindness res= baseSpeed=1.0 flying=false state=PASSIVE sprite=CrystalSpireSprite$Blue prio=-21 view=8 next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":300,"HT":300,"seen":false,"ability_cooldown":0,"target":-1,"hits":0,"max_lvl":29,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalSpireSprite$Blue","time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 1 GnollGuard HP=35 HT=35 def=15 EXP=7 maxLvl=-2 lootChance=0.10000000149011612 loot=cls:Spear props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollGuardSprite prio=-20 view=8 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":-2,"sapper_id":-1,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 GnollSapper HP=45 HT=45 def=15 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=MINIBOSS imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollSapperSprite prio=-21 view=8 next=274 bundle={"last_ability_was_rockfall":false,"swarm_time":3.4028234663852886E38,"rock_from_pos":-1,"rock_to_pos":-1,"prev_pos":-1,"HP":45,"HT":45,"seen":false,"ability_cooldown":5,"target":-1,"max_lvl":-2,"partner_id":-1,"pos":0,"using_stealth":false,"spawn_pos":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 GnollGeomancer HP=150 HT=150 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollGeomancerSprite prio=-21 view=12 next=274 bundle={"last_ability_was_rockfall":false,"swarm_time":3.4028234663852886E38,"rock_to_pos":-1,"prev_pos":-1,"HP":150,"HT":150,"seen":false,"ability_cooldown":4,"target":-1,"hits":0,"max_lvl":29,"sapper_id":-1,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 FungalCore HP=300 HT=300 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE imm= res= baseSpeed=1.0 flying=false state=PASSIVE sprite=FungalCoreSprite prio=-20 view=8 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":300,"HT":300,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 1 FungalSentry HP=200 HT=200 def=12 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=IMMOVABLE,MINIBOSS imm=Poison,ToxicGas res= baseSpeed=1.0 flying=false state=WANDERING sprite=FungalSentrySprite prio=-20 view=8 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":200,"HT":200,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 1 FungalSpinner HP=40 HT=40 def=16 EXP=7 maxLvl=-2 lootChance=0.125 loot=cls:MysteryMeat props= imm=Regrowth,Web res=Poison baseSpeed=1.0 flying=false state=SLEEPING sprite=FungalSpinnerSprite prio=-20 view=8 next=860 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"web_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 CrystalWisp HP=30 HT=30 def=16 EXP=7 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC imm= res= baseSpeed=1.0 flying=true state=SLEEPING sprite=CrystalWispSprite$Green prio=-20 view=8 next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":30,"HT":30,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalWispSprite$Green","time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 CrystalGuardian HP=100 HT=100 def=14 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC,MINIBOSS imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=CrystalGuardianSprite$Green prio=-20 view=8 next=522 bundle={"recovering":false,"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalGuardianSprite$Green","time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 CrystalSpire HP=300 HT=300 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE,INORGANIC,STATIC imm=Blindness res= baseSpeed=1.0 flying=false state=PASSIVE sprite=CrystalSpireSprite$Green prio=-21 view=8 next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":300,"HT":300,"seen":false,"ability_cooldown":0,"target":-1,"hits":0,"max_lvl":29,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalSpireSprite$Green","time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 2 GnollGuard HP=35 HT=35 def=15 EXP=7 maxLvl=-2 lootChance=0.10000000149011612 loot=cls:Spear props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollGuardSprite prio=-20 view=8 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":-2,"sapper_id":-1,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 GnollSapper HP=45 HT=45 def=15 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=MINIBOSS imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollSapperSprite prio=-21 view=8 next=223 bundle={"last_ability_was_rockfall":false,"swarm_time":3.4028234663852886E38,"rock_from_pos":-1,"rock_to_pos":-1,"prev_pos":-1,"HP":45,"HT":45,"seen":false,"ability_cooldown":5,"target":-1,"max_lvl":-2,"partner_id":-1,"pos":0,"using_stealth":false,"spawn_pos":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 GnollGeomancer HP=150 HT=150 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollGeomancerSprite prio=-21 view=12 next=223 bundle={"last_ability_was_rockfall":false,"swarm_time":3.4028234663852886E38,"rock_to_pos":-1,"prev_pos":-1,"HP":150,"HT":150,"seen":false,"ability_cooldown":4,"target":-1,"hits":0,"max_lvl":29,"sapper_id":-1,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 FungalCore HP=300 HT=300 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE imm= res= baseSpeed=1.0 flying=false state=PASSIVE sprite=FungalCoreSprite prio=-20 view=8 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":300,"HT":300,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 2 FungalSentry HP=200 HT=200 def=12 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=IMMOVABLE,MINIBOSS imm=Poison,ToxicGas res= baseSpeed=1.0 flying=false state=WANDERING sprite=FungalSentrySprite prio=-20 view=8 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":200,"HT":200,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 2 FungalSpinner HP=40 HT=40 def=16 EXP=7 maxLvl=-2 lootChance=0.125 loot=cls:MysteryMeat props= imm=Regrowth,Web res=Poison baseSpeed=1.0 flying=false state=SLEEPING sprite=FungalSpinnerSprite prio=-20 view=8 next=366 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"web_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 CrystalWisp HP=30 HT=30 def=16 EXP=7 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC imm= res= baseSpeed=1.0 flying=true state=SLEEPING sprite=CrystalWispSprite$Green prio=-20 view=8 next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":30,"HT":30,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalWispSprite$Green","time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 CrystalGuardian HP=100 HT=100 def=14 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC,MINIBOSS imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=CrystalGuardianSprite$Green prio=-20 view=8 next=832 bundle={"recovering":false,"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalGuardianSprite$Green","time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 CrystalSpire HP=300 HT=300 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE,INORGANIC,STATIC imm=Blindness res= baseSpeed=1.0 flying=false state=PASSIVE sprite=CrystalSpireSprite$Green prio=-21 view=8 next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":300,"HT":300,"seen":false,"ability_cooldown":0,"target":-1,"hits":0,"max_lvl":29,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalSpireSprite$Green","time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 3 GnollGuard HP=35 HT=35 def=15 EXP=7 maxLvl=-2 lootChance=0.10000000149011612 loot=cls:Spear props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollGuardSprite prio=-20 view=8 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":-2,"sapper_id":-1,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 GnollSapper HP=45 HT=45 def=15 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=MINIBOSS imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollSapperSprite prio=-21 view=8 next=553 bundle={"last_ability_was_rockfall":false,"swarm_time":3.4028234663852886E38,"rock_from_pos":-1,"rock_to_pos":-1,"prev_pos":-1,"HP":45,"HT":45,"seen":false,"ability_cooldown":4,"target":-1,"max_lvl":-2,"partner_id":-1,"pos":0,"using_stealth":false,"spawn_pos":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 GnollGeomancer HP=150 HT=150 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GnollGeomancerSprite prio=-21 view=12 next=553 bundle={"last_ability_was_rockfall":false,"swarm_time":3.4028234663852886E38,"rock_to_pos":-1,"prev_pos":-1,"HP":150,"HT":150,"seen":false,"ability_cooldown":3,"target":-1,"hits":0,"max_lvl":29,"sapper_id":-1,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 FungalCore HP=300 HT=300 def=0 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS,IMMOVABLE imm= res= baseSpeed=1.0 flying=false state=PASSIVE sprite=FungalCoreSprite prio=-20 view=8 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":300,"HT":300,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 3 FungalSentry HP=200 HT=200 def=12 EXP=10 maxLvl=-2 lootChance=0.0 loot=null props=IMMOVABLE,MINIBOSS imm=Poison,ToxicGas res= baseSpeed=1.0 flying=false state=WANDERING sprite=FungalSentrySprite prio=-20 view=8 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":200,"HT":200,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 3 FungalSpinner HP=40 HT=40 def=16 EXP=7 maxLvl=-2 lootChance=0.125 loot=cls:MysteryMeat props= imm=Regrowth,Web res=Poison baseSpeed=1.0 flying=false state=SLEEPING sprite=FungalSpinnerSprite prio=-20 view=8 next=560 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"web_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+roll 7 CrystalWisp dmg=8,8,8,6,6 acc=18 dr=2,2,2,2,3 next=123
+roll 7 CrystalGuardian dmg=13,13,13,11,11 acc=20 dr=4,4,3,4,6 next=123
+roll 7 CrystalSpire dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=949
+roll 7 GnollGuard dmg=9,9,9,7,7 acc=20 dr=2,2,2,3,4 next=123
+roll 7 GnollSapper dmg=4,4,4,2,2 acc=18 dr=2,2,2,3,4 next=123
+roll 7 GnollGeomancer dmg=5,5,5,3,3 acc=20 dr=2,2,2,3,4 next=123
+roll 7 FungalCore dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=949
+roll 7 FungalSentry dmg=8,8,8,6,6 acc=50 dr=0,0,0,0,0 next=967
+roll 7 FungalSpinner dmg=15,15,16,12,11 acc=22 dr=2,2,2,3,4 next=123
+roll 8 CrystalWisp dmg=7,9,6,7,8 acc=18 dr=2,3,1,4,0 next=463
+roll 8 CrystalGuardian dmg=12,15,11,13,13 acc=20 dr=4,6,3,8,1 next=463
+roll 8 CrystalSpire dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=888
+roll 8 GnollGuard dmg=8,11,7,9,9 acc=20 dr=2,3,1,5,0 next=463
+roll 8 GnollSapper dmg=3,5,2,3,4 acc=18 dr=2,3,1,5,0 next=463
+roll 8 GnollGeomancer dmg=4,6,4,4,5 acc=20 dr=2,3,1,5,0 next=463
+roll 8 FungalCore dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=888
+roll 8 FungalSentry dmg=7,9,6,7,8 acc=50 dr=0,0,0,0,0 next=562
+roll 8 FungalSpinner dmg=13,18,12,15,15 acc=22 dr=2,3,1,5,0 next=463
+roll 9 CrystalWisp dmg=7,9,7,9,8 acc=18 dr=3,1,2,3,5 next=2
+roll 9 CrystalGuardian dmg=13,15,13,15,13 acc=20 dr=6,3,3,5,9 next=2
+roll 9 CrystalSpire dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=181
+roll 9 GnollGuard dmg=9,11,9,11,9 acc=20 dr=4,1,2,3,5 next=2
+roll 9 GnollSapper dmg=3,5,3,5,4 acc=18 dr=4,1,2,3,5 next=2
+roll 9 GnollGeomancer dmg=4,5,4,6,5 acc=20 dr=4,1,2,3,5 next=2
+roll 9 FungalCore dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=181
+roll 9 FungalSentry dmg=7,9,7,9,8 acc=50 dr=0,0,0,0,0 next=676
+roll 9 FungalSpinner dmg=15,17,15,18,15 acc=22 dr=4,1,2,3,5 next=2
+guardroll 21 dy=1 dmg=8,7,11,10,6 next=293
+guardroll 21 dy=2 dmg=18,17,21,20,16 next=293
+guardroll 22 dy=1 dmg=10,9,8,10,11 next=508
+guardroll 22 dy=2 dmg=20,19,18,20,21 next=508
+loot 11 GnollGuard item=Spear qty=1 level=0 next=299
+loot 11 FungalSpinner item=MysteryMeat qty=1 level=0 next=9
+loot 12 GnollGuard item=Spear qty=1 level=2 next=695
+loot 12 FungalSpinner item=MysteryMeat qty=1 level=0 next=426
+loot 13 GnollGuard item=Spear qty=1 level=1 next=325
+loot 13 FungalSpinner item=MysteryMeat qty=1 level=0 next=571
+loot 14 GnollGuard item=Spear qty=1 level=0 next=659
+loot 14 FungalSpinner item=MysteryMeat qty=1 level=0 next=605
+loot 15 GnollGuard item=Spear qty=1 level=0 next=605
+loot 15 FungalSpinner item=MysteryMeat qty=1 level=0 next=945
+loot 16 GnollGuard item=Spear qty=1 level=0 next=517
+loot 16 FungalSpinner item=MysteryMeat qty=1 level=0 next=309
+restore CrystalWisp bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":30,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalWispSprite$Red","time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore CrystalGuardian bundle={"recovering":true,"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":100,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalGuardianSprite$Red","time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore CrystalSpire bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":300,"seen":false,"ability_cooldown":4,"targeted_cells0":[1,2,3],"target":-1,"targeted_cells1":[4],"hits":2,"max_lvl":29,"pos":0,"using_stealth":false,"sprite":"class com.shatteredpixel.shatteredpixeldungeon.sprites.CrystalSpireSprite$Red","time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+restore GnollGuard bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":35,"seen":false,"target":-1,"max_lvl":-2,"sapper_id":7,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore GnollSapper bundle={"last_ability_was_rockfall":true,"swarm_time":3.4028234663852886E38,"rock_from_pos":44,"rock_to_pos":55,"prev_pos":-1,"HP":3,"HT":45,"seen":false,"ability_cooldown":4,"target":-1,"max_lvl":-2,"partner_id":9,"pos":0,"using_stealth":false,"spawn_pos":33,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore GnollGeomancer bundle={"last_ability_was_rockfall":true,"swarm_time":3.4028234663852886E38,"rock_from_pos":[12,-1,14],"rock_to_pos":55,"prev_pos":-1,"HP":3,"HT":150,"seen":false,"ability_cooldown":4,"target":-1,"hits":2,"max_lvl":29,"sapper_id":7,"pos":0,"using_stealth":false,"sapper_spawns":[5,6,-1],"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore FungalCore bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":300,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+restore FungalSentry bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":200,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+restore FungalSpinner bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":77,"prev_pos":-1,"HP":3,"HT":40,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"web_cooldown":4,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+fspin grass=0 dmg=3 HP=37 [status 3]
+fspin grass=0 dmg=10 HP=30 [status 10]
+fspin grass=0 dmg=17 HP=23 [status 17]
+fspin grass=1 dmg=3 HP=38 [status 2]
+fspin grass=1 dmg=10 HP=33 [status 7]
+fspin grass=1 dmg=17 HP=28 [status 12]
+fspin grass=2 dmg=3 HP=38 [status 2]
+fspin grass=2 dmg=10 HP=34 [status 6]
+fspin grass=2 dmg=17 HP=30 [status 10]
+fspin grass=3 dmg=3 HP=38 [status 2]
+fspin grass=3 dmg=10 HP=35 [status 5]
+fspin grass=3 dmg=17 HP=31 [status 9]
+fspin grass=4 dmg=3 HP=39 [status 1]
+fspin grass=4 dmg=10 HP=36 [status 4]
+fspin grass=4 dmg=17 HP=33 [status 7]
+fspin grass=5 dmg=3 HP=39 [status 1]
+fspin grass=5 dmg=10 HP=37 [status 3]
+fspin grass=5 dmg=17 HP=35 [status 5]
+guard sapper=0 dmg=3 HP=32 has=false [status 3]
+guard sapper=0 dmg=10 HP=25 has=false [status 10]
+guard sapper=0 dmg=21 HP=14 has=false [status 21]
+guard sapper=1 dmg=3 HP=35 has=true [status 0]
+guard sapper=1 dmg=10 HP=33 has=true [status 2]
+guard sapper=1 dmg=21 HP=30 has=true [status 5]
+guardcan 2,2 walls=none can=false
+guardcan 3,2 walls=none can=false
+guardcan 4,2 walls=none can=false
+guardcan 5,2 walls=none can=false
+guardcan 6,2 walls=none can=false
+guardcan 7,2 walls=none can=false
+guardcan 8,2 walls=none can=false
+guardcan 2,3 walls=none can=false
+guardcan 3,3 walls=none can=true
+guardcan 4,3 walls=none can=true
+guardcan 5,3 walls=none can=true
+guardcan 6,3 walls=none can=true
+guardcan 7,3 walls=none can=true
+guardcan 8,3 walls=none can=false
+guardcan 2,4 walls=none can=false
+guardcan 3,4 walls=none can=true
+guardcan 4,4 walls=none can=true
+guardcan 5,4 walls=none can=true
+guardcan 6,4 walls=none can=true
+guardcan 7,4 walls=none can=true
+guardcan 8,4 walls=none can=false
+guardcan 2,5 walls=none can=false
+guardcan 3,5 walls=none can=true
+guardcan 4,5 walls=none can=true
+guardcan 6,5 walls=none can=true
+guardcan 7,5 walls=none can=true
+guardcan 8,5 walls=none can=false
+guardcan 2,6 walls=none can=false
+guardcan 3,6 walls=none can=true
+guardcan 4,6 walls=none can=true
+guardcan 5,6 walls=none can=true
+guardcan 6,6 walls=none can=true
+guardcan 7,6 walls=none can=true
+guardcan 8,6 walls=none can=false
+guardcan 2,7 walls=none can=false
+guardcan 3,7 walls=none can=true
+guardcan 4,7 walls=none can=true
+guardcan 5,7 walls=none can=true
+guardcan 6,7 walls=none can=true
+guardcan 7,7 walls=none can=true
+guardcan 8,7 walls=none can=false
+guardcan 2,8 walls=none can=false
+guardcan 3,8 walls=none can=false
+guardcan 4,8 walls=none can=false
+guardcan 5,8 walls=none can=false
+guardcan 6,8 walls=none can=false
+guardcan 7,8 walls=none can=false
+guardcan 8,8 walls=none can=false
+guardcan 2,2 walls=6,5 can=false
+guardcan 3,2 walls=6,5 can=false
+guardcan 4,2 walls=6,5 can=false
+guardcan 5,2 walls=6,5 can=false
+guardcan 6,2 walls=6,5 can=false
+guardcan 7,2 walls=6,5 can=false
+guardcan 8,2 walls=6,5 can=false
+guardcan 2,3 walls=6,5 can=false
+guardcan 3,3 walls=6,5 can=true
+guardcan 4,3 walls=6,5 can=true
+guardcan 5,3 walls=6,5 can=true
+guardcan 6,3 walls=6,5 can=true
+guardcan 7,3 walls=6,5 can=true
+guardcan 8,3 walls=6,5 can=false
+guardcan 2,4 walls=6,5 can=false
+guardcan 3,4 walls=6,5 can=true
+guardcan 4,4 walls=6,5 can=true
+guardcan 5,4 walls=6,5 can=true
+guardcan 6,4 walls=6,5 can=true
+guardcan 7,4 walls=6,5 can=false
+guardcan 8,4 walls=6,5 can=false
+guardcan 2,5 walls=6,5 can=false
+guardcan 3,5 walls=6,5 can=true
+guardcan 4,5 walls=6,5 can=true
+guardcan 7,5 walls=6,5 can=false
+guardcan 8,5 walls=6,5 can=false
+guardcan 2,6 walls=6,5 can=false
+guardcan 3,6 walls=6,5 can=true
+guardcan 4,6 walls=6,5 can=true
+guardcan 5,6 walls=6,5 can=true
+guardcan 6,6 walls=6,5 can=true
+guardcan 7,6 walls=6,5 can=false
+guardcan 8,6 walls=6,5 can=false
+guardcan 2,7 walls=6,5 can=false
+guardcan 3,7 walls=6,5 can=true
+guardcan 4,7 walls=6,5 can=true
+guardcan 5,7 walls=6,5 can=true
+guardcan 6,7 walls=6,5 can=true
+guardcan 7,7 walls=6,5 can=true
+guardcan 8,7 walls=6,5 can=false
+guardcan 2,8 walls=6,5 can=false
+guardcan 3,8 walls=6,5 can=false
+guardcan 4,8 walls=6,5 can=false
+guardcan 5,8 walls=6,5 can=false
+guardcan 6,8 walls=6,5 can=false
+guardcan 7,8 walls=6,5 can=false
+guardcan 8,8 walls=6,5 can=false
+guardcan 2,2 walls=5,6+6,6 can=false
+guardcan 3,2 walls=5,6+6,6 can=false
+guardcan 4,2 walls=5,6+6,6 can=false
+guardcan 5,2 walls=5,6+6,6 can=false
+guardcan 6,2 walls=5,6+6,6 can=false
+guardcan 7,2 walls=5,6+6,6 can=false
+guardcan 8,2 walls=5,6+6,6 can=false
+guardcan 2,3 walls=5,6+6,6 can=false
+guardcan 3,3 walls=5,6+6,6 can=true
+guardcan 4,3 walls=5,6+6,6 can=true
+guardcan 5,3 walls=5,6+6,6 can=true
+guardcan 6,3 walls=5,6+6,6 can=true
+guardcan 7,3 walls=5,6+6,6 can=true
+guardcan 8,3 walls=5,6+6,6 can=false
+guardcan 2,4 walls=5,6+6,6 can=false
+guardcan 3,4 walls=5,6+6,6 can=true
+guardcan 4,4 walls=5,6+6,6 can=true
+guardcan 5,4 walls=5,6+6,6 can=true
+guardcan 6,4 walls=5,6+6,6 can=true
+guardcan 7,4 walls=5,6+6,6 can=true
+guardcan 8,4 walls=5,6+6,6 can=false
+guardcan 2,5 walls=5,6+6,6 can=false
+guardcan 3,5 walls=5,6+6,6 can=true
+guardcan 4,5 walls=5,6+6,6 can=true
+guardcan 6,5 walls=5,6+6,6 can=true
+guardcan 7,5 walls=5,6+6,6 can=true
+guardcan 8,5 walls=5,6+6,6 can=false
+guardcan 2,6 walls=5,6+6,6 can=false
+guardcan 3,6 walls=5,6+6,6 can=true
+guardcan 4,6 walls=5,6+6,6 can=true
+guardcan 7,6 walls=5,6+6,6 can=false
+guardcan 8,6 walls=5,6+6,6 can=false
+guardcan 2,7 walls=5,6+6,6 can=false
+guardcan 3,7 walls=5,6+6,6 can=true
+guardcan 4,7 walls=5,6+6,6 can=false
+guardcan 5,7 walls=5,6+6,6 can=false
+guardcan 6,7 walls=5,6+6,6 can=false
+guardcan 7,7 walls=5,6+6,6 can=false
+guardcan 8,7 walls=5,6+6,6 can=false
+guardcan 2,8 walls=5,6+6,6 can=false
+guardcan 3,8 walls=5,6+6,6 can=false
+guardcan 4,8 walls=5,6+6,6 can=false
+guardcan 5,8 walls=5,6+6,6 can=false
+guardcan 6,8 walls=5,6+6,6 can=false
+guardcan 7,8 walls=5,6+6,6 can=false
+guardcan 8,8 walls=5,6+6,6 can=false
+rockfall 61 source=GnollSapper range=2 avoid=true ret=true rocks=168,169,188,189,190,191,192,210,211,212,228,229,230,248,250@100 [attack 210] next=937
+rockfall 61 source=GnollSapper range=2 avoid=false ret=true rocks=168,169,188,189,190,191,192,210,211,212,228,229,230,231,248,249,250@100 [attack 210] next=339
+rockfall 61 source=GnollSapper range=6 avoid=true ret=true rocks=84,85,93,96,106,109,111,113,114,116,126,128,129,130,131,133,145,147,150,151,153,155,156,167,171,184,186,187,188,189,190,191,194,205,210,211,215,225,228,229,230,249,264,274,275,286,287,289,290,293,310,313,316,326,335@100 [attack 210] next=518
+rockfall 61 source=GnollGeomancer range=2 avoid=true ret=true rocks=168,169,188,189,190,191,192,210,211,212,228,229,230,248,250@100 [attack 210] next=937
+rockfall 61 source=GnollGeomancer range=2 avoid=false ret=true rocks=168,169,188,189,190,191,192,210,211,212,228,229,230,231,248,249,250@100 [attack 210] next=339
+rockfall 61 source=GnollGeomancer range=6 avoid=true ret=true rocks=84,85,93,96,106,109,111,113,114,116,126,128,129,130,131,133,145,147,150,151,153,155,156,167,171,184,186,187,188,189,190,191,194,205,210,211,215,225,228,229,230,249,264,274,275,276,287,288,290,291,294,311,314,324,327,336@100 [attack 210] next=744
+rockfall 62 source=GnollSapper range=2 avoid=true ret=true rocks=168,169,171,188,189,191,208,209,210,211,212,228,229,230,248,250@100 [attack 210] next=338
+rockfall 62 source=GnollSapper range=2 avoid=false ret=true rocks=168,169,171,188,189,191,208,209,210,211,212,228,229,230,231,248,249,250@100 [attack 210] next=786
+rockfall 62 source=GnollSapper range=6 avoid=true ret=true rocks=85,90,104,105,106,110,114,115,126,130,131,133,144,146,150,152,153,168,170,173,175,176,186,187,189,191,192,193,204,207,209,210,211,212,213,214,224,227,228,229,230,234,246,248,256,265,266,269,274,275,288,290,294,295,307,309,313,315,324,332,335@100 [attack 210] next=45
+rockfall 62 source=GnollGeomancer range=2 avoid=true ret=true rocks=168,169,171,188,189,191,208,210,211,212,228,229,230,249@100 [attack 210] next=187
+rockfall 62 source=GnollGeomancer range=2 avoid=false ret=true rocks=168,169,171,188,189,191,208,210,211,212,228,229,230,231,232,249,250,251@100 [attack 210] next=259
+rockfall 62 source=GnollGeomancer range=6 avoid=true ret=true rocks=85,90,104,105,106,110,114,115,126,130,131,133,144,146,150,152,153,168,170,173,175,176,186,187,189,191,192,193,204,207,210,211,213,215,225,228,229,230,234,235,245,249,256,264,265,266,274,284,290,292,304,305,309,311,315,316,326,334@100 [attack 210] next=810
+rockfall 63 source=GnollSapper range=2 avoid=true ret=true rocks=169,170,172,188,190,191,192,209,210,211,229,230,249,250@100 [attack 210] next=684
+rockfall 63 source=GnollSapper range=2 avoid=false ret=true rocks=169,170,172,188,190,191,192,209,210,211,229,230,231,232,248,249@100 [attack 210] next=403
+rockfall 63 source=GnollSapper range=6 avoid=true ret=true rocks=85,86,89,106,107,113,125,127,129,131,132,136,144,145,146,147,148,149,150,151,154,165,166,169,172,173,175,186,188,190,191,195,204,206,208,209,210,211,213,215,216,225,227,229,230,234,235,246,254,265,269,270,284,285,288,289,290,291,294,306,308,309,314,325@100 [attack 210] next=579
+rockfall 63 source=GnollGeomancer range=2 avoid=true ret=true rocks=169,170,172,188,190,191,192,210,211,212,229,230,250@100 [attack 210] next=482
+rockfall 63 source=GnollGeomancer range=2 avoid=false ret=true rocks=169,170,172,188,190,191,192,210,211,212,229,230,231,248,249,250@100 [attack 210] next=408
+rockfall 63 source=GnollGeomancer range=6 avoid=true ret=true rocks=85,86,89,106,107,113,125,127,129,131,132,136,144,145,146,147,148,149,150,151,154,165,166,169,172,173,175,186,188,190,191,195,204,206,208,210,211,224,225,226,228,229,230,235,255,266,274,287,290,291,292,293,305,308,310,311,327@100 [attack 210] next=106
+rockfall 64 source=GnollSapper range=2 avoid=true ret=true rocks=168,169,172,189,190,191,192,210,211,212,228,229,230,248,249,250@100 [attack 210] next=743
+rockfall 64 source=GnollSapper range=2 avoid=false ret=true rocks=168,169,172,189,190,191,192,210,211,212,228,229,230,231,232,248,249,250@100 [attack 210] next=14
+rockfall 64 source=GnollSapper range=6 avoid=true ret=true rocks=84,91,105,109,110,113,126,128,129,130,134,136,148,150,154,155,169,171,172,173,174,187,188,189,190,191,194,207,210,211,212,213,229,230,234,235,236,245,247,249,255,256,270,287,288,289,291,294,295,305,307,310,312,315,316,325,327,329,332,334@100 [attack 210] next=576
+rockfall 64 source=GnollGeomancer range=2 avoid=true ret=true rocks=168,169,172,189,190,191,192,210,211,212,228,229,230,248,249,250@100 [attack 210] next=743
+rockfall 64 source=GnollGeomancer range=2 avoid=false ret=true rocks=168,169,172,189,190,191,192,210,211,212,228,229,230,231,232,248,249,250@100 [attack 210] next=14
+rockfall 64 source=GnollGeomancer range=6 avoid=true ret=true rocks=84,91,105,109,110,113,126,128,129,130,134,136,148,150,154,155,169,171,172,173,174,187,188,189,190,191,194,207,210,211,212,213,229,230,234,235,236,245,247,249,255,256,288,289,290,292,295,296,306,308,311,313,316,324,326,328,330,333,335@100 [attack 210] next=104
+rockthrow case=0 busy=0 aim=null
+rockthrow case=0 busy=1 aim=null
+rockthrow case=1 busy=0 aim=168,252
+rockthrow case=1 busy=1 aim=null
+rockthrow case=2 busy=0 aim=231,252
+rockthrow case=2 busy=1 aim=231,252
+rockthrow case=3 busy=0 aim=231,252
+rockthrow case=3 busy=1 aim=72,252
+rockthrow case=4 busy=0 aim=null
+rockthrow case=4 busy=1 aim=null
+spireaoe kind=diamondAOEAttack hp=300 hx=10 cells=290,270,289,291,310
+spireaoe kind=diamondAOEAttack hp=300 hx=13 cells=293,273,292,294,313
+spireaoe kind=diamondAOEAttack hp=200 hx=10 cells=290,270,289,291,310
+spireaoe kind=diamondAOEAttack hp=200 hx=13 cells=293,273,292,294,313
+spireaoe kind=diamondAOEAttack hp=199 hx=10 cells=290,270,289,291,310|290,270,289,291,310,250,269,271,288,309,292,311,330
+spireaoe kind=diamondAOEAttack hp=199 hx=13 cells=293,273,292,294,313|293,273,292,294,313,253,272,274,291,312,295,314,333
+spireaoe kind=diamondAOEAttack hp=150 hx=10 cells=290,270,289,291,310|290,270,289,291,310,250,269,271,288,309,292,311,330
+spireaoe kind=diamondAOEAttack hp=150 hx=13 cells=293,273,292,294,313|293,273,292,294,313,253,272,274,291,312,295,314,333
+spireaoe kind=diamondAOEAttack hp=100 hx=10 cells=290,270,289,291,310|290,270,289,291,310,250,269,271,288,309,292,311,330
+spireaoe kind=diamondAOEAttack hp=100 hx=13 cells=293,273,292,294,313|293,273,292,294,313,253,272,274,291,312,295,314,333
+spireaoe kind=diamondAOEAttack hp=99 hx=10 cells=290,270,289,291,310|290,270,289,291,310,250,269,271,288,309,292,311,330|290,270,289,291,310,250,269,271,288,309,292,311,330,230,249,268,272,287,308,329,293,312,331,350
+spireaoe kind=diamondAOEAttack hp=99 hx=13 cells=293,273,292,294,313|293,273,292,294,313,253,272,274,291,312,295,314,333|293,273,292,294,313,253,272,274,291,312,295,314,333,233,252,254,271,275,290,311,332,296,315,334,353
+spireaoe kind=diamondAOEAttack hp=40 hx=10 cells=290,270,289,291,310|290,270,289,291,310,250,269,271,288,309,292,311,330|290,270,289,291,310,250,269,271,288,309,292,311,330,230,249,268,272,287,308,329,293,312,331,350
+spireaoe kind=diamondAOEAttack hp=40 hx=13 cells=293,273,292,294,313|293,273,292,294,313,253,272,274,291,312,295,314,333|293,273,292,294,313,253,272,274,291,312,295,314,333,233,252,254,271,275,290,311,332,296,315,334,353
+spireaoe kind=lineAttack hp=300 hx=10 cells=230,250,270,290,310,330,350
+spireaoe kind=lineAttack hp=300 hx=13 cells=231,252,272,293,314,335,355
+spireaoe kind=lineAttack hp=200 hx=10 cells=230,250,270,290,310,330,350
+spireaoe kind=lineAttack hp=200 hx=13 cells=231,252,272,293,314,335,355
+spireaoe kind=lineAttack hp=199 hx=10 cells=230,250,270,290,310,330,350|230,250,270,290,310,330,350,210,229,231,249,269,271,289,291,309,311,329,331,349,351,370
+spireaoe kind=lineAttack hp=199 hx=13 cells=231,252,272,293,314,335,355|231,252,272,293,314,335,355,211,230,232,253,271,273,292,294,313,315,334,336,354,356,375
+spireaoe kind=lineAttack hp=150 hx=10 cells=230,250,270,290,310,330,350|230,250,270,290,310,330,350,210,229,231,249,269,271,289,291,309,311,329,331,349,351,370
+spireaoe kind=lineAttack hp=150 hx=13 cells=231,252,272,293,314,335,355|231,252,272,293,314,335,355,211,230,232,253,271,273,292,294,313,315,334,336,354,356,375
+spireaoe kind=lineAttack hp=100 hx=10 cells=230,250,270,290,310,330,350|230,250,270,290,310,330,350,210,229,231,249,269,271,289,291,309,311,329,331,349,351,370
+spireaoe kind=lineAttack hp=100 hx=13 cells=231,252,272,293,314,335,355|231,252,272,293,314,335,355,211,230,232,253,271,273,292,294,313,315,334,336,354,356,375
+spireaoe kind=lineAttack hp=99 hx=10 cells=230,250,270,290,310,330,350|230,250,270,290,310,330,350,210,229,231,249,269,271,289,291,309,311,329,331,349,351,370|230,250,270,290,310,330,350,210,229,231,249,269,271,289,291,309,311,329,331,349,351,370,190,209,211,228,232,248,268,272,288,292,308,312,328,332,348,369,352,371
+spireaoe kind=lineAttack hp=99 hx=13 cells=231,252,272,293,314,335,355|231,252,272,293,314,335,355,211,230,232,253,271,273,292,294,313,315,334,336,354,356,375|231,252,272,293,314,335,355,211,230,232,253,271,273,292,294,313,315,334,336,354,356,375,191,210,212,229,250,233,254,270,291,274,312,295,333,316,337,353,374,357,376
+spireaoe kind=lineAttack hp=40 hx=10 cells=230,250,270,290,310,330,350|230,250,270,290,310,330,350,210,229,231,249,269,271,289,291,309,311,329,331,349,351,370|230,250,270,290,310,330,350,210,229,231,249,269,271,289,291,309,311,329,331,349,351,370,190,209,211,228,232,248,268,272,288,292,308,312,328,332,348,369,352,371
+spireaoe kind=lineAttack hp=40 hx=13 cells=231,252,272,293,314,335,355|231,252,272,293,314,335,355,211,230,232,253,271,273,292,294,313,315,334,336,354,356,375|231,252,272,293,314,335,355,211,230,232,253,271,273,292,294,313,315,334,336,354,356,375,191,210,212,229,250,233,254,270,291,274,312,295,333,316,337,353,374,357,376
+gdown buffs=Cripple:1000,Doom:0 alive=true HP=1 recovering=true buffsAfter=Cripple:1000,Doom:0
+gproc HP=40 dmg=2 ret=-1 after=38 [status 2]
+gproc HP=40 dmg=10 ret=-1 after=30 [status 10]
+gproc HP=3 dmg=2 ret=-1 after=1 [status 2]
+gproc HP=3 dmg=10 ret=-1 after=1 [status 10]
+gspeed enclosed=false open=true speed=1.0
+gspeed enclosed=true open=false speed=0.25
+gact HP=50 ret=true after=55 recovering=true cooldown=100 []
+gact HP=97 ret=true after=100 recovering=false cooldown=100 []
+geodmg HP=150 dmg=5 after=145 final=false alive=true cd=3 buffs= [status 5]
+geodmg HP=150 dmg=40 after=110 final=false alive=true cd=0 buffs= [status 40]
+geodmg HP=120 dmg=5 after=115 final=false alive=true cd=3 buffs= [status 5]
+geodmg HP=120 dmg=40 after=80 final=false alive=true cd=0 buffs=RockArmor:0 [status 40]
+geodmg HP=101 dmg=5 after=96 final=false alive=true cd=3 buffs=RockArmor:0 [status 5]
+geodmg HP=101 dmg=40 after=61 final=false alive=true cd=0 buffs=RockArmor:0 [status 40]
+geodmg HP=60 dmg=5 after=55 final=false alive=true cd=3 buffs= [status 5]
+geodmg HP=60 dmg=40 after=20 final=false alive=true cd=0 buffs=RockArmor:0 [status 40]
+geodmg HP=51 dmg=5 after=46 final=false alive=true cd=3 buffs=RockArmor:0 [status 5]
+geodmg HP=51 dmg=40 after=11 final=false alive=true cd=0 buffs=RockArmor:0 [status 40]
+geodmg HP=45 dmg=5 after=40 final=true alive=true cd=3 buffs= [status 5]
+geodmg HP=45 dmg=40 after=5 final=true alive=true cd=0 buffs= [status 40]
+geocd cd0=4 dmg=5 cd=3
+geocd cd0=4 dmg=15 cd=2
+geocd cd0=4 dmg=25 cd=1
+geocd cd0=1 dmg=5 cd=0
+geocd cd0=1 dmg=15 cd=0
+geocd cd0=1 dmg=25 cd=-1
+geocd cd0=0 dmg=5 cd=0
+geocd cd0=0 dmg=15 cd=-1
+geocd cd0=0 dmg=25 cd=-2
+geocd cd0=-1 dmg=5 cd=-1
+geocd cd0=-1 dmg=15 cd=-2
+geocd cd0=-1 dmg=25 cd=-3
+inv CrystalSpire case=0 effect=Pickaxe ret=false
+inv CrystalSpire case=0 effect=Rat ret=true
+inv CrystalSpire case=0 effect=Hero ret=true
+inv CrystalSpire case=0 effect=CrystalSpire ret=true
+inv CrystalSpire case=0 effect=Poison ret=true
+inv CrystalSpire case=1 effect=Pickaxe ret=false
+inv CrystalSpire case=1 effect=Rat ret=true
+inv CrystalSpire case=1 effect=Hero ret=true
+inv CrystalSpire case=1 effect=CrystalSpire ret=true
+inv CrystalSpire case=1 effect=Poison ret=true
+inv GnollGeomancer case=0 effect=Pickaxe ret=false
+inv GnollGeomancer case=0 effect=Rat ret=false
+inv GnollGeomancer case=0 effect=Hero ret=false
+inv GnollGeomancer case=0 effect=CrystalSpire ret=false
+inv GnollGeomancer case=0 effect=Poison ret=false
+inv GnollGeomancer case=1 effect=Pickaxe ret=false
+inv GnollGeomancer case=1 effect=Rat ret=true
+inv GnollGeomancer case=1 effect=Hero ret=true
+inv GnollGeomancer case=1 effect=CrystalSpire ret=true
+inv GnollGeomancer case=1 effect=Poison ret=true
+inv CrystalGuardian case=0 effect=Pickaxe ret=false
+inv CrystalGuardian case=0 effect=Rat ret=false
+inv CrystalGuardian case=0 effect=Hero ret=false
+inv CrystalGuardian case=0 effect=CrystalSpire ret=false
+inv CrystalGuardian case=0 effect=Poison ret=false
+inv CrystalGuardian case=1 effect=Pickaxe ret=false
+inv CrystalGuardian case=1 effect=Rat ret=true
+inv CrystalGuardian case=1 effect=Hero ret=false
+inv CrystalGuardian case=1 effect=CrystalSpire ret=false
+inv CrystalGuardian case=1 effect=Poison ret=false
+inv GnollGuard case=0 effect=Pickaxe ret=false
+inv GnollGuard case=0 effect=Rat ret=false
+inv GnollGuard case=0 effect=Hero ret=false
+inv GnollGuard case=0 effect=CrystalSpire ret=false
+inv GnollGuard case=0 effect=Poison ret=false
+inv GnollGuard case=1 effect=Pickaxe ret=false
+inv GnollGuard case=1 effect=Rat ret=false
+inv GnollGuard case=1 effect=Hero ret=false
+inv GnollGuard case=1 effect=CrystalSpire ret=false
+inv GnollGuard case=1 effect=Poison ret=false
+wispzap 51 dy=3 ret=true HP=494 cooldown=100 [status 6] next=97
+wispzap 51 dy=1 ret=true HP=490 cooldown=100 [status 10] next=465
+wispzap 52 dy=3 ret=true HP=492 cooldown=100 [status 8] next=208
+wispzap 52 dy=1 ret=true HP=493 cooldown=100 [status 7] next=685
+wispzap 53 dy=3 ret=true HP=494 cooldown=100 [status 6] next=828
+wispzap 53 dy=1 ret=true HP=493 cooldown=100 [status 7] next=799
+wispzap 54 dy=3 ret=true HP=492 cooldown=100 [status 8] next=907
+wispzap 54 dy=1 ret=true HP=493 cooldown=100 [status 7] next=964
+wisppass crystals=0 passable=324
+wisppass crystals=3 passable=324
+sentry 5,6 walls=none can=true
+sentry 5,9 walls=none can=true
+sentry 8,8 walls=none can=true
+sentry 9,6 walls=none can=true
+sentry 2,12 walls=none can=true
+sentry 5,6 walls=5,7 can=true
+sentry 5,9 walls=5,7 can=false
+sentry 8,8 walls=5,7 can=true
+sentry 9,6 walls=5,7 can=true
+sentry 2,12 walls=5,7 can=true
+sentryproc dmg=4 ret=4 buffs=Poison:0
+sentryproc dmg=9 ret=9 buffs=Poison:0
+sapdmg cd0=4 dmg=5 HP=40 cd=3
+sapdmg cd0=4 dmg=15 HP=30 cd=2
+sapdmg cd0=4 dmg=25 HP=20 cd=1
+sapdmg cd0=3 dmg=5 HP=40 cd=2
+sapdmg cd0=3 dmg=15 HP=30 cd=1
+sapdmg cd0=3 dmg=25 HP=20 cd=0
+sapdmg cd0=0 dmg=5 HP=40 cd=0
+sapdmg cd0=0 dmg=15 HP=30 cd=-1
+sapdmg cd0=0 dmg=25 HP=20 cd=-2
+sapdmg cd0=-1 dmg=5 HP=40 cd=-1
+sapdmg cd0=-1 dmg=15 HP=30 cd=-2
+sapdmg cd0=-1 dmg=25 HP=20 cd=-3
+sapperact 81 cd=0 boulders=0 barricade=0 ret=true from=-1 to=-1 cdAfter=6 rockfall=true rocks=144,145,146,147,165,166,167,184,185,186,187,204,205,206,207,224,226,227@100 time=100 [attack 185] next=410
+sapperact 81 cd=0 boulders=0 barricade=1 ret=true from=-1 to=-1 cdAfter=5 rockfall=true rocks=144,145,146,147,165,166,167,184,204,223@100 time=100 [attack 185] next=719
+sapperact 81 cd=0 boulders=1 barricade=0 ret=true from=187 to=185 cdAfter=5 rockfall=false rocks=none time=100 [] next=165
+sapperact 81 cd=0 boulders=1 barricade=1 ret=true from=187 to=185 cdAfter=4 rockfall=false rocks=none time=100 [] next=152
+sapperact 81 cd=3 boulders=0 barricade=0 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=299
+sapperact 81 cd=3 boulders=0 barricade=1 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=299
+sapperact 81 cd=3 boulders=1 barricade=0 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=299
+sapperact 81 cd=3 boulders=1 barricade=1 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=299
+sapperact 82 cd=0 boulders=0 barricade=0 ret=true from=-1 to=-1 cdAfter=5 rockfall=true rocks=145,163,164,165,167,183,184,185,186,187,204,205,206,224,226@100 time=100 [attack 185] next=883
+sapperact 82 cd=0 boulders=0 barricade=1 ret=true from=-1 to=-1 cdAfter=5 rockfall=true rocks=145,163,164,165,167,183,184,203,204,223@100 time=100 [attack 185] next=12
+sapperact 82 cd=0 boulders=1 barricade=0 ret=true from=187 to=185 cdAfter=6 rockfall=false rocks=none time=100 [] next=316
+sapperact 82 cd=0 boulders=1 barricade=1 ret=true from=187 to=185 cdAfter=5 rockfall=false rocks=none time=100 [] next=872
+sapperact 82 cd=3 boulders=0 barricade=0 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=927
+sapperact 82 cd=3 boulders=0 barricade=1 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=927
+sapperact 82 cd=3 boulders=1 barricade=0 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=927
+sapperact 82 cd=3 boulders=1 barricade=1 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=927
+sapperact 83 cd=0 boulders=0 barricade=0 ret=true from=-1 to=-1 cdAfter=5 rockfall=true rocks=143,147,165,166,167,183,184,185,186,204,205,206,223,224,227@100 time=100 [attack 185] next=570
+sapperact 83 cd=0 boulders=0 barricade=1 ret=true from=-1 to=-1 cdAfter=5 rockfall=true rocks=143,147,165,166,167,183,184,204@100 time=100 [attack 185] next=275
+sapperact 83 cd=0 boulders=1 barricade=0 ret=true from=187 to=185 cdAfter=5 rockfall=false rocks=none time=100 [] next=141
+sapperact 83 cd=0 boulders=1 barricade=1 ret=true from=187 to=185 cdAfter=4 rockfall=false rocks=none time=100 [] next=387
+sapperact 83 cd=3 boulders=0 barricade=0 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=171
+sapperact 83 cd=3 boulders=0 barricade=1 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=171
+sapperact 83 cd=3 boulders=1 barricade=0 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=171
+sapperact 83 cd=3 boulders=1 barricade=1 ret=true from=-1 to=-1 cdAfter=2 rockfall=false rocks=none time=100 [] next=171
+geoact 91 hp=150 armor=0 cd=0 ret=true from=268,-1,-1 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 91 hp=150 armor=0 cd=1 ret=true from=null to=-1 cdAfter=0 rocks=none time=100 [] next=208
+geoact 91 hp=150 armor=1 cd=0 ret=true from=268,-1,-1 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 91 hp=150 armor=1 cd=1 ret=true from=268,-1,-1 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 91 hp=80 armor=0 cd=0 ret=true from=268,312,-1 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 91 hp=80 armor=0 cd=1 ret=true from=null to=-1 cdAfter=0 rocks=none time=100 [] next=208
+geoact 91 hp=80 armor=1 cd=0 ret=true from=268,312,-1 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 91 hp=80 armor=1 cd=1 ret=true from=268,312,-1 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 91 hp=30 armor=0 cd=0 ret=true from=268,312,231 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 91 hp=30 armor=0 cd=1 ret=true from=null to=-1 cdAfter=0 rocks=none time=100 [] next=208
+geoact 91 hp=30 armor=1 cd=0 ret=true from=268,312,231 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 91 hp=30 armor=1 cd=1 ret=true from=268,312,231 to=290 cdAfter=3 rocks=none time=100 [] next=13
+geoact 92 hp=150 armor=0 cd=0 ret=true from=268,-1,-1 to=290 cdAfter=5 rocks=none time=100 [] next=251
+geoact 92 hp=150 armor=0 cd=1 ret=true from=null to=-1 cdAfter=0 rocks=none time=100 [] next=196
+geoact 92 hp=150 armor=1 cd=0 ret=true from=268,-1,-1 to=290 cdAfter=5 rocks=none time=100 [] next=251
+geoact 92 hp=150 armor=1 cd=1 ret=true from=268,-1,-1 to=290 cdAfter=5 rocks=none time=100 [] next=251
+geoact 92 hp=80 armor=0 cd=0 ret=true from=268,312,-1 to=290 cdAfter=5 rocks=none time=100 [] next=251
+geoact 92 hp=80 armor=0 cd=1 ret=true from=null to=-1 cdAfter=0 rocks=none time=100 [] next=196
+geoact 92 hp=80 armor=1 cd=0 ret=true from=268,312,-1 to=290 cdAfter=5 rocks=none time=100 [] next=251
+geoact 92 hp=80 armor=1 cd=1 ret=true from=268,312,-1 to=290 cdAfter=5 rocks=none time=100 [] next=251
+geoact 92 hp=30 armor=0 cd=0 ret=true from=268,312,231 to=290 cdAfter=5 rocks=none time=100 [] next=251
+geoact 92 hp=30 armor=0 cd=1 ret=true from=null to=-1 cdAfter=0 rocks=none time=100 [] next=196
+geoact 92 hp=30 armor=1 cd=0 ret=true from=268,312,231 to=290 cdAfter=5 rocks=none time=100 [] next=251
+geoact 92 hp=30 armor=1 cd=1 ret=true from=268,312,231 to=290 cdAfter=5 rocks=none time=100 [] next=251
+spireact 71 hits=0 cd=0.0 ret=true rat=269:491 guardian=193:79:Cripple:3000 crystals=189,212,250 cdAfter=0.0 cells=249 time=100 [status 9] next=824
+spireact 71 hits=0 cd=2.5 ret=true rat=269:491 guardian=193:79:Cripple:3000 crystals=189,212,250 cdAfter=2.5 cells=249 time=100 [status 9] next=824
+spireact 71 hits=3 cd=0.0 ret=true rat=269:491 guardian=193:79:Cripple:3000 crystals=189,212,250 cdAfter=15.0 cells=230,250,270,290,310,330,350 time=100 [status 9] next=34
+spireact 71 hits=3 cd=2.5 ret=true rat=269:491 guardian=193:79:Cripple:3000 crystals=189,212,250 cdAfter=1.5 cells=249 time=100 [status 9] next=824
+spireact 72 hits=0 cd=0.0 ret=true rat=269:487 guardian=193:75:Cripple:3000 crystals=189,212,250 cdAfter=0.0 cells=249 time=100 [status 13] next=610
+spireact 72 hits=0 cd=2.5 ret=true rat=269:487 guardian=193:75:Cripple:3000 crystals=189,212,250 cdAfter=2.5 cells=249 time=100 [status 13] next=610
+spireact 72 hits=3 cd=0.0 ret=true rat=269:487 guardian=193:75:Cripple:3000 crystals=189,212,250 cdAfter=15.0 cells=310,290,309,311,330 time=100 [status 13] next=651
+spireact 72 hits=3 cd=2.5 ret=true rat=269:487 guardian=193:75:Cripple:3000 crystals=189,212,250 cdAfter=1.5 cells=249 time=100 [status 13] next=610
+spireact 73 hits=0 cd=0.0 ret=true rat=269:489 guardian=193:78:Cripple:3000 crystals=189,212,250 cdAfter=0.0 cells=249 time=100 [status 11] next=736
+spireact 73 hits=0 cd=2.5 ret=true rat=269:489 guardian=193:78:Cripple:3000 crystals=189,212,250 cdAfter=2.5 cells=249 time=100 [status 11] next=736
+spireact 73 hits=3 cd=0.0 ret=true rat=269:489 guardian=193:78:Cripple:3000 crystals=189,212,250 cdAfter=15.0 cells=230,250,270,290,310,330,350 time=100 [status 11] next=124
+spireact 73 hits=3 cd=2.5 ret=true rat=269:489 guardian=193:78:Cripple:3000 crystals=189,212,250 cdAfter=1.5 cells=249 time=100 [status 11] next=736

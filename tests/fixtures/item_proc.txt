@@ -1,0 +1,25 @@
+W 5 5 20.0 10.0
+W 0 0 20.0 10.0
+W -2 -2 20.0 10.0
+W 17 17 20.0 10.0
+A ENEMY 5 5 10.0 5.0
+A ENEMY 0 0 10.0 5.0
+A ENEMY -3 0 10.0 5.0
+A ENEMY 12 12 10.0 5.0
+A ALLY 5 5 10.0 5.0
+A ALLY 0 0 10.0 5.0
+A ALLY -3 0 10.0 5.0
+A ALLY 12 12 10.0 5.0
+C 0 items.armor.curses.AntiEntropy
+C 1 items.armor.curses.Corrosion
+C 2 items.armor.curses.Displacement
+C 3 items.armor.curses.Metabolism
+C 4 items.armor.curses.Multiplicity
+C 5 items.armor.curses.Stench
+C 6 items.armor.curses.Overgrowth
+C 7 items.armor.curses.Bulk
+H scroll+food 1 items.food.Food true
+H dewdrop 0 - false
+H scroll 0 - false
+H food 1 items.food.Food true
+H dewdrop+food 1 items.food.Food true

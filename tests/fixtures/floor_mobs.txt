@@ -1,0 +1,302 @@
+mob 1 Thief HP=20 HT=20 def=12 EXP=5 maxLvl=11 lootChance=0.029999999329447746 loot=cat:ARTIFACT props=UNDEAD baseSpeed=1.0 state=SLEEPING next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Bandit HP=20 HT=20 def=12 EXP=5 maxLvl=11 lootChance=1.0 loot=cat:ARTIFACT props=UNDEAD baseSpeed=1.0 state=SLEEPING next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 GnollExile HP=24 HT=24 def=6 EXP=2 maxLvl=8 lootChance=0.0 loot=cls:Gold props= baseSpeed=1.0 state=PASSIVE next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":24,"seen_notif_cd":0,"HT":24,"seen":false,"target":-1,"max_lvl":8,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 1 HermitCrab HP=25 HT=25 def=5 EXP=4 maxLvl=9 lootChance=0.5 loot=cls:MysteryMeat props= baseSpeed=1.0 state=SLEEPING next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Thief HP=20 HT=20 def=12 EXP=5 maxLvl=11 lootChance=0.029999999329447746 loot=cat:ARTIFACT props=UNDEAD baseSpeed=1.0 state=SLEEPING next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Bandit HP=20 HT=20 def=12 EXP=5 maxLvl=11 lootChance=1.0 loot=cat:ARTIFACT props=UNDEAD baseSpeed=1.0 state=SLEEPING next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 GnollExile HP=24 HT=24 def=6 EXP=2 maxLvl=8 lootChance=0.0 loot=cls:Gold props= baseSpeed=1.0 state=PASSIVE next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":24,"seen_notif_cd":0,"HT":24,"seen":false,"target":-1,"max_lvl":8,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 2 HermitCrab HP=25 HT=25 def=5 EXP=4 maxLvl=9 lootChance=0.5 loot=cls:MysteryMeat props= baseSpeed=1.0 state=SLEEPING next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Thief HP=20 HT=20 def=12 EXP=5 maxLvl=11 lootChance=0.029999999329447746 loot=cat:RING props=UNDEAD baseSpeed=1.0 state=SLEEPING next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Bandit HP=20 HT=20 def=12 EXP=5 maxLvl=11 lootChance=1.0 loot=cat:RING props=UNDEAD baseSpeed=1.0 state=SLEEPING next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 GnollExile HP=24 HT=24 def=6 EXP=2 maxLvl=8 lootChance=0.0 loot=cls:Gold props= baseSpeed=1.0 state=PASSIVE next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":24,"seen_notif_cd":0,"HT":24,"seen":false,"target":-1,"max_lvl":8,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 3 HermitCrab HP=25 HT=25 def=5 EXP=4 maxLvl=9 lootChance=0.5 loot=cls:MysteryMeat props= baseSpeed=1.0 state=SLEEPING next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 4 Thief HP=20 HT=20 def=12 EXP=5 maxLvl=11 lootChance=0.029999999329447746 loot=cat:RING props=UNDEAD baseSpeed=1.0 state=SLEEPING next=801 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 4 Bandit HP=20 HT=20 def=12 EXP=5 maxLvl=11 lootChance=1.0 loot=cat:RING props=UNDEAD baseSpeed=1.0 state=SLEEPING next=801 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 4 GnollExile HP=24 HT=24 def=6 EXP=2 maxLvl=8 lootChance=0.0 loot=cls:Gold props= baseSpeed=1.0 state=PASSIVE next=251 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":24,"seen_notif_cd":0,"HT":24,"seen":false,"target":-1,"max_lvl":8,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 4 HermitCrab HP=25 HT=25 def=5 EXP=4 maxLvl=9 lootChance=0.5 loot=cls:MysteryMeat props= baseSpeed=1.0 state=SLEEPING next=251 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+roll 7 Thief dmg=6,6,6,2,2 acc=12 dr=1,1,1,1,2 next=123
+roll 7 Bandit dmg=6,6,6,2,2 acc=12 dr=1,1,1,1,2 next=123
+roll 7 GnollExile dmg=6,6,6,2,2 acc=15 dr=2,0,1,1,1 next=646
+roll 7 HermitCrab dmg=4,4,4,2,2 acc=12 dr=3,4,3,4,5 next=123
+roll 8 Thief dmg=4,8,3,5,6 acc=12 dr=1,2,1,3,0 next=463
+roll 8 Bandit dmg=4,8,3,5,6 acc=12 dr=1,2,1,3,0 next=463
+roll 8 GnollExile dmg=4,8,3,5,6 acc=15 dr=2,0,2,3,2 next=982
+roll 8 HermitCrab dmg=3,6,2,4,4 acc=12 dr=3,4,3,5,2 next=463
+roll 9 Thief dmg=5,8,5,8,6 acc=12 dr=2,1,1,2,3 next=2
+roll 9 Bandit dmg=5,8,5,8,6 acc=12 dr=2,1,1,2,3 next=2
+roll 9 GnollExile dmg=5,8,5,8,6 acc=15 dr=1,2,1,2,1 next=151
+roll 9 HermitCrab dmg=4,6,4,6,4 acc=12 dr=5,3,3,4,6 next=2
+chance Thief count=0 lootChance=0.029999999329447746
+chance Thief count=1 lootChance=0.009999999776482582
+chance Thief count=2 lootChance=0.0033333334140479565
+chance Thief count=3 lootChance=0.0011111112544313073
+chance Bandit count=0 lootChance=1.0
+chance Bandit count=1 lootChance=0.3333333432674408
+chance Bandit count=2 lootChance=0.111111119389534
+chance Bandit count=3 lootChance=0.037037041038274765
+chance GnollExile count=0 lootChance=0.0
+chance GnollExile count=1 lootChance=0.0
+chance GnollExile count=2 lootChance=0.0
+chance GnollExile count=3 lootChance=0.0
+chance HermitCrab count=0 lootChance=0.5
+chance HermitCrab count=1 lootChance=0.5
+chance HermitCrab count=2 lootChance=0.5
+chance HermitCrab count=3 lootChance=0.5
+speed Thief item=0 speed=1.0 attackDelay=0.5
+speed Thief item=1 speed=0.8333333134651184 attackDelay=0.5
+speed Bandit item=0 speed=1.0 attackDelay=0.5
+speed Bandit item=1 speed=0.8333333134651184 attackDelay=0.5
+speed GnollExile item=0 speed=1.0 attackDelay=1.0
+speed HermitCrab item=0 speed=1.0 attackDelay=1.0
+loot 11 Thief item=AlchemistsToolkit qty=1 level=0 theif=1 next=484
+loot 11 Bandit item=AlchemistsToolkit qty=1 level=0 theif=1 next=484
+loot 12 Thief item=RingOfForce qty=1 level=1 theif=1 next=954
+loot 12 Bandit item=RingOfForce qty=1 level=1 theif=1 next=954
+loot 13 Thief item=RingOfAccuracy qty=1 level=0 theif=1 next=325
+loot 13 Bandit item=RingOfAccuracy qty=1 level=0 theif=1 next=325
+loot 14 Thief item=RingOfMight qty=1 level=0 theif=1 next=987
+loot 14 Bandit item=RingOfMight qty=1 level=0 theif=1 next=987
+loot 15 Thief item=TimekeepersHourglass qty=1 level=0 theif=1 next=299
+loot 15 Bandit item=TimekeepersHourglass qty=1 level=0 theif=1 next=299
+loot 16 Thief item=RingOfMight qty=1 level=0 theif=1 next=89
+loot 16 Bandit item=RingOfMight qty=1 level=0 theif=1 next=89
+drop 31 Thief lvl=13 item=0 [] next=802
+drop 31 Thief lvl=13 item=1 [drop Goldx7 105;sprite drop] next=802
+drop 31 Thief lvl=14 item=0 [] next=117
+drop 31 Thief lvl=14 item=1 [drop Goldx7 105;sprite drop] next=117
+drop 31 Bandit lvl=13 item=0 [drop RingOfWealthx1 105;sprite drop] next=56
+drop 31 Bandit lvl=13 item=1 [drop Goldx7 105;sprite drop;drop RingOfWealthx1 105;sprite drop] next=56
+drop 31 Bandit lvl=14 item=0 [] next=117
+drop 31 Bandit lvl=14 item=1 [drop Goldx7 105;sprite drop] next=117
+drop 31 GnollExile lvl=10 item=0 [drop Goldx111 124;sprite drop 105;drop Goldx117 106;sprite drop 105] next=875
+drop 31 GnollExile lvl=11 item=0 [] next=723
+drop 31 HermitCrab lvl=11 item=0 [drop MysteryMeatx1 105;sprite drop;drop ScaleArmorx1 105;sprite drop] next=56
+drop 31 HermitCrab lvl=12 item=0 [] next=723
+drop 32 Thief lvl=13 item=0 [] next=166
+drop 32 Thief lvl=13 item=1 [drop Goldx7 105;sprite drop] next=166
+drop 32 Thief lvl=14 item=0 [] next=301
+drop 32 Thief lvl=14 item=1 [drop Goldx7 105;sprite drop] next=301
+drop 32 Bandit lvl=13 item=0 [drop RingOfArcanax1 105;sprite drop] next=261
+drop 32 Bandit lvl=13 item=1 [drop Goldx7 105;sprite drop;drop RingOfArcanax1 105;sprite drop] next=261
+drop 32 Bandit lvl=14 item=0 [] next=301
+drop 32 Bandit lvl=14 item=1 [drop Goldx7 105;sprite drop] next=301
+drop 32 GnollExile lvl=10 item=0 [drop ScrollOfIdentifyx1 126;sprite drop 105;drop Goldx85 124;sprite drop 105;drop ScrollOfMagicMappingx1 125;sprite drop 105] next=242
+drop 32 GnollExile lvl=11 item=0 [] next=670
+drop 32 HermitCrab lvl=11 item=0 [drop MysteryMeatx1 105;sprite drop;drop LeatherArmorx1 105;sprite drop] next=261
+drop 32 HermitCrab lvl=12 item=0 [] next=670
+drop 33 Thief lvl=13 item=0 [] next=77
+drop 33 Thief lvl=13 item=1 [drop Goldx7 105;sprite drop] next=77
+drop 33 Thief lvl=14 item=0 [] next=137
+drop 33 Thief lvl=14 item=1 [drop Goldx7 105;sprite drop] next=137
+drop 33 Bandit lvl=13 item=0 [drop RingOfEvasionx1 105;sprite drop] next=142
+drop 33 Bandit lvl=13 item=1 [drop Goldx7 105;sprite drop;drop RingOfEvasionx1 105;sprite drop] next=142
+drop 33 Bandit lvl=14 item=0 [] next=137
+drop 33 Bandit lvl=14 item=1 [drop Goldx7 105;sprite drop] next=137
+drop 33 GnollExile lvl=10 item=0 [drop ScrollOfMirrorImagex1 124;sprite drop 105;drop Goldx106 125;sprite drop 105] next=803
+drop 33 GnollExile lvl=11 item=0 [] next=706
+drop 33 HermitCrab lvl=11 item=0 [drop MysteryMeatx1 105;sprite drop;drop LeatherArmorx1 105;sprite drop] next=142
+drop 33 HermitCrab lvl=12 item=0 [] next=706
+drop 34 Thief lvl=13 item=0 [] next=431
+drop 34 Thief lvl=13 item=1 [drop Goldx7 105;sprite drop] next=431
+drop 34 Thief lvl=14 item=0 [] next=855
+drop 34 Thief lvl=14 item=1 [drop Goldx7 105;sprite drop] next=855
+drop 34 Bandit lvl=13 item=0 [drop UnstableSpellbookx1 105;sprite drop] next=734
+drop 34 Bandit lvl=13 item=1 [drop Goldx7 105;sprite drop;drop UnstableSpellbookx1 105;sprite drop] next=734
+drop 34 Bandit lvl=14 item=0 [] next=855
+drop 34 Bandit lvl=14 item=1 [drop Goldx7 105;sprite drop] next=855
+drop 34 GnollExile lvl=10 item=0 [drop WandOfFireblastx1 105;sprite drop 105;drop Shurikenx3 126;sprite drop 105] next=362
+drop 34 GnollExile lvl=11 item=0 [] next=607
+drop 34 HermitCrab lvl=11 item=0 [drop LeatherArmorx1 105;sprite drop] next=219
+drop 34 HermitCrab lvl=12 item=0 [] next=607
+drop 35 Thief lvl=13 item=0 [] next=516
+drop 35 Thief lvl=13 item=1 [drop Goldx7 105;sprite drop] next=516
+drop 35 Thief lvl=14 item=0 [] next=359
+drop 35 Thief lvl=14 item=1 [drop Goldx7 105;sprite drop] next=359
+drop 35 Bandit lvl=13 item=0 [drop RingOfForcex1 105;sprite drop] next=377
+drop 35 Bandit lvl=13 item=1 [drop Goldx7 105;sprite drop;drop RingOfForcex1 105;sprite drop] next=377
+drop 35 Bandit lvl=14 item=0 [] next=359
+drop 35 Bandit lvl=14 item=1 [drop Goldx7 105;sprite drop] next=359
+drop 35 GnollExile lvl=10 item=0 [drop ScrollOfRechargingx1 104;sprite drop 105;drop PotionOfHealingx1 124;sprite drop 105;drop ScrollOfMagicMappingx1 125;sprite drop 105] next=96
+drop 35 GnollExile lvl=11 item=0 [] next=218
+drop 35 HermitCrab lvl=11 item=0 [drop MysteryMeatx1 105;sprite drop;drop LeatherArmorx1 105;sprite drop] next=377
+drop 35 HermitCrab lvl=12 item=0 [] next=218
+drop 36 Thief lvl=13 item=0 [drop RingOfAccuracyx1 105;sprite drop] next=739
+drop 36 Thief lvl=13 item=1 [drop Goldx7 105;sprite drop;drop RingOfAccuracyx1 105;sprite drop] next=739
+drop 36 Thief lvl=14 item=0 [] next=455
+drop 36 Thief lvl=14 item=1 [drop Goldx7 105;sprite drop] next=455
+drop 36 Bandit lvl=13 item=0 [drop RingOfAccuracyx1 105;sprite drop] next=739
+drop 36 Bandit lvl=13 item=1 [drop Goldx7 105;sprite drop;drop RingOfAccuracyx1 105;sprite drop] next=739
+drop 36 Bandit lvl=14 item=0 [] next=455
+drop 36 Bandit lvl=14 item=1 [drop Goldx7 105;sprite drop] next=455
+drop 36 GnollExile lvl=10 item=0 [drop Spearx1 124;sprite drop 105;drop Goldx84 105;sprite drop 105;drop PotionOfHealingx1 106;sprite drop 105] next=140
+drop 36 GnollExile lvl=11 item=0 [] next=786
+drop 36 HermitCrab lvl=11 item=0 [drop MysteryMeatx1 105;sprite drop;drop LeatherArmorx1 105;sprite drop] next=710
+drop 36 HermitCrab lvl=12 item=0 [] next=786
+drop 37 Thief lvl=13 item=0 [] next=945
+drop 37 Thief lvl=13 item=1 [drop Goldx7 105;sprite drop] next=945
+drop 37 Thief lvl=14 item=0 [] next=90
+drop 37 Thief lvl=14 item=1 [drop Goldx7 105;sprite drop] next=90
+drop 37 Bandit lvl=13 item=0 [drop SandalsOfNaturex1 105;sprite drop] next=162
+drop 37 Bandit lvl=13 item=1 [drop Goldx7 105;sprite drop;drop SandalsOfNaturex1 105;sprite drop] next=162
+drop 37 Bandit lvl=14 item=0 [] next=90
+drop 37 Bandit lvl=14 item=1 [drop Goldx7 105;sprite drop] next=90
+drop 37 GnollExile lvl=10 item=0 [drop Goldx73 104;sprite drop 105;drop ThrowingClubx3 105;sprite drop 105] next=451
+drop 37 GnollExile lvl=11 item=0 [] next=635
+drop 37 HermitCrab lvl=11 item=0 [drop MailArmorx1 105;sprite drop] next=294
+drop 37 HermitCrab lvl=12 item=0 [] next=635
+drop 38 Thief lvl=13 item=0 [] next=858
+drop 38 Thief lvl=13 item=1 [drop Goldx7 105;sprite drop] next=858
+drop 38 Thief lvl=14 item=0 [] next=944
+drop 38 Thief lvl=14 item=1 [drop Goldx7 105;sprite drop] next=944
+drop 38 Bandit lvl=13 item=0 [drop EtherealChainsx1 105;sprite drop] next=276
+drop 38 Bandit lvl=13 item=1 [drop Goldx7 105;sprite drop;drop EtherealChainsx1 105;sprite drop] next=276
+drop 38 Bandit lvl=14 item=0 [] next=944
+drop 38 Bandit lvl=14 item=1 [drop Goldx7 105;sprite drop] next=944
+drop 38 GnollExile lvl=10 item=0 [drop LeatherArmorx1 106;sprite drop 105;drop StoneOfAggressionx1 124;sprite drop 105] next=119
+drop 38 GnollExile lvl=11 item=0 [] next=330
+drop 38 HermitCrab lvl=11 item=0 [drop LeatherArmorx1 105;sprite drop] next=857
+drop 38 HermitCrab lvl=12 item=0 [] next=330
+reach GnollExile 2,2 walls=none canAttack=false
+reach GnollExile 3,2 walls=none canAttack=false
+reach GnollExile 4,2 walls=none canAttack=false
+reach GnollExile 5,2 walls=none canAttack=false
+reach GnollExile 6,2 walls=none canAttack=false
+reach GnollExile 7,2 walls=none canAttack=false
+reach GnollExile 8,2 walls=none canAttack=false
+reach GnollExile 2,3 walls=none canAttack=false
+reach GnollExile 3,3 walls=none canAttack=true
+reach GnollExile 4,3 walls=none canAttack=true
+reach GnollExile 5,3 walls=none canAttack=true
+reach GnollExile 6,3 walls=none canAttack=true
+reach GnollExile 7,3 walls=none canAttack=true
+reach GnollExile 8,3 walls=none canAttack=false
+reach GnollExile 2,4 walls=none canAttack=false
+reach GnollExile 3,4 walls=none canAttack=true
+reach GnollExile 4,4 walls=none canAttack=true
+reach GnollExile 5,4 walls=none canAttack=true
+reach GnollExile 6,4 walls=none canAttack=true
+reach GnollExile 7,4 walls=none canAttack=true
+reach GnollExile 8,4 walls=none canAttack=false
+reach GnollExile 2,5 walls=none canAttack=false
+reach GnollExile 3,5 walls=none canAttack=true
+reach GnollExile 4,5 walls=none canAttack=true
+reach GnollExile 6,5 walls=none canAttack=true
+reach GnollExile 7,5 walls=none canAttack=true
+reach GnollExile 8,5 walls=none canAttack=false
+reach GnollExile 2,6 walls=none canAttack=false
+reach GnollExile 3,6 walls=none canAttack=true
+reach GnollExile 4,6 walls=none canAttack=true
+reach GnollExile 5,6 walls=none canAttack=true
+reach GnollExile 6,6 walls=none canAttack=true
+reach GnollExile 7,6 walls=none canAttack=true
+reach GnollExile 8,6 walls=none canAttack=false
+reach GnollExile 2,7 walls=none canAttack=false
+reach GnollExile 3,7 walls=none canAttack=true
+reach GnollExile 4,7 walls=none canAttack=true
+reach GnollExile 5,7 walls=none canAttack=true
+reach GnollExile 6,7 walls=none canAttack=true
+reach GnollExile 7,7 walls=none canAttack=true
+reach GnollExile 8,7 walls=none canAttack=false
+reach GnollExile 2,8 walls=none canAttack=false
+reach GnollExile 3,8 walls=none canAttack=false
+reach GnollExile 4,8 walls=none canAttack=false
+reach GnollExile 5,8 walls=none canAttack=false
+reach GnollExile 6,8 walls=none canAttack=false
+reach GnollExile 7,8 walls=none canAttack=false
+reach GnollExile 8,8 walls=none canAttack=false
+reach GnollExile 2,2 walls=6,5 canAttack=false
+reach GnollExile 3,2 walls=6,5 canAttack=false
+reach GnollExile 4,2 walls=6,5 canAttack=false
+reach GnollExile 5,2 walls=6,5 canAttack=false
+reach GnollExile 6,2 walls=6,5 canAttack=false
+reach GnollExile 7,2 walls=6,5 canAttack=false
+reach GnollExile 8,2 walls=6,5 canAttack=false
+reach GnollExile 2,3 walls=6,5 canAttack=false
+reach GnollExile 3,3 walls=6,5 canAttack=true
+reach GnollExile 4,3 walls=6,5 canAttack=true
+reach GnollExile 5,3 walls=6,5 canAttack=true
+reach GnollExile 6,3 walls=6,5 canAttack=true
+reach GnollExile 7,3 walls=6,5 canAttack=true
+reach GnollExile 8,3 walls=6,5 canAttack=false
+reach GnollExile 2,4 walls=6,5 canAttack=false
+reach GnollExile 3,4 walls=6,5 canAttack=true
+reach GnollExile 4,4 walls=6,5 canAttack=true
+reach GnollExile 5,4 walls=6,5 canAttack=true
+reach GnollExile 6,4 walls=6,5 canAttack=true
+reach GnollExile 7,4 walls=6,5 canAttack=true
+reach GnollExile 8,4 walls=6,5 canAttack=false
+reach GnollExile 2,5 walls=6,5 canAttack=false
+reach GnollExile 3,5 walls=6,5 canAttack=true
+reach GnollExile 4,5 walls=6,5 canAttack=true
+reach GnollExile 7,5 walls=6,5 canAttack=true
+reach GnollExile 8,5 walls=6,5 canAttack=false
+reach GnollExile 2,6 walls=6,5 canAttack=false
+reach GnollExile 3,6 walls=6,5 canAttack=true
+reach GnollExile 4,6 walls=6,5 canAttack=true
+reach GnollExile 5,6 walls=6,5 canAttack=true
+reach GnollExile 6,6 walls=6,5 canAttack=true
+reach GnollExile 7,6 walls=6,5 canAttack=true
+reach GnollExile 8,6 walls=6,5 canAttack=false
+reach GnollExile 2,7 walls=6,5 canAttack=false
+reach GnollExile 3,7 walls=6,5 canAttack=true
+reach GnollExile 4,7 walls=6,5 canAttack=true
+reach GnollExile 5,7 walls=6,5 canAttack=true
+reach GnollExile 6,7 walls=6,5 canAttack=true
+reach GnollExile 7,7 walls=6,5 canAttack=true
+reach GnollExile 8,7 walls=6,5 canAttack=false
+reach GnollExile 2,8 walls=6,5 canAttack=false
+reach GnollExile 3,8 walls=6,5 canAttack=false
+reach GnollExile 4,8 walls=6,5 canAttack=false
+reach GnollExile 5,8 walls=6,5 canAttack=false
+reach GnollExile 6,8 walls=6,5 canAttack=false
+reach GnollExile 7,8 walls=6,5 canAttack=false
+reach GnollExile 8,8 walls=6,5 canAttack=false
+reach GnollExile 2,2 walls=6,4-6 canAttack=false
+reach GnollExile 3,2 walls=6,4-6 canAttack=false
+reach GnollExile 4,2 walls=6,4-6 canAttack=false
+reach GnollExile 5,2 walls=6,4-6 canAttack=false
+reach GnollExile 6,2 walls=6,4-6 canAttack=false
+reach GnollExile 7,2 walls=6,4-6 canAttack=false
+reach GnollExile 8,2 walls=6,4-6 canAttack=false
+reach GnollExile 2,3 walls=6,4-6 canAttack=false
+reach GnollExile 3,3 walls=6,4-6 canAttack=true
+reach GnollExile 4,3 walls=6,4-6 canAttack=true
+reach GnollExile 5,3 walls=6,4-6 canAttack=true
+reach GnollExile 6,3 walls=6,4-6 canAttack=true
+reach GnollExile 7,3 walls=6,4-6 canAttack=false
+reach GnollExile 8,3 walls=6,4-6 canAttack=false
+reach GnollExile 2,4 walls=6,4-6 canAttack=false
+reach GnollExile 3,4 walls=6,4-6 canAttack=true
+reach GnollExile 4,4 walls=6,4-6 canAttack=true
+reach GnollExile 5,4 walls=6,4-6 canAttack=true
+reach GnollExile 7,4 walls=6,4-6 canAttack=false
+reach GnollExile 8,4 walls=6,4-6 canAttack=false
+reach GnollExile 2,5 walls=6,4-6 canAttack=false
+reach GnollExile 3,5 walls=6,4-6 canAttack=true
+reach GnollExile 4,5 walls=6,4-6 canAttack=true
+reach GnollExile 7,5 walls=6,4-6 canAttack=false
+reach GnollExile 8,5 walls=6,4-6 canAttack=false
+reach GnollExile 2,6 walls=6,4-6 canAttack=false
+reach GnollExile 3,6 walls=6,4-6 canAttack=true
+reach GnollExile 4,6 walls=6,4-6 canAttack=true
+reach GnollExile 5,6 walls=6,4-6 canAttack=true
+reach GnollExile 7,6 walls=6,4-6 canAttack=false
+reach GnollExile 8,6 walls=6,4-6 canAttack=false
+reach GnollExile 2,7 walls=6,4-6 canAttack=false
+reach GnollExile 3,7 walls=6,4-6 canAttack=true
+reach GnollExile 4,7 walls=6,4-6 canAttack=true
+reach GnollExile 5,7 walls=6,4-6 canAttack=true
+reach GnollExile 6,7 walls=6,4-6 canAttack=true
+reach GnollExile 7,7 walls=6,4-6 canAttack=false
+reach GnollExile 8,7 walls=6,4-6 canAttack=false
+reach GnollExile 2,8 walls=6,4-6 canAttack=false
+reach GnollExile 3,8 walls=6,4-6 canAttack=false
+reach GnollExile 4,8 walls=6,4-6 canAttack=false
+reach GnollExile 5,8 walls=6,4-6 canAttack=false
+reach GnollExile 6,8 walls=6,4-6 canAttack=false
+reach GnollExile 7,8 walls=6,4-6 canAttack=false
+reach GnollExile 8,8 walls=6,4-6 canAttack=false
+restore Thief bundle={"item":{"cursedKnown":false,"quantity":5,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Gold","kept_lost":false},"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Bandit bundle={"item":{"cursedKnown":false,"quantity":5,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Gold","kept_lost":false},"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":20,"seen":false,"target":-1,"max_lvl":11,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore GnollExile bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"seen_notif_cd":17,"HT":24,"seen":false,"target":-1,"max_lvl":8,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+restore HermitCrab bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":25,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}

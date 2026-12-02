@@ -1,0 +1,139 @@
+{
+"format": "levelgen-1",
+"mode": "rooms",
+"original": "Shattered Pixel Dungeon 4.0.3",
+"versionCode": 932,
+"jdk": "17.0.20.1",
+"seed": "3",
+"seedCode": "AAA-AAA-AAD",
+"customSeed": "",
+"heroClass": "WARRIOR",
+"profile": "first-install",
+"intro": true,
+"guidePages": {"Intro":0,"Examining":0,"Surprise_Attacks":0,"Identifying":0,"Food":0,"Alchemy":0,"Dieing":0,"Searching":0,"Strength":0,"Upgrades":0,"Looting":0,"Levelling":0,"Positioning":0,"Magic":0},
+"unseeded": "0",
+"identityOrdered": ["levels.rooms.secret.SecretLaboratoryRoom","levels.rooms.secret.SecretLibraryRoom"],
+"floors": [
+{
+"depth": 1,
+"branch": 0,
+"level": "levels.SewerLevel",
+"levelSeed": "4657913966931830828",
+"feeling": "NONE",
+"builds": [
+  {"build":1,"phase":2,"draws":246,"state":203672168669402,"input":[{"class":"levels.rooms.standard.RingRoom","out":0},{"class":"levels.rooms.standard.entrance.RegionDecoPatchEntranceRoom","out":1},{"class":"levels.rooms.standard.RingRoom","out":2},{"class":"levels.rooms.standard.exit.WaterBridgeExitRoom","out":3},{"class":"levels.rooms.standard.StripedRoom","out":4},{"class":"levels.rooms.special.SacrificeRoom","out":5},{"class":"levels.rooms.standard.SewerPipeRoom","out":6},{"class":"levels.rooms.special.GardenRoom","out":7}],"rooms":[
+    {"i":0,"class":"levels.rooms.standard.RingRoom","left":-21,"top":3,"right":-13,"bottom":11,"sizeCat":"NORMAL","connected":[[3,null],[9,null]],"neighbours":[3,9,5,13]},
+    {"i":1,"class":"levels.rooms.standard.entrance.RegionDecoPatchEntranceRoom","left":0,"top":0,"right":7,"bottom":9,"sizeCat":"NORMAL","connected":[[2,null],[12,null],[6,null]],"neighbours":[2,12,6]},
+    {"i":2,"class":"levels.rooms.standard.RingRoom","left":-6,"top":9,"right":5,"bottom":19,"sizeCat":"LARGE","connected":[[1,null],[8,null],[6,null],[7,null]],"neighbours":[1,8,6,7,5]},
+    {"i":3,"class":"levels.rooms.standard.exit.WaterBridgeExitRoom","left":-17,"top":11,"right":-11,"bottom":19,"sizeCat":"NORMAL","connected":[[8,null],[0,null]],"neighbours":[8,0,5,7]},
+    {"i":4,"class":"levels.rooms.standard.StripedRoom","left":-8,"top":-9,"right":-3,"bottom":-3,"sizeCat":"NORMAL","connected":[[10,null],[11,null]],"neighbours":[10,11]},
+    {"i":5,"class":"levels.rooms.special.SacrificeRoom","left":-13,"top":3,"right":-6,"bottom":11,"sizeCat":null,"connected":[[13,null]],"neighbours":[13,0,2,3,6,7]},
+    {"i":6,"class":"levels.rooms.standard.SewerPipeRoom","left":-6,"top":3,"right":0,"bottom":9,"sizeCat":"NORMAL","connected":[[2,null],[1,null]],"neighbours":[2,1,5,12]},
+    {"i":7,"class":"levels.rooms.special.GardenRoom","left":-11,"top":11,"right":-6,"bottom":16,"sizeCat":null,"connected":[[2,null]],"neighbours":[2,3,5,8]},
+    {"i":8,"class":"levels.rooms.connection.TunnelRoom","left":-11,"top":16,"right":-6,"bottom":23,"sizeCat":null,"connected":[[2,null],[3,null]],"neighbours":[2,3,7]},
+    {"i":9,"class":"levels.rooms.connection.TunnelRoom","left":-18,"top":-3,"right":-15,"bottom":3,"sizeCat":null,"connected":[[0,null],[10,null],[13,null]],"neighbours":[0,10,13]},
+    {"i":10,"class":"levels.rooms.connection.TunnelRoom","left":-17,"top":-9,"right":-8,"bottom":-3,"sizeCat":null,"connected":[[9,null],[4,null]],"neighbours":[9,4,13]},
+    {"i":11,"class":"levels.rooms.connection.TunnelRoom","left":-5,"top":-3,"right":0,"bottom":-1,"sizeCat":null,"connected":[[4,null],[12,null]],"neighbours":[4,12]},
+    {"i":12,"class":"levels.rooms.connection.TunnelRoom","left":-6,"top":-1,"right":0,"bottom":3,"sizeCat":null,"connected":[[11,null],[1,null]],"neighbours":[11,1,6]},
+    {"i":13,"class":"levels.rooms.connection.RingBridgeRoom","left":-15,"top":-3,"right":-9,"bottom":3,"sizeCat":null,"connected":[[9,null],[5,null]],"neighbours":[9,5,0,10]}
+  ]}
+]
+},
+{
+"depth": 2,
+"branch": 0,
+"level": "levels.SewerLevel",
+"levelSeed": "-8147510473112559701",
+"feeling": "GRASS",
+"builds": [
+  {"build":1,"phase":2,"draws":413,"state":120636848097643,"input":[{"class":"levels.rooms.standard.PlantsRoom","out":0},{"class":"levels.rooms.standard.SewerPipeRoom","out":1},{"class":"levels.rooms.standard.exit.RegionDecoPatchExitRoom","out":2},{"class":"levels.rooms.standard.entrance.WaterBridgeEntranceRoom","out":3},{"class":"levels.rooms.special.TreasuryRoom","out":4},{"class":"levels.rooms.standard.SewerPipeRoom","out":5},{"class":"levels.rooms.secret.SecretRunestoneRoom","out":6}],"rooms":[
+    {"i":0,"class":"levels.rooms.standard.PlantsRoom","left":-3,"top":-12,"right":5,"bottom":-6,"sizeCat":"NORMAL","connected":[[7,null],[2,null]],"neighbours":[7,2]},
+    {"i":1,"class":"levels.rooms.standard.SewerPipeRoom","left":17,"top":-1,"right":33,"bottom":15,"sizeCat":"GIANT","connected":[[8,null],[9,null],[6,null]],"neighbours":[8,9,6,10]},
+    {"i":2,"class":"levels.rooms.standard.exit.RegionDecoPatchExitRoom","left":5,"top":-11,"right":13,"bottom":-5,"sizeCat":"NORMAL","connected":[[0,null],[8,null]],"neighbours":[0,8,4]},
+    {"i":3,"class":"levels.rooms.standard.entrance.WaterBridgeEntranceRoom","left":0,"top":0,"right":6,"bottom":7,"sizeCat":"NORMAL","connected":[[7,null],[12,null],[5,null]],"neighbours":[7,12,5,4]},
+    {"i":4,"class":"levels.rooms.special.TreasuryRoom","left":2,"top":-5,"right":9,"bottom":0,"sizeCat":null,"connected":[[7,null]],"neighbours":[7,2,3]},
+    {"i":5,"class":"levels.rooms.standard.SewerPipeRoom","left":-2,"top":7,"right":6,"bottom":15,"sizeCat":"NORMAL","connected":[[3,null],[12,null]],"neighbours":[3,12]},
+    {"i":6,"class":"levels.rooms.secret.SecretRunestoneRoom","left":12,"top":2,"right":17,"bottom":10,"sizeCat":null,"connected":[[1,null]],"neighbours":[1,11,12]},
+    {"i":7,"class":"levels.rooms.connection.TunnelRoom","left":-2,"top":-6,"right":2,"bottom":0,"sizeCat":null,"connected":[[3,null],[0,null],[4,null]],"neighbours":[3,0,4]},
+    {"i":8,"class":"levels.rooms.connection.WalkwayRoom","left":13,"top":-7,"right":21,"bottom":-1,"sizeCat":null,"connected":[[2,null],[1,null]],"neighbours":[2,1]},
+    {"i":9,"class":"levels.rooms.connection.TunnelRoom","left":21,"top":15,"right":26,"bottom":19,"sizeCat":null,"connected":[[1,null],[10,null]],"neighbours":[1,10]},
+    {"i":10,"class":"levels.rooms.connection.TunnelRoom","left":16,"top":15,"right":21,"bottom":20,"sizeCat":null,"connected":[[9,null],[11,null]],"neighbours":[9,11,1]},
+    {"i":11,"class":"levels.rooms.connection.WalkwayRoom","left":9,"top":10,"right":16,"bottom":17,"sizeCat":null,"connected":[[10,null],[12,null]],"neighbours":[10,12,6]},
+    {"i":12,"class":"levels.rooms.connection.TunnelRoom","left":6,"top":2,"right":12,"bottom":10,"sizeCat":null,"connected":[[11,null],[3,null],[5,null]],"neighbours":[11,3,5,6]}
+  ]}
+]
+},
+{
+"depth": 3,
+"branch": 0,
+"level": "levels.SewerLevel",
+"levelSeed": "8883861416716740908",
+"feeling": "CHASM",
+"builds": [
+  {"build":1,"phase":2,"draws":361,"state":108825443229495,"input":[{"class":"levels.rooms.standard.exit.WaterBridgeExitRoom","out":0},{"class":"levels.rooms.standard.SewerPipeRoom","out":1},{"class":"levels.rooms.standard.CircleBasinRoom","out":2},{"class":"levels.rooms.standard.PlantsRoom","out":3},{"class":"levels.rooms.special.LaboratoryRoom","out":4},{"class":"levels.rooms.standard.entrance.CircleBasinEntranceRoom","out":5},{"class":"levels.rooms.special.StorageRoom","out":6}],"rooms":[
+    {"i":0,"class":"levels.rooms.standard.exit.WaterBridgeExitRoom","left":1,"top":12,"right":8,"bottom":20,"sizeCat":"NORMAL","connected":[[2,null],[11,null]],"neighbours":[2,11]},
+    {"i":1,"class":"levels.rooms.standard.SewerPipeRoom","left":-7,"top":11,"right":0,"bottom":20,"sizeCat":"NORMAL","connected":[[11,null],[12,null]],"neighbours":[11,12]},
+    {"i":2,"class":"levels.rooms.standard.CircleBasinRoom","left":0,"top":0,"right":10,"bottom":12,"sizeCat":"LARGE","connected":[[5,null],[10,null],[0,null],[12,null],[13,null]],"neighbours":[5,10,0,12,13,6]},
+    {"i":3,"class":"levels.rooms.standard.PlantsRoom","left":14,"top":-11,"right":18,"bottom":-7,"sizeCat":"NORMAL","connected":[[8,null],[9,null],[4,null]],"neighbours":[8,9,4]},
+    {"i":4,"class":"levels.rooms.special.LaboratoryRoom","left":10,"top":-11,"right":14,"bottom":-7,"sizeCat":null,"connected":[[3,null]],"neighbours":[3,5,9]},
+    {"i":5,"class":"levels.rooms.standard.entrance.CircleBasinEntranceRoom","left":0,"top":-12,"right":10,"bottom":0,"sizeCat":"LARGE","connected":[[2,null],[7,null]],"neighbours":[2,7,4,10]},
+    {"i":6,"class":"levels.rooms.special.StorageRoom","left":10,"top":7,"right":17,"bottom":13,"sizeCat":null,"connected":[[13,null]],"neighbours":[13,2]},
+    {"i":7,"class":"levels.rooms.connection.RingBridgeRoom","left":5,"top":-19,"right":13,"bottom":-12,"sizeCat":null,"connected":[[5,null],[8,null]],"neighbours":[5,8]},
+    {"i":8,"class":"levels.rooms.connection.TunnelRoom","left":13,"top":-17,"right":18,"bottom":-11,"sizeCat":null,"connected":[[7,null],[3,null]],"neighbours":[7,3]},
+    {"i":9,"class":"levels.rooms.connection.TunnelRoom","left":11,"top":-7,"right":17,"bottom":-2,"sizeCat":null,"connected":[[3,null],[10,null]],"neighbours":[3,10,4]},
+    {"i":10,"class":"levels.rooms.connection.TunnelRoom","left":10,"top":-2,"right":19,"bottom":2,"sizeCat":null,"connected":[[9,null],[2,null]],"neighbours":[9,2,5]},
+    {"i":11,"class":"levels.rooms.connection.RingTunnelRoom","left":-4,"top":20,"right":4,"bottom":26,"sizeCat":null,"connected":[[0,null],[1,null]],"neighbours":[0,1]},
+    {"i":12,"class":"levels.rooms.connection.TunnelRoom","left":-5,"top":6,"right":0,"bottom":11,"sizeCat":null,"connected":[[1,null],[2,null]],"neighbours":[1,2]},
+    {"i":13,"class":"levels.rooms.connection.TunnelRoom","left":10,"top":3,"right":16,"bottom":7,"sizeCat":null,"connected":[[2,null],[6,null]],"neighbours":[2,6]}
+  ]}
+]
+},
+{
+"depth": 4,
+"branch": 0,
+"level": "levels.SewerLevel",
+"levelSeed": "-313164080901588508",
+"feeling": "NONE",
+"builds": [
+  {"build":1,"phase":2,"draws":500,"state":77458664368779,"input":[{"class":"levels.rooms.secret.SecretWellRoom","out":0},{"class":"levels.rooms.special.PoolRoom","out":1},{"class":"levels.rooms.standard.entrance.CircleBasinEntranceRoom","out":2},{"class":"levels.rooms.standard.SewerPipeRoom","out":3},{"class":"levels.rooms.standard.exit.WaterBridgeExitRoom","out":4},{"class":"levels.rooms.standard.SewerPipeRoom","out":5},{"class":"levels.rooms.special.StatueRoom","out":6},{"class":"levels.rooms.standard.SewerPipeRoom","out":7}],"rooms":[
+    {"i":0,"class":"levels.rooms.secret.SecretWellRoom","left":-6,"top":34,"right":2,"bottom":39,"sizeCat":null,"connected":[[5,null]],"neighbours":[5,1]},
+    {"i":1,"class":"levels.rooms.special.PoolRoom","left":2,"top":34,"right":7,"bottom":41,"sizeCat":null,"connected":[[5,null]],"neighbours":[5,0]},
+    {"i":2,"class":"levels.rooms.standard.entrance.CircleBasinEntranceRoom","left":0,"top":0,"right":10,"bottom":12,"sizeCat":"LARGE","connected":[[8,null],[12,null],[7,null],[3,null]],"neighbours":[8,12,7,3]},
+    {"i":3,"class":"levels.rooms.standard.SewerPipeRoom","left":10,"top":2,"right":18,"bottom":10,"sizeCat":"NORMAL","connected":[[8,null],[9,null],[2,null]],"neighbours":[8,9,2]},
+    {"i":4,"class":"levels.rooms.standard.exit.WaterBridgeExitRoom","left":9,"top":14,"right":15,"bottom":22,"sizeCat":"NORMAL","connected":[[9,null],[5,null],[7,null]],"neighbours":[9,5,7]},
+    {"i":5,"class":"levels.rooms.standard.SewerPipeRoom","left":-8,"top":19,"right":9,"bottom":34,"sizeCat":"GIANT","connected":[[4,null],[10,null],[0,null],[1,null],[6,null]],"neighbours":[4,10,0,1,6]},
+    {"i":6,"class":"levels.rooms.special.StatueRoom","left":9,"top":23,"right":15,"bottom":31,"sizeCat":null,"connected":[[5,null]],"neighbours":[5]},
+    {"i":7,"class":"levels.rooms.standard.SewerPipeRoom","left":0,"top":12,"right":9,"bottom":18,"sizeCat":"NORMAL","connected":[[2,null],[4,null]],"neighbours":[2,4]},
+    {"i":8,"class":"levels.rooms.connection.TunnelRoom","left":10,"top":0,"right":13,"bottom":2,"sizeCat":null,"connected":[[2,null],[3,null]],"neighbours":[2,3]},
+    {"i":9,"class":"levels.rooms.connection.TunnelRoom","left":13,"top":10,"right":15,"bottom":14,"sizeCat":null,"connected":[[3,null],[4,null]],"neighbours":[3,4]},
+    {"i":10,"class":"levels.rooms.connection.BridgeRoom","left":-8,"top":12,"right":-5,"bottom":19,"sizeCat":null,"connected":[[5,null],[11,null]],"neighbours":[5,11]},
+    {"i":11,"class":"levels.rooms.connection.TunnelRoom","left":-9,"top":6,"right":-4,"bottom":12,"sizeCat":null,"connected":[[10,null],[12,null]],"neighbours":[10,12]},
+    {"i":12,"class":"levels.rooms.connection.RingTunnelRoom","left":-4,"top":3,"right":0,"bottom":12,"sizeCat":null,"connected":[[11,null],[2,null]],"neighbours":[11,2]}
+  ]}
+]
+},
+{
+"depth": 5,
+"branch": 0,
+"level": "levels.SewerBossLevel",
+"levelSeed": "1414431213449665620",
+"feeling": "NONE",
+"builds": [
+  {"build":1,"phase":2,"draws":103,"state":279260422899922,"input":[{"class":"levels.rooms.secret.RatKingRoom","out":0},{"class":"levels.rooms.sewerboss.DiamondGooRoom","out":1},{"class":"levels.rooms.standard.WaterBridgeRoom","out":2},{"class":"levels.rooms.sewerboss.SewerBossEntranceRoom","out":3},{"class":"levels.rooms.sewerboss.SewerBossExitRoom","out":4},{"class":"levels.rooms.standard.WaterBridgeRoom","out":5},{"class":"levels.rooms.standard.SewerPipeRoom","out":6}],"rooms":[
+    {"i":0,"class":"levels.rooms.secret.RatKingRoom","left":9,"top":4,"right":15,"bottom":10,"sizeCat":null,"connected":[[1,null]],"neighbours":[1,8,9]},
+    {"i":1,"class":"levels.rooms.sewerboss.DiamondGooRoom","left":0,"top":0,"right":9,"bottom":10,"sizeCat":"LARGE","connected":[[3,null],[8,null],[9,null],[11,null],[0,null]],"neighbours":[3,8,9,11,0]},
+    {"i":2,"class":"levels.rooms.standard.WaterBridgeRoom","left":5,"top":17,"right":12,"bottom":24,"sizeCat":"NORMAL","connected":[[9,null],[10,null]],"neighbours":[9,10]},
+    {"i":3,"class":"levels.rooms.sewerboss.SewerBossEntranceRoom","left":-1,"top":-6,"right":7,"bottom":0,"sizeCat":"NORMAL","connected":[[1,null],[7,null]],"neighbours":[1,7]},
+    {"i":4,"class":"levels.rooms.sewerboss.SewerBossExitRoom","left":-4,"top":18,"right":3,"bottom":26,"sizeCat":"NORMAL","connected":[[10,null],[6,null]],"neighbours":[10,6]},
+    {"i":5,"class":"levels.rooms.standard.WaterBridgeRoom","left":9,"top":-6,"right":15,"bottom":-2,"sizeCat":"NORMAL","connected":[[7,null],[8,null]],"neighbours":[7,8]},
+    {"i":6,"class":"levels.rooms.standard.SewerPipeRoom","left":-6,"top":11,"right":2,"bottom":18,"sizeCat":"NORMAL","connected":[[4,null],[11,null]],"neighbours":[4,11]},
+    {"i":7,"class":"levels.rooms.connection.TunnelRoom","left":4,"top":-14,"right":11,"bottom":-6,"sizeCat":null,"connected":[[3,null],[5,null]],"neighbours":[3,5]},
+    {"i":8,"class":"levels.rooms.connection.TunnelRoom","left":9,"top":-2,"right":14,"bottom":4,"sizeCat":null,"connected":[[5,null],[1,null]],"neighbours":[5,1,0]},
+    {"i":9,"class":"levels.rooms.connection.TunnelRoom","left":7,"top":10,"right":11,"bottom":17,"sizeCat":null,"connected":[[1,null],[2,null]],"neighbours":[1,2,0]},
+    {"i":10,"class":"levels.rooms.connection.TunnelRoom","left":3,"top":24,"right":7,"bottom":29,"sizeCat":null,"connected":[[2,null],[4,null]],"neighbours":[2,4]},
+    {"i":11,"class":"levels.rooms.connection.TunnelRoom","left":-4,"top":8,"right":0,"bottom":11,"sizeCat":null,"connected":[[6,null],[1,null]],"neighbours":[6,1]}
+  ]}
+]
+}
+]
+}

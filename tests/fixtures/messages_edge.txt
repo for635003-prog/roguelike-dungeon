@@ -1,0 +1,27 @@
+P		no key
+P	 lead	a unicode space starts this key
+P	after.cr	the next line
+P	colon.sep	colon value
+P	continued	first part second part, indentation dropped third
+P	cr.only	a line ended by CR alone
+P	crlf.continued	one two
+P	dup	last wins
+P	empty.value	
+P	eof.backslash	x\u0000
+P	escapes	tab\t nl\n cr\r ff\u000c bs\u0008 back\\slash quote" apostrophe' otherq
+P	formfeed.sep	value after a form feed
+P	hash#in.key	a # after the start is text
+P	key.only	
+P	key.with space	escaped space in the key
+P	key:with=separators	escaped separators
+P	leading.spaces	value after trimmed spaces
+P	lone.backslash	a
+P	mixed.sep	value after spaces and a colon
+P	multi	=equals
+P	other.digits	© A
+P	percent	100%% and %s and %1$d
+P	space.sep	value after a space
+P	tab.sep	value after a tab
+P	trailing.spaces	kept   
+P	unicode	café ’ 😀 ABC Ａ
+P	﻿bom.key	the byte order mark stays in the key

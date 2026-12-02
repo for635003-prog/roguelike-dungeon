@@ -1,0 +1,2028 @@
+SEC maps
+XX items.potions.PotionOfStrength items.potions.exotic.PotionOfMastery
+XX items.potions.PotionOfHealing items.potions.exotic.PotionOfShielding
+XX items.potions.PotionOfMindVision items.potions.exotic.PotionOfMagicalSight
+XX items.potions.PotionOfFrost items.potions.exotic.PotionOfSnapFreeze
+XX items.potions.PotionOfLiquidFlame items.potions.exotic.PotionOfDragonsBreath
+XX items.potions.PotionOfToxicGas items.potions.exotic.PotionOfCorrosiveGas
+XX items.potions.PotionOfHaste items.potions.exotic.PotionOfStamina
+XX items.potions.PotionOfInvisibility items.potions.exotic.PotionOfShroudingFog
+XX items.potions.PotionOfLevitation items.potions.exotic.PotionOfStormClouds
+XX items.potions.PotionOfParalyticGas items.potions.exotic.PotionOfEarthenArmor
+XX items.potions.PotionOfPurity items.potions.exotic.PotionOfCleansing
+XX items.potions.PotionOfExperience items.potions.exotic.PotionOfDivineInspiration
+XR items.potions.exotic.PotionOfMastery items.potions.PotionOfStrength
+XR items.potions.exotic.PotionOfShielding items.potions.PotionOfHealing
+XR items.potions.exotic.PotionOfMagicalSight items.potions.PotionOfMindVision
+XR items.potions.exotic.PotionOfSnapFreeze items.potions.PotionOfFrost
+XR items.potions.exotic.PotionOfDragonsBreath items.potions.PotionOfLiquidFlame
+XR items.potions.exotic.PotionOfCorrosiveGas items.potions.PotionOfToxicGas
+XR items.potions.exotic.PotionOfStamina items.potions.PotionOfHaste
+XR items.potions.exotic.PotionOfShroudingFog items.potions.PotionOfInvisibility
+XR items.potions.exotic.PotionOfStormClouds items.potions.PotionOfLevitation
+XR items.potions.exotic.PotionOfEarthenArmor items.potions.PotionOfParalyticGas
+XR items.potions.exotic.PotionOfCleansing items.potions.PotionOfPurity
+XR items.potions.exotic.PotionOfDivineInspiration items.potions.PotionOfExperience
+MB 1 4
+MB 20 5
+MB 37 6
+MB 100 9
+MB 999 54
+MD nohero This powerful liquid will course through your muscles, permanently increasing your strength by one point and temporarily increasing maximum health by 5 points. The health boost scales with your maximum health, but will slowly wear off as you gain levels.
+SEC stats
+S items.potions.exotic.PotionOfCleansing u 369 106 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfCleansing u exotic amber potion
+SD items.potions.exotic.PotionOfCleansing u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfCleansing u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfCleansing u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfCleansing","kept_lost":false}}
+S items.potions.exotic.PotionOfCleansing k 369 106 true CHOOSE false false false true 1065353216 1065353216 180 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfCleansing k potion of cleansing
+SD items.potions.exotic.PotionOfCleansing k This powerful reagent will render the drinker immune to all harmful status effects for a few turns when quaffed. It can be thrown at a target to cleanse them as well.
+SI items.potions.exotic.PotionOfCleansing k This powerful reagent will render the drinker immune to all harmful status effects for a few turns when quaffed. It can be thrown at a target to cleanse them as well.
+SB items.potions.exotic.PotionOfCleansing k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfCleansing","kept_lost":false}}
+SV items.potions.exotic.PotionOfCleansing 60 10
+SR items.potions.exotic.PotionOfCleansing items.potions.exotic.PotionOfCleansing 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfCleansing","kept_lost":false}}
+S items.potions.exotic.PotionOfCorrosiveGas u 370 101 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfCorrosiveGas u exotic golden potion
+SD items.potions.exotic.PotionOfCorrosiveGas u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfCorrosiveGas u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfCorrosiveGas u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfCorrosiveGas","kept_lost":false}}
+S items.potions.exotic.PotionOfCorrosiveGas k 370 101 true THROW false false false true 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfCorrosiveGas k potion of corrosive gas
+SD items.potions.exotic.PotionOfCorrosiveGas k Uncorking or shattering this pressurized glass will cause its contents to explode into a deadly cloud of corrosive rust-colored gas. The gas spreads more quickly than toxic gas and is more deadly, but also won't last as long.
+SI items.potions.exotic.PotionOfCorrosiveGas k Uncorking or shattering this pressurized glass will cause its contents to explode into a deadly cloud of corrosive rust-colored gas. The gas spreads more quickly than toxic gas and is more deadly, but also won't last as long.
+SB items.potions.exotic.PotionOfCorrosiveGas k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfCorrosiveGas","kept_lost":false}}
+SV items.potions.exotic.PotionOfCorrosiveGas 50 10
+SR items.potions.exotic.PotionOfCorrosiveGas items.potions.exotic.PotionOfCorrosiveGas 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfCorrosiveGas","kept_lost":false}}
+S items.potions.exotic.PotionOfDivineInspiration u 368 107 true DRINK false false false false 1073741824 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfDivineInspiration u exotic crimson potion
+SD items.potions.exotic.PotionOfDivineInspiration u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfDivineInspiration u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfDivineInspiration u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDivineInspiration","kept_lost":false}}
+S items.potions.exotic.PotionOfDivineInspiration k 368 107 true DRINK false false false true 1073741824 1065353216 210 42 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfDivineInspiration k potion of divine inspiration
+SD items.potions.exotic.PotionOfDivineInspiration k The power of holy energy reduced to liquid form, this draught will imbue the drinker with divine power, granting them two bonus talent points in a tier of their choosing.\n\nThis potion can only be used once for each talent tier.
+SI items.potions.exotic.PotionOfDivineInspiration k The power of holy energy reduced to liquid form, this draught will imbue the drinker with divine power, granting them two bonus talent points in a tier of their choosing.\n\nThis potion can only be used once for each talent tier.
+SB items.potions.exotic.PotionOfDivineInspiration k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDivineInspiration","kept_lost":false}}
+SV items.potions.exotic.PotionOfDivineInspiration 70 14
+SR items.potions.exotic.PotionOfDivineInspiration items.potions.exotic.PotionOfDivineInspiration 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDivineInspiration","kept_lost":false}}
+S items.potions.exotic.PotionOfDragonsBreath u 375 100 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfDragonsBreath u exotic magenta potion
+SD items.potions.exotic.PotionOfDragonsBreath u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfDragonsBreath u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfDragonsBreath u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDragonsBreath","kept_lost":false}}
+S items.potions.exotic.PotionOfDragonsBreath k 375 100 true DRINK false false false true 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfDragonsBreath k potion of dragon's breath
+SD items.potions.exotic.PotionOfDragonsBreath k This flask contains an unusual compound which bursts into flame shortly after mixing with saliva. Quickly spitting the liquid will allow the user to spew flame from their mouth!
+SI items.potions.exotic.PotionOfDragonsBreath k This flask contains an unusual compound which bursts into flame shortly after mixing with saliva. Quickly spitting the liquid will allow the user to spew flame from their mouth!
+SB items.potions.exotic.PotionOfDragonsBreath k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDragonsBreath","kept_lost":false}}
+SV items.potions.exotic.PotionOfDragonsBreath 50 10
+SR items.potions.exotic.PotionOfDragonsBreath items.potions.exotic.PotionOfDragonsBreath 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDragonsBreath","kept_lost":false}}
+S items.potions.exotic.PotionOfEarthenArmor u 378 105 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfEarthenArmor u exotic silver potion
+SD items.potions.exotic.PotionOfEarthenArmor u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfEarthenArmor u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfEarthenArmor u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfEarthenArmor","kept_lost":false}}
+S items.potions.exotic.PotionOfEarthenArmor k 378 105 true DRINK false false false true 1065353216 1065353216 180 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfEarthenArmor k potion of earthen armor
+SD items.potions.exotic.PotionOfEarthenArmor k Rather than paralyze, this liquid has a hardening effect on the skin which will turn it into temporary natural armor.
+SI items.potions.exotic.PotionOfEarthenArmor k Rather than paralyze, this liquid has a hardening effect on the skin which will turn it into temporary natural armor.
+SB items.potions.exotic.PotionOfEarthenArmor k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfEarthenArmor","kept_lost":false}}
+SV items.potions.exotic.PotionOfEarthenArmor 60 10
+SR items.potions.exotic.PotionOfEarthenArmor items.potions.exotic.PotionOfEarthenArmor 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfEarthenArmor","kept_lost":false}}
+S items.potions.exotic.PotionOfMagicalSight u 372 98 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfMagicalSight u exotic turquoise potion
+SD items.potions.exotic.PotionOfMagicalSight u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfMagicalSight u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfMagicalSight u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfMagicalSight","kept_lost":false}}
+S items.potions.exotic.PotionOfMagicalSight k 372 98 true DRINK false false false true 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfMagicalSight k potion of magical sight
+SD items.potions.exotic.PotionOfMagicalSight k After drinking this, your senses will be briefly heightened to incredible levels, allowing you to see through walls in a 12 tile radius!
+SI items.potions.exotic.PotionOfMagicalSight k After drinking this, your senses will be briefly heightened to incredible levels, allowing you to see through walls in a 12 tile radius!
+SB items.potions.exotic.PotionOfMagicalSight k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfMagicalSight","kept_lost":false}}
+SV items.potions.exotic.PotionOfMagicalSight 50 10
+SR items.potions.exotic.PotionOfMagicalSight items.potions.exotic.PotionOfMagicalSight 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfMagicalSight","kept_lost":false}}
+S items.potions.exotic.PotionOfMastery u 379 96 true DRINK true false false false 1073741824 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfMastery u exotic ivory potion
+SD items.potions.exotic.PotionOfMastery u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfMastery u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfMastery u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfMastery","kept_lost":false}}
+S items.potions.exotic.PotionOfMastery k 379 96 true DRINK true false false true 1073741824 1065353216 210 42 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfMastery k potion of mastery
+SD items.potions.exotic.PotionOfMastery k Rather than granting raw strength, this potion will instead attune the muscles of the user to a particular item. This will make that item easier to use, as if the drinker had practised with it and built muscle memory.\n\nThe chosen weapon or armor will require 2 less strength to use. This potion can only be used once on each item.
+SI items.potions.exotic.PotionOfMastery k Rather than granting raw strength, this potion will instead attune the muscles of the user to a particular item. This will make that item easier to use, as if the drinker had practised with it and built muscle memory.\n\nThe chosen weapon or armor will require 2 less strength to use. This potion can only be used once on each item.
+SB items.potions.exotic.PotionOfMastery k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfMastery","kept_lost":false}}
+SV items.potions.exotic.PotionOfMastery 70 14
+SR items.potions.exotic.PotionOfMastery items.potions.exotic.PotionOfMastery 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfMastery","kept_lost":false}}
+S items.potions.exotic.PotionOfShielding u 371 97 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfShielding u exotic jade potion
+SD items.potions.exotic.PotionOfShielding u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfShielding u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfShielding u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfShielding","kept_lost":false}}
+S items.potions.exotic.PotionOfShielding k 371 97 true DRINK false false false true 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfShielding k potion of shielding
+SD items.potions.exotic.PotionOfShielding k Rather than heal, this potion will instead project a durable shield around the user's body, blocking a considerable amount of damage.
+SI items.potions.exotic.PotionOfShielding k Rather than heal, this potion will instead project a durable shield around the user's body, blocking a considerable amount of damage.
+SB items.potions.exotic.PotionOfShielding k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfShielding","kept_lost":false}}
+SV items.potions.exotic.PotionOfShielding 50 10
+SR items.potions.exotic.PotionOfShielding items.potions.exotic.PotionOfShielding 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfShielding","kept_lost":false}}
+S items.potions.exotic.PotionOfShroudingFog u 374 103 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfShroudingFog u exotic indigo potion
+SD items.potions.exotic.PotionOfShroudingFog u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfShroudingFog u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfShroudingFog u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfShroudingFog","kept_lost":false}}
+S items.potions.exotic.PotionOfShroudingFog k 374 103 true THROW false false false true 1065353216 1065353216 180 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfShroudingFog k potion of shrouding fog
+SD items.potions.exotic.PotionOfShroudingFog k When exposed to air, the liquid in this flask will produce a thick smoky fog which quickly spreads and blocks the vision of your enemies.
+SI items.potions.exotic.PotionOfShroudingFog k When exposed to air, the liquid in this flask will produce a thick smoky fog which quickly spreads and blocks the vision of your enemies.
+SB items.potions.exotic.PotionOfShroudingFog k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfShroudingFog","kept_lost":false}}
+SV items.potions.exotic.PotionOfShroudingFog 60 10
+SR items.potions.exotic.PotionOfShroudingFog items.potions.exotic.PotionOfShroudingFog 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfShroudingFog","kept_lost":false}}
+S items.potions.exotic.PotionOfSnapFreeze u 373 99 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfSnapFreeze u exotic azure potion
+SD items.potions.exotic.PotionOfSnapFreeze u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfSnapFreeze u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfSnapFreeze u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfSnapFreeze","kept_lost":false}}
+S items.potions.exotic.PotionOfSnapFreeze k 373 99 true THROW false false false true 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfSnapFreeze k potion of snap freeze
+SD items.potions.exotic.PotionOfSnapFreeze k The chemical contained in this potion will rapidly react with the air, instantly freezing and rooting all within its effect.
+SI items.potions.exotic.PotionOfSnapFreeze k The chemical contained in this potion will rapidly react with the air, instantly freezing and rooting all within its effect.
+SB items.potions.exotic.PotionOfSnapFreeze k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfSnapFreeze","kept_lost":false}}
+SV items.potions.exotic.PotionOfSnapFreeze 50 10
+SR items.potions.exotic.PotionOfSnapFreeze items.potions.exotic.PotionOfSnapFreeze 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfSnapFreeze","kept_lost":false}}
+S items.potions.exotic.PotionOfStamina u 376 102 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfStamina u exotic bistre potion
+SD items.potions.exotic.PotionOfStamina u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfStamina u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfStamina u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfStamina","kept_lost":false}}
+S items.potions.exotic.PotionOfStamina k 376 102 true DRINK false false false true 1065353216 1065353216 180 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfStamina k potion of stamina
+SD items.potions.exotic.PotionOfStamina k Drinking this oddly sweet liquid will imbue you with a long-lasting boost of energy, allowing you to run at a quickened pace for an extended period of time.
+SI items.potions.exotic.PotionOfStamina k Drinking this oddly sweet liquid will imbue you with a long-lasting boost of energy, allowing you to run at a quickened pace for an extended period of time.
+SB items.potions.exotic.PotionOfStamina k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfStamina","kept_lost":false}}
+SV items.potions.exotic.PotionOfStamina 60 10
+SR items.potions.exotic.PotionOfStamina items.potions.exotic.PotionOfStamina 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfStamina","kept_lost":false}}
+S items.potions.exotic.PotionOfStormClouds u 377 104 true DRINK false false false false 1065353216 1065353216 150 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfStormClouds u exotic charcoal potion
+SD items.potions.exotic.PotionOfStormClouds u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SI items.potions.exotic.PotionOfStormClouds u This round flask contains a grainy colorful liquid. It seems to be foreign to this land, who knows what it might do when drunk or thrown?
+SB items.potions.exotic.PotionOfStormClouds u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfStormClouds","kept_lost":false}}
+S items.potions.exotic.PotionOfStormClouds k 377 104 true THROW false false false true 1065353216 1065353216 180 30 3 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfStormClouds k potion of storm clouds
+SD items.potions.exotic.PotionOfStormClouds k Throwing this potion will create a quickly-spreading cloud of concentrated vapor, which will condense and pour down onto the environment. Most terrain will be converted to water, fiery enemies will take damage, fire will be doused, and traps will be overwhelmed and break.
+SI items.potions.exotic.PotionOfStormClouds k Throwing this potion will create a quickly-spreading cloud of concentrated vapor, which will condense and pour down onto the environment. Most terrain will be converted to water, fiery enemies will take damage, fire will be doused, and traps will be overwhelmed and break.
+SB items.potions.exotic.PotionOfStormClouds k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfStormClouds","kept_lost":false}}
+SV items.potions.exotic.PotionOfStormClouds 60 10
+SR items.potions.exotic.PotionOfStormClouds items.potions.exotic.PotionOfStormClouds 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfStormClouds","kept_lost":false}}
+S items.potions.brews.AquaBrew k 404 -1 true THROW false false false true 1065353216 1040187392 22 4 3 DROP,THROW
+SN items.potions.brews.AquaBrew k aqua brew
+SD items.potions.brews.AquaBrew k When shattered, this brew will release a burst of pressurized water at its location. It's only forceful enough to damage fiery enemies, but it also spreads water to nearby terrain, disables traps, douses fires, and knocks back characters near the burst.
+SI items.potions.brews.AquaBrew k When shattered, this brew will release a burst of pressurized water at its location. It's only forceful enough to damage fiery enemies, but it also spreads water to nearby terrain, disables traps, douses fires, and knocks back characters near the burst.
+SB items.potions.brews.AquaBrew k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.AquaBrew","kept_lost":false}}
+SV items.potions.brews.AquaBrew 7 1
+SR items.potions.brews.AquaBrew items.potions.brews.AquaBrew 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.AquaBrew","kept_lost":false}}
+S items.potions.brews.BlizzardBrew k 401 -1 true THROW false false false true 1065353216 1065353216 180 36 3 DROP,THROW
+SN items.potions.brews.BlizzardBrew k blizzard brew
+SD items.potions.brews.BlizzardBrew k When shattered, this brew will unleash a swirling blizzard which quickly spreads like a gas.
+SI items.potions.brews.BlizzardBrew k When shattered, this brew will unleash a swirling blizzard which quickly spreads like a gas.
+SB items.potions.brews.BlizzardBrew k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.BlizzardBrew","kept_lost":false}}
+SV items.potions.brews.BlizzardBrew 60 12
+SR items.potions.brews.BlizzardBrew items.potions.brews.BlizzardBrew 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.BlizzardBrew","kept_lost":false}}
+S items.potions.brews.CausticBrew k 403 -1 true THROW false false false true 1065353216 1065353216 180 36 3 DROP,THROW
+SN items.potions.brews.CausticBrew k caustic brew
+SD items.potions.brews.CausticBrew k This brew will spread corrosive ooze in a wide area around the location it shatters in. Anything caught by the ooze will slowly melt if it can't wash it off in water.
+SI items.potions.brews.CausticBrew k This brew will spread corrosive ooze in a wide area around the location it shatters in. Anything caught by the ooze will slowly melt if it can't wash it off in water.
+SB items.potions.brews.CausticBrew k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.CausticBrew","kept_lost":false}}
+SV items.potions.brews.CausticBrew 60 12
+SR items.potions.brews.CausticBrew items.potions.brews.CausticBrew 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.CausticBrew","kept_lost":false}}
+S items.potions.brews.InfernalBrew k 400 -1 true THROW false false false true 1065353216 1065353216 180 36 3 DROP,THROW
+SN items.potions.brews.InfernalBrew k infernal brew
+SD items.potions.brews.InfernalBrew k When shattered, this brew will unleash a raging inferno which quickly spreads like a gas.
+SI items.potions.brews.InfernalBrew k When shattered, this brew will unleash a raging inferno which quickly spreads like a gas.
+SB items.potions.brews.InfernalBrew k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.InfernalBrew","kept_lost":false}}
+SV items.potions.brews.InfernalBrew 60 12
+SR items.potions.brews.InfernalBrew items.potions.brews.InfernalBrew 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.InfernalBrew","kept_lost":false}}
+S items.potions.brews.ShockingBrew k 402 -1 true THROW false false false true 1065353216 1065353216 180 36 3 DROP,THROW
+SN items.potions.brews.ShockingBrew k shocking brew
+SD items.potions.brews.ShockingBrew k When shattered, this brew will unleash an electrical storm in a wide area around the location it breaks at.
+SI items.potions.brews.ShockingBrew k When shattered, this brew will unleash an electrical storm in a wide area around the location it breaks at.
+SB items.potions.brews.ShockingBrew k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.ShockingBrew","kept_lost":false}}
+SV items.potions.brews.ShockingBrew 60 12
+SR items.potions.brews.ShockingBrew items.potions.brews.ShockingBrew 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.ShockingBrew","kept_lost":false}}
+S items.potions.brews.UnstableBrew k 405 -1 true CHOOSE false false false true 1065353216 1065353216 120 24 3 DROP,THROW,DRINK
+SN items.potions.brews.UnstableBrew k unstable brew
+SD items.potions.brews.UnstableBrew k This magical brew glows with shifting colors of the rainbow.\n\nWhen drank or thrown it will trigger the effect of a random potion. The potion effect will always be beneficial if it is drank, and will always be harmful if it is thrown.
+SI items.potions.brews.UnstableBrew k This magical brew glows with shifting colors of the rainbow.\n\nWhen drank or thrown it will trigger the effect of a random potion. The potion effect will always be beneficial if it is drank, and will always be harmful if it is thrown.
+SB items.potions.brews.UnstableBrew k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.UnstableBrew","kept_lost":false}}
+SV items.potions.brews.UnstableBrew 40 8
+SR items.potions.brews.UnstableBrew items.potions.brews.UnstableBrew 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.brews.UnstableBrew","kept_lost":false}}
+S items.potions.elixirs.ElixirOfAquaticRejuvenation k 409 -1 true DRINK false false false true 1065353216 1065353216 180 36 3 DROP,THROW,DRINK
+SN items.potions.elixirs.ElixirOfAquaticRejuvenation k elixir of aquatic rejuvenation
+SD items.potions.elixirs.ElixirOfAquaticRejuvenation k This elixir contains the remains of Goo enhanced with a healing potion. While it will not provide immediate healing, it will steadily restore a greater amount of health while you are standing in water.
+SI items.potions.elixirs.ElixirOfAquaticRejuvenation k This elixir contains the remains of Goo enhanced with a healing potion. While it will not provide immediate healing, it will steadily restore a greater amount of health while you are standing in water.
+SB items.potions.elixirs.ElixirOfAquaticRejuvenation k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfAquaticRejuvenation","kept_lost":false}}
+SV items.potions.elixirs.ElixirOfAquaticRejuvenation 60 12
+SR items.potions.elixirs.ElixirOfAquaticRejuvenation items.potions.elixirs.ElixirOfAquaticRejuvenation 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfAquaticRejuvenation","kept_lost":false}}
+S items.potions.elixirs.ElixirOfArcaneArmor k 414 -1 true DRINK false false false true 1065353216 1065353216 180 36 3 DROP,THROW,DRINK
+SN items.potions.elixirs.ElixirOfArcaneArmor k elixir of arcane armor
+SD items.potions.elixirs.ElixirOfArcaneArmor k This elixir will grant the drinker a long lasting resistance to magical damage.
+SI items.potions.elixirs.ElixirOfArcaneArmor k This elixir will grant the drinker a long lasting resistance to magical damage.
+SB items.potions.elixirs.ElixirOfArcaneArmor k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfArcaneArmor","kept_lost":false}}
+SV items.potions.elixirs.ElixirOfArcaneArmor 60 12
+SR items.potions.elixirs.ElixirOfArcaneArmor items.potions.elixirs.ElixirOfArcaneArmor 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfArcaneArmor","kept_lost":false}}
+S items.potions.elixirs.ElixirOfDragonsBlood k 411 -1 true DRINK false false false true 1065353216 1065353216 180 36 3 DROP,THROW,DRINK
+SN items.potions.elixirs.ElixirOfDragonsBlood k elixir of dragon's blood
+SD items.potions.elixirs.ElixirOfDragonsBlood k When consumed, this elixir will send fiery power coursing through the drinker's veins. This effect will make the drinker immune to fire, and allow them to set enemies aflame with physical attacks.
+SI items.potions.elixirs.ElixirOfDragonsBlood k When consumed, this elixir will send fiery power coursing through the drinker's veins. This effect will make the drinker immune to fire, and allow them to set enemies aflame with physical attacks.
+SB items.potions.elixirs.ElixirOfDragonsBlood k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfDragonsBlood","kept_lost":false}}
+SV items.potions.elixirs.ElixirOfDragonsBlood 60 12
+SR items.potions.elixirs.ElixirOfDragonsBlood items.potions.elixirs.ElixirOfDragonsBlood 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfDragonsBlood","kept_lost":false}}
+S items.potions.elixirs.ElixirOfFeatherFall k 415 -1 true DRINK false false false true 1065353216 1065353216 180 36 3 DROP,THROW,DRINK
+SN items.potions.elixirs.ElixirOfFeatherFall k elixir of feather fall
+SD items.potions.elixirs.ElixirOfFeatherFall k This elixir offers a weaker but more controlled levitation effect, allowing the drinker to fall great distances without harm for a little while.
+SI items.potions.elixirs.ElixirOfFeatherFall k This elixir offers a weaker but more controlled levitation effect, allowing the drinker to fall great distances without harm for a little while.
+SB items.potions.elixirs.ElixirOfFeatherFall k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfFeatherFall","kept_lost":false}}
+SV items.potions.elixirs.ElixirOfFeatherFall 60 12
+SR items.potions.elixirs.ElixirOfFeatherFall items.potions.elixirs.ElixirOfFeatherFall 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfFeatherFall","kept_lost":false}}
+S items.potions.elixirs.ElixirOfHoneyedHealing k 408 -1 true CHOOSE false false false true 1065353216 1065353216 120 24 3 DROP,THROW,DRINK
+SN items.potions.elixirs.ElixirOfHoneyedHealing k elixir of honeyed healing
+SD items.potions.elixirs.ElixirOfHoneyedHealing k This elixir combines healing with the sweetness of honey. When drank, it will apply the same effect as a potion of healing and satisfy a small amount of hunger, but it can also be thrown to heal an ally.\n\nCreatures with an affinity for honey might be pacified if this item is used on them.
+SI items.potions.elixirs.ElixirOfHoneyedHealing k This elixir combines healing with the sweetness of honey. When drank, it will apply the same effect as a potion of healing and satisfy a small amount of hunger, but it can also be thrown to heal an ally.\n\nCreatures with an affinity for honey might be pacified if this item is used on them.
+SB items.potions.elixirs.ElixirOfHoneyedHealing k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfHoneyedHealing","kept_lost":false}}
+SV items.potions.elixirs.ElixirOfHoneyedHealing 40 8
+SR items.potions.elixirs.ElixirOfHoneyedHealing items.potions.elixirs.ElixirOfHoneyedHealing 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfHoneyedHealing","kept_lost":false}}
+S items.potions.elixirs.ElixirOfIcyTouch k 413 -1 true DRINK false false false true 1065353216 1065353216 180 36 3 DROP,THROW,DRINK
+SN items.potions.elixirs.ElixirOfIcyTouch k elixir of icy touch
+SD items.potions.elixirs.ElixirOfIcyTouch k When consumed, this elixir will allow the drinker to sap the heat from enemies they attack. This effect will make the drinker immune to the cold, and allow them to chill enemies with physical attacks.
+SI items.potions.elixirs.ElixirOfIcyTouch k When consumed, this elixir will allow the drinker to sap the heat from enemies they attack. This effect will make the drinker immune to the cold, and allow them to chill enemies with physical attacks.
+SB items.potions.elixirs.ElixirOfIcyTouch k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfIcyTouch","kept_lost":false}}
+SV items.potions.elixirs.ElixirOfIcyTouch 60 12
+SR items.potions.elixirs.ElixirOfIcyTouch items.potions.elixirs.ElixirOfIcyTouch 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfIcyTouch","kept_lost":false}}
+S items.potions.elixirs.ElixirOfMight k 410 -1 true DRINK true false false true 1073741824 1065353216 180 36 3 DROP,THROW,DRINK
+SN items.potions.elixirs.ElixirOfMight k elixir of might
+SD items.potions.elixirs.ElixirOfMight k This powerful liquid will course through your muscles, permanently increasing your strength by one point and temporarily increasing maximum health by 5 points. The health boost scales with your maximum health, but will slowly wear off as you gain levels.
+SI items.potions.elixirs.ElixirOfMight k This powerful liquid will course through your muscles, permanently increasing your strength by one point and temporarily increasing maximum health by 5 points. The health boost scales with your maximum health, but will slowly wear off as you gain levels.
+SB items.potions.elixirs.ElixirOfMight k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfMight","kept_lost":false}}
+SV items.potions.elixirs.ElixirOfMight 60 12
+SR items.potions.elixirs.ElixirOfMight items.potions.elixirs.ElixirOfMight 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfMight","kept_lost":false}}
+S items.potions.elixirs.ElixirOfToxicEssence k 412 -1 true DRINK false false false true 1065353216 1065353216 180 36 3 DROP,THROW,DRINK
+SN items.potions.elixirs.ElixirOfToxicEssence k elixir of toxic essence
+SD items.potions.elixirs.ElixirOfToxicEssence k When consumed, this elixir will imbue the drinker with toxic energy. The drinker will continuously spread toxic gas as they move, and will be immune to toxic gas and poison for slightly longer than the duration of the effect.
+SI items.potions.elixirs.ElixirOfToxicEssence k When consumed, this elixir will imbue the drinker with toxic energy. The drinker will continuously spread toxic gas as they move, and will be immune to toxic gas and poison for slightly longer than the duration of the effect.
+SB items.potions.elixirs.ElixirOfToxicEssence k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfToxicEssence","kept_lost":false}}
+SV items.potions.elixirs.ElixirOfToxicEssence 60 12
+SR items.potions.elixirs.ElixirOfToxicEssence items.potions.elixirs.ElixirOfToxicEssence 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfToxicEssence","kept_lost":false}}
+S items.remains.BowFragment k 67 -1 false USE false false false true - - 50 0 3 DROP,THROW,USE
+SN items.remains.BowFragment k bow fragment
+SD items.remains.BowFragment k This broken fragment of wood was once part of a lost Huntress' spirit bow. You can still feel a little nature energy left in the fragment, you can use the fragment to grow some high grass around you. Doing this will destroy the fragment however.
+SI items.remains.BowFragment k This broken fragment of wood was once part of a lost Huntress' spirit bow. You can still feel a little nature energy left in the fragment, you can use the fragment to grow some high grass around you. Doing this will destroy the fragment however.
+SB items.remains.BowFragment k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.BowFragment","kept_lost":false}}
+SV items.remains.BowFragment 50 0
+SR items.remains.BowFragment items.remains.BowFragment 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.BowFragment","kept_lost":false}}
+S items.remains.BrokenHilt k 68 -1 false USE false false false true - - 50 0 3 DROP,THROW,USE
+SN items.remains.BrokenHilt k broken hilt
+SD items.remains.BrokenHilt k This broken hilt looks like it came from a defeated Duelist's weapon. You can still feel a little martial power left in the hilt, you can use it to get a little bonus damage the next two times you hit an enemy with a physical attack. Doing this will destroy the hilt however.
+SI items.remains.BrokenHilt k This broken hilt looks like it came from a defeated Duelist's weapon. You can still feel a little martial power left in the hilt, you can use it to get a little bonus damage the next two times you hit an enemy with a physical attack. Doing this will destroy the hilt however.
+SB items.remains.BrokenHilt k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.BrokenHilt","kept_lost":false}}
+SV items.remains.BrokenHilt 50 0
+SR items.remains.BrokenHilt items.remains.BrokenHilt 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.BrokenHilt","kept_lost":false}}
+S items.remains.BrokenStaff k 65 -1 false USE false false false true - - 50 0 3 DROP,THROW,USE
+SN items.remains.BrokenStaff k broken staff
+SD items.remains.BrokenStaff k This Mage's staff has been broken in half after its owner met their demise. You can still feel some magical energy left in the staff, you can use it to give your wands a little charge boost. Doing this will destroy the staff however.
+SI items.remains.BrokenStaff k This Mage's staff has been broken in half after its owner met their demise. You can still feel some magical energy left in the staff, you can use it to give your wands a little charge boost. Doing this will destroy the staff however.
+SB items.remains.BrokenStaff k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.BrokenStaff","kept_lost":false}}
+SV items.remains.BrokenStaff 50 0
+SR items.remains.BrokenStaff items.remains.BrokenStaff 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.BrokenStaff","kept_lost":false}}
+S items.remains.CloakScrap k 66 -1 false USE false false false true - - 50 0 3 DROP,THROW,USE
+SN items.remains.CloakScrap k scrap of fabric
+SD items.remains.CloakScrap k This scrap of translucent fabric looks like it came from a late Rogue's cloak of shadows. You can still feel a little mystical energy left in it, you can use it to give your artifacts a little charge boost. Doing this will destroy the fabric however.
+SI items.remains.CloakScrap k This scrap of translucent fabric looks like it came from a late Rogue's cloak of shadows. You can still feel a little mystical energy left in it, you can use it to give your artifacts a little charge boost. Doing this will destroy the fabric however.
+SB items.remains.CloakScrap k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.CloakScrap","kept_lost":false}}
+SV items.remains.CloakScrap 50 0
+SR items.remains.CloakScrap items.remains.CloakScrap 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.CloakScrap","kept_lost":false}}
+S items.remains.SealShard k 64 -1 false USE false false false true - - 50 0 3 DROP,THROW,USE
+SN items.remains.SealShard k seal shards
+SD items.remains.SealShard k These tiny shards of red wax look like they came from the seal of a fallen Warrior. You can still feel a bit of willpower clinging to the seal, you can use it to give yourself a bit of shielding. Doing this will destroy the seal shards however.
+SI items.remains.SealShard k These tiny shards of red wax look like they came from the seal of a fallen Warrior. You can still feel a bit of willpower clinging to the seal, you can use it to give yourself a bit of shielding. Doing this will destroy the seal shards however.
+SB items.remains.SealShard k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.SealShard","kept_lost":false}}
+SV items.remains.SealShard 50 0
+SR items.remains.SealShard items.remains.SealShard 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.SealShard","kept_lost":false}}
+S items.remains.TornPage k 69 -1 false USE false false false true - - 50 0 3 DROP,THROW,USE
+SN items.remains.TornPage k torn page
+SD items.remains.TornPage k This page looks like it was ripped out of an expired Cleric's holy tome. There's still a little divine energy clinging to it, you can use it to regain a little bit of health. Doing this will destroy the torn page however.
+SI items.remains.TornPage k This page looks like it was ripped out of an expired Cleric's holy tome. There's still a little divine energy clinging to it, you can use it to regain a little bit of health. Doing this will destroy the torn page however.
+SB items.remains.TornPage k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.TornPage","kept_lost":false}}
+SV items.remains.TornPage 50 0
+SR items.remains.TornPage items.remains.TornPage 1 true {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.remains.TornPage","kept_lost":false}}
+S items.potions.exotic.PotionOfStamina a 10 102 true DRINK false false false true 1065353216 1065353216 50 10 1 DROP,THROW,DRINK
+SN items.potions.exotic.PotionOfStamina a potion of stamina
+SD items.potions.exotic.PotionOfStamina a Drinking this oddly sweet liquid will imbue you with a long-lasting boost of energy, allowing you to run at a quickened pace for an extended period of time.
+SI items.potions.exotic.PotionOfStamina a Drinking this oddly sweet liquid will imbue you with a long-lasting boost of energy, allowing you to run at a quickened pace for an extended period of time.
+SB items.potions.exotic.PotionOfStamina a {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfStamina","kept_lost":false}}
+MD ht120 This powerful liquid will course through your muscles, permanently increasing your strength by one point and temporarily increasing maximum health by 10 points. The health boost scales with your maximum health, but will slowly wear off as you gain levels.
+SEC drinks
+HS clean 10 30 10 1 0 0 Hunger:0,Bless:1092616192,LostInventory:0,PotionOfCleansing$Cleanse:1084227584 1
+HB clean Hunger {"b":{"level":0,"partialDamage":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Hunger","time":0,"id":4}}
+HB clean Bless {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Bless","time":10,"id":5}}
+HB clean LostInventory {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.LostInventory","time":0,"id":6}}
+HB clean PotionOfCleansing$Cleanse {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfCleansing$Cleanse","time":5,"id":7}}
+HR clean true 860
+EL clean status Poisoned
+EL clean glog ** You are poisoned!
+EL clean status Weakened
+EL clean glog ** You feel weakened!
+EL clean status Blessed
+HS shield20 1 20 10 1 22 0 Barrier:0 1
+HB shield20 Barrier {"b":{"shielding":22,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Barrier","time":0,"id":2,"partial_lost_shield":0}}
+HR shield20 true 366
+EL shield20 status 22
+HS shield37 1 37 10 1 32 0 Barrier:0 1
+HB shield37 Barrier {"b":{"shielding":32,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Barrier","time":0,"id":2,"partial_lost_shield":0}}
+HR shield37 true 366
+EL shield37 status 32
+HS shield100 1 100 10 1 70 0 Barrier:0 1
+HB shield100 Barrier {"b":{"shielding":70,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Barrier","time":0,"id":2,"partial_lost_shield":0}}
+HR shield100 true 366
+EL shield100 status 70
+HS shieldph 10 30 10 1 0 0 Poison:0 1
+HB shieldph Poison {"b":{"left":4,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Poison","time":0,"id":2}}
+HR shieldph true 832
+EL shieldph status Poisoned
+EL shieldph glog ** You are poisoned!
+HS sight 10 30 10 1 0 0 MagicalSight:1112014848 1
+HB sight MagicalSight {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.MagicalSight","time":50,"id":2}}
+HR sight true 251
+HS stamina 10 30 10 1 0 0 Stamina:1120403456 1
+HB stamina Stamina {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Stamina","time":100,"id":2}}
+HR stamina true 559
+HS earth1 10 30 10 1 0 0 Barkskin:1111752704 1
+HB earth1 Barkskin {"b":{"level":2,"interval":50,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Barkskin","time":49,"id":2}}
+HR earth1 true 451
+HS earth10 10 30 10 10 0 0 Barkskin:1111752704 1
+HB earth10 Barkskin {"b":{"level":5,"interval":50,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Barkskin","time":49,"id":2}}
+HR earth10 true 451
+HS earth30 10 30 10 30 0 0 Barkskin:1111752704 1
+HB earth30 Barkskin {"b":{"level":12,"interval":50,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Barkskin","time":49,"id":2}}
+HR earth30 true 451
+HS might1 10 25 11 1 0 0 ElixirOfMight$HTBoost:0 1
+HB might1 ElixirOfMight$HTBoost {"b":{"left":5,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfMight$HTBoost","time":0,"id":2}}
+HR might1 true 196
+EL might1 status 1
+EL might1 glog ++ Newfound strength surges through your body, you now have 11 strength!
+MH 1 5 Your body feels unnaturally strong and healthy.\n\nYour maximum health is boosted for an extended period of time. As you gain levels, the boost will steadily fade.\n\nCurrent boost amount: 5.\nLevels remaining: 5. 5 0
+MH 1 4 4 1045220557
+HS might10 52 72 11 10 0 0 ElixirOfMight$HTBoost:0 1
+HB might10 ElixirOfMight$HTBoost {"b":{"left":5,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfMight$HTBoost","time":0,"id":2}}
+HR might10 true 196
+EL might10 status 1
+EL might10 glog ++ Newfound strength surges through your body, you now have 11 strength!
+MH 10 7 Your body feels unnaturally strong and healthy.\n\nYour maximum health is boosted for an extended period of time. As you gain levels, the boost will steadily fade.\n\nCurrent boost amount: 7.\nLevels remaining: 5. 5 0
+MH 10 6 4 1045220557
+HS honey 1 30 10 1 0 0 Hunger:0,Healing:0 1
+HB honey Hunger {"b":{"level":150,"partialDamage":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Hunger","time":0,"id":2}}
+HB honey Healing {"b":{"left":38,"flat":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Healing","time":0,"id":4,"percent":0.25,"vial_level":-1}}
+HR honey true 398
+EL honey status Poisoned
+EL honey glog ** You are poisoned!
+EL honey glog ++ Your wounds begin to close.
+HS aqua 5 30 10 1 0 0 ElixirOfAquaticRejuvenation$AquaHealing:0 1
+HB aqua ElixirOfAquaticRejuvenation$AquaHealing {"b":{"left":45,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfAquaticRejuvenation$AquaHealing","time":0,"id":2}}
+HR aqua true 739
+EL aqua status Aquatic Healing
+AQ dry true 5 45 0
+AQ 0 true 6 44 1073741824 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 44.
+AQ 1 true 7 43 1077936128 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 43.
+AQ 2 true 8 42 1082130432 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 42.
+AQ 3 true 9 41 1084227584 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 41.
+AQ 4 true 10 40 1086324736 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 40.
+AQ 5 true 11 39 1088421888 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 39.
+AQ 6 true 12 38 1090519040 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 38.
+AQ 7 true 13 37 1091567616 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 37.
+AQ 8 true 14 36 1092616192 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 36.
+AQ 9 true 2 35 1093664768 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 35.
+AQ 10 true 3 34 1094713344 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 34.
+AQ 11 true 4 33 1095761920 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 33.
+AQ 12 true 5 32 1096810496 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 32.
+AQ 13 true 6 31 1097859072 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 31.
+AQ 14 true 7 30 1098907648 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 30.
+AQ 15 true 8 29 1099431936 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 29.
+AQ 16 true 9 28 1099956224 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 28.
+AQ 17 true 10 27 1100480512 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 27.
+AQ 18 true 11 26 1101004800 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 26.
+AQ 19 true 12 25 1101529088 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 25.
+AQ 20 true 13 24 1102053376 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 24.
+AQ 21 true 14 23 1102577664 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 23.
+AQ 22 true 15 22 1103101952 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 22.
+AQ 23 true 16 21 1103626240 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 21.
+AQ 24 true 17 20 1104150528 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 20.
+AQ 25 true 18 19 1104674816 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 19.
+AQ 26 true 19 18 1105199104 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 18.
+AQ 27 true 20 17 1105723392 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 17.
+AQ 28 true 21 16 1106247680 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 16.
+AQ 29 true 22 15 1106771968 You have temporarily gained restorative properties similar to that of Goo.\n\nWhile standing in water, you will recover a small amount of health per turn. The effect is paused when you are at full health or are out of water.\n\nHealing left: 15.
+AQ end false false 842
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+EL aquaact status 1
+HS aquaph 5 30 10 1 0 0 Poison:0 1
+HB aquaph Poison {"b":{"left":4,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Poison","time":0,"id":2}}
+HR aquaph true 674
+EL aquaph status Poisoned
+EL aquaph glog ** You are poisoned!
+HS dragon 10 30 10 1 0 0 FireImbue:0 1
+HB dragon FireImbue {"b":{"left":50,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.FireImbue","time":0,"id":2}}
+HR dragon true 193
+EL dragon status Imbued With Fire
+HS icy 10 30 10 1 0 0 FrostImbue:1112014848 1
+HB icy FrostImbue {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.FrostImbue","time":50,"id":2}}
+HR icy true 28
+EL icy status Imbued With Frost
+HS toxic 10 30 10 1 0 0 ToxicImbue:0 1
+HB toxic ToxicImbue {"b":{"left":50,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ToxicImbue","time":0,"id":2}}
+HR toxic true 973
+EL toxic status Imbued With Toxicity
+HS arcane1 10 30 10 1 0 0 ArcaneArmor:1117650944 1
+HB arcane1 ArcaneArmor {"b":{"level":5,"interval":80,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ArcaneArmor","time":79,"id":2}}
+HR arcane1 true 404
+HS arcane9 10 30 10 9 0 0 ArcaneArmor:1117650944 1
+HB arcane9 ArcaneArmor {"b":{"level":9,"interval":80,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ArcaneArmor","time":79,"id":2}}
+HR arcane9 true 404
+HS feather 10 30 10 1 0 0 ElixirOfFeatherFall$FeatherBuff:1112014848 1
+HB feather ElixirOfFeatherFall$FeatherBuff {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfFeatherFall$FeatherBuff","time":50,"id":2}}
+HR feather true 221
+EL feather glog ++ You feel light as a feather!
+HS feather2 10 30 10 1 0 0 ElixirOfFeatherFall$FeatherBuff:1112014848,ElixirOfFeatherFall$FeatherBuff:1112014848 2
+HB feather2 ElixirOfFeatherFall$FeatherBuff {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfFeatherFall$FeatherBuff","time":50,"id":2}}
+HB feather2 ElixirOfFeatherFall$FeatherBuff {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfFeatherFall$FeatherBuff","time":50,"id":3}}
+HR feather2 true 221
+EL feather2 glog ++ You feel light as a feather!
+FF 0 1109393408 true 1043878380
+FF 1 1106247680 true 1052938076
+FF 2 1101004800 true 1058306785
+FF 3 1092616192 true 1061662228
+FF 4 0 true 1065017672
+FF 5 -1054867456 true 1066863165
+FF 6 -1046478848 true 1068540887
+FF 7 -1041235968 true 1070218609
+FF 8 -1038090240 true 1071896330
+FF 9 -1035468800 true 1073574052
+FF 10 -1032847360 true 1074496799
+FF 11 -1031012352 true 1075335660
+HS unstable0 10 30 10 1 0 0 Healing:0 1
+HB unstable0 Healing {"b":{"left":38,"flat":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Healing","time":0,"id":2,"percent":0.25,"vial_level":-1}}
+HR unstable0 true 206
+EL unstable0 glog ++ Your wounds begin to close.
+HS unstable1 10 30 10 1 0 0 Haste:1101004800 1
+HB unstable1 Haste {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Haste","time":20,"id":2}}
+HR unstable1 true 185
+EL unstable1 glog ** You feel energetic!
+HS unstable2 10 30 10 1 0 0 Healing:0 1
+HB unstable2 Healing {"b":{"left":38,"flat":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Healing","time":0,"id":2,"percent":0.25,"vial_level":-1}}
+HR unstable2 true 30
+EL unstable2 glog ++ Your wounds begin to close.
+HS unstable3 10 30 10 1 0 0 BlobImmunity:1101004800 1
+HB unstable3 BlobImmunity {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.BlobImmunity","time":20,"id":2}}
+HR unstable3 true 545
+EL unstable3 glog ** A protective film envelops you!
+HS unstable4 10 30 10 1 0 0 Haste:1101004800 1
+HB unstable4 Haste {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Haste","time":20,"id":2}}
+HR unstable4 true 810
+EL unstable4 glog ** You feel energetic!
+HS unstable5 10 30 10 1 0 0 Healing:0 1
+HB unstable5 Healing {"b":{"left":38,"flat":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Healing","time":0,"id":2,"percent":0.25,"vial_level":-1}}
+HR unstable5 true 754
+EL unstable5 glog ++ Your wounds begin to close.
+HS unstable6 10 30 10 1 0 0 MindVision:1101004800 1
+HB unstable6 MindVision {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.MindVision","time":20,"id":2}}
+HR unstable6 true 596
+EL unstable6 glog You can somehow tell that you are alone on this level at the moment.
+HS unstable7 10 30 10 1 0 0 Healing:0 1
+HB unstable7 Healing {"b":{"left":38,"flat":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Healing","time":0,"id":2,"percent":0.25,"vial_level":-1}}
+HR unstable7 true 730
+EL unstable7 glog ++ Your wounds begin to close.
+HS unstable8 10 30 10 1 0 0 Healing:0 1
+HB unstable8 Healing {"b":{"left":38,"flat":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Healing","time":0,"id":2,"percent":0.25,"vial_level":-1}}
+HR unstable8 true 839
+EL unstable8 glog ++ Your wounds begin to close.
+HS unstable9 10 30 10 1 0 0 MindVision:1101004800 1
+HB unstable9 MindVision {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.MindVision","time":20,"id":2}}
+HR unstable9 true 987
+EL unstable9 glog You can somehow tell that you are alone on this level at the moment.
+HS unstableph0 10 30 10 1 0 0 Haste:1101004800 1
+HB unstableph0 Haste {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Haste","time":20,"id":2}}
+HR unstableph0 true 396
+EL unstableph0 glog ** You feel energetic!
+HS unstableph1 10 30 10 1 0 0 Haste:1101004800 1
+HB unstableph1 Haste {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Haste","time":20,"id":2}}
+HR unstableph1 true 967
+EL unstableph1 glog ** You feel energetic!
+HS unstableph2 10 30 10 1 0 0 Invisibility:1101004800 1
+HB unstableph2 Invisibility {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Invisibility","time":20,"id":2}}
+HR unstableph2 true 349
+EL unstableph2 status Invisible
+EL unstableph2 glog You see your hands turn invisible!
+HS unstableph3 10 30 10 1 0 0 MindVision:1101004800 1
+HB unstableph3 MindVision {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.MindVision","time":20,"id":2}}
+HR unstableph3 true 104
+EL unstableph3 glog You can somehow tell that you are alone on this level at the moment.
+SEC special
+PM sel Master an Item true false false true false
+PM drunk true true false
+PM sword true 8 false 2 812
+EL mastery glog ++ Your weapon becomes easier to wield!
+EL mastery operate 221
+PM none true
+PM armor true 8 false 2 775
+EL mastery2 glog ++ Your armor becomes easier to wear!
+EL mastery2 operate 221
+DI fresh false false {"b":{"boosted_tiers":[false,false,false,false,false],"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDivineInspiration$DivineInspirationTracker","time":0,"id":2}}
+DI all true true {"b":{"boosted_tiers":[false,true,true,true,true],"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDivineInspiration$DivineInspirationTracker","time":0,"id":2}}
+DI back false true true
+DI drunk true false 0
+EL divine glog ** You can't gain any more bonus talent points.
+CD 0 Bless:1092616192,PotionOfCleansing$Cleanse:1092616192 744
+EL dart status Poisoned
+EL dart status Weakened
+EL dart status Blessed
+TM items.potions.PotionOfStrength items.potions.exotic.PotionOfMastery:1
+TM items.potions.PotionOfHealing items.potions.exotic.PotionOfShielding:1
+TM items.potions.PotionOfMindVision items.potions.exotic.PotionOfMagicalSight:1
+TM items.potions.PotionOfFrost items.potions.exotic.PotionOfSnapFreeze:1
+TM items.potions.PotionOfLiquidFlame items.potions.exotic.PotionOfDragonsBreath:1
+TM items.potions.PotionOfToxicGas items.potions.exotic.PotionOfCorrosiveGas:1
+TM items.potions.PotionOfHaste items.potions.exotic.PotionOfStamina:1
+TM items.potions.PotionOfInvisibility items.potions.exotic.PotionOfShroudingFog:1
+TM items.potions.PotionOfLevitation items.potions.exotic.PotionOfStormClouds:1
+TM items.potions.PotionOfParalyticGas items.potions.exotic.PotionOfEarthenArmor:1
+TM items.potions.PotionOfPurity items.potions.exotic.PotionOfCleansing:1
+TM items.potions.PotionOfExperience items.potions.exotic.PotionOfDivineInspiration:1
+TM items.potions.exotic.PotionOfCleansing items.potions.PotionOfPurity:1
+TM items.potions.exotic.PotionOfCorrosiveGas items.potions.PotionOfToxicGas:1
+TM items.potions.exotic.PotionOfDivineInspiration items.potions.PotionOfExperience:1
+TM items.potions.exotic.PotionOfDragonsBreath items.potions.PotionOfLiquidFlame:1
+TM items.potions.exotic.PotionOfEarthenArmor items.potions.PotionOfParalyticGas:1
+TM items.potions.exotic.PotionOfMagicalSight items.potions.PotionOfMindVision:1
+TM items.potions.exotic.PotionOfMastery items.potions.PotionOfStrength:1
+TM items.potions.exotic.PotionOfShielding items.potions.PotionOfHealing:1
+TM items.potions.exotic.PotionOfShroudingFog items.potions.PotionOfInvisibility:1
+TM items.potions.exotic.PotionOfSnapFreeze items.potions.PotionOfFrost:1
+TM items.potions.exotic.PotionOfStamina items.potions.PotionOfHaste:1
+TM items.potions.exotic.PotionOfStormClouds items.potions.PotionOfLevitation:1
+TM items.potions.brews.AquaBrew -
+TM items.potions.elixirs.ElixirOfMight -
+SEC shatters
+SK items.potions.exotic.PotionOfCorrosiveGas/0 false
+XC items.potions.exotic.PotionOfCorrosiveGas/0 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/0 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/0 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/0 152 20 true ALLY -
+XC items.potions.exotic.PotionOfCorrosiveGas/0 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/0 221 100 true ALLY -
+XM items.potions.exotic.PotionOfCorrosiveGas/0 []
+XT items.potions.exotic.PotionOfCorrosiveGas/0 -
+XB items.potions.exotic.PotionOfCorrosiveGas/0 actors.blobs.CorrosiveGas 225 102:25,103:25,104:25,118:25,119:25,120:25,134:25,135:25,136:25,
+XS items.potions.exotic.PotionOfCorrosiveGas/0 971
+SK items.potions.exotic.PotionOfCorrosiveGas/1 true
+XC items.potions.exotic.PotionOfCorrosiveGas/1 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/1 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/1 135 50 true ENEMY Poison:0,Weakness:1092616192
+XC items.potions.exotic.PotionOfCorrosiveGas/1 152 20 true ALLY -
+XC items.potions.exotic.PotionOfCorrosiveGas/1 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/1 221 100 true ALLY -
+XM items.potions.exotic.PotionOfCorrosiveGas/1 []
+XT items.potions.exotic.PotionOfCorrosiveGas/1 -
+XB items.potions.exotic.PotionOfCorrosiveGas/1 actors.blobs.CorrosiveGas 225 118:25,119:25,120:25,134:25,135:25,136:25,150:25,151:25,152:25,
+XS items.potions.exotic.PotionOfCorrosiveGas/1 30
+EL items.potions.exotic.PotionOfCorrosiveGas/1 status Poisoned
+EL items.potions.exotic.PotionOfCorrosiveGas/1 status Weakened
+SK items.potions.exotic.PotionOfCorrosiveGas/2 true
+XC items.potions.exotic.PotionOfCorrosiveGas/2 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/2 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/2 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/2 152 20 true ALLY -
+XC items.potions.exotic.PotionOfCorrosiveGas/2 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfCorrosiveGas/2 221 100 true ALLY -
+XM items.potions.exotic.PotionOfCorrosiveGas/2 []
+XT items.potions.exotic.PotionOfCorrosiveGas/2 -
+XB items.potions.exotic.PotionOfCorrosiveGas/2 actors.blobs.CorrosiveGas 225 87:25,101:25,102:75,103:25,117:25,118:25,119:25,
+XS items.potions.exotic.PotionOfCorrosiveGas/2 204
+SK items.potions.exotic.PotionOfSnapFreeze/0 false
+XC items.potions.exotic.PotionOfSnapFreeze/0 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/0 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/0 135 50 true ENEMY Frost:1092616192,Roots:1092616192
+XC items.potions.exotic.PotionOfSnapFreeze/0 152 20 true ALLY -
+XC items.potions.exotic.PotionOfSnapFreeze/0 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/0 221 100 true ALLY -
+XM items.potions.exotic.PotionOfSnapFreeze/0 []
+XT items.potions.exotic.PotionOfSnapFreeze/0 -
+XS items.potions.exotic.PotionOfSnapFreeze/0 971
+EL items.potions.exotic.PotionOfSnapFreeze/0 status Frozen
+EL items.potions.exotic.PotionOfSnapFreeze/0 status Rooted
+SK items.potions.exotic.PotionOfSnapFreeze/1 true
+XC items.potions.exotic.PotionOfSnapFreeze/1 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/1 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/1 135 50 true ENEMY Poison:0,Weakness:1092616192,Frost:1092616192,Roots:1092616192
+XC items.potions.exotic.PotionOfSnapFreeze/1 152 20 true ALLY Frost:1092616192,Roots:1092616192
+XC items.potions.exotic.PotionOfSnapFreeze/1 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/1 221 100 true ALLY -
+XM items.potions.exotic.PotionOfSnapFreeze/1 []
+XT items.potions.exotic.PotionOfSnapFreeze/1 -
+XS items.potions.exotic.PotionOfSnapFreeze/1 88
+EL items.potions.exotic.PotionOfSnapFreeze/1 status Poisoned
+EL items.potions.exotic.PotionOfSnapFreeze/1 status Weakened
+EL items.potions.exotic.PotionOfSnapFreeze/1 status Frozen
+EL items.potions.exotic.PotionOfSnapFreeze/1 status Rooted
+EL items.potions.exotic.PotionOfSnapFreeze/1 status Frozen
+EL items.potions.exotic.PotionOfSnapFreeze/1 status Rooted
+SK items.potions.exotic.PotionOfSnapFreeze/2 true
+XC items.potions.exotic.PotionOfSnapFreeze/2 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/2 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/2 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/2 152 20 true ALLY -
+XC items.potions.exotic.PotionOfSnapFreeze/2 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfSnapFreeze/2 221 100 true ALLY -
+XM items.potions.exotic.PotionOfSnapFreeze/2 []
+XT items.potions.exotic.PotionOfSnapFreeze/2 -
+XS items.potions.exotic.PotionOfSnapFreeze/2 715
+SK items.potions.exotic.PotionOfStormClouds/0 false
+XC items.potions.exotic.PotionOfStormClouds/0 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/0 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/0 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/0 152 20 true ALLY -
+XC items.potions.exotic.PotionOfStormClouds/0 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/0 221 100 true ALLY -
+XM items.potions.exotic.PotionOfStormClouds/0 []
+XT items.potions.exotic.PotionOfStormClouds/0 -
+XB items.potions.exotic.PotionOfStormClouds/0 actors.blobs.StormCloud 1080 102:120,103:120,104:120,118:120,119:120,120:120,134:120,135:120,136:120,
+XS items.potions.exotic.PotionOfStormClouds/0 971
+SK items.potions.exotic.PotionOfStormClouds/1 true
+XC items.potions.exotic.PotionOfStormClouds/1 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/1 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/1 135 50 true ENEMY Poison:0,Weakness:1092616192
+XC items.potions.exotic.PotionOfStormClouds/1 152 20 true ALLY -
+XC items.potions.exotic.PotionOfStormClouds/1 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/1 221 100 true ALLY -
+XM items.potions.exotic.PotionOfStormClouds/1 []
+XT items.potions.exotic.PotionOfStormClouds/1 -
+XB items.potions.exotic.PotionOfStormClouds/1 actors.blobs.StormCloud 1080 118:120,119:120,120:120,134:120,135:120,136:120,150:120,151:120,152:120,
+XS items.potions.exotic.PotionOfStormClouds/1 30
+EL items.potions.exotic.PotionOfStormClouds/1 status Poisoned
+EL items.potions.exotic.PotionOfStormClouds/1 status Weakened
+SK items.potions.exotic.PotionOfStormClouds/2 true
+XC items.potions.exotic.PotionOfStormClouds/2 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/2 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/2 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/2 152 20 true ALLY -
+XC items.potions.exotic.PotionOfStormClouds/2 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfStormClouds/2 221 100 true ALLY -
+XM items.potions.exotic.PotionOfStormClouds/2 []
+XT items.potions.exotic.PotionOfStormClouds/2 -
+XB items.potions.exotic.PotionOfStormClouds/2 actors.blobs.StormCloud 1080 87:120,101:120,102:360,103:120,117:120,118:120,119:120,
+XS items.potions.exotic.PotionOfStormClouds/2 204
+SK items.potions.exotic.PotionOfShroudingFog/0 false
+XC items.potions.exotic.PotionOfShroudingFog/0 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/0 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/0 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/0 152 20 true ALLY -
+XC items.potions.exotic.PotionOfShroudingFog/0 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/0 221 100 true ALLY -
+XM items.potions.exotic.PotionOfShroudingFog/0 []
+XT items.potions.exotic.PotionOfShroudingFog/0 -
+XB items.potions.exotic.PotionOfShroudingFog/0 actors.blobs.SmokeScreen 1620 102:180,103:180,104:180,118:180,119:180,120:180,134:180,135:180,136:180,
+XS items.potions.exotic.PotionOfShroudingFog/0 971
+SK items.potions.exotic.PotionOfShroudingFog/1 true
+XC items.potions.exotic.PotionOfShroudingFog/1 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/1 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/1 135 50 true ENEMY Poison:0,Weakness:1092616192
+XC items.potions.exotic.PotionOfShroudingFog/1 152 20 true ALLY -
+XC items.potions.exotic.PotionOfShroudingFog/1 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/1 221 100 true ALLY -
+XM items.potions.exotic.PotionOfShroudingFog/1 []
+XT items.potions.exotic.PotionOfShroudingFog/1 -
+XB items.potions.exotic.PotionOfShroudingFog/1 actors.blobs.SmokeScreen 1620 118:180,119:180,120:180,134:180,135:180,136:180,150:180,151:180,152:180,
+XS items.potions.exotic.PotionOfShroudingFog/1 30
+EL items.potions.exotic.PotionOfShroudingFog/1 status Poisoned
+EL items.potions.exotic.PotionOfShroudingFog/1 status Weakened
+SK items.potions.exotic.PotionOfShroudingFog/2 true
+XC items.potions.exotic.PotionOfShroudingFog/2 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/2 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/2 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/2 152 20 true ALLY -
+XC items.potions.exotic.PotionOfShroudingFog/2 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfShroudingFog/2 221 100 true ALLY -
+XM items.potions.exotic.PotionOfShroudingFog/2 []
+XT items.potions.exotic.PotionOfShroudingFog/2 -
+XB items.potions.exotic.PotionOfShroudingFog/2 actors.blobs.SmokeScreen 1620 87:180,101:180,102:540,103:180,117:180,118:180,119:180,
+XS items.potions.exotic.PotionOfShroudingFog/2 204
+SK items.potions.exotic.PotionOfCleansing/0 false
+XC items.potions.exotic.PotionOfCleansing/0 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/0 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/0 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/0 152 20 true ALLY -
+XC items.potions.exotic.PotionOfCleansing/0 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/0 221 100 true ALLY -
+XM items.potions.exotic.PotionOfCleansing/0 []
+XT items.potions.exotic.PotionOfCleansing/0 -
+XS items.potions.exotic.PotionOfCleansing/0 971
+SK items.potions.exotic.PotionOfCleansing/1 true
+XC items.potions.exotic.PotionOfCleansing/1 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/1 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/1 135 50 true ENEMY PotionOfCleansing$Cleanse:1084227584
+XC items.potions.exotic.PotionOfCleansing/1 152 20 true ALLY -
+XC items.potions.exotic.PotionOfCleansing/1 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/1 221 100 true ALLY -
+XM items.potions.exotic.PotionOfCleansing/1 []
+XT items.potions.exotic.PotionOfCleansing/1 -
+XS items.potions.exotic.PotionOfCleansing/1 30
+EL items.potions.exotic.PotionOfCleansing/1 status Poisoned
+EL items.potions.exotic.PotionOfCleansing/1 status Weakened
+SK items.potions.exotic.PotionOfCleansing/2 false
+XC items.potions.exotic.PotionOfCleansing/2 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/2 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/2 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/2 152 20 true ALLY -
+XC items.potions.exotic.PotionOfCleansing/2 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfCleansing/2 221 100 true ALLY -
+XM items.potions.exotic.PotionOfCleansing/2 []
+XT items.potions.exotic.PotionOfCleansing/2 -
+XS items.potions.exotic.PotionOfCleansing/2 204
+EL items.potions.exotic.PotionOfCleansing/2 glog The flask shatters and the liquid splashes harmlessly.
+SK items.potions.exotic.PotionOfDragonsBreath/0 false
+XC items.potions.exotic.PotionOfDragonsBreath/0 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/0 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/0 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/0 152 20 true ALLY -
+XC items.potions.exotic.PotionOfDragonsBreath/0 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/0 221 100 true ALLY -
+XM items.potions.exotic.PotionOfDragonsBreath/0 []
+XT items.potions.exotic.PotionOfDragonsBreath/0 -
+XS items.potions.exotic.PotionOfDragonsBreath/0 971
+SK items.potions.exotic.PotionOfDragonsBreath/1 false
+XC items.potions.exotic.PotionOfDragonsBreath/1 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/1 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/1 135 50 true ENEMY Poison:0,Weakness:1092616192
+XC items.potions.exotic.PotionOfDragonsBreath/1 152 20 true ALLY -
+XC items.potions.exotic.PotionOfDragonsBreath/1 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/1 221 100 true ALLY -
+XM items.potions.exotic.PotionOfDragonsBreath/1 []
+XT items.potions.exotic.PotionOfDragonsBreath/1 -
+XS items.potions.exotic.PotionOfDragonsBreath/1 30
+EL items.potions.exotic.PotionOfDragonsBreath/1 status Poisoned
+EL items.potions.exotic.PotionOfDragonsBreath/1 status Weakened
+EL items.potions.exotic.PotionOfDragonsBreath/1 glog The flask shatters and the liquid splashes harmlessly.
+SK items.potions.exotic.PotionOfDragonsBreath/2 false
+XC items.potions.exotic.PotionOfDragonsBreath/2 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/2 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/2 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/2 152 20 true ALLY -
+XC items.potions.exotic.PotionOfDragonsBreath/2 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfDragonsBreath/2 221 100 true ALLY -
+XM items.potions.exotic.PotionOfDragonsBreath/2 []
+XT items.potions.exotic.PotionOfDragonsBreath/2 -
+XS items.potions.exotic.PotionOfDragonsBreath/2 204
+EL items.potions.exotic.PotionOfDragonsBreath/2 glog The flask shatters and the liquid splashes harmlessly.
+SK items.potions.exotic.PotionOfMastery/0 false
+XC items.potions.exotic.PotionOfMastery/0 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/0 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/0 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/0 152 20 true ALLY -
+XC items.potions.exotic.PotionOfMastery/0 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/0 221 100 true ALLY -
+XM items.potions.exotic.PotionOfMastery/0 []
+XT items.potions.exotic.PotionOfMastery/0 -
+XS items.potions.exotic.PotionOfMastery/0 971
+SK items.potions.exotic.PotionOfMastery/1 false
+XC items.potions.exotic.PotionOfMastery/1 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/1 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/1 135 50 true ENEMY Poison:0,Weakness:1092616192
+XC items.potions.exotic.PotionOfMastery/1 152 20 true ALLY -
+XC items.potions.exotic.PotionOfMastery/1 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/1 221 100 true ALLY -
+XM items.potions.exotic.PotionOfMastery/1 []
+XT items.potions.exotic.PotionOfMastery/1 -
+XS items.potions.exotic.PotionOfMastery/1 30
+EL items.potions.exotic.PotionOfMastery/1 status Poisoned
+EL items.potions.exotic.PotionOfMastery/1 status Weakened
+EL items.potions.exotic.PotionOfMastery/1 glog The flask shatters and the liquid splashes harmlessly.
+SK items.potions.exotic.PotionOfMastery/2 false
+XC items.potions.exotic.PotionOfMastery/2 69 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/2 121 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/2 135 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/2 152 20 true ALLY -
+XC items.potions.exotic.PotionOfMastery/2 183 50 true ENEMY -
+XC items.potions.exotic.PotionOfMastery/2 221 100 true ALLY -
+XM items.potions.exotic.PotionOfMastery/2 []
+XT items.potions.exotic.PotionOfMastery/2 -
+XS items.potions.exotic.PotionOfMastery/2 204
+EL items.potions.exotic.PotionOfMastery/2 glog The flask shatters and the liquid splashes harmlessly.
+SK items.potions.brews.BlizzardBrew/0 true
+XC items.potions.brews.BlizzardBrew/0 69 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/0 121 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/0 135 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/0 152 20 true ALLY -
+XC items.potions.brews.BlizzardBrew/0 183 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/0 221 100 true ALLY -
+XM items.potions.brews.BlizzardBrew/0 []
+XT items.potions.brews.BlizzardBrew/0 -
+XB items.potions.brews.BlizzardBrew/0 actors.blobs.Blizzard 1080 102:120,103:120,104:120,118:120,119:120,120:120,134:120,135:120,136:120,
+XS items.potions.brews.BlizzardBrew/0 971
+SK items.potions.brews.BlizzardBrew/1 true
+XC items.potions.brews.BlizzardBrew/1 69 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/1 121 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/1 135 50 true ENEMY Poison:0,Weakness:1092616192
+XC items.potions.brews.BlizzardBrew/1 152 20 true ALLY -
+XC items.potions.brews.BlizzardBrew/1 183 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/1 221 100 true ALLY -
+XM items.potions.brews.BlizzardBrew/1 []
+XT items.potions.brews.BlizzardBrew/1 -
+XB items.potions.brews.BlizzardBrew/1 actors.blobs.Blizzard 1080 118:120,119:120,120:120,134:120,135:120,136:120,150:120,151:120,152:120,
+XS items.potions.brews.BlizzardBrew/1 30
+EL items.potions.brews.BlizzardBrew/1 status Poisoned
+EL items.potions.brews.BlizzardBrew/1 status Weakened
+SK items.potions.brews.BlizzardBrew/2 true
+XC items.potions.brews.BlizzardBrew/2 69 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/2 121 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/2 135 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/2 152 20 true ALLY -
+XC items.potions.brews.BlizzardBrew/2 183 50 true ENEMY -
+XC items.potions.brews.BlizzardBrew/2 221 100 true ALLY -
+XM items.potions.brews.BlizzardBrew/2 []
+XT items.potions.brews.BlizzardBrew/2 -
+XB items.potions.brews.BlizzardBrew/2 actors.blobs.Blizzard 1080 87:120,101:120,102:360,103:120,117:120,118:120,119:120,
+XS items.potions.brews.BlizzardBrew/2 204
+SK items.potions.brews.InfernalBrew/0 true
+XC items.potions.brews.InfernalBrew/0 69 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/0 121 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/0 135 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/0 152 20 true ALLY -
+XC items.potions.brews.InfernalBrew/0 183 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/0 221 100 true ALLY -
+XM items.potions.brews.InfernalBrew/0 []
+XT items.potions.brews.InfernalBrew/0 -
+XB items.potions.brews.InfernalBrew/0 actors.blobs.Inferno 1080 102:120,103:120,104:120,118:120,119:120,120:120,134:120,135:120,136:120,
+XS items.potions.brews.InfernalBrew/0 971
+SK items.potions.brews.InfernalBrew/1 true
+XC items.potions.brews.InfernalBrew/1 69 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/1 121 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/1 135 50 true ENEMY Poison:0,Weakness:1092616192
+XC items.potions.brews.InfernalBrew/1 152 20 true ALLY -
+XC items.potions.brews.InfernalBrew/1 183 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/1 221 100 true ALLY -
+XM items.potions.brews.InfernalBrew/1 []
+XT items.potions.brews.InfernalBrew/1 -
+XB items.potions.brews.InfernalBrew/1 actors.blobs.Inferno 1080 118:120,119:120,120:120,134:120,135:120,136:120,150:120,151:120,152:120,
+XS items.potions.brews.InfernalBrew/1 30
+EL items.potions.brews.InfernalBrew/1 status Poisoned
+EL items.potions.brews.InfernalBrew/1 status Weakened
+SK items.potions.brews.InfernalBrew/2 true
+XC items.potions.brews.InfernalBrew/2 69 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/2 121 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/2 135 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/2 152 20 true ALLY -
+XC items.potions.brews.InfernalBrew/2 183 50 true ENEMY -
+XC items.potions.brews.InfernalBrew/2 221 100 true ALLY -
+XM items.potions.brews.InfernalBrew/2 []
+XT items.potions.brews.InfernalBrew/2 -
+XB items.potions.brews.InfernalBrew/2 actors.blobs.Inferno 1080 87:120,101:120,102:360,103:120,117:120,118:120,119:120,
+XS items.potions.brews.InfernalBrew/2 204
+SK items.potions.brews.ShockingBrew/0 true
+XC items.potions.brews.ShockingBrew/0 69 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/0 121 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/0 135 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/0 152 20 true ALLY -
+XC items.potions.brews.ShockingBrew/0 183 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/0 221 100 true ALLY -
+XM items.potions.brews.ShockingBrew/0 []
+XT items.potions.brews.ShockingBrew/0 -
+XB items.potions.brews.ShockingBrew/0 actors.blobs.Electricity 900 70:20,71:20,72:20,73:20,74:20,84:20,87:20,88:20,89:20,90:20,100:20,101:20,102:20,103:20,104:20,105:20,106:20,116:20,117:20,118:20,119:20,120:20,121:20,122:20,132:20,133:20,134:20,135:20,136:20,137:20,138:20,148:20,149:20,150:20,151:20,152:20,153:20,154:20,164:20,165:20,166:20,167:20,168:20,169:20,170:20,
+XS items.potions.brews.ShockingBrew/0 971
+SK items.potions.brews.ShockingBrew/1 true
+XC items.potions.brews.ShockingBrew/1 69 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/1 121 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/1 135 50 true ENEMY Poison:0,Weakness:1092616192
+XC items.potions.brews.ShockingBrew/1 152 20 true ALLY -
+XC items.potions.brews.ShockingBrew/1 183 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/1 221 100 true ALLY -
+XM items.potions.brews.ShockingBrew/1 []
+XT items.potions.brews.ShockingBrew/1 -
+XB items.potions.brews.ShockingBrew/1 actors.blobs.Electricity 940 84:20,87:20,88:20,89:20,90:20,100:20,101:20,102:20,103:20,104:20,105:20,106:20,116:20,117:20,118:20,119:20,120:20,121:20,122:20,132:20,133:20,134:20,135:20,136:20,137:20,138:20,148:20,149:20,150:20,151:20,152:20,153:20,154:20,164:20,165:20,166:20,167:20,168:20,169:20,170:20,180:20,181:20,182:20,183:20,184:20,185:20,186:20,
+XS items.potions.brews.ShockingBrew/1 30
+EL items.potions.brews.ShockingBrew/1 status Poisoned
+EL items.potions.brews.ShockingBrew/1 status Weakened
+SK items.potions.brews.ShockingBrew/2 true
+XC items.potions.brews.ShockingBrew/2 69 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/2 121 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/2 135 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/2 152 20 true ALLY -
+XC items.potions.brews.ShockingBrew/2 183 50 true ENEMY -
+XC items.potions.brews.ShockingBrew/2 221 100 true ALLY -
+XM items.potions.brews.ShockingBrew/2 []
+XT items.potions.brews.ShockingBrew/2 -
+XB items.potions.brews.ShockingBrew/2 actors.blobs.Electricity 900 53:20,54:20,55:20,56:20,57:20,67:20,68:20,69:20,70:20,71:20,72:20,73:20,83:20,84:20,87:20,88:20,89:20,99:20,100:20,101:20,102:20,103:20,104:20,105:20,115:20,116:20,117:20,118:20,119:20,120:20,121:20,131:20,132:20,133:20,134:20,135:20,136:20,137:20,147:20,148:20,149:20,150:20,151:20,152:20,153:20,
+XS items.potions.brews.ShockingBrew/2 204
+SK items.potions.brews.CausticBrew/0 true
+XC items.potions.brews.CausticBrew/0 69 50 true ENEMY -
+XC items.potions.brews.CausticBrew/0 121 50 true ENEMY Ooze:0
+XC items.potions.brews.CausticBrew/0 135 50 true ENEMY Ooze:0
+XC items.potions.brews.CausticBrew/0 152 20 true ALLY Ooze:0
+XC items.potions.brews.CausticBrew/0 183 50 true ENEMY -
+XC items.potions.brews.CausticBrew/0 221 100 true ALLY -
+XM items.potions.brews.CausticBrew/0 []
+XT items.potions.brews.CausticBrew/0 -
+XS items.potions.brews.CausticBrew/0 971
+EL items.potions.brews.CausticBrew/0 status Caustic Ooze
+EL items.potions.brews.CausticBrew/0 status Caustic Ooze
+EL items.potions.brews.CausticBrew/0 status Caustic Ooze
+SK items.potions.brews.CausticBrew/1 true
+XC items.potions.brews.CausticBrew/1 69 50 true ENEMY -
+XC items.potions.brews.CausticBrew/1 121 50 true ENEMY Ooze:0
+XC items.potions.brews.CausticBrew/1 135 50 true ENEMY Poison:0,Weakness:1092616192,Ooze:0
+XC items.potions.brews.CausticBrew/1 152 20 true ALLY Ooze:0
+XC items.potions.brews.CausticBrew/1 183 50 true ENEMY Ooze:0
+XC items.potions.brews.CausticBrew/1 221 100 true ALLY -
+XM items.potions.brews.CausticBrew/1 []
+XT items.potions.brews.CausticBrew/1 -
+XS items.potions.brews.CausticBrew/1 30
+EL items.potions.brews.CausticBrew/1 status Poisoned
+EL items.potions.brews.CausticBrew/1 status Weakened
+EL items.potions.brews.CausticBrew/1 status Caustic Ooze
+EL items.potions.brews.CausticBrew/1 status Caustic Ooze
+EL items.potions.brews.CausticBrew/1 status Caustic Ooze
+EL items.potions.brews.CausticBrew/1 status Caustic Ooze
+SK items.potions.brews.CausticBrew/2 true
+XC items.potions.brews.CausticBrew/2 69 50 true ENEMY Ooze:0
+XC items.potions.brews.CausticBrew/2 121 50 true ENEMY Ooze:0
+XC items.potions.brews.CausticBrew/2 135 50 true ENEMY Ooze:0
+XC items.potions.brews.CausticBrew/2 152 20 true ALLY Ooze:0
+XC items.potions.brews.CausticBrew/2 183 50 true ENEMY -
+XC items.potions.brews.CausticBrew/2 221 100 true ALLY -
+XM items.potions.brews.CausticBrew/2 []
+XT items.potions.brews.CausticBrew/2 -
+XS items.potions.brews.CausticBrew/2 204
+EL items.potions.brews.CausticBrew/2 status Caustic Ooze
+EL items.potions.brews.CausticBrew/2 status Caustic Ooze
+EL items.potions.brews.CausticBrew/2 status Caustic Ooze
+EL items.potions.brews.CausticBrew/2 status Caustic Ooze
+SK items.potions.elixirs.ElixirOfHoneyedHealing/0 true
+XC items.potions.elixirs.ElixirOfHoneyedHealing/0 69 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/0 121 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/0 135 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/0 152 20 true ALLY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/0 183 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/0 221 100 true ALLY -
+XM items.potions.elixirs.ElixirOfHoneyedHealing/0 []
+XT items.potions.elixirs.ElixirOfHoneyedHealing/0 -
+XS items.potions.elixirs.ElixirOfHoneyedHealing/0 971
+SK items.potions.elixirs.ElixirOfHoneyedHealing/1 true
+XC items.potions.elixirs.ElixirOfHoneyedHealing/1 69 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/1 121 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/1 135 50 true ENEMY Healing:0
+XC items.potions.elixirs.ElixirOfHoneyedHealing/1 152 20 true ALLY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/1 183 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/1 221 100 true ALLY -
+XM items.potions.elixirs.ElixirOfHoneyedHealing/1 []
+XT items.potions.elixirs.ElixirOfHoneyedHealing/1 -
+XS items.potions.elixirs.ElixirOfHoneyedHealing/1 30
+EL items.potions.elixirs.ElixirOfHoneyedHealing/1 status Poisoned
+EL items.potions.elixirs.ElixirOfHoneyedHealing/1 status Weakened
+SK items.potions.elixirs.ElixirOfHoneyedHealing/2 true
+XC items.potions.elixirs.ElixirOfHoneyedHealing/2 69 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/2 121 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/2 135 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/2 152 20 true ALLY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/2 183 50 true ENEMY -
+XC items.potions.elixirs.ElixirOfHoneyedHealing/2 221 100 true ALLY -
+XM items.potions.elixirs.ElixirOfHoneyedHealing/2 []
+XT items.potions.elixirs.ElixirOfHoneyedHealing/2 -
+XS items.potions.elixirs.ElixirOfHoneyedHealing/2 204
+SK aqua/0 true
+XC aqua/0 69 50 true ENEMY -
+XC aqua/0 121 50 true ENEMY -
+XC aqua/0 135 50 true ENEMY -
+XC aqua/0 152 20 true ALLY -
+XC aqua/0 183 50 true ENEMY -
+XC aqua/0 221 100 true ALLY -
+XM aqua/0 []
+XT aqua/0 101:29,102:29,104:29,105:29,117:29,118:29,119:29,120:29,121:29,133:29,134:29,135:29,136:29,137:29,149:29,150:29,151:29,152:29,153:29,165:29,166:29,169:29,
+XS aqua/0 729
+SK aqua/1 true
+XC aqua/1 69 50 true ENEMY -
+XC aqua/1 121 50 true ENEMY -
+XC aqua/1 135 50 true ENEMY -
+XC aqua/1 152 20 true ALLY -
+XC aqua/1 183 50 true ENEMY -
+XC aqua/1 221 100 true ALLY -
+XM aqua/1 []
+XT aqua/1 87:29,89:29,101:29,102:29,103:29,104:29,105:29,117:29,118:29,119:29,120:29,121:29,133:29,134:29,135:29,136:29,149:29,151:29,152:29,153:29,
+XS aqua/1 943
+SK aqua/2 true
+XC aqua/2 69 50 true ENEMY -
+XC aqua/2 121 50 true ENEMY -
+XC aqua/2 135 50 true ENEMY -
+XC aqua/2 152 20 true ALLY -
+XC aqua/2 183 50 true ENEMY -
+XC aqua/2 221 100 true ALLY -
+XM aqua/2 []
+XT aqua/2 101:29,102:29,104:29,105:29,117:29,118:29,119:29,120:29,121:29,134:29,135:29,136:29,149:29,150:29,151:29,152:29,153:29,165:29,166:29,
+XS aqua/2 116
+SK bee true
+XC bee 69 50 true ENEMY -
+XC bee 119 3 true ALLY Healing:0
+XC bee 121 50 true ENEMY -
+XC bee 135 50 true ENEMY -
+XC bee 152 20 true ALLY -
+XC bee 183 50 true ENEMY -
+XC bee 221 100 true ALLY -
+XM bee []
+XT bee -
+XS bee 912
+BE 3 28 ALLY -1 -1
+SK unstable/0 true
+XC unstable/0 69 50 true ENEMY -
+XC unstable/0 121 50 true ENEMY -
+XC unstable/0 135 50 true ENEMY -
+XC unstable/0 152 20 true ALLY -
+XC unstable/0 183 50 true ENEMY -
+XC unstable/0 221 100 true ALLY -
+XM unstable/0 []
+XT unstable/0 -
+XB unstable/0 actors.blobs.Freezing 90 102:10,103:10,104:10,118:10,119:10,120:10,134:10,135:10,136:10,
+XS unstable/0 659
+SC 0 items.potions.PotionOfFrost
+SK unstable/1 true
+XC unstable/1 69 50 true ENEMY -
+XC unstable/1 121 50 true ENEMY -
+XC unstable/1 135 50 true ENEMY -
+XC unstable/1 152 20 true ALLY -
+XC unstable/1 183 50 true ENEMY -
+XC unstable/1 221 100 true ALLY -
+XM unstable/1 []
+XT unstable/1 -
+XB unstable/1 actors.blobs.Freezing 90 102:10,103:10,104:10,118:10,119:10,120:10,134:10,135:10,136:10,
+XS unstable/1 97
+SC 1 items.potions.PotionOfFrost
+SK unstable/2 true
+XC unstable/2 69 50 true ENEMY -
+XC unstable/2 121 50 true ENEMY -
+XC unstable/2 135 50 true ENEMY -
+XC unstable/2 152 20 true ALLY -
+XC unstable/2 183 50 true ENEMY -
+XC unstable/2 221 100 true ALLY -
+XM unstable/2 []
+XT unstable/2 -
+XB unstable/2 actors.blobs.Fire 18 102:2,103:2,104:2,118:2,119:2,120:2,134:2,135:2,136:2,
+XS unstable/2 307
+SC 2 items.potions.PotionOfLiquidFlame
+SK unstable/3 true
+XC unstable/3 69 50 true ENEMY -
+XC unstable/3 121 50 true ENEMY -
+XC unstable/3 135 50 true ENEMY -
+XC unstable/3 152 20 true ALLY -
+XC unstable/3 183 50 true ENEMY -
+XC unstable/3 221 100 true ALLY -
+XM unstable/3 []
+XT unstable/3 -
+XB unstable/3 actors.blobs.ParalyticGas 1000 119:1000,
+XS unstable/3 6
+SC 3 items.potions.PotionOfParalyticGas
+SK unstable/4 true
+XC unstable/4 69 50 true ENEMY -
+XC unstable/4 121 50 true ENEMY -
+XC unstable/4 135 50 true ENEMY -
+XC unstable/4 152 20 true ALLY -
+XC unstable/4 183 50 true ENEMY -
+XC unstable/4 221 100 true ALLY -
+XM unstable/4 []
+XT unstable/4 -
+XB unstable/4 actors.blobs.Fire 18 102:2,103:2,104:2,118:2,119:2,120:2,134:2,135:2,136:2,
+XS unstable/4 430
+SC 4 items.potions.PotionOfLiquidFlame
+SK unstable/5 true
+XC unstable/5 69 50 true ENEMY -
+XC unstable/5 121 50 true ENEMY -
+XC unstable/5 135 50 true ENEMY -
+XC unstable/5 152 20 true ALLY -
+XC unstable/5 183 50 true ENEMY -
+XC unstable/5 221 100 true ALLY -
+XM unstable/5 []
+XT unstable/5 -
+XB unstable/5 actors.blobs.ParalyticGas 1000 119:1000,
+XS unstable/5 884
+SC 5 items.potions.PotionOfParalyticGas
+SK unstable/6 true
+XC unstable/6 69 50 true ENEMY -
+XC unstable/6 121 50 true ENEMY -
+XC unstable/6 135 50 true ENEMY -
+XC unstable/6 152 20 true ALLY -
+XC unstable/6 183 50 true ENEMY -
+XC unstable/6 221 100 true ALLY -
+XM unstable/6 []
+XT unstable/6 -
+XB unstable/6 actors.blobs.Fire 18 102:2,103:2,104:2,118:2,119:2,120:2,134:2,135:2,136:2,
+XS unstable/6 472
+SC 6 items.potions.PotionOfLiquidFlame
+SK unstable/7 true
+XC unstable/7 69 50 true ENEMY -
+XC unstable/7 121 50 true ENEMY -
+XC unstable/7 135 50 true ENEMY -
+XC unstable/7 152 20 true ALLY -
+XC unstable/7 183 50 true ENEMY -
+XC unstable/7 221 100 true ALLY -
+XM unstable/7 []
+XT unstable/7 -
+XB unstable/7 actors.blobs.Fire 18 102:2,103:2,104:2,118:2,119:2,120:2,134:2,135:2,136:2,
+XS unstable/7 887
+SC 7 items.potions.PotionOfLiquidFlame
+SEC recipes
+AF reg-PotionOfStrength items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfStrength items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfMastery:1:exotic ivory potion:false items.potions.exotic.PotionOfMastery:1:exotic ivory potion:false items.potions.PotionOfStrength:0:ivory potion:false, 857
+AF reg-PotionOfHealing items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfHealing items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfShielding:1:exotic jade potion:false items.potions.exotic.PotionOfShielding:1:exotic jade potion:false items.potions.PotionOfHealing:0:jade potion:false, 522
+AF reg-PotionOfMindVision items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfMindVision items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfMagicalSight:1:exotic turquoise potion:false items.potions.exotic.PotionOfMagicalSight:1:exotic turquoise potion:false items.potions.PotionOfMindVision:0:turquoise potion:false, 960
+AF reg-PotionOfFrost items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfFrost items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfSnapFreeze:1:exotic azure potion:false items.potions.exotic.PotionOfSnapFreeze:1:exotic azure potion:false items.potions.PotionOfFrost:0:azure potion:false, 64
+AF reg-PotionOfLiquidFlame items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfLiquidFlame items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfDragonsBreath:1:exotic magenta potion:false items.potions.exotic.PotionOfDragonsBreath:1:exotic magenta potion:false items.potions.PotionOfLiquidFlame:0:magenta potion:false, 359
+AF reg-PotionOfToxicGas items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfToxicGas items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfCorrosiveGas:1:exotic golden potion:false items.potions.exotic.PotionOfCorrosiveGas:1:exotic golden potion:false items.potions.PotionOfToxicGas:0:golden potion:false, 885
+AF reg-PotionOfHaste items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfHaste items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfStamina:1:exotic bistre potion:false items.potions.exotic.PotionOfStamina:1:exotic bistre potion:false items.potions.PotionOfHaste:0:bistre potion:false, 433
+AF reg-PotionOfInvisibility items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfInvisibility items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfShroudingFog:1:exotic indigo potion:false items.potions.exotic.PotionOfShroudingFog:1:exotic indigo potion:false items.potions.PotionOfInvisibility:0:indigo potion:false, 439
+AF reg-PotionOfLevitation items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfLevitation items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfStormClouds:1:exotic charcoal potion:false items.potions.exotic.PotionOfStormClouds:1:exotic charcoal potion:false items.potions.PotionOfLevitation:0:charcoal potion:false, 83
+AF reg-PotionOfParalyticGas items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfParalyticGas items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfEarthenArmor:1:exotic silver potion:false items.potions.exotic.PotionOfEarthenArmor:1:exotic silver potion:false items.potions.PotionOfParalyticGas:0:silver potion:false, 676
+AF reg-PotionOfPurity items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfPurity items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfCleansing:1:exotic amber potion:false items.potions.exotic.PotionOfCleansing:1:exotic amber potion:false items.potions.PotionOfPurity:0:amber potion:false, 870
+AF reg-PotionOfExperience items.potions.exotic.ExoticPotion$PotionToExotic
+AB reg-PotionOfExperience items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfDivineInspiration:1:exotic crimson potion:false items.potions.exotic.PotionOfDivineInspiration:1:exotic crimson potion:false items.potions.PotionOfExperience:0:crimson potion:false, 377
+AF exo-PotionOfCleansing -
+AF exo-PotionOfCorrosiveGas -
+AF exo-PotionOfDivineInspiration -
+AF exo-PotionOfDragonsBreath -
+AF exo-PotionOfEarthenArmor -
+AF exo-PotionOfMagicalSight -
+AF exo-PotionOfMastery -
+AF exo-PotionOfShielding -
+AF exo-PotionOfShroudingFog -
+AF exo-PotionOfSnapFreeze -
+AF exo-PotionOfStamina -
+AF exo-PotionOfStormClouds -
+AF regk-PotionOfStrength items.potions.exotic.ExoticPotion$PotionToExotic,items.potions.elixirs.ElixirOfMight$Recipe
+AB regk-PotionOfStrength items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfMastery:1:potion of mastery:true items.potions.exotic.PotionOfMastery:1:potion of mastery:true items.potions.PotionOfStrength:0:potion of strength:true, 596
+AB regk-PotionOfStrength items.potions.elixirs.ElixirOfMight$Recipe false 16 items.potions.elixirs.ElixirOfMight:1:elixir of might:true - items.potions.PotionOfStrength:0:potion of strength:true, 596
+AF regk-PotionOfHealing items.potions.exotic.ExoticPotion$PotionToExotic
+AB regk-PotionOfHealing items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfShielding:1:potion of shielding:true items.potions.exotic.PotionOfShielding:1:potion of shielding:true items.potions.PotionOfHealing:0:potion of healing:true, 68
+AF regk-PotionOfMindVision items.potions.exotic.ExoticPotion$PotionToExotic
+AB regk-PotionOfMindVision items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfMagicalSight:1:potion of magical sight:true items.potions.exotic.PotionOfMagicalSight:1:potion of magical sight:true items.potions.PotionOfMindVision:0:potion of mind vision:true, 790
+AF regk-PotionOfFrost items.potions.exotic.ExoticPotion$PotionToExotic,items.potions.brews.BlizzardBrew$Recipe
+AB regk-PotionOfFrost items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfSnapFreeze:1:potion of snap freeze:true items.potions.exotic.PotionOfSnapFreeze:1:potion of snap freeze:true items.potions.PotionOfFrost:0:potion of frost:true, 562
+AB regk-PotionOfFrost items.potions.brews.BlizzardBrew$Recipe false 8 items.potions.brews.BlizzardBrew:1:blizzard brew:true - items.potions.PotionOfFrost:0:potion of frost:true, 562
+AF regk-PotionOfLiquidFlame items.potions.exotic.ExoticPotion$PotionToExotic,items.potions.brews.InfernalBrew$Recipe
+AB regk-PotionOfLiquidFlame items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfDragonsBreath:1:potion of dragon's breath:true items.potions.exotic.PotionOfDragonsBreath:1:potion of dragon's breath:true items.potions.PotionOfLiquidFlame:0:potion of liquid flame:true, 244
+AB regk-PotionOfLiquidFlame items.potions.brews.InfernalBrew$Recipe false 12 items.potions.brews.InfernalBrew:1:infernal brew:true - items.potions.PotionOfLiquidFlame:0:potion of liquid flame:true, 244
+AF regk-PotionOfToxicGas items.potions.exotic.ExoticPotion$PotionToExotic
+AB regk-PotionOfToxicGas items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfCorrosiveGas:1:potion of corrosive gas:true items.potions.exotic.PotionOfCorrosiveGas:1:potion of corrosive gas:true items.potions.PotionOfToxicGas:0:potion of toxic gas:true, 135
+AF regk-PotionOfHaste items.potions.exotic.ExoticPotion$PotionToExotic
+AB regk-PotionOfHaste items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfStamina:1:potion of stamina:true items.potions.exotic.PotionOfStamina:1:potion of stamina:true items.potions.PotionOfHaste:0:potion of haste:true, 659
+AF regk-PotionOfInvisibility items.potions.exotic.ExoticPotion$PotionToExotic
+AB regk-PotionOfInvisibility items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfShroudingFog:1:potion of shrouding fog:true items.potions.exotic.PotionOfShroudingFog:1:potion of shrouding fog:true items.potions.PotionOfInvisibility:0:potion of invisibility:true, 208
+AF regk-PotionOfLevitation items.potions.exotic.ExoticPotion$PotionToExotic,items.potions.elixirs.ElixirOfFeatherFall$Recipe
+AB regk-PotionOfLevitation items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfStormClouds:1:potion of storm clouds:true items.potions.exotic.PotionOfStormClouds:1:potion of storm clouds:true items.potions.PotionOfLevitation:0:potion of levitation:true, 196
+AB regk-PotionOfLevitation items.potions.elixirs.ElixirOfFeatherFall$Recipe false 10 items.potions.elixirs.ElixirOfFeatherFall:1:elixir of feather fall:true - items.potions.PotionOfLevitation:0:potion of levitation:true, 196
+AF regk-PotionOfParalyticGas items.potions.exotic.ExoticPotion$PotionToExotic,items.potions.brews.ShockingBrew$Recipe
+AB regk-PotionOfParalyticGas items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfEarthenArmor:1:potion of earthen armor:true items.potions.exotic.PotionOfEarthenArmor:1:potion of earthen armor:true items.potions.PotionOfParalyticGas:0:potion of paralytic gas:true, 406
+AB regk-PotionOfParalyticGas items.potions.brews.ShockingBrew$Recipe false 10 items.potions.brews.ShockingBrew:1:shocking brew:true - items.potions.PotionOfParalyticGas:0:potion of paralytic gas:true, 406
+AF regk-PotionOfPurity items.potions.exotic.ExoticPotion$PotionToExotic
+AB regk-PotionOfPurity items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfCleansing:1:potion of cleansing:true items.potions.exotic.PotionOfCleansing:1:potion of cleansing:true items.potions.PotionOfPurity:0:potion of purity:true, 533
+AF regk-PotionOfExperience items.potions.exotic.ExoticPotion$PotionToExotic
+AB regk-PotionOfExperience items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfDivineInspiration:1:potion of divine inspiration:true items.potions.exotic.PotionOfDivineInspiration:1:potion of divine inspiration:true items.potions.PotionOfExperience:0:potion of experience:true, 140
+AF exok-PotionOfCleansing -
+AF exok-PotionOfCorrosiveGas items.potions.elixirs.ElixirOfToxicEssence$Recipe
+AB exok-PotionOfCorrosiveGas items.potions.elixirs.ElixirOfToxicEssence$Recipe true 8 items.potions.elixirs.ElixirOfToxicEssence:1:elixir of toxic essence:true items.potions.elixirs.ElixirOfToxicEssence:1:elixir of toxic essence:true items.potions.exotic.PotionOfCorrosiveGas:0:potion of corrosive gas:true, 158
+AF exok-PotionOfDivineInspiration -
+AF exok-PotionOfDragonsBreath items.potions.elixirs.ElixirOfDragonsBlood$Recipe
+AB exok-PotionOfDragonsBreath items.potions.elixirs.ElixirOfDragonsBlood$Recipe true 10 items.potions.elixirs.ElixirOfDragonsBlood:1:elixir of dragon's blood:true items.potions.elixirs.ElixirOfDragonsBlood:1:elixir of dragon's blood:true items.potions.exotic.PotionOfDragonsBreath:0:potion of dragon's breath:true, 112
+AF exok-PotionOfEarthenArmor -
+AF exok-PotionOfMagicalSight -
+AF exok-PotionOfMastery -
+AF exok-PotionOfShielding -
+AF exok-PotionOfShroudingFog -
+AF exok-PotionOfSnapFreeze items.potions.elixirs.ElixirOfIcyTouch$Recipe
+AB exok-PotionOfSnapFreeze items.potions.elixirs.ElixirOfIcyTouch$Recipe true 6 items.potions.elixirs.ElixirOfIcyTouch:1:elixir of icy touch:true items.potions.elixirs.ElixirOfIcyTouch:1:elixir of icy touch:true items.potions.exotic.PotionOfSnapFreeze:0:potion of snap freeze:true, 89
+AF exok-PotionOfStamina -
+AF exok-PotionOfStormClouds items.potions.brews.AquaBrew$Recipe
+AB exok-PotionOfStormClouds items.potions.brews.AquaBrew$Recipe true 8 items.potions.brews.AquaBrew:8:aqua brew:true items.potions.brews.AquaBrew:8:aqua brew:true items.potions.exotic.PotionOfStormClouds:0:potion of storm clouds:true, 123
+AF caustic items.potions.brews.CausticBrew$Recipe
+AB caustic items.potions.brews.CausticBrew$Recipe true 1 items.potions.brews.CausticBrew:1:caustic brew:true items.potions.brews.CausticBrew:1:caustic brew:true items.potions.PotionOfToxicGas:0:potion of toxic gas:true,items.quest.GooBlob:0:blob of goo:true, 949
+AF caustic-r items.potions.brews.CausticBrew$Recipe
+AB caustic-r items.potions.brews.CausticBrew$Recipe true 1 items.potions.brews.CausticBrew:1:caustic brew:true items.potions.brews.CausticBrew:1:caustic brew:true items.quest.GooBlob:0:blob of goo:true,items.potions.PotionOfToxicGas:0:potion of toxic gas:true, 222
+AF caustic-u items.potions.brews.CausticBrew$Recipe
+AB caustic-u items.potions.brews.CausticBrew$Recipe true 1 items.potions.brews.CausticBrew:1:caustic brew:true items.potions.brews.CausticBrew:1:caustic brew:true items.potions.PotionOfToxicGas:0:potion of toxic gas:true,items.quest.GooBlob:0:blob of goo:true, 112
+AF aquaelx items.potions.elixirs.ElixirOfAquaticRejuvenation$Recipe
+AB aquaelx items.potions.elixirs.ElixirOfAquaticRejuvenation$Recipe true 6 items.potions.elixirs.ElixirOfAquaticRejuvenation:1:elixir of aquatic rejuvenation:true items.potions.elixirs.ElixirOfAquaticRejuvenation:1:elixir of aquatic rejuvenation:true items.potions.PotionOfHealing:0:potion of healing:true,items.quest.GooBlob:0:blob of goo:true, 527
+AF honey items.potions.elixirs.ElixirOfHoneyedHealing$Recipe
+AB honey items.potions.elixirs.ElixirOfHoneyedHealing$Recipe true 2 items.potions.elixirs.ElixirOfHoneyedHealing:1:elixir of honeyed healing:true items.potions.elixirs.ElixirOfHoneyedHealing:1:elixir of honeyed healing:true items.potions.PotionOfHealing:0:potion of healing:true,items.Honeypot$ShatteredPot:0:shattered honeypot:true, 871
+AF arcane items.potions.elixirs.ElixirOfArcaneArmor$Recipe
+AB arcane items.potions.elixirs.ElixirOfArcaneArmor$Recipe true 8 items.potions.elixirs.ElixirOfArcaneArmor:1:elixir of arcane armor:true items.potions.elixirs.ElixirOfArcaneArmor:1:elixir of arcane armor:true items.potions.exotic.PotionOfEarthenArmor:0:potion of earthen armor:true,items.quest.GooBlob:0:blob of goo:true, 408
+AF arcane2 items.potions.elixirs.ElixirOfArcaneArmor$Recipe
+AB arcane2 items.potions.elixirs.ElixirOfArcaneArmor$Recipe true 8 items.potions.elixirs.ElixirOfArcaneArmor:1:elixir of arcane armor:true items.potions.elixirs.ElixirOfArcaneArmor:1:elixir of arcane armor:true items.potions.exotic.PotionOfEarthenArmor:1:potion of earthen armor:true,items.quest.GooBlob:1:blob of goo:true, 496
+AF unst items.potions.brews.UnstableBrew$Recipe
+AB unst items.potions.brews.UnstableBrew$Recipe true 1 items.potions.brews.UnstableBrew:1:unstable brew:true items.potions.brews.UnstableBrew:1:unstable brew:true plants.Sungrass$Seed:0:seed of sungrass:true,items.potions.PotionOfFrost:0:potion of frost:true, 319
+AF unstx items.potions.brews.UnstableBrew$Recipe
+AB unstx items.potions.brews.UnstableBrew$Recipe true 1 items.potions.brews.UnstableBrew:1:unstable brew:true items.potions.brews.UnstableBrew:1:unstable brew:true items.potions.exotic.PotionOfSnapFreeze:0:potion of snap freeze:true,plants.Sungrass$Seed:0:seed of sungrass:true, 777
+AF unst2 -
+AF unstb -
+AF unst3 -
+AF q2 items.potions.exotic.ExoticPotion$PotionToExotic,items.potions.brews.BlizzardBrew$Recipe
+AB q2 items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfSnapFreeze:1:potion of snap freeze:true items.potions.exotic.PotionOfSnapFreeze:1:potion of snap freeze:true items.potions.PotionOfFrost:1:potion of frost:true, 972
+AB q2 items.potions.brews.BlizzardBrew$Recipe true 8 items.potions.brews.BlizzardBrew:1:blizzard brew:true items.potions.brews.BlizzardBrew:1:blizzard brew:true items.potions.PotionOfFrost:0:potion of frost:true, 972
+AF q3 items.potions.exotic.ExoticPotion$PotionToExotic,items.potions.elixirs.ElixirOfMight$Recipe
+AB q3 items.potions.exotic.ExoticPotion$PotionToExotic true 4 items.potions.exotic.PotionOfMastery:1:potion of mastery:true items.potions.exotic.PotionOfMastery:1:potion of mastery:true items.potions.PotionOfStrength:2:potion of strength:true, 850
+AB q3 items.potions.elixirs.ElixirOfMight$Recipe true 16 items.potions.elixirs.ElixirOfMight:1:elixir of might:true items.potions.elixirs.ElixirOfMight:1:elixir of might:true items.potions.PotionOfStrength:1:potion of strength:true, 850
+AF brew -
+AF elixir -
+AF two -
+SEC remains
+RG WARRIOR items.remains.SealShard
+RG MAGE items.remains.BrokenStaff
+RG ROGUE items.remains.CloakScrap
+RG HUNTRESS items.remains.BowFragment
+RG DUELIST items.remains.BrokenHilt
+RG CLERIC items.remains.TornPage
+HS BowFragment/0 10 50 10 7 0 1065353216 - 1
+RW BowFragment/0 0 0 false
+XC BowFragment/0 221 10 true ALLY -
+XM BowFragment/0 []
+XT BowFragment/0 204:15,205:2,206:15,220:2,221:2,222:15,236:2,237:15,238:15,
+XS BowFragment/0 36
+EL BowFragment/0 operate 221
+HS BowFragment/1 10 50 10 7 0 1065353216 - 1
+RW BowFragment/1 0 0 false
+XC BowFragment/1 221 10 true ALLY -
+XM BowFragment/1 []
+XT BowFragment/1 204:2,205:15,206:2,220:15,221:15,222:2,236:2,238:15,
+XS BowFragment/1 452
+EL BowFragment/1 operate 221
+HS BowFragment/2 10 50 10 7 0 1065353216 - 1
+RW BowFragment/2 0 0 false
+XC BowFragment/2 221 10 true ALLY -
+XM BowFragment/2 []
+XT BowFragment/2 204:15,205:15,206:2,220:2,221:2,222:15,236:15,237:15,238:2,
+XS BowFragment/2 699
+EL BowFragment/2 operate 221
+HS BowFragment/3 10 50 10 7 0 1065353216 - 1
+RW BowFragment/3 0 0 false
+XC BowFragment/3 221 10 true ALLY -
+XM BowFragment/3 []
+XT BowFragment/3 204:15,205:15,206:2,220:2,221:15,222:15,236:2,237:15,238:2,
+XS BowFragment/3 370
+EL BowFragment/3 operate 221
+HS BrokenHilt/0 10 50 10 7 0 1065353216 PhysicalEmpower:0 1
+HB BrokenHilt/0 PhysicalEmpower {"b":{"left":2,"boost":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.PhysicalEmpower","time":0,"id":2}}
+RW BrokenHilt/0 0 0 false
+XC BrokenHilt/0 221 10 true ALLY PhysicalEmpower:0
+XM BrokenHilt/0 []
+XT BrokenHilt/0 -
+XS BrokenHilt/0 870
+EL BrokenHilt/0 operate 221
+HS BrokenStaff/0 10 50 10 7 0 1065353216 - 1
+RW BrokenStaff/0 0 0 false
+XC BrokenStaff/0 221 10 true ALLY -
+XM BrokenStaff/0 []
+XT BrokenStaff/0 -
+XS BrokenStaff/0 643
+EL BrokenStaff/0 operate 221
+HS CloakScrap/0 10 50 10 7 0 1065353216 - 1
+RW CloakScrap/0 0 0 false
+XC CloakScrap/0 221 10 true ALLY -
+XM CloakScrap/0 []
+XT CloakScrap/0 -
+XS CloakScrap/0 643
+EL CloakScrap/0 operate 221
+HS SealShard/0 10 50 10 7 10 1065353216 Barrier:0 1
+HB SealShard/0 Barrier {"b":{"shielding":10,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Barrier","time":0,"id":2,"partial_lost_shield":0}}
+RW SealShard/0 0 0 false
+XC SealShard/0 221 10 true ALLY Barrier:0
+XM SealShard/0 []
+XT SealShard/0 -
+XS SealShard/0 870
+EL SealShard/0 operate 221
+EL SealShard/0 status 10
+HS TornPage/0 15 50 10 7 0 1065353216 - 1
+RW TornPage/0 0 0 false
+XC TornPage/0 221 15 true ALLY -
+XM TornPage/0 []
+XT TornPage/0 -
+XS TornPage/0 870
+EL TornPage/0 operate 221
+EL TornPage/0 status 5
+SEC bow
+BS 1 8 NONE 10 1 6 0 0 false 1069044204 1 4,1,3,6,4,5,395
+BS 1 8 SPEED 10 1 6 0 0 false 1064682128 1 3,1,2,4,3,4,395
+BS 1 8 DAMAGE 10 1 6 0 0 false 1075419545 1 6,2,5,9,6,8,395
+BC 1 8 1 2 8 9 6,5,3,4,4,4,471
+BS 1 10 NONE 10 1 6 0 0 false 1065353216 1 4,4,3,3,3,6,189
+BI 1 NONE A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _1-6 damage_ and require _10 strength_ to use properly.\n\nThrown weapons are more accurate at range, but less accurate up close.
+BS 1 10 SPEED 10 1 6 0 0 false 1059760811 1 3,3,2,2,2,4,189
+BI 1 SPEED A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _1-4 damage_ and require _10 strength_ to use properly.\n\nIt is augmented to enhance _speed._\n\nThrown weapons are more accurate at range, but less accurate up close.
+BS 1 10 DAMAGE 10 1 6 0 0 false 1070945621 1 6,6,5,5,5,9,189
+BI 1 DAMAGE A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _2-9 damage_ and require _10 strength_ to use properly.\n\nIt is augmented to enhance _damage._\n\nThrown weapons are more accurate at range, but less accurate up close.
+BC 1 10 1 2 8 9 7,3,4,6,5,4,284
+BS 1 14 NONE 10 1 6 0 0 false 1065353216 1 5,4,6,6,6,7,811
+BS 1 14 SPEED 10 1 6 0 0 false 1059760811 1 4,3,5,5,5,6,811
+BS 1 14 DAMAGE 10 1 6 0 0 false 1070945621 1 6,5,8,8,8,9,811
+BC 1 14 1 2 8 9 9,4,6,9,7,6,284
+BS 7 8 NONE 9 2 8 1 1 false 1067030938 1 7,6,6,5,6,5,21
+BS 7 8 SPEED 9 2 8 1 1 false 1061997773 1 5,4,4,4,4,4,21
+BS 7 8 DAMAGE 9 2 8 1 1 false 1073741824 1 11,9,9,8,9,8,21
+BC 7 8 2 3 10 9 7,7,5,5,5,6,471
+BS 7 10 NONE 9 2 8 1 1 false 1065353216 1 4,3,5,6,4,6,519
+BI 7 NONE A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _2-8 damage_ and require _9 strength_ to use properly. Because of your excess strength, you will deal _0-1 bonus damage_ with this weapon.\n\nThrown weapons are more accurate at range, but less accurate up close.
+BS 7 10 SPEED 9 2 8 1 1 false 1059760811 1 3,2,4,5,3,5,519
+BI 7 SPEED A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _1-6 damage_ and require _9 strength_ to use properly. Because of your excess strength, you will deal _0-1 bonus damage_ with this weapon.\n\nIt is augmented to enhance _speed._\n\nThrown weapons are more accurate at range, but less accurate up close.
+BS 7 10 DAMAGE 9 2 8 1 1 false 1070945621 1 6,5,7,9,6,9,519
+BI 7 DAMAGE A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _3-12 damage_ and require _9 strength_ to use properly. Because of your excess strength, you will deal _0-1 bonus damage_ with this weapon.\n\nIt is augmented to enhance _damage._\n\nThrown weapons are more accurate at range, but less accurate up close.
+BC 7 10 2 3 10 9 8,5,5,7,7,5,284
+BS 7 14 NONE 9 2 8 1 1 false 1065353216 1 5,8,10,6,11,5,786
+BS 7 14 SPEED 9 2 8 1 1 false 1059760811 1 4,6,9,5,9,4,786
+BS 7 14 DAMAGE 9 2 8 1 1 false 1070945621 1 8,11,13,9,15,7,786
+BC 7 14 2 3 10 9 10,6,7,10,9,7,284
+BS 30 8 NONE 7 7 18 6 6 false 1065353216 1 10,15,9,16,13,16,155
+BS 30 8 SPEED 7 7 18 6 6 false 1059760811 1 7,11,6,11,9,11,155
+BS 30 8 DAMAGE 7 7 18 6 6 false 1070945621 1 15,22,14,24,20,24,155
+BC 30 8 8 9 22 7 18,12,13,16,15,13,284
+BS 30 10 NONE 7 7 18 6 6 false 1065353216 1 14,13,9,13,12,12,142
+BI 30 NONE A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _7-18 damage_ and require _7 strength_ to use properly. Because of your excess strength, you will deal _0-3 bonus damage_ with this weapon.\n\nThrown weapons are more accurate at range, but less accurate up close.
+BS 30 10 SPEED 7 7 18 6 6 false 1059760811 1 10,9,7,9,9,9,142
+BI 30 SPEED A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _5-13 damage_ and require _7 strength_ to use properly. Because of your excess strength, you will deal _0-3 bonus damage_ with this weapon.\n\nIt is augmented to enhance _speed._\n\nThrown weapons are more accurate at range, but less accurate up close.
+BS 30 10 DAMAGE 7 7 18 6 6 false 1070945621 1 21,19,13,19,18,17,142
+BI 30 DAMAGE A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _11-27 damage_ and require _7 strength_ to use properly. Because of your excess strength, you will deal _0-3 bonus damage_ with this weapon.\n\nIt is augmented to enhance _damage._\n\nThrown weapons are more accurate at range, but less accurate up close.
+BC 30 10 8 9 22 7 19,13,14,18,16,14,284
+BS 30 14 NONE 7 7 18 6 6 false 1065353216 1 13,19,15,22,20,17,961
+BS 30 14 SPEED 7 7 18 6 6 false 1059760811 1 10,15,11,17,15,13,961
+BS 30 14 DAMAGE 7 7 18 6 6 false 1070945621 1 18,26,22,30,28,23,961
+BC 30 14 8 9 22 7 21,14,16,21,18,16,284
+S items.weapon.SpiritBow u 144 -1 false SHOOT true false false false - - 0 0 1 DROP,THROW,SHOOT
+SN items.weapon.SpiritBow u spirit bow
+SD items.weapon.SpiritBow u A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.
+SI items.weapon.SpiritBow u A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _1-6 damage_ and require _10 strength_ to use properly.\n\nThrown weapons are more accurate at range, but less accurate up close.
+SB items.weapon.SpiritBow u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"uses_left_to_id":20,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.weapon.SpiritBow","kept_lost":false,"curse_infusion_bonus":false,"augment":"NONE","mastery_potion_bonus":false,"available_uses":10,"enchant_hardened":false}}
+S items.weapon.SpiritBow k 144 -1 false SHOOT true false false true - - 0 0 1 DROP,THROW,SHOOT
+SN items.weapon.SpiritBow k spirit bow
+SD items.weapon.SpiritBow k A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.
+SI items.weapon.SpiritBow k A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _1-6 damage_ and require _10 strength_ to use properly.\n\nThrown weapons are more accurate at range, but less accurate up close.
+SB items.weapon.SpiritBow k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"uses_left_to_id":20,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.weapon.SpiritBow","kept_lost":false,"curse_infusion_bonus":false,"augment":"NONE","mastery_potion_bonus":false,"available_uses":10,"enchant_hardened":false}}
+BI ench - A bow made out of ancient magical wood. The bow's string and etchings glow with a pale blue light. When the string is pulled this bow will conjure a magical arrow which can be fired at an enemy.\n\nThe bow cannot be directly upgraded, but will instead steadily grow stronger as you level up. At your current level, arrows shot from the bow will deal _1-6 damage_ and require _10 strength_ to use properly.\n\nIt has a _blazing enchantment._ This enchantment causes flames to spit forth from a weapon, igniting enemies and dealing bonus damage to enemies that are already aflame.\n\nThrown weapons are more accurate at range, but less accurate up close.
+SR items.weapon.SpiritBow items.weapon.SpiritBow 1 true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"uses_left_to_id":20,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.weapon.SpiritBow","kept_lost":false,"curse_infusion_bonus":false,"augment":"NONE","mastery_potion_bonus":false,"available_uses":10,"enchantment":{"__className":"com.shatteredpixel.shatteredpixeldungeon.items.weapon.enchantments.Blazing"},"enchant_hardened":false}}
+BP NONE 1 0 10,7,5,7,10,8,75
+BP NONE 5 0 5,11,12,4,8,5,950
+BP NONE 9 0 12,6,8,8,4,9,375
+BP SPEED 1 1065353216 6,5,3,4,6,6,75
+BP SPEED 5 1065353216 3,7,7,3,5,3,950
+BP SPEED 9 1065353216 7,4,5,5,3,6,375
+BP DAMAGE 1 1073741824 25,17,13,18,25,20,75
+BP DAMAGE 5 1073741824 21,44,50,17,33,23,950
+BP DAMAGE 9 1073741824 78,42,54,51,27,60,375
+BA 24 null 0 1 1 true 9 1065353216 1056964608 !!!NO TEXT FOUND!!! false
+BA roll 7 6 33
+BA sniper 2139095040 1073741824
+BA speed 1056964608 1065353216
+XC shoot/0 220 50 true ENEMY -
+XC shoot/0 221 20 true ALLY -
+XM shoot/0 []
+XT shoot/0 -
+XS shoot/0 469
+EL shoot/0 status dodged
+XC shoot/1 220 50 true ENEMY -
+XC shoot/1 221 20 true ALLY -
+XM shoot/1 []
+XT shoot/1 -
+XS shoot/1 700
+EL shoot/1 status dodged
+XC shoot/2 220 50 true ENEMY -
+XC shoot/2 221 20 true ALLY -
+XM shoot/2 []
+XT shoot/2 -
+XS shoot/2 712
+EL shoot/2 status dodged
+XC shoot/3 220 50 true ENEMY -
+XC shoot/3 221 20 true ALLY -
+XM shoot/3 []
+XT shoot/3 -
+XS shoot/3 104
+SEC generator
+GX 0 items.potions.PotionOfMindVision,items.potions.PotionOfInvisibility,784;items.potions.PotionOfLiquidFlame,items.potions.PotionOfParalyticGas,365;items.potions.PotionOfExperience,items.potions.PotionOfParalyticGas,505;items.potions.PotionOfHealing,items.potions.PotionOfExperience,511;items.potions.PotionOfHealing,items.potions.PotionOfHaste,633;items.potions.PotionOfParalyticGas,items.potions.PotionOfLiquidFlame,501;items.potions.exotic.PotionOfShielding,items.potions.PotionOfHealing,524;items.potions.PotionOfLiquidFlame,items.potions.PotionOfPurity,284;items.potions.PotionOfInvisibility,items.potions.PotionOfToxicGas,387;items.potions.exotic.PotionOfCorrosiveGas,items.potions.PotionOfMindVision,300;items.potions.PotionOfLevitation,items.potions.PotionOfParalyticGas,984;items.potions.PotionOfMindVision,items.potions.PotionOfExperience,203;items.potions.PotionOfPurity,items.potions.PotionOfLiquidFlame,609;items.potions.exotic.PotionOfStamina,items.potions.PotionOfMindVision,28;items.potions.exotic.PotionOfSnapFreeze,items.potions.PotionOfHealing,803;items.potions.exotic.PotionOfMagicalSight,items.potions.PotionOfLiquidFlame,976;items.potions.PotionOfToxicGas,items.potions.PotionOfToxicGas,489;items.potions.PotionOfToxicGas,items.potions.PotionOfMindVision,138;items.potions.PotionOfHaste,items.potions.PotionOfMindVision,106;items.potions.PotionOfParalyticGas,items.potions.PotionOfFrost,269;items.potions.PotionOfFrost,items.potions.PotionOfToxicGas,184;items.potions.PotionOfPurity,items.potions.PotionOfParalyticGas,525;items.potions.PotionOfInvisibility,items.potions.PotionOfParalyticGas,967;items.potions.PotionOfHealing,items.potions.PotionOfHaste,787;items.potions.PotionOfFrost,items.potions.PotionOfMindVision,743;items.potions.PotionOfLevitation,items.potions.PotionOfFrost,680;items.potions.PotionOfLiquidFlame,items.potions.PotionOfMindVision,903;items.potions.exotic.PotionOfShielding,items.potions.PotionOfFrost,154;items.potions.PotionOfHealing,items.potions.PotionOfHaste,498;items.potions.PotionOfMindVision,items.potions.PotionOfHealing,12;
+GX 3 items.potions.PotionOfMindVision,items.potions.PotionOfInvisibility,784;items.potions.exotic.PotionOfDragonsBreath,items.potions.PotionOfParalyticGas,365;items.potions.PotionOfExperience,items.potions.PotionOfParalyticGas,505;items.potions.PotionOfHealing,items.potions.PotionOfExperience,511;items.potions.exotic.PotionOfShielding,items.potions.PotionOfHaste,633;items.potions.PotionOfParalyticGas,items.potions.PotionOfLiquidFlame,501;items.potions.exotic.PotionOfShielding,items.potions.PotionOfHealing,524;items.potions.exotic.PotionOfDragonsBreath,items.potions.PotionOfPurity,284;items.potions.exotic.PotionOfShroudingFog,items.potions.PotionOfToxicGas,387;items.potions.exotic.PotionOfCorrosiveGas,items.potions.PotionOfMindVision,300;items.potions.exotic.PotionOfStormClouds,items.potions.PotionOfParalyticGas,984;items.potions.PotionOfMindVision,items.potions.PotionOfExperience,203;items.potions.PotionOfPurity,items.potions.PotionOfLiquidFlame,609;items.potions.exotic.PotionOfStamina,items.potions.PotionOfMindVision,28;items.potions.exotic.PotionOfSnapFreeze,items.potions.PotionOfHealing,803;items.potions.exotic.PotionOfMagicalSight,items.potions.PotionOfLiquidFlame,976;items.potions.exotic.PotionOfCorrosiveGas,items.potions.PotionOfToxicGas,489;items.potions.exotic.PotionOfCorrosiveGas,items.potions.PotionOfMindVision,138;items.potions.PotionOfHaste,items.potions.PotionOfMindVision,106;items.potions.exotic.PotionOfEarthenArmor,items.potions.PotionOfFrost,269;items.potions.PotionOfFrost,items.potions.PotionOfToxicGas,184;items.potions.exotic.PotionOfCleansing,items.potions.PotionOfParalyticGas,525;items.potions.exotic.PotionOfShroudingFog,items.potions.PotionOfParalyticGas,967;items.potions.exotic.PotionOfShielding,items.potions.PotionOfHaste,787;items.potions.exotic.PotionOfSnapFreeze,items.potions.PotionOfMindVision,743;items.potions.PotionOfLevitation,items.potions.PotionOfFrost,680;items.potions.exotic.PotionOfDragonsBreath,items.potions.PotionOfMindVision,903;items.potions.exotic.PotionOfShielding,items.potions.PotionOfFrost,154;items.potions.exotic.PotionOfShielding,items.potions.PotionOfHaste,498;items.potions.exotic.PotionOfMagicalSight,items.potions.PotionOfHealing,12;
+SEC aqua
+HS aqua75 5 75 10 1 0 0 ElixirOfAquaticRejuvenation$AquaHealing:0 1
+HB aqua75 ElixirOfAquaticRejuvenation$AquaHealing {"b":{"left":113,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfAquaticRejuvenation$AquaHealing","time":0,"id":2}}
+HR aqua75 true 739
+EL aqua75 status Aquatic Healing
+AQ 75 0 true 7 111 1065353216
+AQ 75 1 true 9 109 1073741824
+AQ 75 2 true 10 108 1077936128
+AQ 75 3 true 12 106 1082130432
+AQ 75 4 true 13 105 1084227584
+AQ 75 5 true 15 103 1086324736
+AQ 75 6 true 17 101 1088421888
+AQ 75 7 true 19 99 1090519040
+AQ 75 8 true 20 98 1091567616
+AQ 75 9 true 22 96 1092616192
+AQ 75 10 true 23 95 1093664768
+AQ 75 11 true 3 94 1094713344
+AQ 75 12 true 5 92 1095761920
+AQ 75 13 true 6 91 1096810496
+AQ 75 14 true 7 90 1097859072
+AQ 75 15 true 9 88 1098907648
+AQ 75 16 true 11 86 1099431936
+AQ 75 17 true 12 85 1099956224
+AQ 75 18 true 14 83 1100480512
+AQ 75 19 true 15 82 1101004800
+AQ 75 20 true 16 81 1101529088
+AQ 75 21 true 17 80 1102053376
+AQ 75 22 true 19 78 1102577664
+AQ 75 23 true 21 76 1103101952
+AQ 75 24 true 22 75 1103626240
+AQ 75 25 true 23 74 1104150528
+AQ 75 26 true 24 73 1104674816
+AQ 75 27 true 25 72 1105199104
+AQ 75 28 true 26 71 1105723392
+AQ 75 29 true 27 70 1106247680
+AQ 75 30 true 28 69 1106771968
+AQ 75 31 true 29 68 1107296256
+AQ 75 32 true 31 66 1107558400
+AQ 75 33 true 32 65 1107820544
+AQ 75 34 true 34 63 1108082688
+AQ 75 35 true 35 62 1108344832
+AQ 75 36 true 37 60 1108606976
+AQ 75 37 true 39 58 1108869120
+AQ 75 38 true 41 56 1109131264
+AQ 75 39 true 43 54 1109393408
+AQ 75 end false 959
+EL aqua75act status 2
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 2
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 1
+EL aqua75act status 2
+EL aqua75act status 2
+EL aqua75act status 2
+EL aqua75act status 2
+HS aqua83 5 83 10 1 0 0 ElixirOfAquaticRejuvenation$AquaHealing:0 1
+HB aqua83 ElixirOfAquaticRejuvenation$AquaHealing {"b":{"left":125,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.elixirs.ElixirOfAquaticRejuvenation$AquaHealing","time":0,"id":2}}
+HR aqua83 true 739
+EL aqua83 status Aquatic Healing
+AQ 83 0 true 7 123 1065353216
+AQ 83 1 true 9 121 1073741824
+AQ 83 2 true 10 120 1077936128
+AQ 83 3 true 11 119 1082130432
+AQ 83 4 true 12 118 1084227584
+AQ 83 5 true 14 116 1086324736
+AQ 83 6 true 15 115 1088421888
+AQ 83 7 true 17 113 1090519040
+AQ 83 8 true 19 111 1091567616
+AQ 83 9 true 21 109 1092616192
+AQ 83 10 true 23 107 1093664768
+AQ 83 11 true 4 105 1094713344
+AQ 83 12 true 5 104 1095761920
+AQ 83 13 true 7 102 1096810496
+AQ 83 14 true 8 101 1097859072
+AQ 83 15 true 10 99 1098907648
+AQ 83 16 true 12 97 1099431936
+AQ 83 17 true 14 95 1099956224
+AQ 83 18 true 15 94 1100480512
+AQ 83 19 true 16 93 1101004800
+AQ 83 20 true 18 91 1101529088
+AQ 83 21 true 20 89 1102053376
+AQ 83 22 true 21 88 1102577664
+AQ 83 23 true 23 86 1103101952
+AQ 83 24 true 25 84 1103626240
+AQ 83 25 true 27 82 1104150528
+AQ 83 26 true 29 80 1104674816
+AQ 83 27 true 31 78 1105199104
+AQ 83 28 true 32 77 1105723392
+AQ 83 29 true 33 76 1106247680
+AQ 83 30 true 34 75 1106771968
+AQ 83 31 true 36 73 1107296256
+AQ 83 32 true 38 71 1107558400
+AQ 83 33 true 40 69 1107820544
+AQ 83 34 true 42 67 1108082688
+AQ 83 35 true 44 65 1108344832
+AQ 83 36 true 46 63 1108606976
+AQ 83 37 true 48 61 1108869120
+AQ 83 38 true 50 59 1109131264
+AQ 83 39 true 52 57 1109393408
+AQ 83 end false 772
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 1
+EL aqua83act status 1
+EL aqua83act status 1
+EL aqua83act status 2
+EL aqua83act status 1
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 1
+EL aqua83act status 2
+EL aqua83act status 1
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 1
+EL aqua83act status 1
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 1
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 1
+EL aqua83act status 1
+EL aqua83act status 1
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+EL aqua83act status 2
+SEC unstable
+UL 58 items.potions.PotionOfParalyticGas
+XS unstable/58 795
+UL 59 items.potions.PotionOfToxicGas
+XS unstable/59 560
+UL 60 items.potions.PotionOfParalyticGas
+XS unstable/60 710
+UL 61 items.potions.PotionOfToxicGas
+XS unstable/61 705
+UL 62 items.potions.PotionOfToxicGas
+XS unstable/62 101
+UL 63 items.potions.PotionOfLevitation
+XC unstable/63 69 50 true ENEMY -
+XC unstable/63 121 50 true ENEMY -
+XC unstable/63 135 50 true ENEMY -
+XC unstable/63 152 20 true ALLY -
+XC unstable/63 183 50 true ENEMY -
+XC unstable/63 221 100 true ALLY -
+XM unstable/63 []
+XT unstable/63 -
+XB unstable/63 actors.blobs.ConfusionGas 1000 119:1000,
+XS unstable/63 503
+UL 64 items.potions.PotionOfToxicGas
+XS unstable/64 481
+UL 65 items.potions.PotionOfLevitation
+XC unstable/65 69 50 true ENEMY -
+XC unstable/65 121 50 true ENEMY -
+XC unstable/65 135 50 true ENEMY -
+XC unstable/65 152 20 true ALLY -
+XC unstable/65 183 50 true ENEMY -
+XC unstable/65 221 100 true ALLY -
+XM unstable/65 []
+XT unstable/65 -
+XB unstable/65 actors.blobs.ConfusionGas 1000 119:1000,
+XS unstable/65 878
+UL 66 items.potions.PotionOfParalyticGas
+XS unstable/66 470
+UL 67 items.potions.PotionOfToxicGas
+XS unstable/67 149
+UL 68 items.potions.PotionOfFrost
+XS unstable/68 715
+UL 69 items.potions.PotionOfParalyticGas
+XS unstable/69 281
+UL 70 items.potions.PotionOfLiquidFlame
+XS unstable/70 643
+UL 71 items.potions.PotionOfToxicGas
+XS unstable/71 824
+UL 72 items.potions.PotionOfLevitation
+XC unstable/72 69 50 true ENEMY -
+XC unstable/72 121 50 true ENEMY -
+XC unstable/72 135 50 true ENEMY -
+XC unstable/72 152 20 true ALLY -
+XC unstable/72 183 50 true ENEMY -
+XC unstable/72 221 100 true ALLY -
+XM unstable/72 []
+XT unstable/72 -
+XB unstable/72 actors.blobs.ConfusionGas 1000 119:1000,
+XS unstable/72 695
+UL 73 items.potions.PotionOfToxicGas
+XS unstable/73 179
+UL 74 items.potions.PotionOfLiquidFlame
+XS unstable/74 216
+UL 75 items.potions.PotionOfLiquidFlame
+XS unstable/75 515
+UL 76 items.potions.PotionOfParalyticGas
+XS unstable/76 927
+UL 77 items.potions.PotionOfLiquidFlame
+XS unstable/77 922
+UL 78 items.potions.PotionOfToxicGas
+XS unstable/78 411
+UL 79 items.potions.PotionOfToxicGas
+XS unstable/79 495
+UL 80 items.potions.PotionOfLevitation
+XC unstable/80 69 50 true ENEMY -
+XC unstable/80 121 50 true ENEMY -
+XC unstable/80 135 50 true ENEMY -
+XC unstable/80 152 20 true ALLY -
+XC unstable/80 183 50 true ENEMY -
+XC unstable/80 221 100 true ALLY -
+XM unstable/80 []
+XT unstable/80 -
+XB unstable/80 actors.blobs.ConfusionGas 1000 119:1000,
+XS unstable/80 421
+UL 81 items.potions.PotionOfToxicGas
+XS unstable/81 165
+UL 82 items.potions.PotionOfFrost
+XS unstable/82 945
+UL 83 items.potions.PotionOfParalyticGas
+XS unstable/83 650
+UL 84 items.potions.PotionOfLiquidFlame
+XS unstable/84 934
+UL 85 items.potions.PotionOfParalyticGas
+XS unstable/85 589
+UL 86 items.potions.PotionOfParalyticGas
+XS unstable/86 666
+UL 87 items.potions.PotionOfParalyticGas
+XS unstable/87 300
+UL 88 items.potions.PotionOfFrost
+XS unstable/88 903
+UL 89 items.potions.PotionOfParalyticGas
+XS unstable/89 247
+UL 90 items.potions.PotionOfLevitation
+XC unstable/90 69 50 true ENEMY -
+XC unstable/90 121 50 true ENEMY -
+XC unstable/90 135 50 true ENEMY -
+XC unstable/90 152 20 true ALLY -
+XC unstable/90 183 50 true ENEMY -
+XC unstable/90 221 100 true ALLY -
+XM unstable/90 []
+XT unstable/90 -
+XB unstable/90 actors.blobs.ConfusionGas 1000 119:1000,
+XS unstable/90 745
+UL 91 items.potions.PotionOfFrost
+XS unstable/91 353
+UL 92 items.potions.PotionOfLiquidFlame
+XS unstable/92 378
+UL 93 items.potions.PotionOfLevitation
+XC unstable/93 69 50 true ENEMY -
+XC unstable/93 121 50 true ENEMY -
+XC unstable/93 135 50 true ENEMY -
+XC unstable/93 152 20 true ALLY -
+XC unstable/93 183 50 true ENEMY -
+XC unstable/93 221 100 true ALLY -
+XM unstable/93 []
+XT unstable/93 -
+XB unstable/93 actors.blobs.ConfusionGas 1000 119:1000,
+XS unstable/93 612
+UL 94 items.potions.PotionOfLevitation
+XC unstable/94 69 50 true ENEMY -
+XC unstable/94 121 50 true ENEMY -
+XC unstable/94 135 50 true ENEMY -
+XC unstable/94 152 20 true ALLY -
+XC unstable/94 183 50 true ENEMY -
+XC unstable/94 221 100 true ALLY -
+XM unstable/94 []
+XT unstable/94 -
+XB unstable/94 actors.blobs.ConfusionGas 1000 119:1000,
+XS unstable/94 262
+UL 95 items.potions.PotionOfFrost
+XS unstable/95 223
+UL 96 items.potions.PotionOfLevitation
+XC unstable/96 69 50 true ENEMY -
+XC unstable/96 121 50 true ENEMY -
+XC unstable/96 135 50 true ENEMY -
+XC unstable/96 152 20 true ALLY -
+XC unstable/96 183 50 true ENEMY -
+XC unstable/96 221 100 true ALLY -
+XM unstable/96 []
+XT unstable/96 -
+XB unstable/96 actors.blobs.ConfusionGas 1000 119:1000,
+XS unstable/96 171
+UL 97 items.potions.PotionOfParalyticGas
+XS unstable/97 349
+SEC breath
+DB breath/0 drunk true true false items.potions.exotic.PotionOfDragonsBreath
+DB breath/0 fx 12 1 false true false false
+DB breath/0 again false false 1065353216
+HS breath/0 100 100 10 1 0 1065353216 - 0
+XC breath/0 69 50 true ENEMY -
+XC breath/0 121 50 true ENEMY -
+XC breath/0 135 50 true ENEMY -
+XC breath/0 152 20 true ALLY Burning:0,Cripple:1084227584
+XC breath/0 183 50 true ENEMY Burning:0,Cripple:1084227584
+XC breath/0 221 100 true ALLY -
+XM breath/0 []
+XT breath/0 -
+XB breath/0 actors.blobs.Fire 145 123:5,124:5,137:5,138:5,139:5,140:5,152:5,153:5,154:5,155:5,156:5,168:5,169:5,170:5,171:5,172:5,183:5,184:5,185:5,186:5,187:5,188:5,189:5,199:5,200:5,201:5,202:5,203:5,219:5,
+XS breath/0 650
+EL breath/0 operate 221
+EL breath/0 zap 119
+EL breath/0 status Burning
+EL breath/0 status Crippled
+EL breath/0 status Burning
+EL breath/0 status Crippled
+DB breath/1 drunk true false true items.potions.exotic.PotionOfDragonsBreath
+DB breath/1 fx 9 1 false true false false
+DB breath/1 again false false 1065353216
+HS breath/1 100 100 10 1 0 1065353216 - 0
+XC breath/1 69 50 true ENEMY -
+XC breath/1 121 50 true ENEMY -
+XC breath/1 135 50 true ENEMY -
+XC breath/1 152 20 true ALLY -
+XC breath/1 183 50 true ENEMY -
+XC breath/1 221 100 true ALLY -
+XM breath/1 []
+XT breath/1 -
+XB breath/1 actors.blobs.Fire 30 203:5,219:5,233:5,234:5,235:5,236:5,
+XS breath/1 128
+EL breath/1 operate 221
+EL breath/1 zap 217
+DB breath/2 drunk true true false items.potions.exotic.PotionOfDragonsBreath
+DB breath/2 fx 9 1 false true false false
+DB breath/2 again false false 1065353216
+HS breath/2 100 100 10 1 0 1065353216 - 0
+XC breath/2 69 50 true ENEMY -
+XC breath/2 121 50 true ENEMY -
+XC breath/2 135 50 true ENEMY -
+XC breath/2 152 20 true ALLY -
+XC breath/2 183 50 true ENEMY -
+XC breath/2 221 100 true ALLY -
+XM breath/2 []
+XT breath/2 189:6,
+XB breath/2 actors.blobs.Fire 75 125:5,126:5,138:5,141:5,142:5,155:5,157:5,158:5,171:5,173:5,174:5,188:5,189:5,190:5,204:5,
+XS breath/2 945
+EL breath/2 operate 221
+EL breath/2 zap 141
+DB breath/3 drunk true false true items.potions.exotic.PotionOfDragonsBreath
+DB breath/3 fx 12 1 false true false false
+DB breath/3 again false false 1065353216
+HS breath/3 100 100 10 1 0 1065353216 - 0
+XC breath/3 69 50 true ENEMY -
+XC breath/3 121 50 true ENEMY -
+XC breath/3 135 50 true ENEMY -
+XC breath/3 152 20 true ALLY Burning:0,Cripple:1084227584
+XC breath/3 183 50 true ENEMY Burning:0,Cripple:1084227584
+XC breath/3 204 50 true ENEMY Burning:0,Cripple:1084227584
+XC breath/3 221 100 true ALLY -
+XM breath/3 []
+XT breath/3 -
+XB breath/3 actors.blobs.Fire 145 123:5,124:5,137:5,138:5,139:5,140:5,152:5,153:5,154:5,155:5,156:5,168:5,169:5,170:5,171:5,172:5,183:5,184:5,185:5,186:5,187:5,188:5,189:5,199:5,200:5,201:5,202:5,203:5,219:5,
+XS breath/3 227
+EL breath/3 operate 221
+EL breath/3 zap 204
+EL breath/3 status Burning
+EL breath/3 status Crippled
+EL breath/3 status Burning
+EL breath/3 status Crippled
+EL breath/3 status Burning
+EL breath/3 status Crippled
+DB breath/4 drunk true false true items.potions.exotic.PotionOfDragonsBreath
+DB breath/4 fx 9 1 false true false false
+DB breath/4 again false false 1065353216
+HS breath/4 100 100 10 1 0 1065353216 - 0
+XC breath/4 69 50 true ENEMY -
+XC breath/4 121 50 true ENEMY -
+XC breath/4 135 50 true ENEMY -
+XC breath/4 152 20 true ALLY -
+XC breath/4 183 50 true ENEMY Burning:0,Cripple:1084227584
+XC breath/4 221 100 true ALLY -
+XM breath/4 []
+XT breath/4 -
+XB breath/4 actors.blobs.Fire 105 168:5,183:5,184:5,185:5,186:5,199:5,200:5,201:5,202:5,203:5,215:5,216:5,217:5,218:5,219:5,220:5,231:5,232:5,233:5,234:5,235:5,
+XS breath/4 934
+EL breath/4 operate 221
+EL breath/4 zap 217
+EL breath/4 status Burning
+EL breath/4 status Crippled
+SEC arrows
+BF arrow/none 0 1 -1 true 220 0 false 50
+BF arrow/none 1 0 -1 false 220 0 false 50
+BF arrow/none end 1 -1 false 220
+HS arrow/none 20 20 10 5 0 0 - 0
+XC arrow/none 220 50 true ENEMY -
+XC arrow/none 221 20 true ALLY -
+XM arrow/none []
+XT arrow/none -
+XS arrow/none 847
+EL arrow/none zap 220
+EL arrow/none status dodged
+BF arrow/damage 0 1 -1 true 220 0 false 50
+BF arrow/damage 1 0 -1 false 220 1073741824 false 40
+BF arrow/damage end 1 -1 false 220
+HS arrow/damage 20 20 10 5 0 1073741824 - 0
+XC arrow/damage 220 40 true ENEMY -
+XC arrow/damage 221 20 true ALLY -
+XM arrow/damage []
+XT arrow/damage -
+XS arrow/damage 603
+EL arrow/damage zap 220
+EL arrow/damage status 10
+BF arrow/speed 0 1 3 true 220 0 false 50
+BF arrow/speed 1 0 2 true 220 0 false 50
+BF arrow/speed 1 act 99
+BF arrow/speed 2 1 2 true 220 0 false 50
+BF arrow/speed 3 0 1 true 220 0 false 50
+BF arrow/speed 3 act 99
+BF arrow/speed 4 1 1 true 220 0 false 50
+BF arrow/speed 5 0 -1 false 220 1065353216 false 50
+BF arrow/speed end 3 -1 false 220
+HS arrow/speed 20 20 10 5 0 1065353216 - 0
+XC arrow/speed 220 50 true ENEMY -
+XC arrow/speed 221 20 true ALLY -
+XM arrow/speed []
+XT arrow/speed -
+XS arrow/speed 432
+EL arrow/speed zap 220
+EL arrow/speed status dodged
+EL arrow/speed zap 220
+EL arrow/speed status dodged
+EL arrow/speed zap 220
+EL arrow/speed status dodged
+BF arrow/speedkill 0 1 3 true 220 0 false 3
+BF arrow/speedkill 1 0 2 true 220 0 false 3
+BF arrow/speedkill 1 act 99
+BF arrow/speedkill 2 1 2 true 220 0 false 3
+BF arrow/speedkill 3 0 1 true 220 0 false 3
+BF arrow/speedkill 3 act 99
+BF arrow/speedkill 4 1 1 true 220 0 false 3
+BF arrow/speedkill 5 0 -1 false 220 1065353216 false 0
+BF arrow/speedkill end 3 -1 false 220
+HS arrow/speedkill 20 20 10 5 0 1065353216 - 0
+XC arrow/speedkill 221 20 true ALLY -
+XM arrow/speedkill []
+XT arrow/speedkill -
+XS arrow/speedkill 100
+EL arrow/speedkill zap 220
+EL arrow/speedkill status dodged
+EL arrow/speedkill zap 220
+EL arrow/speedkill status dodged
+EL arrow/speedkill zap 220
+EL arrow/speedkill status 3
+EL arrow/speedkill die
+BF arrow/speedempty 0 0 -1 false 119 1065353216 false 50
+BF arrow/speedempty end 0 -1 false 119
+HS arrow/speedempty 20 20 10 5 0 1065353216 - 0
+XC arrow/speedempty 220 50 true ENEMY -
+XC arrow/speedempty 221 20 true ALLY -
+XM arrow/speedempty []
+XT arrow/speedempty -
+XS arrow/speedempty 533
+BF arrow/speedlethal 0 1 3 true 220 0 false 50
+BF arrow/speedlethal 1 0 2 true 220 0 false 50
+BF arrow/speedlethal 1 act 99
+BF arrow/speedlethal 2 1 2 true 220 0 false 50
+BF arrow/speedlethal 3 0 1 true 220 0 false 46
+BF arrow/speedlethal 3 act 99
+BF arrow/speedlethal 4 1 1 true 220 0 false 46
+BF arrow/speedlethal 5 0 -1 false 220 0 false 46
+BF arrow/speedlethal end 3 -1 false 220
+HS arrow/speedlethal 20 20 10 5 0 0 - 0
+XC arrow/speedlethal 220 46 true ENEMY -
+XC arrow/speedlethal 221 20 true ALLY -
+XM arrow/speedlethal []
+XT arrow/speedlethal -
+XS arrow/speedlethal 354
+EL arrow/speedlethal zap 220
+EL arrow/speedlethal status dodged
+EL arrow/speedlethal zap 220
+EL arrow/speedlethal status 4
+EL arrow/speedlethal zap 220
+EL arrow/speedlethal status dodged
+BF arrow/plain 0 1 -1 false 220 0 false 50
+BF arrow/plain 1 0 -1 false 220 1065353216 false 50
+BF arrow/plain end 1 -1 false 220
+HS arrow/plain 20 20 10 5 0 1065353216 - 0
+XC arrow/plain 220 50 true ENEMY -
+XC arrow/plain 221 20 true ALLY -
+XM arrow/plain []
+XT arrow/plain -
+XS arrow/plain 449
+EL arrow/plain zap 220
+EL arrow/plain status dodged
+BF arrow/seer 0 1 -1 false 119 0 false 50
+BF arrow/seer 1 0 -1 false 119 1065353216 false 50
+BF arrow/seer end 2 -1 false 118
+HS arrow/seer 20 20 10 5 0 1073741824 RevealedArea:1092616192,Talent$SeerShotCooldown:1101004800 0
+HB arrow/seer RevealedArea {"b":{"depth":1,"pos":119,"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.buffs.RevealedArea","time":10,"id":3,"branch":0}}
+HB arrow/seer Talent$SeerShotCooldown {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.actors.hero.Talent$SeerShotCooldown","time":20,"id":4}}
+XC arrow/seer 220 50 true ENEMY -
+XC arrow/seer 221 20 true ALLY RevealedArea:1092616192,Talent$SeerShotCooldown:1101004800
+XM arrow/seer []
+XT arrow/seer -
+XS arrow/seer 23
+EL arrow/seer zap 119
+EL arrow/seer zap 118
+BF arrow/seerfoe 0 1 -1 false 220 0 false 50
+BF arrow/seerfoe 1 0 -1 false 220 1065353216 false 43
+BF arrow/seerfoe end 1 -1 false 220
+HS arrow/seerfoe 20 20 10 5 0 1065353216 - 0
+XC arrow/seerfoe 220 43 true ENEMY -
+XC arrow/seerfoe 221 20 true ALLY -
+XM arrow/seerfoe []
+XT arrow/seerfoe -
+XS arrow/seerfoe 162
+EL arrow/seerfoe zap 220
+EL arrow/seerfoe status 7
+BF arrow/seerspeed 0 0 -1 false 119 1065353216 false 50
+BF arrow/seerspeed end 0 -1 false 119
+HS arrow/seerspeed 20 20 10 5 0 1065353216 - 0
+XC arrow/seerspeed 220 50 true ENEMY -
+XC arrow/seerspeed 221 20 true ALLY -
+XM arrow/seerspeed []
+XT arrow/seerspeed -
+XS arrow/seerspeed 112
+SEC divine
+EXN divine/0 NullPointerException com.shatteredpixel.shatteredpixeldungeon.ui.Window.<init>(Window.java:68)
+DV divine/0 drunk true true false
+DV divine/0 enabled true,true,true,true,
+DV divine/0 picked true,false,false,false, 2,0,0,0, 1092616192 1 false false false
+HS divine/0 20 20 10 1 0 1065353216 PotionOfDivineInspiration$DivineInspirationTracker:0 0
+HB divine/0 PotionOfDivineInspiration$DivineInspirationTracker {"b":{"boosted_tiers":[false,true,false,false,false],"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDivineInspiration$DivineInspirationTracker","time":0,"id":2}}
+DV divine/0 next 206
+EL divine/0 operate 221
+EL divine/0 glog ++ +2 Talent Points!
+EXN divine/1 NullPointerException com.shatteredpixel.shatteredpixeldungeon.ui.Window.<init>(Window.java:68)
+DV divine/1 drunk true false true
+DV divine/1 enabled false,true,true,true,
+DV divine/1 picked true,true,false,false, 7,4,0,0, 1092616192 1 false false false
+HS divine/1 20 20 10 8 0 1065353216 PotionOfDivineInspiration$DivineInspirationTracker:0 0
+HB divine/1 PotionOfDivineInspiration$DivineInspirationTracker {"b":{"boosted_tiers":[false,true,true,false,false],"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDivineInspiration$DivineInspirationTracker","time":0,"id":2}}
+DV divine/1 next 185
+EL divine/1 operate 221
+EL divine/1 glog ++ +2 Talent Points!
+EXN divine/2 NullPointerException com.shatteredpixel.shatteredpixeldungeon.ui.Window.<init>(Window.java:68)
+DV divine/2 drunk true false true
+DV divine/2 enabled true,true,true,true,
+DV divine/2 picked false,false,false,true, 0,0,0,0, 0 0 false false false
+HS divine/2 20 20 10 1 0 1065353216 PotionOfDivineInspiration$DivineInspirationTracker:0 0
+HB divine/2 PotionOfDivineInspiration$DivineInspirationTracker {"b":{"boosted_tiers":[false,false,false,false,true],"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.exotic.PotionOfDivineInspiration$DivineInspirationTracker","time":0,"id":2}}
+DV divine/2 next 30
+EL divine/2 operate 221
+EL divine/2 glog ++ +2 Talent Points!

@@ -1,0 +1,769 @@
+mob 1 Ghoul HP=45 HT=45 def=20 EXP=5 maxLvl=20 lootChance=0.20000000298023224 loot=cls:Gold props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GhoulSprite weight=0.5 delay=1.0 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":45,"HT":45,"seen":false,"target":-1,"max_lvl":20,"partner_id":-1,"pos":0,"using_stealth":false,"times_downed":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Golem HP=120 HT=120 def=15 EXP=12 maxLvl=22 lootChance=0.20000000298023224 loot=cat:ARMOR props=INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GolemSprite weight=1.0 delay=1.0 next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"teleporting":false,"HP":120,"HT":120,"seen":false,"target":-1,"enemy_cooldown":0,"max_lvl":22,"pos":0,"self_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Monk HP=70 HT=70 def=30 EXP=11 maxLvl=21 lootChance=0.08299999684095383 loot=cls:Food props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=MonkSprite weight=1.0 delay=0.5 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"focus_cooldown":0,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Senior HP=70 HT=70 def=30 EXP=11 maxLvl=21 lootChance=1.0 loot=cls:Pasty props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=SeniorSprite weight=1.0 delay=0.5 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"focus_cooldown":0,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Warlock HP=70 HT=70 def=18 EXP=11 maxLvl=21 lootChance=0.5 loot=cat:POTION props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=WarlockSprite weight=1.0 delay=1.0 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Succubus HP=80 HT=80 def=25 EXP=12 maxLvl=25 lootChance=0.33000001311302185 loot=cat:SCROLL props=DEMONIC imm=Charm res= baseSpeed=1.0 flying=false state=SLEEPING sprite=SuccubusSprite weight=1.0 delay=1.0 next=860 bundle={"swarm_time":3.4028234663852886E38,"blink_cd":0,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":25,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Ghoul HP=45 HT=45 def=20 EXP=5 maxLvl=20 lootChance=0.20000000298023224 loot=cls:Gold props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GhoulSprite weight=0.5 delay=1.0 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":45,"HT":45,"seen":false,"target":-1,"max_lvl":20,"partner_id":-1,"pos":0,"using_stealth":false,"times_downed":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Golem HP=120 HT=120 def=15 EXP=12 maxLvl=22 lootChance=0.20000000298023224 loot=cat:ARMOR props=INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GolemSprite weight=1.0 delay=1.0 next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"teleporting":false,"HP":120,"HT":120,"seen":false,"target":-1,"enemy_cooldown":0,"max_lvl":22,"pos":0,"self_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Monk HP=70 HT=70 def=30 EXP=11 maxLvl=21 lootChance=0.08299999684095383 loot=cls:Food props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=MonkSprite weight=1.0 delay=0.5 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"focus_cooldown":0,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Senior HP=70 HT=70 def=30 EXP=11 maxLvl=21 lootChance=1.0 loot=cls:Pasty props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=SeniorSprite weight=1.0 delay=0.5 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"focus_cooldown":0,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Warlock HP=70 HT=70 def=18 EXP=11 maxLvl=21 lootChance=0.5 loot=cat:POTION props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=WarlockSprite weight=1.0 delay=1.0 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Succubus HP=80 HT=80 def=25 EXP=12 maxLvl=25 lootChance=0.33000001311302185 loot=cat:SCROLL props=DEMONIC imm=Charm res= baseSpeed=1.0 flying=false state=SLEEPING sprite=SuccubusSprite weight=1.0 delay=1.0 next=366 bundle={"swarm_time":3.4028234663852886E38,"blink_cd":0,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":25,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Ghoul HP=45 HT=45 def=20 EXP=5 maxLvl=20 lootChance=0.20000000298023224 loot=cls:Gold props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GhoulSprite weight=0.5 delay=1.0 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":45,"HT":45,"seen":false,"target":-1,"max_lvl":20,"partner_id":-1,"pos":0,"using_stealth":false,"times_downed":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Golem HP=120 HT=120 def=15 EXP=12 maxLvl=22 lootChance=0.20000000298023224 loot=cat:WEAPON props=INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=GolemSprite weight=1.0 delay=1.0 next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"teleporting":false,"HP":120,"HT":120,"seen":false,"target":-1,"enemy_cooldown":0,"max_lvl":22,"pos":0,"self_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Monk HP=70 HT=70 def=30 EXP=11 maxLvl=21 lootChance=0.08299999684095383 loot=cls:Food props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=MonkSprite weight=1.0 delay=0.5 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"focus_cooldown":0,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Senior HP=70 HT=70 def=30 EXP=11 maxLvl=21 lootChance=1.0 loot=cls:Pasty props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=SeniorSprite weight=1.0 delay=0.5 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"focus_cooldown":0,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Warlock HP=70 HT=70 def=18 EXP=11 maxLvl=21 lootChance=0.5 loot=cat:POTION props=UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=WarlockSprite weight=1.0 delay=1.0 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":70,"HT":70,"seen":false,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Succubus HP=80 HT=80 def=25 EXP=12 maxLvl=25 lootChance=0.33000001311302185 loot=cat:SCROLL props=DEMONIC imm=Charm res= baseSpeed=1.0 flying=false state=SLEEPING sprite=SuccubusSprite weight=1.0 delay=1.0 next=560 bundle={"swarm_time":3.4028234663852886E38,"blink_cd":0,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":25,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+roll 7 Ghoul dmg=19,19,19,17,17 acc=24 dr=1,2,1,2,3 next=123
+roll 7 Golem dmg=28,28,28,26,26 acc=28 dr=4,5,4,5,8 next=123
+roll 7 Monk dmg=19,19,19,14,14 acc=30 dr=1,1,1,1,1 next=123
+roll 7 Senior dmg=21,21,21,17,17 acc=30 dr=1,1,1,1,1 next=123
+roll 7 Warlock dmg=15,15,15,13,13 acc=25 dr=3,3,3,3,5 next=123
+roll 7 Succubus dmg=28,28,28,26,26 acc=40 dr=4,4,3,4,6 next=123
+roll 8 Ghoul dmg=18,21,17,19,19 acc=24 dr=1,2,1,3,0 next=463
+roll 8 Golem dmg=27,29,26,27,28 acc=28 dr=5,7,3,9,1 next=463
+roll 8 Monk dmg=16,22,15,18,19 acc=30 dr=1,1,0,2,0 next=463
+roll 8 Senior dmg=19,23,18,20,21 acc=30 dr=1,1,0,2,0 next=463
+roll 8 Warlock dmg=14,17,13,15,15 acc=25 dr=3,4,2,6,1 next=463
+roll 8 Succubus dmg=27,29,26,27,28 acc=40 dr=4,6,3,8,1 next=463
+roll 9 Ghoul dmg=19,21,19,21,19 acc=24 dr=3,1,1,2,4 next=2
+roll 9 Golem dmg=27,29,27,29,28 acc=28 dr=8,3,4,6,11 next=2
+roll 9 Monk dmg=18,22,18,22,19 acc=30 dr=1,0,1,1,2 next=2
+roll 9 Senior dmg=20,23,20,23,21 acc=30 dr=1,0,1,1,2 next=2
+roll 9 Warlock dmg=15,17,15,17,15 acc=25 dr=5,2,3,4,7 next=2
+roll 9 Succubus dmg=27,29,27,29,28 acc=40 dr=6,3,3,5,9 next=2
+chance Ghoul count=0 lootChance=0.20000000298023224
+chance Ghoul count=1 lootChance=0.20000000298023224
+chance Ghoul count=2 lootChance=0.20000000298023224
+chance Ghoul count=3 lootChance=0.20000000298023224
+chance Golem count=0 lootChance=0.20000000298023224
+chance Golem count=1 lootChance=0.06666667014360428
+chance Golem count=2 lootChance=0.02222222462296486
+chance Golem count=3 lootChance=0.007407408207654953
+chance Monk count=0 lootChance=0.08299999684095383
+chance Monk count=1 lootChance=0.08299999684095383
+chance Monk count=2 lootChance=0.08299999684095383
+chance Monk count=3 lootChance=0.08299999684095383
+chance Senior count=0 lootChance=1.0
+chance Senior count=1 lootChance=1.0
+chance Senior count=2 lootChance=1.0
+chance Senior count=3 lootChance=1.0
+chance Warlock count=0 lootChance=0.5
+chance Warlock count=1 lootChance=0.5
+chance Warlock count=2 lootChance=0.5
+chance Warlock count=3 lootChance=0.5
+chance Succubus count=0 lootChance=0.33000001311302185
+chance Succubus count=1 lootChance=0.33000001311302185
+chance Succubus count=2 lootChance=0.33000001311302185
+chance Succubus count=3 lootChance=0.33000001311302185
+loot 11 Ghoul count=0 item=Gold qty=234 level=0 drops=0,0 next=546
+loot 11 Ghoul count=7 item=Gold qty=234 level=0 drops=7,7 next=546
+loot 11 Golem count=0 item=PlateArmor qty=1 level=0 drops=1,0 next=915
+loot 11 Golem count=7 item=PlateArmor qty=1 level=0 drops=8,7 next=915
+loot 11 Monk count=0 item=Food qty=1 level=0 drops=0,0 next=9
+loot 11 Monk count=7 item=Food qty=1 level=0 drops=7,7 next=9
+loot 11 Senior count=0 item=Pasty qty=1 level=0 drops=0,0 next=9
+loot 11 Senior count=7 item=Pasty qty=1 level=0 drops=7,7 next=9
+loot 11 Warlock count=0 item=PotionOfLevitation qty=1 level=0 drops=0,0 next=484
+loot 11 Warlock count=7 item=PotionOfLevitation qty=1 level=0 drops=7,7 next=484
+loot 11 Succubus count=0 item=ScrollOfRemoveCurse qty=1 level=0 drops=0,0 next=484
+loot 11 Succubus count=7 item=ScrollOfRemoveCurse qty=1 level=0 drops=7,7 next=484
+loot 12 Ghoul count=0 item=Gold qty=296 level=0 drops=0,0 next=775
+loot 12 Ghoul count=7 item=Gold qty=296 level=0 drops=7,7 next=775
+loot 12 Golem count=0 item=Greataxe qty=1 level=0 drops=1,0 next=883
+loot 12 Golem count=7 item=Greataxe qty=1 level=0 drops=8,7 next=883
+loot 12 Monk count=0 item=Food qty=1 level=0 drops=0,0 next=426
+loot 12 Monk count=7 item=Food qty=1 level=0 drops=7,7 next=426
+loot 12 Senior count=0 item=Pasty qty=1 level=0 drops=0,0 next=426
+loot 12 Senior count=7 item=Pasty qty=1 level=0 drops=7,7 next=426
+loot 12 Warlock count=0 item=PotionOfHealing qty=1 level=0 drops=0,1 next=545
+loot 12 Warlock count=7 item=PotionOfLiquidFlame qty=1 level=0 drops=7,7 next=46
+loot 12 Succubus count=0 item=ScrollOfLullaby qty=1 level=0 drops=0,0 next=775
+loot 12 Succubus count=7 item=ScrollOfLullaby qty=1 level=0 drops=7,7 next=775
+loot 13 Ghoul count=0 item=Gold qty=351 level=0 drops=0,0 next=797
+loot 13 Ghoul count=7 item=Gold qty=351 level=0 drops=7,7 next=797
+loot 13 Golem count=0 item=Crossbow qty=1 level=0 drops=1,0 next=648
+loot 13 Golem count=7 item=Crossbow qty=1 level=0 drops=8,7 next=648
+loot 13 Monk count=0 item=Food qty=1 level=0 drops=0,0 next=571
+loot 13 Monk count=7 item=Food qty=1 level=0 drops=7,7 next=571
+loot 13 Senior count=0 item=Pasty qty=1 level=0 drops=0,0 next=571
+loot 13 Senior count=7 item=Pasty qty=1 level=0 drops=7,7 next=571
+loot 13 Warlock count=0 item=PotionOfLevitation qty=1 level=0 drops=0,0 next=376
+loot 13 Warlock count=7 item=PotionOfLevitation qty=1 level=0 drops=7,7 next=376
+loot 13 Succubus count=0 item=ScrollOfMagicMapping qty=1 level=0 drops=0,0 next=797
+loot 13 Succubus count=7 item=ScrollOfMagicMapping qty=1 level=0 drops=7,7 next=797
+loot 14 Ghoul count=0 item=Gold qty=389 level=0 drops=0,0 next=462
+loot 14 Ghoul count=7 item=Gold qty=389 level=0 drops=7,7 next=462
+loot 14 Golem count=0 item=Glaive qty=1 level=0 drops=1,0 next=177
+loot 14 Golem count=7 item=Glaive qty=1 level=0 drops=8,7 next=177
+loot 14 Monk count=0 item=Food qty=1 level=0 drops=0,0 next=605
+loot 14 Monk count=7 item=Food qty=1 level=0 drops=7,7 next=605
+loot 14 Senior count=0 item=Pasty qty=1 level=0 drops=0,0 next=605
+loot 14 Senior count=7 item=Pasty qty=1 level=0 drops=7,7 next=605
+loot 14 Warlock count=0 item=PotionOfHealing qty=1 level=0 drops=0,1 next=478
+loot 14 Warlock count=7 item=PotionOfFrost qty=1 level=0 drops=7,7 next=659
+loot 14 Succubus count=0 item=ScrollOfRetribution qty=1 level=0 drops=0,0 next=462
+loot 14 Succubus count=7 item=ScrollOfRetribution qty=1 level=0 drops=7,7 next=462
+loot 15 Ghoul count=0 item=Gold qty=393 level=0 drops=0,0 next=527
+loot 15 Ghoul count=7 item=Gold qty=393 level=0 drops=7,7 next=527
+loot 15 Golem count=0 item=PlateArmor qty=1 level=0 drops=1,0 next=714
+loot 15 Golem count=7 item=PlateArmor qty=1 level=0 drops=8,7 next=714
+loot 15 Monk count=0 item=Food qty=1 level=0 drops=0,0 next=945
+loot 15 Monk count=7 item=Food qty=1 level=0 drops=7,7 next=945
+loot 15 Senior count=0 item=Pasty qty=1 level=0 drops=0,0 next=945
+loot 15 Senior count=7 item=Pasty qty=1 level=0 drops=7,7 next=945
+loot 15 Warlock count=0 item=PotionOfPurity qty=1 level=0 drops=0,0 next=299
+loot 15 Warlock count=7 item=PotionOfPurity qty=1 level=0 drops=7,7 next=299
+loot 15 Succubus count=0 item=ScrollOfTransmutation qty=1 level=0 drops=0,0 next=299
+loot 15 Succubus count=7 item=ScrollOfTransmutation qty=1 level=0 drops=7,7 next=299
+loot 16 Ghoul count=0 item=Gold qty=324 level=0 drops=0,0 next=804
+loot 16 Ghoul count=7 item=Gold qty=324 level=0 drops=7,7 next=804
+loot 16 Golem count=0 item=Gauntlet qty=1 level=0 drops=1,0 next=213
+loot 16 Golem count=7 item=Gauntlet qty=1 level=0 drops=8,7 next=213
+loot 16 Monk count=0 item=Food qty=1 level=0 drops=0,0 next=309
+loot 16 Monk count=7 item=Food qty=1 level=0 drops=7,7 next=309
+loot 16 Senior count=0 item=Pasty qty=1 level=0 drops=0,0 next=309
+loot 16 Senior count=7 item=Pasty qty=1 level=0 drops=7,7 next=309
+loot 16 Warlock count=0 item=PotionOfInvisibility qty=1 level=0 drops=0,0 next=79
+loot 16 Warlock count=7 item=PotionOfInvisibility qty=1 level=0 drops=7,7 next=79
+loot 16 Succubus count=0 item=ScrollOfMagicMapping qty=1 level=0 drops=0,0 next=517
+loot 16 Succubus count=7 item=ScrollOfMagicMapping qty=1 level=0 drops=7,7 next=517
+loot 17 Ghoul count=0 item=Gold qty=377 level=0 drops=0,0 next=68
+loot 17 Ghoul count=7 item=Gold qty=377 level=0 drops=7,7 next=68
+loot 17 Golem count=0 item=PlateArmor qty=1 level=0 drops=1,0 next=539
+loot 17 Golem count=7 item=PlateArmor qty=1 level=0 drops=8,7 next=539
+loot 17 Monk count=0 item=Food qty=1 level=0 drops=0,0 next=67
+loot 17 Monk count=7 item=Food qty=1 level=0 drops=7,7 next=67
+loot 17 Senior count=0 item=Pasty qty=1 level=0 drops=0,0 next=67
+loot 17 Senior count=7 item=Pasty qty=1 level=0 drops=7,7 next=67
+loot 17 Warlock count=0 item=PotionOfHealing qty=1 level=0 drops=0,1 next=439
+loot 17 Warlock count=7 item=PotionOfFrost qty=1 level=0 drops=7,7 next=947
+loot 17 Succubus count=0 item=ScrollOfMirrorImage qty=1 level=0 drops=0,0 next=68
+loot 17 Succubus count=7 item=ScrollOfMirrorImage qty=1 level=0 drops=7,7 next=68
+loot 18 Ghoul count=0 item=Gold qty=255 level=0 drops=0,0 next=488
+loot 18 Ghoul count=7 item=Gold qty=255 level=0 drops=7,7 next=488
+loot 18 Golem count=0 item=WarHammer qty=1 level=1 drops=1,0 next=130
+loot 18 Golem count=7 item=WarHammer qty=1 level=1 drops=8,7 next=130
+loot 18 Monk count=0 item=Food qty=1 level=0 drops=0,0 next=481
+loot 18 Monk count=7 item=Food qty=1 level=0 drops=7,7 next=481
+loot 18 Senior count=0 item=Pasty qty=1 level=0 drops=0,0 next=481
+loot 18 Senior count=7 item=Pasty qty=1 level=0 drops=7,7 next=481
+loot 18 Warlock count=0 item=PotionOfToxicGas qty=1 level=0 drops=0,0 next=400
+loot 18 Warlock count=7 item=PotionOfToxicGas qty=1 level=0 drops=7,7 next=400
+loot 18 Succubus count=0 item=ScrollOfRecharging qty=1 level=0 drops=0,0 next=400
+loot 18 Succubus count=7 item=ScrollOfRecharging qty=1 level=0 drops=7,7 next=400
+drop 31 Ghoul lvl=1 [drop Goldx359 105;sprite drop] drops=0,0 next=802
+drop 31 Ghoul lvl=23 [] drops=0,0 next=723
+drop 31 Golem lvl=1 [] drops=0,0 next=802
+drop 31 Golem lvl=25 [] drops=0,0 next=117
+drop 31 Monk lvl=1 [] drops=0,0 next=117
+drop 31 Monk lvl=24 [] drops=0,0 next=723
+drop 31 Senior lvl=1 [drop Pastyx1 105;sprite drop] drops=0,0 next=117
+drop 31 Senior lvl=24 [] drops=0,0 next=723
+drop 31 Warlock lvl=1 [drop PotionOfHealingx1 105;sprite drop] drops=0,1 next=813
+drop 31 Warlock lvl=24 [] drops=0,0 next=723
+drop 31 Succubus lvl=1 [drop ScrollOfRetributionx1 105;sprite drop] drops=0,0 next=802
+drop 31 Succubus lvl=28 [] drops=0,0 next=723
+drop 32 Ghoul lvl=1 [] drops=0,0 next=301
+drop 32 Ghoul lvl=23 [] drops=0,0 next=670
+drop 32 Golem lvl=1 [] drops=0,0 next=166
+drop 32 Golem lvl=25 [] drops=0,0 next=301
+drop 32 Monk lvl=1 [] drops=0,0 next=301
+drop 32 Monk lvl=24 [] drops=0,0 next=670
+drop 32 Senior lvl=1 [drop Pastyx1 105;sprite drop] drops=0,0 next=301
+drop 32 Senior lvl=24 [] drops=0,0 next=670
+drop 32 Warlock lvl=1 [drop PotionOfLevitationx1 105;sprite drop] drops=0,0 next=291
+drop 32 Warlock lvl=24 [] drops=0,0 next=670
+drop 32 Succubus lvl=1 [drop ScrollOfRetributionx1 105;sprite drop] drops=0,0 next=166
+drop 32 Succubus lvl=28 [] drops=0,0 next=670
+drop 33 Ghoul lvl=1 [] drops=0,0 next=137
+drop 33 Ghoul lvl=23 [] drops=0,0 next=706
+drop 33 Golem lvl=1 [] drops=0,0 next=77
+drop 33 Golem lvl=25 [] drops=0,0 next=137
+drop 33 Monk lvl=1 [] drops=0,0 next=137
+drop 33 Monk lvl=24 [] drops=0,0 next=706
+drop 33 Senior lvl=1 [drop Pastyx1 105;sprite drop] drops=0,0 next=137
+drop 33 Senior lvl=24 [] drops=0,0 next=706
+drop 33 Warlock lvl=1 [drop PotionOfFrostx1 105;sprite drop] drops=0,0 next=823
+drop 33 Warlock lvl=24 [] drops=0,0 next=706
+drop 33 Succubus lvl=1 [] drops=0,0 next=137
+drop 33 Succubus lvl=28 [] drops=0,0 next=706
+drop 34 Ghoul lvl=1 [] drops=0,0 next=855
+drop 34 Ghoul lvl=23 [] drops=0,0 next=607
+drop 34 Golem lvl=1 [drop PlateArmorx1 105;sprite drop] drops=1,0 next=931
+drop 34 Golem lvl=25 [] drops=0,0 next=855
+drop 34 Monk lvl=1 [] drops=0,0 next=855
+drop 34 Monk lvl=24 [] drops=0,0 next=607
+drop 34 Senior lvl=1 [drop Pastyx1 105;sprite drop] drops=0,0 next=855
+drop 34 Senior lvl=24 [] drops=0,0 next=607
+drop 34 Warlock lvl=1 [] drops=0,0 next=855
+drop 34 Warlock lvl=24 [] drops=0,0 next=607
+drop 34 Succubus lvl=1 [] drops=0,0 next=855
+drop 34 Succubus lvl=28 [] drops=0,0 next=607
+drop 35 Ghoul lvl=1 [drop Goldx287 105;sprite drop] drops=0,0 next=516
+drop 35 Ghoul lvl=23 [] drops=0,0 next=218
+drop 35 Golem lvl=1 [] drops=0,0 next=516
+drop 35 Golem lvl=25 [] drops=0,0 next=359
+drop 35 Monk lvl=1 [] drops=0,0 next=359
+drop 35 Monk lvl=24 [] drops=0,0 next=218
+drop 35 Senior lvl=1 [drop Pastyx1 105;sprite drop] drops=0,0 next=359
+drop 35 Senior lvl=24 [] drops=0,0 next=218
+drop 35 Warlock lvl=1 [drop PotionOfHealingx1 105;sprite drop] drops=0,1 next=742
+drop 35 Warlock lvl=24 [] drops=0,0 next=218
+drop 35 Succubus lvl=1 [drop ScrollOfMirrorImagex1 105;sprite drop] drops=0,0 next=516
+drop 35 Succubus lvl=28 [] drops=0,0 next=218
+drop 36 Ghoul lvl=1 [] drops=0,0 next=455
+drop 36 Ghoul lvl=23 [] drops=0,0 next=786
+drop 36 Golem lvl=1 [drop Flailx1 105;sprite drop] drops=1,0 next=831
+drop 36 Golem lvl=25 [] drops=0,0 next=455
+drop 36 Monk lvl=1 [] drops=0,0 next=455
+drop 36 Monk lvl=24 [] drops=0,0 next=786
+drop 36 Senior lvl=1 [drop Pastyx1 105;sprite drop] drops=0,0 next=455
+drop 36 Senior lvl=24 [] drops=0,0 next=786
+drop 36 Warlock lvl=1 [drop PotionOfFrostx1 105;sprite drop] drops=0,0 next=873
+drop 36 Warlock lvl=24 [] drops=0,0 next=786
+drop 36 Succubus lvl=1 [drop ScrollOfTransmutationx1 105;sprite drop] drops=0,0 next=925
+drop 36 Succubus lvl=28 [] drops=0,0 next=786
+restore Ghoul bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":45,"seen":false,"target":-1,"max_lvl":20,"partner_id":41,"pos":0,"using_stealth":false,"times_downed":2,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Golem bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"teleporting":true,"HP":3,"HT":120,"seen":false,"target":-1,"enemy_cooldown":7,"max_lvl":22,"pos":0,"self_cooldown":33,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Monk bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":70,"seen":false,"focus_cooldown":4,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Senior bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":70,"seen":false,"focus_cooldown":4,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Warlock bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":70,"seen":false,"target":-1,"max_lvl":21,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Succubus bundle={"swarm_time":3.4028234663852886E38,"blink_cd":5,"prev_pos":-1,"HP":3,"HT":80,"seen":false,"target":-1,"max_lvl":25,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+ghoulact 21 state=SLEEPING walls=none ret=true now=SLEEPING pos=105 child=106/SLEEPING linked=true mobs=2 [] next=775
+ghoulact 21 state=SLEEPING walls=box ret=true now=SLEEPING pos=105 child=106/SLEEPING linked=true mobs=2 [] next=775
+ghoulact 21 state=WANDERING walls=none ret=true now=WANDERING pos=105 child=106/WANDERING linked=true mobs=2 [] next=390
+ghoulact 21 state=WANDERING walls=box ret=true now=WANDERING pos=105 child=106/WANDERING linked=true mobs=2 [] next=390
+ghoulact 22 state=SLEEPING walls=none ret=true now=SLEEPING pos=105 child=104/SLEEPING linked=true mobs=2 [] next=82
+ghoulact 22 state=SLEEPING walls=box ret=true now=SLEEPING pos=105 child=106/SLEEPING linked=true mobs=2 [] next=82
+ghoulact 22 state=WANDERING walls=none ret=true now=WANDERING pos=105 child=104/WANDERING linked=true mobs=2 [] next=642
+ghoulact 22 state=WANDERING walls=box ret=true now=WANDERING pos=105 child=106/WANDERING linked=true mobs=2 [] next=114
+ghoulact 23 state=SLEEPING walls=none ret=true now=SLEEPING pos=105 child=106/SLEEPING linked=true mobs=2 [] next=688
+ghoulact 23 state=SLEEPING walls=box ret=true now=SLEEPING pos=105 child=106/SLEEPING linked=true mobs=2 [] next=688
+ghoulact 23 state=WANDERING walls=none ret=true now=WANDERING pos=105 child=106/WANDERING linked=true mobs=2 [] next=782
+ghoulact 23 state=WANDERING walls=box ret=true now=WANDERING pos=105 child=106/WANDERING linked=true mobs=2 [] next=861
+ghouldie 41 cause=null dy=2 seen=0 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=177
+ghouldie 41 cause=null dy=2 seen=1 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=177
+ghouldie 41 cause=null dy=6 seen=0 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.;die] next=177
+ghouldie 41 cause=null dy=6 seen=1 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=177
+ghouldie 41 cause=chasm dy=2 seen=0 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.] next=907
+ghouldie 41 cause=chasm dy=2 seen=1 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.] next=907
+ghouldie 41 cause=chasm dy=6 seen=0 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.] next=907
+ghouldie 41 cause=chasm dy=6 seen=1 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.] next=907
+ghouldie 41 cause=rat dy=2 seen=0 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=177
+ghouldie 41 cause=rat dy=2 seen=1 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=177
+ghouldie 41 cause=rat dy=6 seen=0 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.;die] next=177
+ghouldie 41 cause=rat dy=6 seen=1 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=177
+ghouldie 42 cause=null dy=2 seen=0 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=526
+ghouldie 42 cause=null dy=2 seen=1 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=526
+ghouldie 42 cause=null dy=6 seen=0 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.;die] next=526
+ghouldie 42 cause=null dy=6 seen=1 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=526
+ghouldie 42 cause=chasm dy=2 seen=0 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.] next=390
+ghouldie 42 cause=chasm dy=2 seen=1 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.] next=390
+ghouldie 42 cause=chasm dy=6 seen=0 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.] next=390
+ghouldie 42 cause=chasm dy=6 seen=1 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.] next=390
+ghouldie 42 cause=rat dy=2 seen=0 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=526
+ghouldie 42 cause=rat dy=2 seen=1 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=526
+ghouldie 42 cause=rat dy=6 seen=0 linked=false downed=0 inMobs=false alive=false active=false host= turns=- [glog You hear something die in the distance.;die] next=526
+ghouldie 42 cause=rat dy=6 seen=1 linked=true downed=1 inMobs=false alive=true active=false host=GhoulLifeLink:0 turns=5 [crumple] next=526
+lifelink 61 case=open steps=4:45:105:true,3:45:105:true,2:45:105:true,1:45:105:true,0:5:105:true host= inMobs=true linked=false [crumple;idle;status 5] next=522
+lifelink 61 case=blocked steps=4:45:105:true,3:45:105:true,2:45:105:true,1:45:105:true,0:5:104:true host= inMobs=true linked=false [crumple;idle;status 5] next=705
+lifelink 61 case=ally steps=5:0:105:false host= inMobs=false linked=false [crumple;glog You hear something die in the distance.;die] next=522
+lifelink 61 case=far steps=5:0:105:false host= inMobs=false linked=false [crumple;glog You hear something die in the distance.;die] next=522
+lifelink 61 case=edge steps=5:0:105:false host= inMobs=false linked=false [crumple;glog You hear something die in the distance.;die] next=522
+lifelink 61 case=near steps=4:45:105:true,3:45:105:true,2:45:105:true,1:45:105:true,0:5:105:true host= inMobs=true linked=false [crumple;idle;status 5] next=522
+lifelink 61 case=twice steps=9:45:105:true,8:45:105:true,7:45:105:true,6:45:105:true,5:45:105:true,4:45:105:true,3:45:105:true,2:45:105:true,1:45:105:true,0:5:105:true host= inMobs=true linked=false [crumple;idle;status 5] next=522
+lifelink 62 case=open steps=4:45:105:true,3:45:105:true,2:45:105:true,1:45:105:true,0:5:105:true host= inMobs=true linked=false [crumple;idle;status 5] next=960
+lifelink 62 case=blocked steps=4:45:105:true,3:45:105:true,2:45:105:true,1:45:105:true,0:5:85:true host= inMobs=true linked=false [crumple;idle;status 5] next=290
+lifelink 62 case=ally steps=5:0:105:false host= inMobs=false linked=false [crumple;glog You hear something die in the distance.;die] next=960
+lifelink 62 case=far steps=5:0:105:false host= inMobs=false linked=false [crumple;glog You hear something die in the distance.;die] next=960
+lifelink 62 case=edge steps=5:0:105:false host= inMobs=false linked=false [crumple;glog You hear something die in the distance.;die] next=960
+lifelink 62 case=near steps=4:45:105:true,3:45:105:true,2:45:105:true,1:45:105:true,0:5:105:true host= inMobs=true linked=false [crumple;idle;status 5] next=960
+lifelink 62 case=twice steps=9:45:105:true,8:45:105:true,7:45:105:true,6:45:105:true,5:45:105:true,4:45:105:true,3:45:105:true,2:45:105:true,1:45:105:true,0:5:105:true host= inMobs=true linked=false [crumple;idle;status 5] next=960
+ghoulwander 71 pstate=WANDERING pdist=1 ret=true pos=126 target=252 [place 126] next=377
+ghoulwander 71 pstate=WANDERING pdist=4 ret=true pos=106 target=109 [place 106] next=377
+ghoulwander 71 pstate=HUNTING pdist=1 ret=true pos=106 target=109 [place 106] next=377
+ghoulwander 71 pstate=HUNTING pdist=4 ret=true pos=106 target=109 [place 106] next=377
+ghoulwander 71 pstate=none pdist=1 ret=true pos=126 target=252 [place 126] next=377
+ghoulwander 71 pstate=none pdist=4 ret=true pos=126 target=252 [place 126] next=377
+ghoulwander 72 pstate=WANDERING pdist=1 ret=true pos=126 target=252 [place 126] next=173
+ghoulwander 72 pstate=WANDERING pdist=4 ret=true pos=106 target=109 [place 106] next=173
+ghoulwander 72 pstate=HUNTING pdist=1 ret=true pos=106 target=109 [place 106] next=173
+ghoulwander 72 pstate=HUNTING pdist=4 ret=true pos=106 target=109 [place 106] next=173
+ghoulwander 72 pstate=none pdist=1 ret=true pos=126 target=252 [place 126] next=173
+ghoulwander 72 pstate=none pdist=4 ret=true pos=126 target=252 [place 126] next=173
+golemtele 12,10 walls=none immune=0 pos=189 cd=20 time=100 [place 189]
+golemtele 12,10 walls=none immune=1 pos=212 cd=20 time=100 []
+golemtele 12,10 walls=some immune=0 pos=229 cd=20 time=100 [place 229]
+golemtele 12,10 walls=some immune=1 pos=212 cd=20 time=100 []
+golemtele 10,13 walls=none immune=0 pos=189 cd=20 time=100 [place 189]
+golemtele 10,13 walls=none immune=1 pos=270 cd=20 time=100 []
+golemtele 10,13 walls=some immune=0 pos=190 cd=20 time=100 [place 190]
+golemtele 10,13 walls=some immune=1 pos=270 cd=20 time=100 []
+golemtele 14,14 walls=none immune=0 pos=189 cd=20 time=100 [place 189]
+golemtele 14,14 walls=none immune=1 pos=294 cd=20 time=100 []
+golemtele 14,14 walls=some immune=0 pos=190 cd=20 time=100 [place 190]
+golemtele 14,14 walls=some immune=1 pos=294 cd=20 time=100 []
+golemtele 9,11 walls=none immune=0 pos=191 cd=20 time=100 [place 191]
+golemtele 9,11 walls=none immune=1 pos=229 cd=20 time=100 []
+golemtele 9,11 walls=some immune=0 pos=190 cd=20 time=100 [place 190]
+golemtele 9,11 walls=some immune=1 pos=229 cd=20 time=100 []
+golemtele 6,10 walls=none immune=0 pos=191 cd=20 time=100 [place 191]
+golemtele 6,10 walls=none immune=1 pos=206 cd=20 time=100 []
+golemtele 6,10 walls=some immune=0 pos=190 cd=20 time=100 [place 190]
+golemtele 6,10 walls=some immune=1 pos=206 cd=20 time=100 []
+golemcan 14,10 walls=none cd=0 can=true
+golemcan 14,10 walls=none cd=4 can=false
+golemcan 10,15 walls=none cd=0 can=true
+golemcan 10,15 walls=none cd=4 can=false
+golemcan 3,3 walls=none cd=0 can=true
+golemcan 3,3 walls=none cd=4 can=false
+golemcan 11,10 walls=none cd=0 can=true
+golemcan 11,10 walls=none cd=4 can=false
+golemcan 14,10 walls=some cd=0 can=true
+golemcan 14,10 walls=some cd=4 can=false
+golemcan 10,15 walls=some cd=0 can=true
+golemcan 10,15 walls=some cd=4 can=false
+golemcan 3,3 walls=some cd=0 can=true
+golemcan 3,3 walls=some cd=4 can=false
+golemcan 14,10 walls=ring cd=0 can=false
+golemcan 14,10 walls=ring cd=4 can=false
+golemcan 10,15 walls=ring cd=0 can=false
+golemcan 10,15 walls=ring cd=4 can=false
+golemcan 3,3 walls=ring cd=0 can=false
+golemcan 3,3 walls=ring cd=4 can=false
+golemcan 11,10 walls=ring cd=0 can=true
+golemcan 11,10 walls=ring cd=4 can=false
+golemhunt 81 dx=1 walls=none cd=0 ret=true pos=205 enemy=206 HP=470 ecd=0 now=HUNTING [status 30] next=979
+golemhunt 81 dx=1 walls=none cd=6 ret=true pos=205 enemy=206 HP=470 ecd=6 now=HUNTING [status 30] next=979
+golemhunt 81 dx=1 walls=col cd=0 ret=true pos=205 enemy=206 HP=470 ecd=0 now=HUNTING [status 30] next=979
+golemhunt 81 dx=1 walls=col cd=6 ret=true pos=205 enemy=206 HP=470 ecd=6 now=HUNTING [status 30] next=979
+golemhunt 81 dx=2 walls=none cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=128
+golemhunt 81 dx=2 walls=none cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=128
+golemhunt 81 dx=2 walls=col cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=128
+golemhunt 81 dx=2 walls=col cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=128
+golemhunt 81 dx=4 walls=none cd=0 ret=true pos=206 enemy=209 HP=500 ecd=0 now=HUNTING [place 206] next=128
+golemhunt 81 dx=4 walls=none cd=6 ret=true pos=206 enemy=209 HP=500 ecd=6 now=HUNTING [place 206] next=128
+golemhunt 81 dx=7 walls=none cd=0 ret=true pos=206 enemy=212 HP=500 ecd=0 now=HUNTING [place 206] next=128
+golemhunt 81 dx=7 walls=none cd=6 ret=true pos=206 enemy=212 HP=500 ecd=6 now=HUNTING [place 206] next=128
+golemhunt 81 dx=7 walls=col cd=0 ret=true pos=205 enemy=212 HP=500 ecd=0 now=WANDERING [teleParticles true] next=630
+golemhunt 81 dx=7 walls=col cd=6 ret=true pos=205 enemy=212 HP=500 ecd=6 now=WANDERING [teleParticles true] next=630
+golemhunt 82 dx=1 walls=none cd=0 ret=true pos=205 enemy=206 HP=475 ecd=0 now=HUNTING [status 25] next=704
+golemhunt 82 dx=1 walls=none cd=6 ret=true pos=205 enemy=206 HP=475 ecd=6 now=HUNTING [status 25] next=704
+golemhunt 82 dx=1 walls=col cd=0 ret=true pos=205 enemy=206 HP=475 ecd=0 now=HUNTING [status 25] next=704
+golemhunt 82 dx=1 walls=col cd=6 ret=true pos=205 enemy=206 HP=475 ecd=6 now=HUNTING [status 25] next=704
+golemhunt 82 dx=2 walls=none cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=945
+golemhunt 82 dx=2 walls=none cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=945
+golemhunt 82 dx=2 walls=col cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=945
+golemhunt 82 dx=2 walls=col cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=945
+golemhunt 82 dx=4 walls=none cd=0 ret=true pos=206 enemy=209 HP=500 ecd=0 now=HUNTING [place 206] next=945
+golemhunt 82 dx=4 walls=none cd=6 ret=true pos=206 enemy=209 HP=500 ecd=6 now=HUNTING [place 206] next=945
+golemhunt 82 dx=7 walls=none cd=0 ret=true pos=206 enemy=212 HP=500 ecd=0 now=HUNTING [place 206] next=945
+golemhunt 82 dx=7 walls=none cd=6 ret=true pos=206 enemy=212 HP=500 ecd=6 now=HUNTING [place 206] next=945
+golemhunt 82 dx=7 walls=col cd=0 ret=true pos=205 enemy=212 HP=500 ecd=0 now=WANDERING [teleParticles true] next=685
+golemhunt 82 dx=7 walls=col cd=6 ret=true pos=205 enemy=212 HP=500 ecd=6 now=WANDERING [teleParticles true] next=685
+golemhunt 83 dx=1 walls=none cd=0 ret=true pos=205 enemy=206 HP=473 ecd=0 now=HUNTING [status 27] next=805
+golemhunt 83 dx=1 walls=none cd=6 ret=true pos=205 enemy=206 HP=473 ecd=6 now=HUNTING [status 27] next=805
+golemhunt 83 dx=1 walls=col cd=0 ret=true pos=205 enemy=206 HP=473 ecd=0 now=HUNTING [status 27] next=805
+golemhunt 83 dx=1 walls=col cd=6 ret=true pos=205 enemy=206 HP=473 ecd=6 now=HUNTING [status 27] next=805
+golemhunt 83 dx=2 walls=none cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=227
+golemhunt 83 dx=2 walls=none cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=227
+golemhunt 83 dx=2 walls=col cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=227
+golemhunt 83 dx=2 walls=col cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=227
+golemhunt 83 dx=4 walls=none cd=0 ret=true pos=206 enemy=209 HP=500 ecd=0 now=HUNTING [place 206] next=227
+golemhunt 83 dx=4 walls=none cd=6 ret=true pos=206 enemy=209 HP=500 ecd=6 now=HUNTING [place 206] next=227
+golemhunt 83 dx=7 walls=none cd=0 ret=true pos=206 enemy=212 HP=500 ecd=0 now=HUNTING [place 206] next=227
+golemhunt 83 dx=7 walls=none cd=6 ret=true pos=206 enemy=212 HP=500 ecd=6 now=HUNTING [place 206] next=227
+golemhunt 83 dx=7 walls=col cd=0 ret=true pos=205 enemy=212 HP=500 ecd=0 now=WANDERING [teleParticles true] next=547
+golemhunt 83 dx=7 walls=col cd=6 ret=true pos=205 enemy=212 HP=500 ecd=6 now=WANDERING [teleParticles true] next=547
+golemhunt 84 dx=1 walls=none cd=0 ret=true pos=205 enemy=206 HP=472 ecd=0 now=HUNTING [status 28] next=235
+golemhunt 84 dx=1 walls=none cd=6 ret=true pos=205 enemy=206 HP=472 ecd=6 now=HUNTING [status 28] next=235
+golemhunt 84 dx=1 walls=col cd=0 ret=true pos=205 enemy=206 HP=472 ecd=0 now=HUNTING [status 28] next=235
+golemhunt 84 dx=1 walls=col cd=6 ret=true pos=205 enemy=206 HP=472 ecd=6 now=HUNTING [status 28] next=235
+golemhunt 84 dx=2 walls=none cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=934
+golemhunt 84 dx=2 walls=none cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=934
+golemhunt 84 dx=2 walls=col cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=934
+golemhunt 84 dx=2 walls=col cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=934
+golemhunt 84 dx=4 walls=none cd=0 ret=true pos=206 enemy=209 HP=500 ecd=0 now=HUNTING [place 206] next=934
+golemhunt 84 dx=4 walls=none cd=6 ret=true pos=206 enemy=209 HP=500 ecd=6 now=HUNTING [place 206] next=934
+golemhunt 84 dx=7 walls=none cd=0 ret=true pos=206 enemy=212 HP=500 ecd=0 now=HUNTING [place 206] next=934
+golemhunt 84 dx=7 walls=none cd=6 ret=true pos=206 enemy=212 HP=500 ecd=6 now=HUNTING [place 206] next=934
+golemhunt 84 dx=7 walls=col cd=0 ret=true pos=205 enemy=212 HP=500 ecd=0 now=WANDERING [teleParticles true] next=396
+golemhunt 84 dx=7 walls=col cd=6 ret=true pos=205 enemy=212 HP=500 ecd=6 now=WANDERING [teleParticles true] next=396
+golemhunt 85 dx=1 walls=none cd=0 ret=true pos=205 enemy=206 HP=473 ecd=0 now=HUNTING [status 27] next=578
+golemhunt 85 dx=1 walls=none cd=6 ret=true pos=205 enemy=206 HP=473 ecd=6 now=HUNTING [status 27] next=578
+golemhunt 85 dx=1 walls=col cd=0 ret=true pos=205 enemy=206 HP=473 ecd=0 now=HUNTING [status 27] next=578
+golemhunt 85 dx=1 walls=col cd=6 ret=true pos=205 enemy=206 HP=473 ecd=6 now=HUNTING [status 27] next=578
+golemhunt 85 dx=2 walls=none cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=589
+golemhunt 85 dx=2 walls=none cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=589
+golemhunt 85 dx=2 walls=col cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=589
+golemhunt 85 dx=2 walls=col cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=589
+golemhunt 85 dx=4 walls=none cd=0 ret=true pos=206 enemy=209 HP=500 ecd=0 now=HUNTING [place 206] next=589
+golemhunt 85 dx=4 walls=none cd=6 ret=true pos=206 enemy=209 HP=500 ecd=6 now=HUNTING [place 206] next=589
+golemhunt 85 dx=7 walls=none cd=0 ret=true pos=206 enemy=212 HP=500 ecd=0 now=HUNTING [place 206] next=589
+golemhunt 85 dx=7 walls=none cd=6 ret=true pos=206 enemy=212 HP=500 ecd=6 now=HUNTING [place 206] next=589
+golemhunt 85 dx=7 walls=col cd=0 ret=true pos=205 enemy=212 HP=500 ecd=0 now=WANDERING [teleParticles true] next=87
+golemhunt 85 dx=7 walls=col cd=6 ret=true pos=205 enemy=212 HP=500 ecd=6 now=WANDERING [teleParticles true] next=87
+golemhunt 86 dx=1 walls=none cd=0 ret=true pos=205 enemy=206 HP=475 ecd=0 now=HUNTING [status 25] next=48
+golemhunt 86 dx=1 walls=none cd=6 ret=true pos=205 enemy=206 HP=475 ecd=6 now=HUNTING [status 25] next=48
+golemhunt 86 dx=1 walls=col cd=0 ret=true pos=205 enemy=206 HP=475 ecd=0 now=HUNTING [status 25] next=48
+golemhunt 86 dx=1 walls=col cd=6 ret=true pos=205 enemy=206 HP=475 ecd=6 now=HUNTING [status 25] next=48
+golemhunt 86 dx=2 walls=none cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=666
+golemhunt 86 dx=2 walls=none cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=666
+golemhunt 86 dx=2 walls=col cd=0 ret=true pos=206 enemy=207 HP=500 ecd=0 now=HUNTING [place 206] next=666
+golemhunt 86 dx=2 walls=col cd=6 ret=true pos=206 enemy=207 HP=500 ecd=6 now=HUNTING [place 206] next=666
+golemhunt 86 dx=4 walls=none cd=0 ret=true pos=206 enemy=209 HP=500 ecd=0 now=HUNTING [place 206] next=666
+golemhunt 86 dx=4 walls=none cd=6 ret=true pos=206 enemy=209 HP=500 ecd=6 now=HUNTING [place 206] next=666
+golemhunt 86 dx=7 walls=none cd=0 ret=true pos=205 enemy=184 HP=500 ecd=20 now=HUNTING [place 184] next=666
+golemhunt 86 dx=7 walls=none cd=6 ret=true pos=206 enemy=212 HP=500 ecd=6 now=HUNTING [place 206] next=666
+golemhunt 86 dx=7 walls=col cd=0 ret=true pos=205 enemy=212 HP=500 ecd=0 now=WANDERING [teleParticles true] next=142
+golemhunt 86 dx=7 walls=col cd=6 ret=true pos=205 enemy=212 HP=500 ecd=6 now=WANDERING [teleParticles true] next=142
+golemwander 91 target=far walls=none scd=0 ret=true pos=126 now=294 tele=false time=100 [place 126] next=208
+golemwander 91 target=far walls=none scd=5 ret=true pos=126 now=294 tele=false time=100 [place 126] next=208
+golemwander 91 target=far walls=box scd=0 ret=true pos=105 now=294 tele=true time=200 [teleParticles true] next=208
+golemwander 91 target=far walls=box scd=5 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 91 target=self walls=none scd=0 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 91 target=self walls=none scd=5 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 91 target=self walls=box scd=0 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 91 target=self walls=box scd=5 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 91 target=none walls=none scd=0 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 91 target=none walls=none scd=5 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 91 target=none walls=box scd=0 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 91 target=none walls=box scd=5 ret=true pos=105 now=88 tele=false time=100 [] next=938
+golemwander 92 target=far walls=none scd=0 ret=true pos=126 now=294 tele=false time=100 [place 126] next=196
+golemwander 92 target=far walls=none scd=5 ret=true pos=126 now=294 tele=false time=100 [place 126] next=196
+golemwander 92 target=far walls=box scd=0 ret=true pos=105 now=294 tele=true time=200 [teleParticles true] next=196
+golemwander 92 target=far walls=box scd=5 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemwander 92 target=self walls=none scd=0 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemwander 92 target=self walls=none scd=5 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemwander 92 target=self walls=box scd=0 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemwander 92 target=self walls=box scd=5 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemwander 92 target=none walls=none scd=0 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemwander 92 target=none walls=none scd=5 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemwander 92 target=none walls=box scd=0 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemwander 92 target=none walls=box scd=5 ret=true pos=105 now=138 tele=false time=100 [] next=521
+golemact 101 target=open ret=true pos=252 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 252] next=606
+golemact 101 target=hero ret=true pos=98 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 98] next=214
+golemact 101 target=corner ret=true pos=21 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 21] next=606
+golemact 102 target=open ret=true pos=252 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 252] next=825
+golemact 102 target=hero ret=true pos=143 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 143] next=712
+golemact 102 target=corner ret=true pos=21 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 21] next=825
+golemact 103 target=open ret=true pos=252 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 252] next=717
+golemact 103 target=hero ret=true pos=377 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 377] next=708
+golemact 103 target=corner ret=true pos=21 tele=false scd=100 ecd=2 time=100 [teleParticles false;place 21] next=717
+monkcd Monk start=0.0 spend=-1.5 move=-1.5 walk=-2.1700000762939453
+monkcd Monk start=4.5 spend=3.0 move=3.0 walk=2.3299999237060547
+monkcd Monk start=7.25 spend=5.75 move=5.75 walk=5.079999923706055
+monkcd Senior start=0.0 spend=-1.5 move=-1.5 walk=-3.8299999237060547
+monkcd Senior start=4.5 spend=3.0 move=3.0 walk=0.6700000166893005
+monkcd Senior start=7.25 spend=5.75 move=5.75 walk=3.4200000762939453
+monkdef Monk focus=0 paralysed=0 state=SLEEPING def=30
+monkdef Monk focus=0 paralysed=0 state=HUNTING def=30
+monkdef Monk focus=0 paralysed=1 state=SLEEPING def=0
+monkdef Monk focus=0 paralysed=1 state=HUNTING def=0
+monkdef Monk focus=1 paralysed=0 state=SLEEPING def=30
+monkdef Monk focus=1 paralysed=0 state=HUNTING def=1000000
+monkdef Monk focus=1 paralysed=1 state=SLEEPING def=0
+monkdef Monk focus=1 paralysed=1 state=HUNTING def=0
+monkdef Senior focus=0 paralysed=0 state=SLEEPING def=30
+monkdef Senior focus=0 paralysed=0 state=HUNTING def=30
+monkdef Senior focus=0 paralysed=1 state=SLEEPING def=0
+monkdef Senior focus=0 paralysed=1 state=HUNTING def=0
+monkdef Senior focus=1 paralysed=0 state=SLEEPING def=30
+monkdef Senior focus=1 paralysed=0 state=HUNTING def=1000000
+monkdef Senior focus=1 paralysed=1 state=SLEEPING def=0
+monkdef Senior focus=1 paralysed=1 state=HUNTING def=0
+monkparry 111 focus=0 verb=blocked cd=0.0 buffs= [] next=527
+monkparry 111 focus=1 verb=parried cd=6.336766719818115 buffs= [] next=212
+monkparry 112 focus=0 verb=blocked cd=0.0 buffs= [] next=871
+monkparry 112 focus=1 verb=parried cd=6.663835525512695 buffs= [] next=760
+monkparry 113 focus=0 verb=blocked cd=0.0 buffs= [] next=408
+monkparry 113 focus=1 verb=parried cd=6.225208282470703 buffs= [] next=741
+monkparry 114 focus=0 verb=blocked cd=0.0 buffs= [] next=496
+monkparry 114 focus=1 verb=parried cd=6.400818824768066 buffs= [] next=230
+monkact 121 Monk start=0.0 ret=true pos=273 cd=-1.6700000762939453 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=850
+monkact 121 Monk start=2.0 ret=true pos=273 cd=0.3299999237060547 buffs= state=HUNTING [place 273] next=850
+monkact 121 Senior start=0.0 ret=true pos=273 cd=-3.3299999237060547 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=850
+monkact 121 Senior start=2.0 ret=true pos=273 cd=-1.3299999237060547 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=850
+monkact 122 Monk start=0.0 ret=true pos=273 cd=-1.6700000762939453 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=453
+monkact 122 Monk start=2.0 ret=true pos=273 cd=0.3299999237060547 buffs= state=HUNTING [place 273] next=453
+monkact 122 Senior start=0.0 ret=true pos=273 cd=-3.3299999237060547 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=453
+monkact 122 Senior start=2.0 ret=true pos=273 cd=-1.3299999237060547 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=453
+monkact 123 Monk start=0.0 ret=true pos=273 cd=-1.6700000762939453 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=814
+monkact 123 Monk start=2.0 ret=true pos=273 cd=0.3299999237060547 buffs= state=HUNTING [place 273] next=814
+monkact 123 Senior start=0.0 ret=true pos=273 cd=-3.3299999237060547 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=814
+monkact 123 Senior start=2.0 ret=true pos=273 cd=-1.3299999237060547 buffs=Focus:0 state=HUNTING [place 273;status Focused] next=814
+wzap 131 on=rat dy=3 ret=true HP=486 buffs= time=100 [status 14] next=986
+wzap 131 on=rat dy=1 ret=true HP=487 buffs= time=100 [status 13] next=137
+wzap 131 on=hero dy=3 ret=true HP=149 buffs=Degrade:3000 time=100 [status Degraded;glog ** Your equipment feels weaker!;status 16] next=612
+wzap 131 on=hero dy=1 ret=true HP=384 buffs= time=100 [status 16] next=14
+wzap 132 on=rat dy=3 ret=true HP=486 buffs= time=100 [status 14] next=213
+wzap 132 on=rat dy=1 ret=true HP=487 buffs= time=100 [status 13] next=337
+wzap 132 on=hero dy=3 ret=true HP=150 buffs=Degrade:3000 time=100 [status Degraded;glog ** Your equipment feels weaker!;status 15] next=838
+wzap 132 on=hero dy=1 ret=true HP=385 buffs= time=100 [status 15] next=516
+wzap 133 on=rat dy=3 ret=true HP=487 buffs= time=100 [status 13] next=882
+wzap 133 on=rat dy=1 ret=true HP=485 buffs= time=100 [status 15] next=757
+wzap 133 on=hero dy=3 ret=true HP=152 buffs=Degrade:3000 time=100 [status Degraded;glog ** Your equipment feels weaker!;status 13] next=281
+wzap 133 on=hero dy=1 ret=true HP=384 buffs= time=100 [status 16] next=56
+wzap 134 on=rat dy=3 ret=true HP=485 buffs= time=100 [status 15] next=987
+wzap 134 on=rat dy=1 ret=true HP=485 buffs= time=100 [status 15] next=520
+wzap 134 on=hero dy=3 ret=true HP=386 buffs= time=100 [status 14] next=810
+wzap 134 on=hero dy=1 ret=true HP=385 buffs= time=100 [status 15] next=982
+wzap 135 on=rat dy=3 ret=true HP=485 buffs= time=100 [status 15] next=564
+wzap 135 on=rat dy=1 ret=true HP=487 buffs= time=100 [status 13] next=588
+wzap 135 on=hero dy=3 ret=true HP=385 buffs= time=100 [status 15] next=516
+wzap 135 on=hero dy=1 ret=true HP=385 buffs= time=100 [status 15] next=158
+wzap 136 on=rat dy=3 ret=true HP=485 buffs= time=100 [status 15] next=255
+wzap 136 on=rat dy=1 ret=true HP=487 buffs= time=100 [status 13] next=393
+wzap 136 on=hero dy=3 ret=true HP=147 buffs=Degrade:3000 time=100 [status Degraded;glog ** Your equipment feels weaker!;status 18] next=752
+wzap 136 on=hero dy=1 ret=true HP=384 buffs= time=100 [status 16] next=325
+wreach 2,2 walls=none canAttack=true
+wreach 3,2 walls=none canAttack=true
+wreach 4,2 walls=none canAttack=true
+wreach 5,2 walls=none canAttack=true
+wreach 6,2 walls=none canAttack=true
+wreach 7,2 walls=none canAttack=true
+wreach 8,2 walls=none canAttack=true
+wreach 9,2 walls=none canAttack=true
+wreach 2,3 walls=none canAttack=true
+wreach 3,3 walls=none canAttack=true
+wreach 4,3 walls=none canAttack=true
+wreach 5,3 walls=none canAttack=true
+wreach 6,3 walls=none canAttack=true
+wreach 7,3 walls=none canAttack=true
+wreach 8,3 walls=none canAttack=true
+wreach 9,3 walls=none canAttack=true
+wreach 2,4 walls=none canAttack=true
+wreach 3,4 walls=none canAttack=true
+wreach 4,4 walls=none canAttack=true
+wreach 5,4 walls=none canAttack=true
+wreach 6,4 walls=none canAttack=true
+wreach 7,4 walls=none canAttack=true
+wreach 8,4 walls=none canAttack=true
+wreach 9,4 walls=none canAttack=true
+wreach 2,5 walls=none canAttack=true
+wreach 3,5 walls=none canAttack=true
+wreach 4,5 walls=none canAttack=true
+wreach 6,5 walls=none canAttack=true
+wreach 7,5 walls=none canAttack=true
+wreach 8,5 walls=none canAttack=true
+wreach 9,5 walls=none canAttack=true
+wreach 2,6 walls=none canAttack=true
+wreach 3,6 walls=none canAttack=true
+wreach 4,6 walls=none canAttack=true
+wreach 5,6 walls=none canAttack=true
+wreach 6,6 walls=none canAttack=true
+wreach 7,6 walls=none canAttack=true
+wreach 8,6 walls=none canAttack=true
+wreach 9,6 walls=none canAttack=true
+wreach 2,7 walls=none canAttack=true
+wreach 3,7 walls=none canAttack=true
+wreach 4,7 walls=none canAttack=true
+wreach 5,7 walls=none canAttack=true
+wreach 6,7 walls=none canAttack=true
+wreach 7,7 walls=none canAttack=true
+wreach 8,7 walls=none canAttack=true
+wreach 9,7 walls=none canAttack=true
+wreach 2,8 walls=none canAttack=true
+wreach 3,8 walls=none canAttack=true
+wreach 4,8 walls=none canAttack=true
+wreach 5,8 walls=none canAttack=true
+wreach 6,8 walls=none canAttack=true
+wreach 7,8 walls=none canAttack=true
+wreach 8,8 walls=none canAttack=true
+wreach 9,8 walls=none canAttack=true
+wreach 2,9 walls=none canAttack=true
+wreach 3,9 walls=none canAttack=true
+wreach 4,9 walls=none canAttack=true
+wreach 5,9 walls=none canAttack=true
+wreach 6,9 walls=none canAttack=true
+wreach 7,9 walls=none canAttack=true
+wreach 8,9 walls=none canAttack=true
+wreach 9,9 walls=none canAttack=true
+wreach 2,2 walls=6,5 canAttack=true
+wreach 3,2 walls=6,5 canAttack=true
+wreach 4,2 walls=6,5 canAttack=true
+wreach 5,2 walls=6,5 canAttack=true
+wreach 6,2 walls=6,5 canAttack=true
+wreach 7,2 walls=6,5 canAttack=true
+wreach 8,2 walls=6,5 canAttack=true
+wreach 9,2 walls=6,5 canAttack=true
+wreach 2,3 walls=6,5 canAttack=true
+wreach 3,3 walls=6,5 canAttack=true
+wreach 4,3 walls=6,5 canAttack=true
+wreach 5,3 walls=6,5 canAttack=true
+wreach 6,3 walls=6,5 canAttack=true
+wreach 7,3 walls=6,5 canAttack=true
+wreach 8,3 walls=6,5 canAttack=true
+wreach 9,3 walls=6,5 canAttack=true
+wreach 2,4 walls=6,5 canAttack=true
+wreach 3,4 walls=6,5 canAttack=true
+wreach 4,4 walls=6,5 canAttack=true
+wreach 5,4 walls=6,5 canAttack=true
+wreach 6,4 walls=6,5 canAttack=true
+wreach 7,4 walls=6,5 canAttack=true
+wreach 8,4 walls=6,5 canAttack=false
+wreach 9,4 walls=6,5 canAttack=false
+wreach 2,5 walls=6,5 canAttack=true
+wreach 3,5 walls=6,5 canAttack=true
+wreach 4,5 walls=6,5 canAttack=true
+wreach 7,5 walls=6,5 canAttack=false
+wreach 8,5 walls=6,5 canAttack=false
+wreach 9,5 walls=6,5 canAttack=false
+wreach 2,6 walls=6,5 canAttack=true
+wreach 3,6 walls=6,5 canAttack=true
+wreach 4,6 walls=6,5 canAttack=true
+wreach 5,6 walls=6,5 canAttack=true
+wreach 6,6 walls=6,5 canAttack=true
+wreach 7,6 walls=6,5 canAttack=true
+wreach 8,6 walls=6,5 canAttack=false
+wreach 9,6 walls=6,5 canAttack=false
+wreach 2,7 walls=6,5 canAttack=true
+wreach 3,7 walls=6,5 canAttack=true
+wreach 4,7 walls=6,5 canAttack=true
+wreach 5,7 walls=6,5 canAttack=true
+wreach 6,7 walls=6,5 canAttack=true
+wreach 7,7 walls=6,5 canAttack=true
+wreach 8,7 walls=6,5 canAttack=true
+wreach 9,7 walls=6,5 canAttack=true
+wreach 2,8 walls=6,5 canAttack=true
+wreach 3,8 walls=6,5 canAttack=true
+wreach 4,8 walls=6,5 canAttack=true
+wreach 5,8 walls=6,5 canAttack=true
+wreach 6,8 walls=6,5 canAttack=true
+wreach 7,8 walls=6,5 canAttack=true
+wreach 8,8 walls=6,5 canAttack=true
+wreach 9,8 walls=6,5 canAttack=true
+wreach 2,9 walls=6,5 canAttack=true
+wreach 3,9 walls=6,5 canAttack=true
+wreach 4,9 walls=6,5 canAttack=true
+wreach 5,9 walls=6,5 canAttack=true
+wreach 6,9 walls=6,5 canAttack=true
+wreach 7,9 walls=6,5 canAttack=true
+wreach 8,9 walls=6,5 canAttack=true
+wreach 9,9 walls=6,5 canAttack=true
+wreach 2,2 walls=5,7+6,6+4,6 canAttack=true
+wreach 3,2 walls=5,7+6,6+4,6 canAttack=true
+wreach 4,2 walls=5,7+6,6+4,6 canAttack=true
+wreach 5,2 walls=5,7+6,6+4,6 canAttack=true
+wreach 6,2 walls=5,7+6,6+4,6 canAttack=true
+wreach 7,2 walls=5,7+6,6+4,6 canAttack=true
+wreach 8,2 walls=5,7+6,6+4,6 canAttack=true
+wreach 9,2 walls=5,7+6,6+4,6 canAttack=true
+wreach 2,3 walls=5,7+6,6+4,6 canAttack=true
+wreach 3,3 walls=5,7+6,6+4,6 canAttack=true
+wreach 4,3 walls=5,7+6,6+4,6 canAttack=true
+wreach 5,3 walls=5,7+6,6+4,6 canAttack=true
+wreach 6,3 walls=5,7+6,6+4,6 canAttack=true
+wreach 7,3 walls=5,7+6,6+4,6 canAttack=true
+wreach 8,3 walls=5,7+6,6+4,6 canAttack=true
+wreach 9,3 walls=5,7+6,6+4,6 canAttack=true
+wreach 2,4 walls=5,7+6,6+4,6 canAttack=true
+wreach 3,4 walls=5,7+6,6+4,6 canAttack=true
+wreach 4,4 walls=5,7+6,6+4,6 canAttack=true
+wreach 5,4 walls=5,7+6,6+4,6 canAttack=true
+wreach 6,4 walls=5,7+6,6+4,6 canAttack=true
+wreach 7,4 walls=5,7+6,6+4,6 canAttack=true
+wreach 8,4 walls=5,7+6,6+4,6 canAttack=true
+wreach 9,4 walls=5,7+6,6+4,6 canAttack=true
+wreach 2,5 walls=5,7+6,6+4,6 canAttack=true
+wreach 3,5 walls=5,7+6,6+4,6 canAttack=true
+wreach 4,5 walls=5,7+6,6+4,6 canAttack=true
+wreach 6,5 walls=5,7+6,6+4,6 canAttack=true
+wreach 7,5 walls=5,7+6,6+4,6 canAttack=true
+wreach 8,5 walls=5,7+6,6+4,6 canAttack=true
+wreach 9,5 walls=5,7+6,6+4,6 canAttack=true
+wreach 2,6 walls=5,7+6,6+4,6 canAttack=true
+wreach 3,6 walls=5,7+6,6+4,6 canAttack=false
+wreach 5,6 walls=5,7+6,6+4,6 canAttack=true
+wreach 7,6 walls=5,7+6,6+4,6 canAttack=false
+wreach 8,6 walls=5,7+6,6+4,6 canAttack=true
+wreach 9,6 walls=5,7+6,6+4,6 canAttack=true
+wreach 2,7 walls=5,7+6,6+4,6 canAttack=false
+wreach 3,7 walls=5,7+6,6+4,6 canAttack=false
+wreach 4,7 walls=5,7+6,6+4,6 canAttack=false
+wreach 6,7 walls=5,7+6,6+4,6 canAttack=false
+wreach 7,7 walls=5,7+6,6+4,6 canAttack=false
+wreach 8,7 walls=5,7+6,6+4,6 canAttack=false
+wreach 9,7 walls=5,7+6,6+4,6 canAttack=false
+wreach 2,8 walls=5,7+6,6+4,6 canAttack=false
+wreach 3,8 walls=5,7+6,6+4,6 canAttack=false
+wreach 4,8 walls=5,7+6,6+4,6 canAttack=true
+wreach 5,8 walls=5,7+6,6+4,6 canAttack=false
+wreach 6,8 walls=5,7+6,6+4,6 canAttack=true
+wreach 7,8 walls=5,7+6,6+4,6 canAttack=false
+wreach 8,8 walls=5,7+6,6+4,6 canAttack=false
+wreach 9,8 walls=5,7+6,6+4,6 canAttack=false
+wreach 2,9 walls=5,7+6,6+4,6 canAttack=false
+wreach 3,9 walls=5,7+6,6+4,6 canAttack=false
+wreach 4,9 walls=5,7+6,6+4,6 canAttack=true
+wreach 5,9 walls=5,7+6,6+4,6 canAttack=false
+wreach 6,9 walls=5,7+6,6+4,6 canAttack=true
+wreach 7,9 walls=5,7+6,6+4,6 canAttack=false
+wreach 8,9 walls=5,7+6,6+4,6 canAttack=false
+wreach 9,9 walls=5,7+6,6+4,6 canAttack=false
+succproc 141 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=567
+succproc 141 charmed=1 hp=80 dmg=3 ret=3 HP=80 buffs=Barrier:0 shield=8 tbuffs=Charm:500 obj=false ign=false [status 8] next=832
+succproc 141 charmed=1 hp=79 dmg=0 ret=0 HP=80 buffs=Barrier:0 shield=4 tbuffs=Charm:500 obj=false ign=false [status 1;status 4] next=832
+succproc 141 charmed=1 hp=78 dmg=0 ret=0 HP=80 buffs=Barrier:0 shield=3 tbuffs=Charm:500 obj=false ign=false [status 2;status 3] next=832
+succproc 141 charmed=1 hp=76 dmg=0 ret=0 HP=80 buffs=Barrier:0 shield=1 tbuffs=Charm:500 obj=false ign=false [status 4;status 1] next=832
+succproc 141 charmed=1 hp=70 dmg=3 ret=3 HP=78 buffs= shield=- tbuffs=Charm:500 obj=false ign=false [status 5] next=832
+succproc 141 charmed=1 hp=50 dmg=10 ret=10 HP=65 buffs= shield=- tbuffs=Charm:500 obj=false ign=false [status 5] next=832
+succproc 141 charmed=1 hp=72 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs=Charm:500 obj=false ign=false [status 5] next=832
+succproc 142 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=639
+succproc 143 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=693
+succproc 144 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=464
+succproc 145 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=755
+succproc 146 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=957
+succproc 147 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=66
+succproc 148 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs=Charm:500 obj=true ign=true [status Charmed] next=879
+succproc 149 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=942
+succproc 150 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=989
+succproc 151 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=428
+succproc 152 charmed=0 hp=80 dmg=3 ret=3 HP=80 buffs= shield=- tbuffs= obj=false ign=false [] next=220
+succblink 151 case=open ret=true pos=110 cd=6 time=-100 [place 110] next=428
+succblink 151 case=taken ret=true pos=109 cd=6 time=-100 [place 109] next=428
+succblink 151 case=wall ret=true pos=109 cd=6 time=-100 [place 109] next=428
+succblink 151 case=chasm ret=true pos=130 cd=5 time=-100 [place 130] next=205
+succblink 151 case=pit ret=false pos=105 cd=6 time=0 [] next=428
+succblink 151 case=close ret=true pos=106 cd=-1 time=0 [] next=625
+succblink 151 case=far ret=true pos=106 cd=-1 time=0 [] next=625
+succblink 151 case=diag ret=true pos=189 cd=6 time=-100 [place 189] next=428
+succblink 151 case=cooldown ret=true pos=106 cd=2 time=0 [] next=625
+succblink 151 case=rooted ret=false pos=105 cd=-1 time=0 [] next=625
+succblink 151 case=blind ret=true pos=106 cd=-1 time=0 [] next=625
+succblink 152 case=open ret=true pos=110 cd=5 time=-100 [place 110] next=220
+succblink 152 case=taken ret=true pos=109 cd=5 time=-100 [place 109] next=220
+succblink 152 case=wall ret=true pos=109 cd=5 time=-100 [place 109] next=220
+succblink 152 case=chasm ret=true pos=90 cd=6 time=-100 [place 90] next=275
+succblink 152 case=pit ret=false pos=105 cd=5 time=0 [] next=220
+succblink 152 case=close ret=true pos=106 cd=-1 time=0 [] next=460
+succblink 152 case=far ret=true pos=106 cd=-1 time=0 [] next=460
+succblink 152 case=diag ret=true pos=189 cd=5 time=-100 [place 189] next=220
+succblink 152 case=cooldown ret=true pos=106 cd=2 time=0 [] next=460
+succblink 152 case=rooted ret=false pos=105 cd=-1 time=0 [] next=460
+succblink 152 case=blind ret=true pos=106 cd=-1 time=0 [] next=460
+succblink 153 case=open ret=true pos=110 cd=6 time=-100 [place 110] next=741
+succblink 153 case=taken ret=true pos=109 cd=6 time=-100 [place 109] next=741
+succblink 153 case=wall ret=true pos=109 cd=6 time=-100 [place 109] next=741
+succblink 153 case=chasm ret=true pos=109 cd=5 time=-100 [place 109] next=18
+succblink 153 case=pit ret=false pos=105 cd=6 time=0 [] next=741
+succblink 153 case=close ret=true pos=106 cd=-1 time=0 [] next=481
+succblink 153 case=far ret=true pos=106 cd=-1 time=0 [] next=481
+succblink 153 case=diag ret=true pos=189 cd=6 time=-100 [place 189] next=741
+succblink 153 case=cooldown ret=true pos=106 cd=2 time=0 [] next=481
+succblink 153 case=rooted ret=false pos=105 cd=-1 time=0 [] next=481
+succblink 153 case=blind ret=true pos=106 cd=-1 time=0 [] next=481
+succblink 154 case=open ret=true pos=110 cd=6 time=-100 [place 110] next=224
+succblink 154 case=taken ret=true pos=109 cd=6 time=-100 [place 109] next=224
+succblink 154 case=wall ret=true pos=109 cd=6 time=-100 [place 109] next=224
+succblink 154 case=chasm ret=true pos=111 cd=4 time=-100 [place 111] next=275
+succblink 154 case=pit ret=false pos=105 cd=6 time=0 [] next=224
+succblink 154 case=close ret=true pos=106 cd=-1 time=0 [] next=758
+succblink 154 case=far ret=true pos=106 cd=-1 time=0 [] next=758
+succblink 154 case=diag ret=true pos=189 cd=6 time=-100 [place 189] next=224
+succblink 154 case=cooldown ret=true pos=106 cd=2 time=0 [] next=758
+succblink 154 case=rooted ret=false pos=105 cd=-1 time=0 [] next=758
+succblink 154 case=blind ret=true pos=106 cd=-1 time=0 [] next=758

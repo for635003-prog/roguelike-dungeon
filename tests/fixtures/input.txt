@@ -1,0 +1,1076 @@
+catch 4 true
+catch 82 true
+== a wheel turn before any hover is at the centre of the screen
+hover 240,160
+in scroll 0 1 -> true
+frame
+S scroll 1 at 240,160
+hover 240,160
+== a tap on an area: down, up, click
+in down 10 20 0 0 -> true
+frame
+A down #1 DOWN p0 b0 10,20 s10,20
+kbd false false
+in up 12 22 0 0 -> true
+frame
+A up #1 UP p0 b0 12,22 s10,20
+A click #1 UP p0 b0 12,22 s10,20
+kbd false false
+== drag ticks: a nil event per move, onDrag for the area that holds the pointer
+in down 10 10 0 0 -> true
+frame
+A down #2 DOWN p0 b0 10,10 s10,10
+kbd false false
+in drag 20 20 0 -> true
+frame
+A drag #2 DOWN p0 b0 20,20 s10,10
+L got null
+kbd false false
+in drag 150 30 0 -> true
+in drag 160 40 0 -> true
+frame
+A drag #2 DOWN p0 b0 150,30 s10,10
+L got null
+kbd false false
+A drag #2 DOWN p0 b0 160,40 s10,10
+L got null
+kbd false false
+in up 170 40 0 0 -> true
+frame
+A up #2 UP p0 b0 170,40 s10,10
+L got #2 UP p0 b0 170,40 s10,10
+kbd false false
+== drags queued before the down is processed are dropped
+in down 10 10 0 0 -> true
+in drag 20 20 0 -> true
+in up 30 30 0 0 -> true
+frame
+A down #3 DOWN p0 b0 10,10 s10,10
+kbd false false
+A up #3 UP p0 b0 30,30 s10,10
+A click #3 UP p0 b0 30,30 s10,10
+kbd false false
+in drag 20 20 0 -> true
+frame
+== a second down on a pressed pointer is a drag tick
+in down 10 10 0 0 -> true
+frame
+L got #4 DOWN p0 b0 10,10 s10,10
+A down #4 DOWN p0 b0 10,10 s10,10
+kbd false false
+in down 15 15 0 0 -> true
+frame
+L got null
+A drag #4 DOWN p0 b0 15,15 s10,10
+kbd false false
+in up 15 15 0 0 -> true
+frame
+L got #4 UP p0 b0 15,15 s10,10
+A up #4 UP p0 b0 15,15 s10,10
+A click #4 UP p0 b0 15,15 s10,10
+kbd false false
+== cancel: the pointer goes up without a click
+in down 10 10 0 0 -> true
+frame
+A down #5 DOWN p0 b0 10,10 s10,10
+kbd false false
+in cancel 10 10 0 0 -> true
+frame
+A up #5 CANCEL p0 b0 10,10 s10,10
+kbd false false
+in cancel 10 10 0 0 -> true
+frame
+A up #6 CANCEL p0 b0 10,10 s10,10
+kbd false false
+== cancel outside the area
+in down 10 10 0 0 -> true
+frame
+A down #7 DOWN p0 b0 10,10 s10,10
+kbd false false
+in cancel 300 10 0 0 -> true
+frame
+A up #7 CANCEL p0 b0 300,10 s10,10
+kbd false false
+== an up with no down reaches every listener
+in up 10 10 3 0 -> true
+frame
+A up #8 UP p3 b0 10,10 s10,10
+L got #8 UP p3 b0 10,10 s10,10
+kbd false false
+== two pointers at once
+in down 10 10 0 0 -> true
+in down 210 10 1 0 -> true
+frame
+L got #9 DOWN p0 b0 10,10 s10,10
+A down #9 DOWN p0 b0 10,10 s10,10
+kbd false false
+L got #10 DOWN p1 b0 210,10 s210,10
+B down #10 DOWN p1 b0 210,10 s210,10
+kbd false false
+in drag 220 20 1 -> true
+frame
+L got null
+B drag #10 DOWN p1 b0 220,20 s210,10
+A drag #9 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 20 20 0 0 -> true
+frame
+L got #9 UP p0 b0 20,20 s10,10
+B up #9 UP p0 b0 20,20 s10,10
+A up #9 UP p0 b0 20,20 s10,10
+A click #9 UP p0 b0 20,20 s10,10
+kbd false false
+in up 220 20 1 0 -> true
+frame
+L got #10 UP p1 b0 220,20 s210,10
+B up #10 UP p1 b0 220,20 s210,10
+kbd false false
+== presses off the screen are dropped
+in down 481 10 0 0 -> true
+in down -1 10 0 0 -> true
+in down 10 321 0 0 -> true
+in down 10 -1 0 0 -> true
+in down 480 320 0 0 -> true
+frame
+kbd false false
+in up 480 320 0 0 -> true
+frame
+kbd false false
+== the newest area hears first and a down stops the older ones
+in down 60 60 0 0 -> true
+frame
+B down #11 DOWN p0 b0 60,60 s60,60
+kbd false false
+in up 60 60 0 0 -> true
+frame
+B up #11 UP p0 b0 60,60 s60,60
+B click #11 UP p0 b0 60,60 s60,60
+kbd false false
+in down 10 10 1 0 -> true
+frame
+A down #12 DOWN p1 b0 10,10 s10,10
+kbd false false
+in up 10 10 1 0 -> true
+frame
+A up #12 UP p1 b0 10,10 s10,10
+A click #12 UP p1 b0 10,10 s10,10
+kbd false false
+== release over a newer area: it hears the up, the older one clicks
+in down 10 10 0 0 -> true
+frame
+A down #13 DOWN p0 b0 10,10 s10,10
+kbd false false
+in drag 150 10 0 -> true
+frame
+A drag #13 DOWN p0 b0 150,10 s10,10
+L got null
+kbd false false
+in up 150 10 0 0 -> true
+frame
+B up #13 UP p0 b0 150,10 s10,10
+A up #13 UP p0 b0 150,10 s10,10
+A click #13 UP p0 b0 150,10 s10,10
+kbd false false
+== NEVER_BLOCK lets the event through
+in down 10 10 0 0 -> true
+frame
+B down #14 DOWN p0 b0 10,10 s10,10
+A down #14 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+B up #14 UP p0 b0 10,10 s10,10
+B click #14 UP p0 b0 10,10 s10,10
+A up #14 UP p0 b0 10,10 s10,10
+A click #14 UP p0 b0 10,10 s10,10
+kbd false false
+== inactive areas: ALWAYS_BLOCK still blocks, BLOCK_WHEN_ACTIVE does not
+in down 10 10 0 0 -> true
+frame
+A down #15 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+A up #15 UP p0 b0 10,10 s10,10
+A click #15 UP p0 b0 10,10 s10,10
+kbd false false
+in down 10 10 0 0 -> true
+frame
+kbd false false
+in up 10 10 0 0 -> true
+frame
+kbd false false
+in down 200 10 0 0 -> true
+frame
+L got #16 DOWN p0 b0 200,10 s200,10
+kbd false false
+in up 200 10 0 0 -> true
+frame
+L got #16 UP p0 b0 200,10 s200,10
+kbd false false
+== a window's button that closes it takes the whole tap; in an inactive window it does not
+in down 10 10 0 0 -> true
+frame
+CANCEL down #17 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+CANCEL up #17 UP p0 b0 10,10 s10,10
+CANCEL click #17 UP p0 b0 10,10 s10,10
+kbd false false
+in down 10 10 0 0 -> true
+frame
+ITEM down #18 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+ITEM up #18 UP p0 b0 10,10 s10,10
+ITEM click #18 UP p0 b0 10,10 s10,10
+kbd false false
+in down 10 10 0 0 -> true
+frame
+ITEM down #19 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+ITEM up #19 UP p0 b0 10,10 s10,10
+ITEM click #19 UP p0 b0 10,10 s10,10
+kbd false false
+== a listener that answers true stops the event
+in down 10 10 0 0 -> true
+frame
+L got #20 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+L got #20 UP p0 b0 10,10 s10,10
+kbd false false
+== hovers start and end, and a handled hover ends the hover underneath
+in move 10 10 -> true
+frame
+A hoverstart #21 HOVER p-1 b-1 10,10 s10,10
+in move 60 10 -> true
+frame
+B hoverstart #22 HOVER p-1 b-1 60,10 s60,10
+A hoverend #22 HOVER p-1 b-1 60,10 s60,10 h
+in move 120 10 -> true
+frame
+in move 300 10 -> true
+frame
+B hoverend #23 HOVER p-1 b-1 300,10 s300,10
+in move 10 10 -> true
+in move 60 10 -> true
+in move 300 10 -> true
+frame
+A hoverstart #24 HOVER p-1 b-1 10,10 s10,10
+B hoverstart #25 HOVER p-1 b-1 60,10 s60,10
+A hoverend #25 HOVER p-1 b-1 60,10 s60,10 h
+B hoverend #26 HOVER p-1 b-1 300,10 s300,10
+== a press that destroys an older area: it is skipped at once
+in down 10 10 0 0 -> true
+frame
+B down #27 DOWN p0 b0 10,10 s10,10
+L got #27 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+B up #27 UP p0 b0 10,10 s10,10
+B click #27 UP p0 b0 10,10 s10,10
+L got #27 UP p0 b0 10,10 s10,10
+kbd false false
+== an area made while a press is dispatched hears only the next one
+in down 10 10 0 0 -> true
+frame
+A down #28 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+C up #28 UP p0 b0 10,10 s10,10
+A up #28 UP p0 b0 10,10 s10,10
+A click #28 UP p0 b0 10,10 s10,10
+kbd false false
+in down 10 10 1 0 -> true
+frame
+C down #29 DOWN p1 b0 10,10 s10,10
+kbd false false
+in up 10 10 1 0 -> true
+frame
+C up #29 UP p1 b0 10,10 s10,10
+C click #29 UP p1 b0 10,10 s10,10
+kbd false false
+== givePointerPriority moves an older area to the front
+in down 10 10 0 0 -> true
+frame
+A down #30 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+A up #30 UP p0 b0 10,10 s10,10
+A click #30 UP p0 b0 10,10 s10,10
+kbd false false
+== reset forgets the press: no click
+in down 10 10 0 0 -> true
+frame
+A down #31 DOWN p0 b0 10,10 s10,10
+kbd false false
+in up 10 10 0 0 -> true
+frame
+A up #31 UP p0 b0 10,10 s10,10
+kbd false false
+== a zoomed, offset and scrolled camera
+in down 140 60 0 0 -> true
+frame
+L got #32 DOWN p0 b0 140,60 s140,60
+A down #32 DOWN p0 b0 140,60 s140,60
+kbd false false
+in up 140 60 0 0 -> true
+frame
+L got #32 UP p0 b0 140,60 s140,60
+A up #32 UP p0 b0 140,60 s140,60
+A click #32 UP p0 b0 140,60 s140,60
+kbd false false
+in down 99 60 1 0 -> true
+frame
+L got #33 DOWN p1 b0 99,60 s99,60
+kbd false false
+in up 99 60 1 0 -> true
+frame
+L got #33 UP p1 b0 99,60 s99,60
+kbd false false
+in down 200 60 2 0 -> true
+frame
+L got #34 DOWN p2 b0 200,60 s200,60
+kbd false false
+in up 200 60 2 0 -> true
+frame
+L got #34 UP p2 b0 200,60 s200,60
+kbd false false
+in down 159 89 3 0 -> true
+frame
+L got #35 DOWN p3 b0 159,89 s159,89
+A down #35 DOWN p3 b0 159,89 s159,89
+kbd false false
+in up 159 89 3 0 -> true
+frame
+L got #35 UP p3 b0 159,89 s159,89
+A up #35 UP p3 b0 159,89 s159,89
+A click #35 UP p3 b0 159,89 s159,89
+kbd false false
+in down 299 109 4 0 -> true
+in down 300 109 5 0 -> true
+frame
+L got #36 DOWN p4 b0 299,109 s299,109
+kbd false false
+L got #37 DOWN p5 b0 300,109 s300,109
+kbd false false
+in up 299 109 4 0 -> true
+in up 300 109 5 0 -> true
+frame
+L got #36 UP p4 b0 299,109 s299,109
+kbd false false
+L got #37 UP p5 b0 300,109 s300,109
+kbd false false
+== a PointerArea over a scaled target visual
+in down 45 45 0 0 -> true
+frame
+T down #38 DOWN p0 b0 45,45 s45,45
+kbd false false
+in up 45 45 0 0 -> true
+frame
+T up #38 UP p0 b0 45,45 s45,45
+T click #38 UP p0 b0 45,45 s45,45
+kbd false false
+in down 55 45 1 0 -> true
+frame
+kbd false false
+in up 55 45 1 0 -> true
+frame
+kbd false false
+== scroll areas: the newest first, a hit stops the wheel
+in move 60 10 -> true
+frame
+Q hoverstart #39 HOVER p-1 b-1 60,10 s60,10
+in scroll 0 1 -> true
+in scroll 0 -2.5 -> true
+frame
+Q scroll 1 at 60,10
+Q scroll -2.5 at 60,10
+in move 10 10 -> true
+frame
+Q hoverend #40 HOVER p-1 b-1 10,10 s10,10
+R hoverstart #40 HOVER p-1 b-1 10,10 s10,10
+in scroll 0 1 -> true
+frame
+R scroll 1 at 10,10
+in move 300 10 -> true
+frame
+R hoverend #41 HOVER p-1 b-1 300,10 s300,10
+in scroll 1 0 -> true
+frame
+S scroll 0 at 300,10
+in move 60 10 -> true
+frame
+R hoverstart #42 HOVER p-1 b-1 60,10 s60,10
+in scroll 0 1 -> true
+frame
+R scroll 1 at 60,10
+in scroll 0 1 -> true
+frame
+in scroll 0 1 -> true
+frame
+R scroll 1 at 60,10
+in down 60 10 0 0 -> true
+in up 60 10 0 0 -> true
+frame
+R down #43 DOWN p0 b0 60,10 s60,10
+kbd false false
+R up #43 UP p0 b0 60,10 s60,10
+R click #43 UP p0 b0 60,10 s60,10
+kbd false false
+== a hover at 0,0 reads as the centre
+in move 0 0 -> true
+frame
+hover 240,160
+in scroll 0 1 -> true
+frame
+S scroll 1 at 240,160
+== unbound keys are refused, bound ones reach the newest listener first
+in keydown 51 -> false
+frame
+in keydown 51 -> true
+in keyup 51 -> true
+in keydown 39 -> false
+in keydown 66 -> true
+in keydown 4 -> true
+in keydown 300 -> false
+frame
+K2 key 51 true
+K2 key 51 false
+K2 key 66 true
+K2 key 4 true
+in keydown 4 -> true
+in keydown 82 -> true
+in keydown 58 -> true
+in keydown 66 -> true
+frame
+K2 key 4 true
+K2 key 82 true
+K2 key 58 true
+K2 key 66 true
+== every key is bound while a binding is being picked
+in keydown 39 -> true
+in keydown 0 -> true
+in keydown 255 -> true
+in keydown 256 -> false
+in keydown 999 -> false
+in keydown 1000 -> true
+in keydown -1 -> false
+frame
+K key 39 true
+K key 0 true
+K key 255 true
+K key 1000 true
+== mouse buttons 4 and 5 are keys only when bound
+in down 10 10 0 3 -> true
+in up 10 10 0 3 -> true
+in down 10 10 0 4 -> true
+frame
+in down 10 10 0 3 -> true
+in up 10 10 0 3 -> true
+in cancel 10 10 0 4 -> true
+frame
+K key 1003 true
+K key 1003 false
+K key 1004 false
+== keys bound to clicks press the controller pointer where the cursor is
+in move 30 40 -> true
+frame
+A hoverstart #44 HOVER p-1 b-1 30,40 s30,40
+L got #44 HOVER p-1 b-1 30,40 s30,40 h
+in keydown 105 -> true
+frame
+frame
+A down #45 DOWN p19 b0 30,40 s30,40
+kbd false false
+in move 35 45 -> true
+frame
+L got #46 HOVER p-1 b-1 35,45 s35,45 h
+frame
+A drag #45 DOWN p19 b0 35,45 s30,40
+L got null
+kbd false false
+in keyup 105 -> true
+frame
+frame
+A up #45 UP p19 b0 35,45 s30,40
+A click #45 UP p19 b0 35,45 s30,40
+kbd false false
+in keydown 104 -> true
+in keyup 104 -> true
+frame
+frame
+A down #47 DOWN p19 b1 35,45 s35,45
+kbd false false
+A up #47 UP p19 b1 35,45 s35,45
+A click #47 UP p19 b1 35,45 s35,45
+kbd false false
+in keydown 107 -> true
+frame
+K key 107 true
+frame
+A down #48 DOWN p19 b0 35,45 s35,45
+kbd false false
+in keyup 107 -> true
+frame
+K key 107 false
+frame
+A up #48 UP p19 b0 35,45 s35,45
+A click #48 UP p19 b0 35,45 s35,45
+kbd false false
+== the controller pointer: moves read its position, updates hover as pointer 10000
+in move 50 60 -> true
+frame
+A hoverstart #49 HOVER p-1 b-1 50,60 s50,60
+ctrlpointer true true
+ctrlpos 50,60
+frame
+ctrlpos 70,80
+hover 70,80
+hover 90,100
+in move 5 5 -> true
+frame
+A hoverend #50 HOVER p-1 b-1 90,100 s90,100
+ctrlpointer false true
+hover 90,100
+in down 10 10 0 0 -> true
+in up 10 10 0 0 -> true
+frame
+A down #51 DOWN p0 b0 10,10 s10,10
+kbd false false
+A up #51 UP p0 b0 10,10 s10,10
+A click #51 UP p0 b0 10,10 s10,10
+kbd false false
+ctrlpointer false false
+== processors added later hear first; a true answer stops the chain
+P2 touchDown 10 10 0 0
+in down 10 10 0 0 -> true
+P2 keyDown 51
+in keydown 51 -> true
+P2 keyDown 39
+in keydown 39 -> true
+P2 scrolled 0 1
+in scroll 0 1 -> true
+P2 mouseMoved 3 4
+in move 3 4 -> true
+frame
+P1 touchDown 10 10 0 0
+in down 10 10 0 0 -> true
+P1 touchUp 10 10 0 0
+in up 10 10 0 0 -> true
+P1 touchDragged 1 2 0
+in drag 1 2 0 -> true
+P1 touchCancelled 1 2 0 0
+in cancel 1 2 0 0 -> true
+P1 keyDown 51
+in keydown 51 -> true
+P1 keyUp 39
+in keyup 39 -> false
+P1 mouseMoved 6 7
+in move 6 7 -> true
+P1 scrolled 0 -1
+in scroll 0 -1 -> true
+frame
+L got #52 HOVER p-1 b-1 6,7 s6,7
+L got #53 DOWN p0 b0 10,10 s10,10
+kbd false false
+L got #53 UP p0 b0 10,10 s10,10
+kbd false false
+L got #54 CANCEL p0 b0 1,2 s1,2
+kbd false false
+K key 51 true
+S scroll -1 at 90,100
+== actions, default bindings and key names
+gameaction 0 none
+gameaction 1 back
+gameaction 2 left_click
+gameaction 3 right_click
+gameaction 4 middle_click
+gameaction 5 n
+gameaction 6 w
+gameaction 7 s
+gameaction 8 e
+gameaction 9 nw
+gameaction 10 ne
+gameaction 11 sw
+gameaction 12 se
+gameaction 13 wait_or_pickup
+gameaction 14 inventory
+gameaction 15 inventory_selector
+gameaction 16 quickslot_selector
+gameaction 17 quickslot_1
+gameaction 18 quickslot_2
+gameaction 19 quickslot_3
+gameaction 20 quickslot_4
+gameaction 21 quickslot_5
+gameaction 22 quickslot_6
+gameaction 23 bag_1
+gameaction 24 bag_2
+gameaction 25 bag_3
+gameaction 26 bag_4
+gameaction 27 bag_5
+gameaction 28 examine
+gameaction 29 wait
+gameaction 30 rest
+gameaction 31 tag_attack
+gameaction 32 tag_action
+gameaction 33 tag_loot
+gameaction 34 tag_resume
+gameaction 35 cycle
+gameaction 36 hero_info
+gameaction 37 journal
+gameaction 38 zoom_in
+gameaction 39 zoom_out
+total 40
+defaults 111=back 67=back 51=n 29=w 47=s 32=e 62=wait_or_pickup 19=n 21=w 20=s 22=e 152=n 148=w 146=s 150=e 151=nw 153=ne 145=sw 147=se 149=wait_or_pickup 34=inventory 37=inventory 8=quickslot_1 9=quickslot_2 10=quickslot_3 11=quickslot_4 12=quickslot_5 13=quickslot_6 131=bag_1 132=bag_2 133=bag_3 134=bag_4 135=bag_5 33=examine 54=rest 45=tag_attack 61=cycle 52=tag_action 31=tag_loot 66=tag_loot 46=tag_resume 36=hero_info 38=journal 81=zoom_in 70=zoom_in 69=zoom_out
+controllerdefaults 108=back 109=journal 105=left_click 107=left_click 104=right_click 1019=tag_action 1021=tag_loot 1020=tag_resume 1022=cycle 106=wait_or_pickup 103=zoom_in 102=zoom_out 96=tag_attack 97=examine 99=quickslot_selector 100=inventory_selector
+bindings 111=back 67=back 51=n 29=w 47=s 32=e 62=wait_or_pickup 19=n 21=w 20=s 22=e 152=n 148=w 146=s 150=e 151=nw 153=ne 145=sw 147=se 149=wait_or_pickup 34=inventory 37=inventory 8=quickslot_1 9=quickslot_2 10=quickslot_3 11=quickslot_4 12=quickslot_5 13=quickslot_6 131=bag_1 132=bag_2 133=bag_3 134=bag_4 135=bag_5 33=examine 54=rest 45=tag_attack 61=cycle 52=tag_action 31=tag_loot 66=tag_loot 46=tag_resume 36=hero_info 38=journal 81=zoom_in 70=zoom_in 69=zoom_out
+controller 108=back 109=journal 105=left_click 107=left_click 104=right_click 1019=tag_action 1021=tag_loot 1020=tag_resume 1022=cycle 106=wait_or_pickup 103=zoom_in 102=zoom_out 96=tag_attack 97=examine 99=quickslot_selector 100=inventory_selector
+keysfor none - - 0 0
+keysfor back 111,67 108 111 108
+keysfor left_click - 105,107 0 105
+keysfor right_click - 104 0 104
+keysfor middle_click - - 0 0
+keysfor n 51,19,152 - 51 0
+keysfor w 29,21,148 - 29 0
+keysfor s 47,20,146 - 47 0
+keysfor e 32,22,150 - 32 0
+keysfor nw 151 - 151 0
+keysfor ne 153 - 153 0
+keysfor sw 145 - 145 0
+keysfor se 147 - 147 0
+keysfor wait_or_pickup 62,149 106 62 106
+keysfor inventory 34,37 - 34 0
+keysfor inventory_selector - 100 0 100
+keysfor quickslot_selector - 99 0 99
+keysfor quickslot_1 8 - 8 0
+keysfor quickslot_2 9 - 9 0
+keysfor quickslot_3 10 - 10 0
+keysfor quickslot_4 11 - 11 0
+keysfor quickslot_5 12 - 12 0
+keysfor quickslot_6 13 - 13 0
+keysfor bag_1 131 - 131 0
+keysfor bag_2 132 - 132 0
+keysfor bag_3 133 - 133 0
+keysfor bag_4 134 - 134 0
+keysfor bag_5 135 - 135 0
+keysfor examine 33 97 33 97
+keysfor wait - - 0 0
+keysfor rest 54 - 54 0
+keysfor tag_attack 45 96 45 96
+keysfor tag_action 52 1019 52 1019
+keysfor tag_loot 31,66 1021 31 1021
+keysfor tag_resume 46 1020 46 1020
+keysfor cycle 61 1022 61 1022
+keysfor hero_info 36 - 36 0
+keysfor journal 38 109 38 109
+keysfor zoom_in 81,70 103 81 103
+keysfor zoom_out 69 102 69 102
+isbound -1 false
+isbound 0 false
+isbound 4 true
+isbound 51 true
+isbound 66 true
+isbound 82 true
+isbound 105 true
+isbound 255 false
+isbound 256 false
+isbound 999 false
+isbound 1000 false
+isbound 1003 false
+isbound 1019 true
+isbound 5000 false
+action 4 back
+action 51 n
+action 66 tag_loot
+action 82 inventory
+action 105 left_click
+action 39 none
+action 58 none
+action 1019 tag_action
+action 1003 none
+iskbd 0 true true
+iskbd 1 true false
+iskbd 51 true false
+iskbd 95 true false
+iskbd 96 false true
+iskbd 110 false true
+iskbd 111 true false
+iskbd 1018 true false
+iskbd 1019 false true
+iskbd 1022 false true
+iskbd 1023 true false
+keyname 0 None
+keyname 4 Back
+keyname 29 A
+keyname 51 W
+keyname 66 Enter
+keyname 67 Backspc
+keyname 81 +
+keyname 96 A Button
+keyname 97 B Button
+keyname 99 X Button
+keyname 100 Y Button
+keyname 102 L1 Button
+keyname 104 L2 Button
+keyname 105 R2 Button
+keyname 112 Delete
+keyname 255 null
+keyname 1003 Mouse 4
+keyname 1004 Mouse 5
+keyname 1019 Up
+keyname 1020 Down
+keyname 1021 Left
+keyname 1022 Right
+keyname 1023 IllegalArgumentException keycode cannot be greater than 255, keycode: 1023
+keyname -1 IllegalArgumentException keycode cannot be negative, keycode: -1
+keyname 256 IllegalArgumentException keycode cannot be greater than 255, keycode: 256
+keyname 96 Cross Button
+keyname 97 Circle Button
+keyname 99 Square Button
+keyname 100 Triangle Button
+keyname 102 L1 Button
+keyname 1019 Up
+keyname 96 A Button
+keyname 102 Left Bumper
+keyname 103 Right Bumper
+keyname 104 Left Trigger
+keyname 105 Right Trigger
+keyname 1022 Right
+keyname 96 A Button
+keyname 102 L1 Button
+keystr -1 IllegalArgumentException keycode cannot be negative, keycode: -1
+keystr 0 Unknown 0
+keystr 1 Soft Left 1
+keystr 2 Soft Right 2
+keystr 3 Home 3
+keystr 4 Back 4
+keystr 5 Call 5
+keystr 6 End Call 6
+keystr 7 0 7
+keystr 8 1 8
+keystr 9 2 9
+keystr 10 3 10
+keystr 11 4 11
+keystr 12 5 12
+keystr 13 6 13
+keystr 14 7 14
+keystr 15 8 15
+keystr 16 9 16
+keystr 17 * 17
+keystr 18 # 18
+keystr 19 Up 19
+keystr 20 Down 20
+keystr 21 Left 21
+keystr 22 Right 22
+keystr 23 Center 23
+keystr 24 Volume Up 24
+keystr 25 Volume Down 25
+keystr 26 Power 26
+keystr 27 Camera 27
+keystr 28 Clear 28
+keystr 29 A 29
+keystr 30 B 30
+keystr 31 C 31
+keystr 32 D 32
+keystr 33 E 33
+keystr 34 F 34
+keystr 35 G 35
+keystr 36 H 36
+keystr 37 I 37
+keystr 38 J 38
+keystr 39 K 39
+keystr 40 L 40
+keystr 41 M 41
+keystr 42 N 42
+keystr 43 O 43
+keystr 44 P 44
+keystr 45 Q 45
+keystr 46 R 46
+keystr 47 S 47
+keystr 48 T 48
+keystr 49 U 49
+keystr 50 V 50
+keystr 51 W 51
+keystr 52 X 52
+keystr 53 Y 53
+keystr 54 Z 54
+keystr 55 , 55
+keystr 56 . 56
+keystr 57 L-Alt 57
+keystr 58 R-Alt 58
+keystr 59 L-Shift 59
+keystr 60 R-Shift 60
+keystr 61 Tab 61
+keystr 62 Space 62
+keystr 63 SYM 63
+keystr 64 Explorer 64
+keystr 65 Envelope 65
+keystr 66 Enter 66
+keystr 67 Delete 67
+keystr 68 ` 68
+keystr 69 - 69
+keystr 70 = 70
+keystr 71 [ 71
+keystr 72 ] 72
+keystr 73 \ 73
+keystr 74 ; 74
+keystr 75 ' 75
+keystr 76 / 76
+keystr 77 @ 77
+keystr 78 Num 78
+keystr 79 Headset Hook 79
+keystr 80 Focus 80
+keystr 81 Plus 81
+keystr 82 Menu 82
+keystr 83 Notification 83
+keystr 84 Search 84
+keystr 85 Play/Pause 85
+keystr 86 Stop Media 86
+keystr 87 Next Media 87
+keystr 88 Prev Media 88
+keystr 89 Rewind 89
+keystr 90 Fast Forward 90
+keystr 91 Mute 91
+keystr 92 Page Up 92
+keystr 93 Page Down 93
+keystr 94 PICTSYMBOLS 94
+keystr 95 SWITCH_CHARSET 95
+keystr 96 A Button 96
+keystr 97 B Button 97
+keystr 98 C Button 98
+keystr 99 X Button 99
+keystr 100 Y Button 100
+keystr 101 Z Button 101
+keystr 102 L1 Button 102
+keystr 103 R1 Button 103
+keystr 104 L2 Button 104
+keystr 105 R2 Button 105
+keystr 106 Left Thumb 106
+keystr 107 Right Thumb 107
+keystr 108 Start 108
+keystr 109 Select 109
+keystr 110 Button Mode 110
+keystr 111 Escape 111
+keystr 112 Forward Delete 112
+keystr 113 null
+keystr 114 null
+keystr 115 Caps Lock 115
+keystr 116 Scroll Lock 116
+keystr 117 null
+keystr 118 null
+keystr 119 null
+keystr 120 Print 120
+keystr 121 Pause 121
+keystr 122 null
+keystr 123 End 123
+keystr 124 Insert 124
+keystr 125 null
+keystr 126 null
+keystr 127 null
+keystr 128 null
+keystr 129 L-Ctrl 129
+keystr 130 R-Ctrl 130
+keystr 131 F1 131
+keystr 132 F2 132
+keystr 133 F3 133
+keystr 134 F4 134
+keystr 135 F5 135
+keystr 136 F6 136
+keystr 137 F7 137
+keystr 138 F8 138
+keystr 139 F9 139
+keystr 140 F10 140
+keystr 141 F11 141
+keystr 142 F12 142
+keystr 143 Num Lock 143
+keystr 144 Numpad 0 144
+keystr 145 Numpad 1 145
+keystr 146 Numpad 2 146
+keystr 147 Numpad 3 147
+keystr 148 Numpad 4 148
+keystr 149 Numpad 5 149
+keystr 150 Numpad 6 150
+keystr 151 Numpad 7 151
+keystr 152 Numpad 8 152
+keystr 153 Numpad 9 153
+keystr 154 Num / 154
+keystr 155 Num * 155
+keystr 156 Num - 156
+keystr 157 Num + 157
+keystr 158 Num . 158
+keystr 159 Num , 159
+keystr 160 Num Enter 160
+keystr 161 Num = 161
+keystr 162 Num ( 162
+keystr 163 Num ) 163
+keystr 164 null
+keystr 165 null
+keystr 166 null
+keystr 167 null
+keystr 168 null
+keystr 169 null
+keystr 170 null
+keystr 171 null
+keystr 172 null
+keystr 173 null
+keystr 174 null
+keystr 175 null
+keystr 176 null
+keystr 177 null
+keystr 178 null
+keystr 179 null
+keystr 180 null
+keystr 181 null
+keystr 182 null
+keystr 183 F13 183
+keystr 184 F14 184
+keystr 185 F15 185
+keystr 186 F16 186
+keystr 187 F17 187
+keystr 188 F18 188
+keystr 189 F19 189
+keystr 190 F20 190
+keystr 191 F21 191
+keystr 192 F22 192
+keystr 193 F23 193
+keystr 194 F24 194
+keystr 195 null
+keystr 196 null
+keystr 197 null
+keystr 198 null
+keystr 199 null
+keystr 200 null
+keystr 201 null
+keystr 202 null
+keystr 203 null
+keystr 204 null
+keystr 205 null
+keystr 206 null
+keystr 207 null
+keystr 208 null
+keystr 209 null
+keystr 210 null
+keystr 211 null
+keystr 212 null
+keystr 213 null
+keystr 214 null
+keystr 215 null
+keystr 216 null
+keystr 217 null
+keystr 218 null
+keystr 219 null
+keystr 220 null
+keystr 221 null
+keystr 222 null
+keystr 223 null
+keystr 224 null
+keystr 225 null
+keystr 226 null
+keystr 227 null
+keystr 228 null
+keystr 229 null
+keystr 230 null
+keystr 231 null
+keystr 232 null
+keystr 233 null
+keystr 234 null
+keystr 235 null
+keystr 236 null
+keystr 237 null
+keystr 238 null
+keystr 239 null
+keystr 240 null
+keystr 241 null
+keystr 242 null
+keystr 243 : 243
+keystr 244 null
+keystr 245 null
+keystr 246 null
+keystr 247 null
+keystr 248 null
+keystr 249 null
+keystr 250 null
+keystr 251 null
+keystr 252 null
+keystr 253 null
+keystr 254 null
+keystr 255 null
+keystr 256 IllegalArgumentException keycode cannot be greater than 255, keycode: 256
+keyvalue -1
+== keybinds.dat keeps only what differs from the defaults
+bindings 111=back 67=back 51=n 29=w 47=s 32=e 62=wait_or_pickup 19=n 21=w 20=s 22=e 152=n 148=w 146=s 150=e 151=nw 153=ne 145=sw 147=se 149=wait_or_pickup 34=inventory 37=inventory 8=quickslot_1 9=quickslot_2 10=quickslot_3 11=quickslot_4 12=quickslot_5 13=quickslot_6 131=bag_1 132=bag_2 133=bag_3 134=bag_4 135=bag_5 33=examine 54=rest 45=tag_attack 61=cycle 52=tag_action 31=tag_loot 66=tag_loot 46=tag_resume 36=hero_info 38=journal 81=zoom_in 70=zoom_in 69=zoom_out
+controller 108=back 109=journal 105=left_click 107=left_click 104=right_click 1019=tag_action 1021=tag_loot 1020=tag_resume 1022=cycle 106=wait_or_pickup 103=zoom_in 102=zoom_out 96=tag_attack 97=examine 99=quickslot_selector 100=inventory_selector
+bindings 111=back 67=back 51=n 29=w 47=s 32=e 62=wait_or_pickup 19=n 21=w 20=s 22=e 152=n 148=w 146=s 150=e 151=nw 153=ne 145=sw 147=se 149=wait_or_pickup 34=inventory 37=inventory 8=quickslot_1 9=quickslot_2 10=quickslot_3 11=quickslot_4 12=quickslot_5 13=quickslot_6 131=bag_1 132=bag_2 133=bag_3 134=bag_4 135=bag_5 33=examine 54=rest 45=tag_attack 61=cycle 52=tag_action 31=tag_loot 66=tag_loot 46=tag_resume 36=hero_info 38=journal 81=zoom_in 70=zoom_in 69=zoom_out
+controller 108=back 109=journal 105=left_click 107=left_click 104=right_click 1019=tag_action 1021=tag_loot 1020=tag_resume 1022=cycle 106=wait_or_pickup 103=zoom_in 102=zoom_out 96=tag_attack 97=examine 99=quickslot_selector 100=inventory_selector
+saved first_keys -
+saved second_keys -
+saved third_keys -
+saved first_keys_controller -
+saved second_keys_controller -
+saved third_keys_controller -
+bindings 111=w 67=back 29=w 21=w 47=s 20=s 146=s 32=e 22=e 150=e 151=nw 153=ne 145=sw 147=se 62=wait_or_pickup 149=wait_or_pickup 45=tag_attack 37=inventory 8=quickslot_1 9=quickslot_2 10=quickslot_3 11=quickslot_4 12=quickslot_5 13=quickslot_6 131=bag_1 132=bag_2 133=bag_3 134=bag_4 135=bag_5 33=examine 54=rest 52=tag_action 31=tag_loot 66=tag_loot 46=tag_resume 61=cycle 36=hero_info 38=journal 81=zoom_in 69=zoom_out
+controller 96=tag_attack 105=left_click 107=left_click 104=right_click 106=wait_or_pickup 100=inventory_selector 99=quickslot_selector 97=examine 1019=tag_action 1021=tag_loot 1020=tag_resume 1022=cycle 103=zoom_in 102=zoom_out
+keysfor none - - 0 0
+keysfor back 67 - 67 0
+keysfor left_click - 105,107 0 105
+keysfor right_click - 104 0 104
+keysfor middle_click - - 0 0
+keysfor n - - 0 0
+keysfor w 111,29,21 - 111 0
+keysfor s 47,20,146 - 47 0
+keysfor e 32,22,150 - 32 0
+keysfor nw 151 - 151 0
+keysfor ne 153 - 153 0
+keysfor sw 145 - 145 0
+keysfor se 147 - 147 0
+keysfor wait_or_pickup 62,149 106 62 106
+keysfor inventory 37 - 37 0
+keysfor inventory_selector - 100 0 100
+keysfor quickslot_selector - 99 0 99
+keysfor quickslot_1 8 - 8 0
+keysfor quickslot_2 9 - 9 0
+keysfor quickslot_3 10 - 10 0
+keysfor quickslot_4 11 - 11 0
+keysfor quickslot_5 12 - 12 0
+keysfor quickslot_6 13 - 13 0
+keysfor bag_1 131 - 131 0
+keysfor bag_2 132 - 132 0
+keysfor bag_3 133 - 133 0
+keysfor bag_4 134 - 134 0
+keysfor bag_5 135 - 135 0
+keysfor examine 33 97 33 97
+keysfor wait - - 0 0
+keysfor rest 54 - 54 0
+keysfor tag_attack 45 96 45 96
+keysfor tag_action 52 1019 52 1019
+keysfor tag_loot 31,66 1021 31 1021
+keysfor tag_resume 46 1020 46 1020
+keysfor cycle 61 1022 61 1022
+keysfor hero_info 36 - 36 0
+keysfor journal 38 - 38 0
+keysfor zoom_in 81 103 81 103
+keysfor zoom_out 69 102 69 102
+saved first_keys back=67 inventory=37 n=0 w=111
+saved second_keys back=0 inventory=0 n=0 w=29 zoom_in=0
+saved third_keys n=0 w=21
+saved first_keys_controller back=0 journal=0
+saved second_keys_controller -
+saved third_keys_controller -
+bindings 111=back 67=back 29=w 19=n 152=n 21=w 148=w 47=s 20=s 146=s 32=e 22=e 150=e 151=nw 153=ne 145=sw 147=se 62=wait_or_pickup 149=wait_or_pickup 34=inventory 37=inventory 8=quickslot_1 9=quickslot_2 10=quickslot_3 11=quickslot_4 12=quickslot_5 13=quickslot_6 131=bag_1 132=bag_2 133=bag_3 134=bag_4 135=bag_5 33=examine 54=rest 45=tag_attack 52=tag_action 31=tag_loot 66=tag_loot 46=tag_resume 61=cycle 36=hero_info 38=journal 81=zoom_in 70=zoom_in 69=zoom_out
+controller 108=back 105=left_click 107=left_click 104=right_click 106=wait_or_pickup 100=inventory_selector 99=quickslot_selector 97=examine 96=tag_attack 1019=tag_action 1021=tag_loot 1020=tag_resume 1022=cycle 109=journal 103=zoom_in 102=zoom_out
+saved first_keys n=19
+saved second_keys n=152
+saved third_keys n=0
+saved first_keys_controller -
+saved second_keys_controller -
+saved third_keys_controller -

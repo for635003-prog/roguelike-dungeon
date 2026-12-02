@@ -1,0 +1,315 @@
+mob 1 VaultRat HP=8 HT=8 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props= state=SLEEPING sprite=RatSprite prio=-20 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":8,"HT":8,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultSkeleton HP=25 HT=25 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,UNDEAD state=SLEEPING sprite=SkeletonSprite$Vault prio=-20 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultDM100 HP=20 HT=20 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ELECTRIC,INORGANIC state=SLEEPING sprite=DM100Sprite$Vault prio=-20 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultDM200 HP=80 HT=80 def=15 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,LARGE state=SLEEPING sprite=DM200Sprite$Vault prio=-20 next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":80,"vent_cooldown":0,"HT":80,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultShaman HP=35 HT=35 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props= state=SLEEPING sprite=ShamanSprite$Vault prio=-20 next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":35,"HT":35,"type":0,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultGhoul HP=45 HT=45 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=UNDEAD state=SLEEPING sprite=GhoulSprite prio=-20 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":45,"HT":45,"seen":false,"target":-1,"max_lvl":30,"partner_id":-2,"pos":0,"using_stealth":true,"times_downed":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultGolem HP=120 HT=120 def=15 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,LARGE state=SLEEPING sprite=GolemSprite prio=-20 next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"teleporting":false,"HP":120,"HT":120,"seen":false,"target":-1,"enemy_cooldown":0,"max_lvl":30,"pos":0,"self_cooldown":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultElemental$Fire HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=FIERY state=SLEEPING sprite=ElementalSprite$Fire prio=-20 next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultElemental$Frost HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ICY state=SLEEPING sprite=ElementalSprite$Frost prio=-20 next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultElemental$Shock HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ELECTRIC state=SLEEPING sprite=ElementalSprite$Shock prio=-20 next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 VaultBossElemental HP=600 HT=600 def=20 EXP=30 maxLvl=29 lootChance=0.0 loot=null props=BOSS state=SLEEPING sprite=VaultBossElementalSprite prio=-20 next=959 bundle={"swarm_time":3.4028234663852886E38,"elemental_form":"SHOCK","last_enemy_pos":-1,"prev_pos":-1,"sp_atk_cooldown":6,"HP":600,"HT":600,"env_atk_cooldown":13,"seen":false,"target":-1,"max_lvl":29,"pos":0,"sp_target_cell":-1,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","lightning_ofs":0}
+mob 1 VaultSentry HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE state=PASSIVE sprite=SentrySprite$VaultScan prio=-20 next=860 bundle={"scan_dirs_len":2,"prev_pos":-1,"HP":1,"scan_width":0,"HT":1,"seen":false,"cur_cooldown":1,"scan_dir_idx":0,"max_lvl":29,"pos":0,"warning":false,"id":0,"buffs":[],"state":"PASSIVE","scan_dirs_0":[5],"scan_dirs_1":[6,7],"swarm_time":3.4028234663852886E38,"after_shot_cooldown":1,"target":-1,"shots_fired":0,"using_stealth":false,"scan_length":0,"time":0,"shots":1,"recent_zaps":[]}
+mob 1 VaultLaser HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE state=PASSIVE sprite=SentrySprite$VaultLaser prio=-20 next=860 bundle={"laser_dirs":[9],"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"after_shot_cooldown":0,"HT":1,"seen":false,"target":-1,"cur_cooldown":0,"max_lvl":29,"laser_dir_idx":0,"pos":0,"shots_fired":0,"using_stealth":false,"warning":true,"time":0,"id":0,"buffs":[],"state":"PASSIVE","shots":1}
+mob 1 VaultTokenDoor HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,OBJECT state=PASSIVE sprite=VaultTokenDoorSprite prio=-20 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 1 VaultMirror HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,OBJECT state=PASSIVE sprite=VaultMirrorSprite prio=-20 next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 1 TormentedSpirit HP=1 HT=1 def=0 EXP=0 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC,UNDEAD state=SLEEPING sprite=TormentedSpiritSprite prio=-20 next=860 bundle={"swarm_time":3.4028234663852886E38,"level":0,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultRat HP=8 HT=8 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props= state=SLEEPING sprite=RatSprite prio=-20 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":8,"HT":8,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultSkeleton HP=25 HT=25 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,UNDEAD state=SLEEPING sprite=SkeletonSprite$Vault prio=-20 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultDM100 HP=20 HT=20 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ELECTRIC,INORGANIC state=SLEEPING sprite=DM100Sprite$Vault prio=-20 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultDM200 HP=80 HT=80 def=15 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,LARGE state=SLEEPING sprite=DM200Sprite$Vault prio=-20 next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":80,"vent_cooldown":0,"HT":80,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultShaman HP=35 HT=35 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props= state=SLEEPING sprite=ShamanSprite$Vault prio=-20 next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":35,"HT":35,"type":1,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultGhoul HP=45 HT=45 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=UNDEAD state=SLEEPING sprite=GhoulSprite prio=-20 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":45,"HT":45,"seen":false,"target":-1,"max_lvl":30,"partner_id":-2,"pos":0,"using_stealth":true,"times_downed":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultGolem HP=120 HT=120 def=15 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,LARGE state=SLEEPING sprite=GolemSprite prio=-20 next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"teleporting":false,"HP":120,"HT":120,"seen":false,"target":-1,"enemy_cooldown":0,"max_lvl":30,"pos":0,"self_cooldown":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultElemental$Fire HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=FIERY state=SLEEPING sprite=ElementalSprite$Fire prio=-20 next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultElemental$Frost HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ICY state=SLEEPING sprite=ElementalSprite$Frost prio=-20 next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultElemental$Shock HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ELECTRIC state=SLEEPING sprite=ElementalSprite$Shock prio=-20 next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 VaultBossElemental HP=600 HT=600 def=20 EXP=30 maxLvl=29 lootChance=0.0 loot=null props=BOSS state=SLEEPING sprite=VaultBossElementalSprite prio=-20 next=130 bundle={"swarm_time":3.4028234663852886E38,"elemental_form":"SHOCK","last_enemy_pos":-1,"prev_pos":-1,"sp_atk_cooldown":8,"HP":600,"HT":600,"env_atk_cooldown":12,"seen":false,"target":-1,"max_lvl":29,"pos":0,"sp_target_cell":-1,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","lightning_ofs":0}
+mob 2 VaultSentry HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE state=PASSIVE sprite=SentrySprite$VaultScan prio=-20 next=366 bundle={"scan_dirs_len":2,"prev_pos":-1,"HP":1,"scan_width":0,"HT":1,"seen":false,"cur_cooldown":1,"scan_dir_idx":0,"max_lvl":29,"pos":0,"warning":false,"id":0,"buffs":[],"state":"PASSIVE","scan_dirs_0":[5],"scan_dirs_1":[6,7],"swarm_time":3.4028234663852886E38,"after_shot_cooldown":1,"target":-1,"shots_fired":0,"using_stealth":false,"scan_length":0,"time":0,"shots":1,"recent_zaps":[]}
+mob 2 VaultLaser HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE state=PASSIVE sprite=SentrySprite$VaultLaser prio=-20 next=366 bundle={"laser_dirs":[9],"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"after_shot_cooldown":0,"HT":1,"seen":false,"target":-1,"cur_cooldown":0,"max_lvl":29,"laser_dir_idx":0,"pos":0,"shots_fired":0,"using_stealth":false,"warning":true,"time":0,"id":0,"buffs":[],"state":"PASSIVE","shots":1}
+mob 2 VaultTokenDoor HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,OBJECT state=PASSIVE sprite=VaultTokenDoorSprite prio=-20 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 2 VaultMirror HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,OBJECT state=PASSIVE sprite=VaultMirrorSprite prio=-20 next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 2 TormentedSpirit HP=1 HT=1 def=0 EXP=0 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC,UNDEAD state=SLEEPING sprite=TormentedSpiritSprite prio=-20 next=366 bundle={"swarm_time":3.4028234663852886E38,"level":0,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultRat HP=8 HT=8 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props= state=SLEEPING sprite=RatSprite prio=-20 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":8,"HT":8,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultSkeleton HP=25 HT=25 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,UNDEAD state=SLEEPING sprite=SkeletonSprite$Vault prio=-20 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultDM100 HP=20 HT=20 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ELECTRIC,INORGANIC state=SLEEPING sprite=DM100Sprite$Vault prio=-20 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultDM200 HP=80 HT=80 def=15 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,LARGE state=SLEEPING sprite=DM200Sprite$Vault prio=-20 next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":80,"vent_cooldown":0,"HT":80,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultShaman HP=35 HT=35 def=18 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props= state=SLEEPING sprite=ShamanSprite$Vault prio=-20 next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":35,"HT":35,"type":0,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultGhoul HP=45 HT=45 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=UNDEAD state=SLEEPING sprite=GhoulSprite prio=-20 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":45,"HT":45,"seen":false,"target":-1,"max_lvl":30,"partner_id":-2,"pos":0,"using_stealth":true,"times_downed":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultGolem HP=120 HT=120 def=15 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=INORGANIC,LARGE state=SLEEPING sprite=GolemSprite prio=-20 next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"teleporting":false,"HP":120,"HT":120,"seen":false,"target":-1,"enemy_cooldown":0,"max_lvl":30,"pos":0,"self_cooldown":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultElemental$Fire HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=FIERY state=SLEEPING sprite=ElementalSprite$Fire prio=-20 next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":3,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultElemental$Frost HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ICY state=SLEEPING sprite=ElementalSprite$Frost prio=-20 next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":3,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultElemental$Shock HP=60 HT=60 def=20 EXP=0 maxLvl=30 lootChance=1.0 loot=cls:DwarfToken props=ELECTRIC state=SLEEPING sprite=ElementalSprite$Shock prio=-20 next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":3,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 VaultBossElemental HP=600 HT=600 def=20 EXP=30 maxLvl=29 lootChance=0.0 loot=null props=BOSS state=SLEEPING sprite=VaultBossElementalSprite prio=-20 next=133 bundle={"swarm_time":3.4028234663852886E38,"elemental_form":"SHOCK","last_enemy_pos":-1,"prev_pos":-1,"sp_atk_cooldown":6,"HP":600,"HT":600,"env_atk_cooldown":10,"seen":false,"target":-1,"max_lvl":29,"pos":0,"sp_target_cell":-1,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","lightning_ofs":0}
+mob 3 VaultSentry HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE state=PASSIVE sprite=SentrySprite$VaultScan prio=-20 next=560 bundle={"scan_dirs_len":2,"prev_pos":-1,"HP":1,"scan_width":0,"HT":1,"seen":false,"cur_cooldown":1,"scan_dir_idx":0,"max_lvl":29,"pos":0,"warning":false,"id":0,"buffs":[],"state":"PASSIVE","scan_dirs_0":[5],"scan_dirs_1":[6,7],"swarm_time":3.4028234663852886E38,"after_shot_cooldown":1,"target":-1,"shots_fired":0,"using_stealth":false,"scan_length":0,"time":0,"shots":1,"recent_zaps":[]}
+mob 3 VaultLaser HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE state=PASSIVE sprite=SentrySprite$VaultLaser prio=-20 next=560 bundle={"laser_dirs":[9],"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"after_shot_cooldown":0,"HT":1,"seen":false,"target":-1,"cur_cooldown":0,"max_lvl":29,"laser_dir_idx":0,"pos":0,"shots_fired":0,"using_stealth":false,"warning":true,"time":0,"id":0,"buffs":[],"state":"PASSIVE","shots":1}
+mob 3 VaultTokenDoor HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,OBJECT state=PASSIVE sprite=VaultTokenDoorSprite prio=-20 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 3 VaultMirror HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,OBJECT state=PASSIVE sprite=VaultMirrorSprite prio=-20 next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 3 TormentedSpirit HP=1 HT=1 def=0 EXP=0 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC,UNDEAD state=SLEEPING sprite=TormentedSpiritSprite prio=-20 next=560 bundle={"swarm_time":3.4028234663852886E38,"level":0,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+roll 7 VaultRat dmg=3,3,3,1,1 acc=24 dr=0,0,0,0,1 loot=1.0 item=DwarfToken next=123
+roll 7 VaultSkeleton dmg=6,6,7,3,3 acc=24 dr=6,6,6,6,7 loot=1.0 item=DwarfToken next=123
+roll 7 VaultDM100 dmg=5,5,5,3,3 acc=25 dr=5,6,5,6,7 loot=1.0 item=DwarfToken next=123
+roll 7 VaultDM200 dmg=18,18,18,13,12 acc=28 dr=3,3,3,3,5 loot=1.0 item=DwarfToken next=123
+roll 7 VaultShaman dmg=16,16,16,9,8 acc=25 dr=7,7,7,8,9 loot=1.0 item=DwarfToken next=123
+roll 7 VaultGhoul dmg=19,19,19,17,17 acc=24 dr=1,2,1,2,3 loot=1.0 item=DwarfToken next=123
+roll 7 VaultGolem dmg=28,28,28,26,26 acc=28 dr=4,5,4,5,8 loot=1.0 item=DwarfToken next=123
+roll 7 VaultElemental$Fire dmg=23,23,23,21,21 acc=25 dr=2,2,2,2,3 loot=1.0 item=DwarfToken next=123
+roll 7 VaultElemental$Frost dmg=23,23,23,21,21 acc=25 dr=2,2,2,2,3 loot=1.0 item=DwarfToken next=123
+roll 7 VaultElemental$Shock dmg=23,23,23,21,21 acc=25 dr=2,2,2,2,3 loot=1.0 item=DwarfToken next=123
+roll 7 VaultBossElemental dmg=18,18,18,16,16 acc=28 dr=4,4,3,4,6 loot=0.0 item=- next=123
+roll 7 VaultSentry dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 loot=0.0 item=- next=949
+roll 7 VaultLaser dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 loot=0.0 item=- next=949
+roll 7 VaultTokenDoor dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 loot=0.0 item=- next=949
+roll 7 VaultMirror dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 loot=0.0 item=- next=949
+roll 7 TormentedSpirit dmg=22,22,22,17,16 acc=37 dr=0,0,0,0,0 loot=0.0 item=- next=967
+roll 8 VaultRat dmg=2,4,2,2,3 acc=24 dr=0,1,0,1,0 loot=1.0 item=DwarfToken next=463
+roll 8 VaultSkeleton dmg=5,8,4,6,6 acc=24 dr=6,7,5,8,4 loot=1.0 item=DwarfToken next=463
+roll 8 VaultDM100 dmg=4,7,3,5,5 acc=25 dr=5,6,5,7,4 loot=1.0 item=DwarfToken next=463
+roll 8 VaultDM200 dmg=15,22,14,17,18 acc=28 dr=3,4,2,6,1 loot=1.0 item=DwarfToken next=463
+roll 8 VaultShaman dmg=12,20,10,15,16 acc=25 dr=7,8,6,10,5 loot=1.0 item=DwarfToken next=463
+roll 8 VaultGhoul dmg=18,21,17,19,19 acc=24 dr=1,2,1,3,0 loot=1.0 item=DwarfToken next=463
+roll 8 VaultGolem dmg=27,29,26,27,28 acc=28 dr=5,7,3,9,1 loot=1.0 item=DwarfToken next=463
+roll 8 VaultElemental$Fire dmg=22,24,21,22,23 acc=25 dr=2,3,1,4,0 loot=1.0 item=DwarfToken next=463
+roll 8 VaultElemental$Frost dmg=22,24,21,22,23 acc=25 dr=2,3,1,4,0 loot=1.0 item=DwarfToken next=463
+roll 8 VaultElemental$Shock dmg=22,24,21,22,23 acc=25 dr=2,3,1,4,0 loot=1.0 item=DwarfToken next=463
+roll 8 VaultBossElemental dmg=22,24,21,22,23 acc=28 dr=4,6,3,8,1 loot=0.0 item=- next=463
+roll 8 VaultSentry dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 loot=0.0 item=- next=888
+roll 8 VaultLaser dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 loot=0.0 item=- next=888
+roll 8 VaultTokenDoor dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 loot=0.0 item=- next=888
+roll 8 VaultMirror dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 loot=0.0 item=- next=888
+roll 8 TormentedSpirit dmg=19,26,18,21,22 acc=37 dr=0,0,0,0,0 loot=0.0 item=- next=562
+restore VaultRat bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"HT":8,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultSkeleton bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"HT":25,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultDM100 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"HT":20,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultDM200 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"vent_cooldown":0,"HT":80,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultShaman bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"HT":35,"type":4,"seen":false,"target":-1,"max_lvl":30,"pos":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultGhoul bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"HT":45,"seen":false,"target":-1,"max_lvl":30,"partner_id":-2,"pos":0,"using_stealth":true,"times_downed":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultGolem bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"teleporting":false,"HP":3,"HT":120,"seen":false,"target":-1,"enemy_cooldown":0,"max_lvl":30,"pos":0,"self_cooldown":0,"using_stealth":true,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultElemental$Fire bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultElemental$Frost bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultElemental$Shock bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"invest_turns":0,"HP":3,"HT":60,"seen":false,"target":-1,"max_lvl":30,"pos":0,"summoned_ally":false,"using_stealth":true,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore VaultBossElemental bundle={"swarm_time":3.4028234663852886E38,"elemental_form":"FROST","last_enemy_pos":41,"prev_pos":-1,"sp_atk_cooldown":2,"HP":3,"HT":600,"env_atk_cooldown":3,"seen":false,"target":-1,"max_lvl":29,"pos":0,"sp_target_cell":40,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","lightning_ofs":1}
+restore VaultSentry bundle={"scan_dirs_len":2,"prev_pos":-1,"HP":3,"scan_width":45,"HT":1,"seen":false,"cur_cooldown":2,"scan_dir_idx":1,"max_lvl":29,"pos":0,"warning":true,"id":0,"buffs":[],"state":"PASSIVE","scan_dirs_0":[1,2],"scan_dirs_1":[3],"swarm_time":3.4028234663852886E38,"after_shot_cooldown":3,"target":-1,"shots_fired":1,"using_stealth":false,"scan_length":4.489999771118164,"time":0,"shots":2,"recent_zaps":[5,6]}
+restore VaultLaser bundle={"laser_dirs":[7],"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"after_shot_cooldown":3,"HT":1,"seen":false,"target":-1,"cur_cooldown":2,"max_lvl":29,"laser_dir_idx":0,"pos":0,"shots_fired":1,"using_stealth":false,"warning":true,"time":0,"id":0,"buffs":[],"state":"PASSIVE","shots":2}
+restore VaultTokenDoor bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+restore VaultMirror bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+restore TormentedSpirit bundle={"swarm_time":3.4028234663852886E38,"level":9,"prev_pos":-1,"HP":3,"HT":1,"seen":true,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+elemrandom 31 Frost,Shock,Fire,Fire,Fire,Fire,Fire,Fire,Fire,Frost,Fire,Fire,Frost,Fire,Frost,Frost,Shock,Fire,Frost,Fire next=507
+elemrandom 32 Fire,Fire,Shock,Shock,Shock,Frost,Frost,Shock,Fire,Frost,Fire,Frost,Shock,Shock,Frost,Fire,Shock,Frost,Frost,Shock next=78
+elemrandom 33 Fire,Fire,Frost,Frost,Fire,Shock,Frost,Fire,Frost,Frost,Fire,Fire,Frost,Frost,Frost,Fire,Fire,Frost,Frost,Fire next=983
+mirror 41 WARRIOR reward=BrokenSealx1 lvl=1 cursed=false known=true ided=true glyph=Potential next=307
+mirror 41 MAGE reward=MagesStaffx1 lvl=3 cursed=false known=true ench=Shocking ided=true next=307
+mirror 41 ROGUE reward=CloakOfShadowsx1 lvl=8 cursed=false known=true ided=true charge=10 next=307
+mirror 41 HUNTRESS reward=SpiritBowx1 lvl=6 cursed=false known=true ench=Shocking ided=true next=307
+mirror 41 DUELIST reward=MirrorSwordx1 lvl=3 cursed=false known=true ench=Shocking ided=true next=307
+mirror 41 CLERIC reward=HolyTomex1 lvl=8 cursed=false known=true ided=true charge=10 next=307
+mirror 42 WARRIOR reward=BrokenSealx1 lvl=1 cursed=false known=true ided=true glyph=Potential next=633
+mirror 42 MAGE reward=MagesStaffx1 lvl=3 cursed=false known=true ench=Blazing ided=true next=633
+mirror 42 ROGUE reward=CloakOfShadowsx1 lvl=8 cursed=false known=true ided=true charge=10 next=633
+mirror 42 HUNTRESS reward=SpiritBowx1 lvl=6 cursed=false known=true ench=Blazing ided=true next=633
+mirror 42 DUELIST reward=MirrorSwordx1 lvl=3 cursed=false known=true ench=Blazing ided=true next=633
+mirror 42 CLERIC reward=HolyTomex1 lvl=8 cursed=false known=true ided=true charge=10 next=633
+spirit 51 alive=false [glog ;glog -- Tormented Spirit: "Thank you...";drop ScaleArmorx1 lvl=0 cursed=false known=true glyph=AntiMagic 110;sprite drop;die;tint] next=132
+spirit 52 alive=false [glog ;glog -- Tormented Spirit: "Thank you...";drop PlateArmorx1 lvl=1 cursed=false known=true glyph=Swiftness 110;sprite drop;die;tint] next=116
+spirit 53 alive=false [glog ;glog -- Tormented Spirit: "Thank you...";drop Crossbowx1 lvl=1 cursed=false known=true ench=Blazing 110;sprite drop;die;tint] next=493
+spirit 54 alive=false [glog ;glog -- Tormented Spirit: "Thank you...";drop PlateArmorx1 lvl=0 cursed=false known=true glyph=AntiMagic 110;sprite drop;die;tint] next=461
+spirit 55 alive=false [glog ;glog -- Tormented Spirit: "Thank you...";drop ScaleArmorx1 lvl=1 cursed=false known=true glyph=Potential 110;sprite drop;die;tint] next=311
+spirit 56 alive=false [glog ;glog -- Tormented Spirit: "Thank you...";drop Greatswordx1 lvl=0 cursed=false known=true ench=Blocking 110;sprite drop;die;tint] next=328
+shaman 0 buffs=Weakness:2000
+shaman 1 buffs=Weakness:2000
+shaman 2 buffs=Vulnerable:2000
+shaman 3 buffs=Vulnerable:2000
+shaman 4 buffs=Hex:3000
+throw VaultTokenDoor [drop DwarfTokenx1 lvl=0 cursed=false known=false 131;sprite drop 110] defense=1000000 reset=true
+throw VaultMirror [drop DwarfTokenx1 lvl=0 cursed=false known=false 131;sprite drop 110] defense=1000000 reset=true
+bossdmg 61 FIRE hp=600 dmg=10 src=rat HP=590 form=FIRE chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=522
+bossdmg 62 FIRE hp=600 dmg=10 src=hero HP=590 form=FIRE chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=960
+bossdmg 63 FIRE hp=600 dmg=10 src=wand HP=598 form=FIRE chances=1.0,2.0,2.0 env=8 sp=4 target=-1 weak=false [glog ** The flames grow as the elemental absorbs most of your magic attack!;status 2] next=64
+bossdmg 64 FIRE hp=600 dmg=40 src=rat HP=560 form=FIRE chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=359
+bossdmg 65 FIRE hp=600 dmg=40 src=hero HP=560 form=FIRE chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=885
+bossdmg 66 FIRE hp=600 dmg=40 src=wand HP=590 form=FIRE chances=1.0,2.0,2.0 env=8 sp=4 target=-1 weak=false [glog ** The flames grow as the elemental absorbs most of your magic attack!;status 10] next=433
+bossdmg 67 FIRE hp=300 dmg=10 src=rat HP=290 form=FIRE chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=439
+bossdmg 68 FIRE hp=300 dmg=10 src=hero HP=290 form=FIRE chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=83
+bossdmg 69 FIRE hp=300 dmg=10 src=wand HP=298 form=FIRE chances=1.0,2.0,2.0 env=8 sp=4 target=-1 weak=false [glog ** The flames grow as the elemental absorbs most of your magic attack!;status 2] next=676
+bossdmg 70 FIRE hp=300 dmg=40 src=rat HP=260 form=FIRE chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=870
+bossdmg 71 FIRE hp=300 dmg=40 src=hero HP=260 form=FIRE chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=377
+bossdmg 72 FIRE hp=300 dmg=40 src=wand HP=290 form=FIRE chances=1.0,2.0,2.0 env=8 sp=4 target=-1 weak=false [glog ** The flames grow as the elemental absorbs most of your magic attack!;status 10] next=173
+bossdmg 73 FROST hp=600 dmg=10 src=rat HP=590 form=FROST chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=567
+bossdmg 74 FROST hp=600 dmg=10 src=hero HP=580 form=FROST chances=1.0,2.0,2.0 env=13 sp=6 target=-1 weak=true [glog ++ Your melee strike shatters some of the frost shell, dealing extra damage!;status 20] next=710
+bossdmg 75 FROST hp=600 dmg=10 src=wand HP=590 form=FROST chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=164
+bossdmg 76 FROST hp=600 dmg=40 src=rat HP=560 form=FROST chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=973
+bossdmg 77 FROST hp=600 dmg=40 src=hero HP=550 form=FROST chances=1.0,2.0,2.0 env=11 sp=3 target=-1 weak=true [glog ++ Your melee strike shatters some of the frost shell, dealing extra damage!;status 50] next=502
+bossdmg 78 FROST hp=600 dmg=40 src=wand HP=560 form=FROST chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=751
+bossdmg 79 FROST hp=300 dmg=10 src=rat HP=290 form=FROST chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=730
+bossdmg 80 FROST hp=300 dmg=10 src=hero HP=280 form=FROST chances=1.0,2.0,2.0 env=13 sp=6 target=-1 weak=true [glog ++ Your melee strike shatters some of the frost shell, dealing extra damage!;status 20] next=275
+bossdmg 81 FROST hp=300 dmg=10 src=wand HP=290 form=FROST chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=299
+bossdmg 82 FROST hp=300 dmg=40 src=rat HP=260 form=FROST chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=927
+bossdmg 83 FROST hp=300 dmg=40 src=hero HP=250 form=FROST chances=1.0,2.0,2.0 env=11 sp=3 target=-1 weak=true [glog ++ Your melee strike shatters some of the frost shell, dealing extra damage!;status 50] next=171
+bossdmg 84 FROST hp=300 dmg=40 src=wand HP=260 form=FROST chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=596
+bossdmg 85 SHOCK hp=600 dmg=10 src=rat HP=598 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 2] next=68
+bossdmg 86 SHOCK hp=600 dmg=10 src=hero HP=598 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 2] next=790
+bossdmg 87 SHOCK hp=600 dmg=10 src=wand HP=580 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=6 target=-1 weak=true [glog ++ The magic disrupts the elemental's electric field, dealing extra damage!;status 20] next=562
+bossdmg 88 SHOCK hp=600 dmg=40 src=rat HP=590 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=244
+bossdmg 89 SHOCK hp=600 dmg=40 src=hero HP=590 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=135
+bossdmg 90 SHOCK hp=600 dmg=40 src=wand HP=550 form=SHOCK chances=1.0,2.0,2.0 env=11 sp=3 target=-1 weak=true [glog ++ The magic disrupts the elemental's electric field, dealing extra damage!;status 50] next=659
+bossdmg 91 SHOCK hp=300 dmg=10 src=rat HP=298 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 2] next=208
+bossdmg 92 SHOCK hp=300 dmg=10 src=hero HP=298 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 2] next=196
+bossdmg 93 SHOCK hp=300 dmg=10 src=wand HP=280 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=6 target=-1 weak=true [glog ++ The magic disrupts the elemental's electric field, dealing extra damage!;status 20] next=406
+bossdmg 94 SHOCK hp=300 dmg=40 src=rat HP=290 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=533
+bossdmg 95 SHOCK hp=300 dmg=40 src=hero HP=290 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=140
+bossdmg 96 SHOCK hp=300 dmg=40 src=wand HP=250 form=SHOCK chances=1.0,2.0,2.0 env=11 sp=3 target=-1 weak=true [glog ++ The magic disrupts the elemental's electric field, dealing extra damage!;status 50] next=548
+firewall 101 hero=10,14 hp=600 dir=-1 cells=121,142,163,184,205,226,247,268,289,310 steps=120,141,162,183,204,225,246,267,288,309|119,140,161,182,203,224,245,266,287,308|118,139,160,181,202,223,244,265,286,307 heroHP=200 buffs=- q=0 next=214
+firewall 102 hero=10,14 hp=200 dir=1 cells=109,130,151,172,193,235,256,277,298,319 steps=110,131,152,173,194,236,257,278,299,320|111,132,153,174,195,237,258,279,300,321|112,133,154,175,196,238,259,280,301,322 heroHP=200 buffs=- q=0 next=195
+firewall 103 hero=6,10 hp=600 dir=-21 cells=341,342,344,345,346,347,348,349,350,351 steps=320,321,323,324,325,326,327,328,329,330|299,300,302,303,304,305,306,307,308,309|278,279,281,282,283,284,285,286,287,288 heroHP=200 buffs=- q=0 next=708
+firewall 104 hero=6,10 hp=200 dir=21 cells=89,90,91,92,93,94,96,97,98,99 steps=110,111,112,113,114,115,117,118,119,120|131,132,133,134,135,136,138,139,140,141|152,153,154,155,156,157,159,160,161,162 heroHP=200 buffs=- q=0 next=815
+firewall 105 hero=14,7 hp=600 dir=-21 cells=341,342,343,344,345,346,347,348,349,350 steps=320,321,322,323,324,325,326,327,328,329|299,300,301,302,303,304,305,306,307,308|278,279,280,281,282,283,284,285,286,287 heroHP=200 buffs=- q=0 next=743
+firewall 106 hero=14,7 hp=200 dir=21 cells=89,90,91,93,94,95,96,97,98,99 steps=110,111,112,114,115,116,117,118,119,120|131,132,133,135,136,137,138,139,140,141|152,153,154,156,157,158,159,160,161,162 heroHP=200 buffs=Burning q=-100 next=117
+firewall 107 hero=12,12 hp=600 dir=-21 cells=341,342,343,344,345,346,347,348,350,351 steps=320,321,322,323,324,325,326,327,329,330|299,300,301,302,303,304,305,306,308,309|278,279,280,281,282,283,284,285,287,288 heroHP=200 buffs=- q=0 next=172
+firewall 108 hero=12,12 hp=200 dir=1 cells=109,130,151,193,214,235,256,277,298,319 steps=110,131,152,194,215,236,257,278,299,320|111,132,153,195,216,237,258,279,300,321|112,133,154,196,217,238,259,280,301,322 heroHP=200 buffs=- q=0 next=739
+firewall 109 hero=5,5 hp=600 dir=1 cells=109,151,172,193,214,235,256,277,298,319 steps=110,152,173,194,215,236,257,278,299,320|111,153,174,195,216,237,258,279,300,321|112,154,175,196,217,238,259,280,301,322 heroHP=200 buffs=Burning q=-200 next=27
+firewall 110 hero=5,5 hp=200 dir=21 cells=89,90,91,92,93,94,96,97,98,99 steps=110,111,112,113,114,115,117,118,119,120|131,132,133,134,135,136,138,139,140,141|152,153,154,155,156,157,159,160,161,162 heroHP=200 buffs=Burning q=-200 next=509
+firewall 111 hero=15,15 hp=600 dir=-1 cells=121,142,163,184,205,226,247,268,310,331 steps=120,141,162,183,204,225,246,267,309,330|119,140,161,182,203,224,245,266,308,329|118,139,160,181,202,223,244,265,307,328 heroHP=200 buffs=Burning q=-200 next=212
+firewall 112 hero=15,15 hp=200 dir=-21 cells=341,342,343,344,346,347,348,349,350,351 steps=320,321,322,323,325,326,327,328,329,330|299,300,301,302,304,305,306,307,308,309|278,279,280,281,283,284,285,286,287,288 heroHP=200 buffs=Burning q=-200 next=288
+fireball 121 last=221 target=223 fire=201,202,203,222,223,224,243,244,245 rat=500 buffs=Burning next=850
+fireball 122 last=201 target=243 fire=221,222,223,242,243,244,263,264,265 rat=500 buffs=Burning next=453
+fireball 123 last=66 target=244 fire=222,223,224,243,244,245,264,265,266 rat=500 buffs=Burning next=912
+fireball 124 last=-1 target=200 fire=178,179,180,199,200,201,220,221,222 rat=500 buffs=Burning next=450
+vcells 220 0 -1 -1 furthest=6 cells=40,60,80,100,120,140,160,180,200,220,240,260,280,300,320,340,360,380,400
+vcells 220 0 -1 1 furthest=19 cells=176,198,220,242
+vcells 220 0 1 1 furthest=4 cells=40,60,80,100,120,140,160,180,200,220,240,260,280,300,320,340,360,380,400
+vcells 220 0 1 -1 furthest=19 cells=176,198,220,242
+vcells 220 2 -1 -1 furthest=6 cells=38,58,78,98,118,138,158,178,198,218,238,258,278,298,318,338,358
+vcells 220 2 -1 1 furthest=19 cells=64,86,108,130,152,174,196,218,240,262,284,306,328,350,372,394,416
+vcells 220 2 1 1 furthest=4 cells=82,102,122,142,162,182,202,222,242,262,282,302,322,342,362,382,402
+vcells 220 2 1 -1 furthest=19 cells=156,178,200,222,244,266,288,310,332,354,376
+vcells 220 3 -1 -1 furthest=6 cells=37,57,77,97,117,137,157,177,197,217,237,257,277,297,317,337
+vcells 220 3 -1 1 furthest=19 cells=85,107,129,151,173,195,217,239,261,283,305,327,349,371,393,415
+vcells 220 3 1 1 furthest=4 cells=103,123,143,163,183,203,223,243,263,283,303,323,343,363,383,403
+vcells 220 3 1 -1 furthest=19 cells=25,47,69,91,113,135,157,179,201,223,245,267,289,311,333,355
+vcells 220 4 -1 -1 furthest=6 cells=36,56,76,96,116,136,156,176,196,216,236,256,276,296,316
+vcells 220 4 -1 1 furthest=19 cells=106,128,150,172,194,216,238,260,282,304,326,348,370,392,414
+vcells 220 4 1 1 furthest=4 cells=124,144,164,184,204,224,244,264,284,304,324,344,364,384,404
+vcells 220 4 1 -1 furthest=19 cells=26,48,70,92,114,136,158,180,202,224,246,268,290,312,334
+vcells 220 -5 -1 -1 furthest=6 cells=35,55,75,95,115,135,155,175,195,215,235,255,275,295
+vcells 220 -5 -1 1 furthest=19 cells=127,149,171,193,215,237,259,281,303,325,347,369,391,413
+vcells 220 -5 1 1 furthest=4 cells=-
+vcells 220 -5 1 -1 furthest=19 cells=27,49,71,93,115,137,159,181,203,225,247,269,291,313
+vcells 87 0 -1 -1 furthest=5 cells=27,47,67,87,107,127
+vcells 87 0 -1 1 furthest=5 cells=43,65,87,109,131,153,175,197,219,241,263,285,307,329,351,373,395,417
+vcells 87 0 1 1 furthest=7 cells=27,47,67,87,107,127
+vcells 87 0 1 -1 furthest=8 cells=43,65,87,109,131,153,175,197,219,241,263,285,307,329,351,373,395,417
+vcells 87 2 -1 -1 furthest=5 cells=25,45,65,85
+vcells 87 2 -1 1 furthest=5 cells=85,107,129,151,173,195,217,239,261,283,305,327,349,371,393,415
+vcells 87 2 1 1 furthest=7 cells=29,49,69,89,109,129,149,169
+vcells 87 2 1 -1 furthest=8 cells=23,45,67,89,111,133,155,177,199,221,243,265,287,309,331,353,375,397
+vcells 87 3 -1 -1 furthest=5 cells=24,44,64
+vcells 87 3 -1 1 furthest=5 cells=106,128,150,172,194,216,238,260,282,304,326,348,370,392,414
+vcells 87 3 1 1 furthest=7 cells=30,50,70,90,110,130,150,170,190
+vcells 87 3 1 -1 furthest=8 cells=24,46,68,90,112
+vcells 87 4 -1 -1 furthest=5 cells=23,43
+vcells 87 4 -1 1 furthest=5 cells=127,149,171,193,215,237,259,281,303,325,347,369,391,413
+vcells 87 4 1 1 furthest=7 cells=31,51,71,91,111,131,151,171,191,211
+vcells 87 4 1 -1 furthest=8 cells=25,47,69,91,113,135,157,179,201,223,245,267,289,311,333,355
+vcells 87 -5 -1 -1 furthest=5 cells=22,42
+vcells 87 -5 -1 1 furthest=5 cells=126,148,170,192,214,236,258,280,302,324,346,368,390,412
+vcells 87 -5 1 1 furthest=7 cells=32,52,72,92,112,132,152,172,192,212,232
+vcells 87 -5 1 -1 furthest=8 cells=26,48,70,92,114,136,158,180,202,224,246,268,290,312,334
+vcells 332 0 -1 -1 furthest=18 cells=292,312,332,352,372,392,412
+vcells 332 0 -1 1 furthest=10 cells=156,178,200,222,244,266,288,310,332,354,376
+vcells 332 0 1 1 furthest=5 cells=292,312,332,352,372,392,412
+vcells 332 0 1 -1 furthest=5 cells=156,178,200,222,244,266,288,310,332,354,376
+vcells 332 2 -1 -1 furthest=18 cells=250,270,290,310,330,350,370,390,410
+vcells 332 2 -1 1 furthest=10 cells=286,308,330,352,374,396,418
+vcells 332 2 1 1 furthest=5 cells=334,354,374,394,414
+vcells 332 2 1 -1 furthest=5 cells=26,48,70,92,114,136,158,180,202,224,246,268,290,312,334
+vcells 332 3 -1 -1 furthest=18 cells=229,249,269,289,309,329,349,369,389,409
+vcells 332 3 -1 1 furthest=10 cells=43,65,87,109,131,153,175,197,219,241,263,285,307,329,351,373,395,417
+vcells 332 3 1 1 furthest=5 cells=355,375,395,415
+vcells 332 3 1 -1 furthest=5 cells=27,49,71,93,115,137,159,181,203,225,247,269,291,313
+vcells 332 4 -1 -1 furthest=18 cells=208,228,248,268,288,308,328,348,368,388,408
+vcells 332 4 -1 1 furthest=10 cells=64,86,108,130,152,174,196,218,240,262,284,306,328,350,372,394,416
+vcells 332 4 1 1 furthest=5 cells=376,396,416
+vcells 332 4 1 -1 furthest=5 cells=28,50,72,94,116,138,160,182,204,226,248,270,292
+vcells 332 -5 -1 -1 furthest=18 cells=187,207,227,247,267,287,307,327,347,367,387,407
+vcells 332 -5 -1 1 furthest=10 cells=85,107,129,151,173,195,217,239,261,283,305,327,349,371,393,415
+vcells 332 -5 1 1 furthest=5 cells=377,397,417
+vcells 332 -5 1 -1 furthest=5 cells=29,51,73,95,117,139,161,183,205,227,249,271,293
+vcells 242 0 -1 -1 furthest=8 cells=82,102,122,142,162,182,202,222,242,262,282,302,322,342,362,382,402
+vcells 242 0 -1 1 furthest=18 cells=176,198,220,242
+vcells 242 0 1 1 furthest=2 cells=82,102,122,142,162,182,202,222,242,262,282,302,322,342,362,382,402
+vcells 242 0 1 -1 furthest=17 cells=176,198,220,242
+vcells 242 2 -1 -1 furthest=8 cells=40,60,80,100,120,140,160,180,200,220,240,260,280,300,320,340,360,380,400
+vcells 242 2 -1 1 furthest=18 cells=64,86,108,130,152,174,196,218,240,262,284,306,328,350,372,394,416
+vcells 242 2 1 1 furthest=2 cells=124,144,164,184,204,224,244,264,284,304,324,344,364,384,404
+vcells 242 2 1 -1 furthest=17 cells=156,178,200,222,244,266,288,310,332,354,376
+vcells 242 3 -1 -1 furthest=8 cells=39,59,79,99,119,139,159,179,199,219,239,259,279,299,319,339,359,379
+vcells 242 3 -1 1 furthest=18 cells=85,107,129,151,173,195,217,239,261,283,305,327,349,371,393,415
+vcells 242 3 1 1 furthest=2 cells=-
+vcells 242 3 1 -1 furthest=17 cells=25,47,69,91,113,135,157,179,201,223,245,267,289,311,333,355
+vcells 242 4 -1 -1 furthest=8 cells=38,58,78,98,118,138,158,178,198,218,238,258,278,298,318,338,358
+vcells 242 4 -1 1 furthest=18 cells=106,128,150,172,194,216,238,260,282,304,326,348,370,392,414
+vcells 242 4 1 1 furthest=2 cells=-
+vcells 242 4 1 -1 furthest=17 cells=26,48,70,92,114,136,158,180,202,224,246,268,290,312,334
+vcells 242 -5 -1 -1 furthest=8 cells=37,57,77,97,117,137,157,177,197,217,237,257,277,297,317,337
+vcells 242 -5 -1 1 furthest=18 cells=127,149,171,193,215,237,259,281,303,325,347,369,391,413
+vcells 242 -5 1 1 furthest=2 cells=-
+vcells 242 -5 1 -1 furthest=17 cells=27,49,71,93,115,137,159,181,203,225,247,269,291,313
+vortex 141 hero=10,13 hp=600 steps=4:false:true/3:false:true/2:false:true/1:false:true/0:false:true/-1:false:true/-2:false:true/-3:false:true heroHP=200 buffs=Frost,FrostResist q=-100 next=567
+vortex 142 hero=10,13 hp=200 steps=4:true:false/3:true:false/2:true:false/1:true:false/0:true:false/-1:true:false/-2:true:false/-3:true:false heroHP=200 buffs=Frost,FrostResist q=-100 next=639
+vortex 143 hero=4,15 hp=600 steps=4:false:true/3:false:true/2:false:true/1:false:true/0:false:true/-1:false:true/-2:false:true/-3:false:true heroHP=200 buffs=Frost,FrostResist q=-100 next=693
+vortex 144 hero=4,15 hp=200 steps=4:true:false/3:true:false/2:true:false/1:true:false/0:true:false/-1:true:false/-2:true:false/-3:true:false heroHP=200 buffs=Frost,FrostResist q=-100 next=464
+chase 161 hp=600 hero=3,16 chases=215:236:256:1.997423768043518/256:277:297:1.975688099861145/297:318:339:1.8925468921661377/339:359:380:2.325507164001465/380:379:399:2.7717936038970947/380:379:399:2.7717936038970947;225:245:244:2.727085828781128/244:264:263:2.7367007732391357/263:283:282:2.750985622406006/282:281:301:2.774418830871582/301:300:320:2.8198421001434326/320:319:339:2.944197177886963 heroHP=188 buffs=Paralysis,ShockResist q=-100 next=695
+chase 162 hp=200 hero=3,16 chases=115:136:156:2.1910457611083984/156:177:197:2.2236430644989014/197:217:238:2.2730531692504883/238:258:279:2.356194496154785/279:299:299:2.521343231201172/299:319:319:2.601173162460327;325:324:323:3.0750246047973633/323:322:321:3.0509328842163086/321:320:340:2.9996955394744873/340:339:338:-2.8198421001434326/338:316:316:-2.375422954559326/316:295:274:-1.9293087720870972;215:236:256:1.997423768043518/256:277:297:1.975688099861145/297:318:339:1.8925468921661377/339:359:380:2.400700807571411/380:379:399:2.831787347793579/380:379:399:2.831787347793579;225:245:244:2.727085828781128/244:264:263:2.7367007732391357/263:283:282:2.750985622406006/282:281:301:2.774418830871582/301:300:320:2.8198421001434326/320:319:339:2.944197177886963 heroHP=188 buffs=Paralysis,ShockResist q=-100 next=74
+chase 163 hp=600 hero=16,4 chases=215:216:196:-0.5543075203895569/196:197:177:-0.5743048191070557/177:178:158:-0.6055446863174438/158:159:139:-0.6610431671142578/139:119:120:-0.7853981852531433/120:99:79:-1.249045729637146;225:204:183:-1.494024395942688/183:162:141:-1.4601391553878784/141:120:100:-1.3734008073806763/100:79:58:-1.8455853462219238/58:36:36:-2.364030361175537/36:35:34:-2.870988368988037 heroHP=187 buffs=Paralysis,ShockResist q=-100 next=309
+chase 164 hp=200 hero=16,4 chases=115:116:117:-0.2662520408630371/117:118:98:-0.4048917889595032/98:99:100:-0.32175055146217346/100:80:81:-0.7355738878250122/81:60:40:-1.245619773864746/40:19:19:-1.688757061958313;325:305:284:-1.1246907711029053/284:264:243:-1.1284221410751343/243:223:202:-1.1341692209243774/202:182:161:-1.1441688537597656/161:141:120:-1.1659045219421387/120:99:79:-1.249045729637146;215:216:196:-0.5543075203895569/196:197:177:-0.5743048191070557/177:178:158:-0.6055446863174438/158:159:139:-0.6610431671142578/139:119:120:-0.7853981852531433/120:99:79:-1.249045729637146;225:204:183:-1.494024395942688/183:162:141:-1.4601391553878784/141:120:100:-1.3734008073806763/100:79:58:-1.8342317342758179/58:37:36:-2.242086172103882/36:35:13:-2.698803186416626 heroHP=187 buffs=Paralysis,ShockResist q=-100 next=390
+chase 165 hp=600 hero=10,17 chases=115:136:157:1.61424720287323/157:178:199:1.6233793497085571/199:220:241:1.6373645067214966/241:262:283:1.6614562273025513/283:304:325:1.7126933336257935/325:346:367:1.8925468921661377;325:346:367:1.8925468921661377/367:387:408:2.361039161682129/408:407:427:2.8533213138580322/408:407:427:2.8533213138580322/408:407:427:2.8533213138580322/408:407:427:2.8533213138580322 heroHP=190 buffs=Paralysis,ShockResist q=-100 next=516
+chase 166 hp=200 hero=10,17 chases=115:136:157:1.61424720287323/157:178:199:1.6233793497085571/199:220:241:1.6373645067214966/241:262:283:1.6614562273025513/283:304:325:1.7126933336257935/325:346:367:1.8925468921661377;325:346:367:1.8925468921661377/367:387:408:2.306389570236206/408:428:427:2.7498559951782227/408:428:427:2.7498559951782227/408:428:427:2.7498559951782227/408:428:427:2.7498559951782227;215:237:258:0.9652516841888428/258:280:301:0.909753143787384/301:323:345:0.7853981852531433/345:367:389:0.7853981852531433/389:410:432:1.1915901899337769/389:410:432:1.1915901899337769;225:245:266:2.2730531692504883/266:286:307:2.356194496154785/307:327:327:2.521343231201172/327:347:347:2.601173162460327/347:346:366:2.8198421001434326/366:365:364:-2.9638876914978027 heroHP=188 buffs=Paralysis,ShockResist q=-100 next=216
+cone 181 enemy=13,12 target=265 start=220 cells=221,222,223,224,242,243,244,245,246,247,248,249,250,263,264,265,266,267,268,269,270,271,285,286,287,288,289,290,291,292,306,307,308,309,310,311,312,313,328,329,330,331,332,333,334,349,350,351,352,353,354,355,371,372,373,374,375,376,392,393,394,395,396,397,414,415,416,417,418 steps=4:221,222,223,224,242,243,244,245,246,247,248,249,250,263,264,265,266,267,268,269,270,271,285,286,287,288,289,290,291,292,306,307,308,309,310,311,312,313,328,329,330,331,332,333,334,349,350,351,352,353,354,355,371,372,373,374,375,376,392,393,394,395,396,397,414,415,416,417,418/6:221,222,223,224,242,243,244,245,246,247,248,249,250,263,264,265,266,267,268,269,270,271,285,286,287,288,289,290,291,292,306,307,308,309,310,311,312,313,328,329,330,331,332,333,334,349,350,351,352,353,354,355,371,372,373,374,375,376,392,393,394,395,396,397,414,415,416,417,418/8:223,224,243,244,245,246,247,248,249,250,263,264,265,266,267,268,269,270,271,285,286,287,288,289,290,291,292,306,307,308,309,310,311,312,313,328,329,330,331,332,333,334,349,350,351,352,353,354,355,371,372,373,374,375,376,392,393,394,395,396,397,414,415,416,417,418/10:245,246,247,248,249,250,266,267,268,269,270,271,286,287,288,289,290,291,292,306,307,308,309,310,311,312,313,328,329,330,331,332,333,334,349,350,351,352,353,354,355,371,372,373,374,375,376,392,393,394,395,396,397,414,415,416,417,418/12:247,248,249,250,268,269,270,271,289,290,291,292,309,310,311,312,313,329,330,331,332,333,334,349,350,351,352,353,354,355,371,372,373,374,375,376,392,393,394,395,396,397,414,415,416,417,418/14:249,250,270,271,291,292,311,312,313,332,333,334,352,353,354,355,371,372,373,374,375,376,392,393,394,395,396,397,414,415,416,417,418 rat=488 buffs=Frost,FrostResist next=928
+cone 182 enemy=10,4 target=94 start=220 cells=26,27,28,29,30,31,32,33,34,35,36,48,49,50,51,52,53,54,55,56,69,70,71,72,73,74,75,76,77,91,92,93,94,95,96,97,112,113,114,115,116,117,118,134,135,136,137,138,155,156,157,158,159,177,178,179,198,199,200 steps=4:26,27,28,29,30,31,32,33,34,35,36,48,49,50,51,52,53,54,55,56,69,70,71,72,73,74,75,76,77,91,92,93,94,95,96,97,112,113,114,115,116,117,118,134,135,136,137,138,155,156,157,158,159,177,178,179,198,199,200/6:26,27,28,29,30,31,32,33,34,35,36,48,49,50,51,52,53,54,55,56,69,70,71,72,73,74,75,76,77,91,92,93,94,95,96,97,112,113,114,115,116,117,118,134,135,136,137,138,155,156,157,158,159,177,178,179,198,199,200/8:26,27,28,29,30,31,32,33,34,35,36,48,49,50,51,52,53,54,55,56,69,70,71,72,73,74,75,76,77,91,92,93,94,95,96,97,112,113,114,115,116,117,118,134,135,136,137,138,155,156,157,158,159,177,179/10:26,27,28,29,30,31,32,33,34,35,36,48,49,50,51,52,53,54,55,56,69,70,71,72,73,74,75,76,77,91,92,93,94,95,96,97,112,113,114,115,116,117,118,134,135,137,138/12:26,27,28,29,30,31,32,33,34,35,36,48,49,50,51,52,53,54,55,56,69,70,71,72,73,74,75,76,77,91,92,93,95,96,97/14:26,27,28,29,30,31,32,33,34,35,36,48,49,50,51,53,54,55,56,69,77 rat=487 buffs=Frost,FrostResist next=117
+cone 183 enemy=4,9 target=193 start=220 cells=43,65,85,86,87,106,107,108,109,127,128,129,130,131,148,149,150,151,152,153,154,169,170,171,172,173,174,175,176,190,191,192,193,194,195,196,197,198,211,212,213,214,215,216,217,218,219,232,233,234,235,236,237,238,253,254,255 steps=4:43,65,85,86,87,106,107,108,109,127,128,129,130,131,148,149,150,151,152,153,154,169,170,171,172,173,174,175,176,190,191,192,193,194,195,196,197,198,211,212,213,214,215,216,217,218,219,232,233,234,235,236,237,238,253,254,255/6:43,65,85,86,87,106,107,108,109,127,128,129,130,131,148,149,150,151,152,153,154,169,170,171,172,173,174,175,176,190,191,192,193,194,195,196,197,198,211,212,213,214,215,216,217,218,219,232,233,234,235,236,237,238,253,254,255/8:43,65,85,86,87,106,107,108,109,127,128,129,130,131,148,149,150,151,152,153,154,169,170,171,172,173,174,175,176,190,191,192,193,194,195,196,197,211,212,213,214,215,216,217,232,233,234,235,236,237,238,253,254,255/10:43,65,85,86,87,106,107,108,109,127,128,129,130,131,148,149,150,151,152,153,154,169,170,171,172,173,174,190,191,192,193,194,195,211,212,213,214,215,232,233,234,235,236,237,253,254,255/12:43,65,85,86,87,106,107,108,109,127,128,129,130,131,148,149,150,151,169,170,171,172,190,191,192,193,211,212,213,232,233,234,235,253,254,255/14:43,65,85,86,87,106,107,108,127,128,129,148,149,169,170,190,191,211,232,233,253,254 rat=487 buffs=Frost,FrostResist next=335
+bolt 201 enemy=13,12 ofs=0 target=265 next=999
+bolt 202 enemy=10,4 ofs=0 target=94 next=718
+bolt 203 enemy=4,9 ofs=0 target=193 next=104
+bolt 204 enemy=15,15 ofs=0 target=330 next=50
+sentry 221 cfg=0 hero=12,10 steps=200:0:1:3:1:0/200:0:1:2:1:0/200:0:1:1:1:0/200:0:1:3:2:0/200:0:1:2:2:0/200:0:1:1:2:0/189:0:0:3:3:1/189:0:0:2:3:0 next=656
+sentry 222 cfg=0 hero=10,7 steps=200:0:1:3:1:0/200:0:1:2:1:0/200:0:1:1:1:0/189:0:0:3:2:1/189:0:0:2:2:0/189:0:0:1:2:0/189:0:0:3:3:0/189:0:0:2:3:0 next=288
+sentry 223 cfg=0 hero=12,12 steps=200:0:1:3:1:0/200:0:1:2:1:0/200:0:1:1:1:0/200:0:1:3:2:0/200:0:1:2:2:0/200:0:1:1:2:0/191:0:0:3:3:1/191:0:0:2:3:0 next=590
+sentry 224 cfg=1 hero=12,10 steps=191:0:0:2:1:1/191:0:0:1:1:0/181:-100:0:2:2:1/181:-100:0:1:2:0/181:-100:0:2:3:0/181:-100:0:1:3:0/181:-100:0:2:0:0/181:-100:0:1:0:0 next=986
+sentry 225 cfg=1 hero=10,7 steps=200:0:1:2:1:0/200:0:1:1:1:0/200:0:1:2:2:0/200:0:1:1:2:0/200:0:1:2:3:0/200:0:1:1:3:0/193:0:0:2:0:1/193:0:0:1:0:0 next=468
+sentry 226 cfg=1 hero=12,12 steps=200:0:1:2:1:0/200:0:1:1:1:0/191:0:0:2:2:1/191:0:0:1:2:0/183:-100:0:2:3:1/183:-100:0:1:3:0/176:-200:0:2:0:1/176:-200:0:1:0:0 next=787
+laser 241 shots=1 hero=10,8 steps=200:0:1:0:0/187:0:3:1:0/187:0:2:1:0/187:0:1:1:0/187:0:3:0:0/187:0:2:0:0 next=758
+laser 242 shots=1 hero=11,8 steps=200:0:1:0:0/200:0:3:1:0/200:0:2:1:0/200:0:1:1:0/200:0:3:0:0/200:0:2:0:0 next=452
+laser 243 shots=2 hero=10,8 steps=200:0:1:0:0/185:0:1:1:1/185:0:3:0:0/185:0:2:0:0/185:0:1:0:0/165:0:1:1:1 next=746
+laser 244 shots=2 hero=11,8 steps=200:0:1:0:0/200:0:1:1:1/200:0:3:0:0/200:0:2:0:0/200:0:1:0:0/200:0:1:1:1 next=582
+bosswep 901 FIRE hp=600 dmg=10 wep=thrown HP=580 form=FIRE chances=1.0,2.0,2.0 env=13 sp=6 target=-1 weak=true [glog ++ Your thrown weapon strikes the elemental's core, dealing extra damage!;status 20] next=387
+bosswep 902 FIRE hp=600 dmg=10 wep=melee HP=590 form=FIRE chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=624
+bosswep 903 FIRE hp=600 dmg=40 wep=thrown HP=550 form=FIRE chances=1.0,2.0,2.0 env=11 sp=3 target=-1 weak=true [glog ++ Your thrown weapon strikes the elemental's core, dealing extra damage!;status 50] next=370
+bosswep 904 FIRE hp=600 dmg=40 wep=melee HP=560 form=FIRE chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=578
+bosswep 905 FROST hp=600 dmg=10 wep=thrown HP=598 form=FROST chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [glog ** The thrown weapon sticks to the elemenental's frost shell!;status 2] next=648
+bosswep 906 FROST hp=600 dmg=10 wep=melee HP=580 form=FROST chances=1.0,2.0,2.0 env=13 sp=6 target=-1 weak=true [glog ++ Your melee strike shatters some of the frost shell, dealing extra damage!;status 20] next=87
+bosswep 907 FROST hp=600 dmg=40 wep=thrown HP=590 form=FROST chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [glog ** The thrown weapon sticks to the elemenental's frost shell!;status 10] next=67
+bosswep 908 FROST hp=600 dmg=40 wep=melee HP=550 form=FROST chances=1.0,2.0,2.0 env=11 sp=3 target=-1 weak=true [glog ++ Your melee strike shatters some of the frost shell, dealing extra damage!;status 50] next=469
+bosswep 909 SHOCK hp=600 dmg=10 wep=thrown HP=590 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=863
+bosswep 910 SHOCK hp=600 dmg=10 wep=melee HP=598 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 2] next=724
+bosswep 911 SHOCK hp=600 dmg=40 wep=thrown HP=560 form=SHOCK chances=1.0,2.0,2.0 env=12 sp=4 target=-1 weak=false [status 40] next=404
+bosswep 912 SHOCK hp=600 dmg=40 wep=melee HP=590 form=SHOCK chances=1.0,2.0,2.0 env=13 sp=7 target=-1 weak=false [status 10] next=28
+bossdef FIRE wep=none hero=11,10 def=20
+bossdef FIRE wep=none hero=14,10 def=20
+bossdef FIRE wep=thrown hero=11,10 def=20
+bossdef FIRE wep=thrown hero=14,10 def=0
+bossdef FIRE wep=melee hero=11,10 def=20
+bossdef FIRE wep=melee hero=14,10 def=20
+bossdef FROST wep=none hero=11,10 def=20
+bossdef FROST wep=none hero=14,10 def=20
+bossdef FROST wep=thrown hero=11,10 def=20
+bossdef FROST wep=thrown hero=14,10 def=20
+bossdef FROST wep=melee hero=11,10 def=10
+bossdef FROST wep=melee hero=14,10 def=10
+bossdef SHOCK wep=none hero=11,10 def=20
+bossdef SHOCK wep=none hero=14,10 def=20
+bossdef SHOCK wep=thrown hero=11,10 def=20
+bossdef SHOCK wep=thrown hero=14,10 def=20
+bossdef SHOCK wep=melee hero=11,10 def=20
+bossdef SHOCK wep=melee hero=14,10 def=20
+sentryrepeat 261 hero=12,10 steps=193:0:1:1:0:hero/189:0:0:1:0:hero/185:-100:0:1:0:hero/181:-200:0:1:0:hero after=176:-300:0:1:0:hero/171:-400:0:1:0:hero/166:-500:0:1:0:hero/161:-600:0:1:0:hero next=873 bundle={"swarm_time":3.4028234663852886E38,"scan_dirs_len":1,"prev_pos":-1,"HP":1,"scan_width":90,"after_shot_cooldown":1,"HT":1,"seen":false,"target":-1,"cur_cooldown":1,"scan_dir_idx":0,"max_lvl":29,"pos":220,"shots_fired":0,"using_stealth":false,"scan_length":4,"warning":false,"time":4,"id":360,"buffs":[],"state":"PASSIVE","shots":1,"recent_zaps":[359],"scan_dirs_0":[221]}
+sentryrepeat 262 hero=11,10 steps=191:0:1:1:0:hero/187:0:0:1:0:hero/182:-100:0:1:0:hero/178:-200:0:1:0:hero after=174:-300:0:1:0:hero/169:-400:0:1:0:hero/166:-500:0:1:0:hero/162:-600:0:1:0:hero next=529 bundle={"swarm_time":3.4028234663852886E38,"scan_dirs_len":1,"prev_pos":-1,"HP":1,"scan_width":90,"after_shot_cooldown":1,"HT":1,"seen":false,"target":-1,"cur_cooldown":1,"scan_dir_idx":0,"max_lvl":29,"pos":220,"shots_fired":0,"using_stealth":false,"scan_length":4,"warning":false,"time":4,"id":363,"buffs":[],"state":"PASSIVE","shots":1,"recent_zaps":[362],"scan_dirs_0":[221]}

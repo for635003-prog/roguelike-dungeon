@@ -1,0 +1,73 @@
+M sewers 1 queue music/sewers_2.ogg music/sewers_2.ogg music/sewers_1.ogg music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 702883
+M shifted 1 queue music/sewers_2.ogg music/sewers_2.ogg music/sewers_1.ogg music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 152833
+M theme 1 queue music/theme_2.ogg | last null list 2 player true cached 2 looping false shuffle false fade -1.0 -1.0 vol 1.0 next 837624
+M sewers 2 queue music/sewers_2.ogg music/sewers_2.ogg music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 728141
+M shifted 2 queue music/sewers_2.ogg music/sewers_2.ogg music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 427813
+M theme 2 queue music/theme_2.ogg | last null list 2 player true cached 2 looping false shuffle false fade -1.0 -1.0 vol 1.0 next 223709
+M sewers 3 queue music/sewers_2.ogg music/sewers_2.ogg music/sewers_1.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 217586
+M shifted 3 queue music/sewers_2.ogg music/sewers_2.ogg music/sewers_1.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 786646
+M theme 3 queue music/theme_2.ogg | last null list 2 player true cached 2 looping false shuffle false fade -1.0 -1.0 vol 1.0 next 661465
+M sewers 4 queue music/sewers_2.ogg music/sewers_2.ogg music/sewers_1.ogg music/sewers_3.ogg music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 828788
+M shifted 4 queue music/sewers_2.ogg music/sewers_2.ogg music/sewers_1.ogg music/sewers_3.ogg music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 999237
+M theme 4 queue music/theme_2.ogg | last null list 2 player true cached 2 looping false shuffle false fade -1.0 -1.0 vol 1.0 next 233546
+M sewers 5 queue music/sewers_2.ogg music/sewers_1.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 347850
+M shifted 5 queue music/sewers_2.ogg music/sewers_1.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 23386
+M theme 5 queue music/theme_2.ogg | last null list 2 player true cached 2 looping false shuffle false fade -1.0 -1.0 vol 1.0 next 472571
+M mismatched queue music/theme_2.ogg | last null list 2 player false cached 2 looping false shuffle false fade -1.0 -1.0 vol 1.0 next 783317
+M empty queue music/theme_2.ogg | last null list 2 player false cached 2 looping false shuffle false fade -1.0 -1.0 vol 1.0 next 212674
+M null queue music/theme_2.ogg | last null list 2 player false cached 2 looping false shuffle false fade -1.0 -1.0 vol 1.0 next 881538
+M listener start queue music/sewers_2.ogg music/sewers_1.ogg music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 42714
+M listener 0 queue music/sewers_1.ogg music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 505859
+M listener 1 queue music/sewers_3.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 296949
+M listener 2 queue | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 677121
+M listener 3 queue music/sewers_1.ogg music/sewers_1.ogg music/sewers_2.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 163399
+M listener 4 queue music/sewers_1.ogg music/sewers_2.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 665591
+M listener 5 queue music/sewers_2.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 149822
+M listener 6 queue | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 781579
+M listener 7 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 967949
+M listener other queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last null list 6 player true cached 3 looping false shuffle true fade -1.0 -1.0 vol 1.0 next 424368
+M play queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade -1.0 -1.0 vol 1.0 next 455552
+M play again queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade -1.0 -1.0 vol 1.0 next 966193
+M fade 0 calls 0 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.25 1.0 vol 0.48 next 10865
+M fade 1 calls 0 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.5 1.0 vol 0.32 next 244946
+M fade 2 calls 0 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.75 1.0 vol 0.16 next 987371
+M fade 3 calls 1 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade -1.0 -1.0 vol 0.64 next 228750
+M fade 4 calls 1 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade -1.0 -1.0 vol 0.64 next 247524
+M fade 5 calls 1 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade -1.0 -1.0 vol 0.64 next 77367
+M refade calls 1 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.25 1.0 vol 0.48 next 599871
+M refade 0 calls 1 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.55 1.0 vol 0.288 next 704156
+M refade 1 calls 1 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.85 1.0 vol 0.095999986 next 902804
+M refade 2 calls 11 queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade -1.0 -1.0 vol 0.64 next 84435
+M paused true queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.0 1.0 vol 0.64 next 110929
+M resumed false queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.5 1.0 vol 0.32 next 8511
+M disabled queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_1.ogg list null player true cached 1 looping true shuffle false fade 0.5 1.0 vol 0.32 next 244351
+M play disabled queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_2.ogg list null player false cached 0 looping false shuffle false fade 0.5 1.0 vol 0.32 next 804258
+M enabled queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last music/theme_2.ogg list null player true cached 1 looping false shuffle false fade -1.0 -1.0 vol 0.64 next 952070
+M end queue music/sewers_1.ogg music/sewers_2.ogg music/sewers_2.ogg | last null list null player false cached 1 looping false shuffle false fade -1.0 -1.0 vol 0.64 next 210099
+M enable with tracks queue music/theme_2.ogg | last null list 2 player true cached 2 looping false shuffle false fade -1.0 -1.0 vol 0.64 next 853490
+S play unloaded -1
+S queued 3 loaded 0
+S update 0 queued 2 loaded 1
+S update 1 queued 1 loaded 2
+S update 2 queued 0 loaded 3
+S update 3 queued 0 loaded 3
+S queued again 1
+S sound sounds/click.mp3 volume 1.0 pitch 1.0 pan 0.0
+S sound sounds/hit.mp3 volume 0.5 pitch 1.0 pan 0.0
+S sound sounds/hit.mp3 volume 0.5 pitch 1.2 pan 0.0
+S sound sounds/hit.mp3 volume 0.9 pitch 1.0 pan 0.7
+S play 0 0 0 0 -1
+S disabled -1 false
+S sound sounds/hit.mp3 volume 0.7 pitch 1.1 pan 0.0
+S delayed 3
+S sound sounds/step.mp3 volume 0.6 pitch 1.0 pan 0.3
+S delayed 0 2
+S delayed 1 2
+S sound sounds/click.mp3 volume 1.0 pitch 1.0 pan 0.0
+S delayed 2 1
+S delayed 3 1
+S delayed 4 1
+S sound sounds/hit.mp3 volume 0.7 pitch 1.0 pan 0.0
+S delayed 5 0
+S unloaded 3 -1
+S reset 0 0 queued 0

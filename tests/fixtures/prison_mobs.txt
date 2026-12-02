@@ -1,0 +1,918 @@
+mob 1 Skeleton HP=25 HT=25 def=9 EXP=5 maxLvl=10 lootChance=0.16670000553131104 loot=cat:WEAPON props=INORGANIC,UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":10,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Guard HP=40 HT=40 def=10 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cat:ARMOR props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","chainsused":false}
+mob 1 DM100 HP=20 HT=20 def=8 EXP=6 maxLvl=13 lootChance=0.25 loot=cat:SCROLL props=ELECTRIC,INORGANIC imm= flying=false viewDistance=8 state=SLEEPING next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":13,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Necromancer HP=40 HT=40 def=14 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cls:PotionOfHealing props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"first_summon":true,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","summoning":false}
+mob 1 SpectralNecromancer HP=40 HT=40 def=14 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cls:PotionOfHealing props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=860 bundle={"swarm_time":3.4028234663852886E38,"wraith_ids":[],"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"first_summon":true,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","summoning":false}
+mob 1 NecroSkeleton HP=20 HT=25 def=9 EXP=5 maxLvl=-5 lootChance=0.16670000553131104 loot=cat:WEAPON props=INORGANIC,UNDEAD imm= flying=false viewDistance=8 state=WANDERING next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":25,"seen":false,"target":-1,"max_lvl":-5,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 1 RotHeart HP=80 HT=80 def=0 EXP=4 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,MINIBOSS,STATIC imm=ToxicGas flying=false viewDistance=8 state=PASSIVE next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 1 RotLasher HP=80 HT=80 def=0 EXP=1 maxLvl=29 lootChance=0.75 loot=cat:SEED props=IMMOVABLE,MINIBOSS imm=ToxicGas flying=false viewDistance=1 state=WANDERING next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 1 Tengu HP=200 HT=200 def=15 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS imm=Blindness,Dread,Roots,Terror flying=false viewDistance=12 state=SLEEPING next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":200,"HT":200,"seen":false,"ability_cooldown":2,"target":-1,"arena_jumps":0,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","last_ability":-1,"abilities_used":0}
+mob 1 FireElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY imm= flying=true viewDistance=8 state=SLEEPING next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 NewbornFireElemental HP=60 HT=60 def=12 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY,MINIBOSS imm= flying=true viewDistance=8 state=SLEEPING next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"targeting_pos":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 AllyNewBornElemental HP=60 HT=60 def=12 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY imm= flying=true viewDistance=8 state=SLEEPING next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"targeting_pos":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":2147483647,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 FrostElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfFrost props=ICY imm= flying=true viewDistance=8 state=SLEEPING next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 ShockElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.25 loot=cls:ScrollOfRecharging props=ELECTRIC imm= flying=true viewDistance=8 state=SLEEPING next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 ChaosElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=1.0 loot=cls:ScrollOfTransmutation props= imm= flying=true viewDistance=8 state=SLEEPING next=274 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Skeleton HP=25 HT=25 def=9 EXP=5 maxLvl=10 lootChance=0.16670000553131104 loot=cat:WEAPON props=INORGANIC,UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":10,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Guard HP=40 HT=40 def=10 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cat:ARMOR props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","chainsused":false}
+mob 2 DM100 HP=20 HT=20 def=8 EXP=6 maxLvl=13 lootChance=0.25 loot=cat:SCROLL props=ELECTRIC,INORGANIC imm= flying=false viewDistance=8 state=SLEEPING next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":13,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Necromancer HP=40 HT=40 def=14 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cls:PotionOfHealing props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"first_summon":true,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","summoning":false}
+mob 2 SpectralNecromancer HP=40 HT=40 def=14 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cls:PotionOfHealing props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=366 bundle={"swarm_time":3.4028234663852886E38,"wraith_ids":[],"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"first_summon":true,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","summoning":false}
+mob 2 NecroSkeleton HP=20 HT=25 def=9 EXP=5 maxLvl=-5 lootChance=0.16670000553131104 loot=cat:WEAPON props=INORGANIC,UNDEAD imm= flying=false viewDistance=8 state=WANDERING next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":25,"seen":false,"target":-1,"max_lvl":-5,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 2 RotHeart HP=80 HT=80 def=0 EXP=4 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,MINIBOSS,STATIC imm=ToxicGas flying=false viewDistance=8 state=PASSIVE next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 2 RotLasher HP=80 HT=80 def=0 EXP=1 maxLvl=29 lootChance=0.75 loot=cat:SEED props=IMMOVABLE,MINIBOSS imm=ToxicGas flying=false viewDistance=1 state=WANDERING next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 2 Tengu HP=200 HT=200 def=15 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS imm=Blindness,Dread,Roots,Terror flying=false viewDistance=12 state=SLEEPING next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":200,"HT":200,"seen":false,"ability_cooldown":2,"target":-1,"arena_jumps":0,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","last_ability":-1,"abilities_used":0}
+mob 2 FireElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY imm= flying=true viewDistance=8 state=SLEEPING next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 NewbornFireElemental HP=60 HT=60 def=12 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY,MINIBOSS imm= flying=true viewDistance=8 state=SLEEPING next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"targeting_pos":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 AllyNewBornElemental HP=60 HT=60 def=12 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY imm= flying=true viewDistance=8 state=SLEEPING next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"targeting_pos":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":2147483647,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 FrostElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfFrost props=ICY imm= flying=true viewDistance=8 state=SLEEPING next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 ShockElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.25 loot=cls:ScrollOfRecharging props=ELECTRIC imm= flying=true viewDistance=8 state=SLEEPING next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 ChaosElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=1.0 loot=cls:ScrollOfTransmutation props= imm= flying=true viewDistance=8 state=SLEEPING next=223 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":4,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Skeleton HP=25 HT=25 def=9 EXP=5 maxLvl=10 lootChance=0.16670000553131104 loot=cat:WEAPON props=INORGANIC,UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":10,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Guard HP=40 HT=40 def=10 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cat:ARMOR props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","chainsused":false}
+mob 3 DM100 HP=20 HT=20 def=8 EXP=6 maxLvl=13 lootChance=0.25 loot=cat:SCROLL props=ELECTRIC,INORGANIC imm= flying=false viewDistance=8 state=SLEEPING next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":13,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Necromancer HP=40 HT=40 def=14 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cls:PotionOfHealing props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"first_summon":true,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","summoning":false}
+mob 3 SpectralNecromancer HP=40 HT=40 def=14 EXP=7 maxLvl=14 lootChance=0.20000000298023224 loot=cls:PotionOfHealing props=UNDEAD imm= flying=false viewDistance=8 state=SLEEPING next=560 bundle={"swarm_time":3.4028234663852886E38,"wraith_ids":[],"prev_pos":-1,"HP":40,"HT":40,"seen":false,"target":-1,"first_summon":true,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","summoning":false}
+mob 3 NecroSkeleton HP=20 HT=25 def=9 EXP=5 maxLvl=-5 lootChance=0.16670000553131104 loot=cat:WEAPON props=INORGANIC,UNDEAD imm= flying=false viewDistance=8 state=WANDERING next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":25,"seen":false,"target":-1,"max_lvl":-5,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 3 RotHeart HP=80 HT=80 def=0 EXP=4 maxLvl=29 lootChance=0.0 loot=null props=IMMOVABLE,MINIBOSS,STATIC imm=ToxicGas flying=false viewDistance=8 state=PASSIVE next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 3 RotLasher HP=80 HT=80 def=0 EXP=1 maxLvl=29 lootChance=0.75 loot=cat:SEED props=IMMOVABLE,MINIBOSS imm=ToxicGas flying=false viewDistance=1 state=WANDERING next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob 3 Tengu HP=200 HT=200 def=15 EXP=20 maxLvl=29 lootChance=0.0 loot=null props=BOSS imm=Blindness,Dread,Roots,Terror flying=false viewDistance=12 state=SLEEPING next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":200,"HT":200,"seen":false,"ability_cooldown":2,"target":-1,"arena_jumps":0,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","last_ability":-1,"abilities_used":0}
+mob 3 FireElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY imm= flying=true viewDistance=8 state=SLEEPING next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":3,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 NewbornFireElemental HP=60 HT=60 def=12 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY,MINIBOSS imm= flying=true viewDistance=8 state=SLEEPING next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"targeting_pos":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":3,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 AllyNewBornElemental HP=60 HT=60 def=12 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfLiquidFlame props=FIERY imm= flying=true viewDistance=8 state=SLEEPING next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"targeting_pos":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":2147483647,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 FrostElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.125 loot=cls:PotionOfFrost props=ICY imm= flying=true viewDistance=8 state=SLEEPING next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":3,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 ShockElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=0.25 loot=cls:ScrollOfRecharging props=ELECTRIC imm= flying=true viewDistance=8 state=SLEEPING next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":3,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 ChaosElemental HP=60 HT=60 def=20 EXP=10 maxLvl=20 lootChance=1.0 loot=cls:ScrollOfTransmutation props= imm= flying=true viewDistance=8 state=SLEEPING next=553 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":false,"using_stealth":false,"cooldown":3,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+roll 7 Skeleton dy=3 dmg=6,6,7,3,3 acc=12 dr=2,2,2,2,3 next=123
+roll 7 Guard dy=3 dmg=8,8,9,5,5 acc=12 dr=2,3,2,3,4 next=123
+roll 7 DM100 dy=3 dmg=5,5,5,3,3 acc=11 dr=1,2,1,2,3 next=123
+roll 7 Necromancer dy=3 dmg=1,1,1,1,1 acc=0 dr=3,1,1,4,0 next=967
+roll 7 SpectralNecromancer dy=3 dmg=1,1,1,1,1 acc=0 dr=3,1,1,4,0 next=967
+roll 7 NecroSkeleton dy=3 dmg=6,6,7,3,3 acc=12 dr=2,2,2,2,3 next=123
+roll 7 RotHeart dy=3 dmg=0,0,0,0,0 acc=0 dr=3,1,1,4,0 next=967
+roll 7 RotLasher dy=3 dmg=15,15,16,12,11 acc=25 dr=3,3,3,3,5 next=123
+roll 7 Tengu dy=3 dmg=9,9,9,7,7 acc=20 dr=2,2,2,2,3 next=123
+roll 7 Tengu dy=1 dmg=9,9,9,7,7 acc=10 dr=2,2,2,2,3 next=123
+roll 7 FireElemental dy=3 dmg=23,23,23,21,21 acc=25 dr=2,2,2,2,3 next=123
+roll 7 NewbornFireElemental dy=3 dmg=11,11,11,10,10 acc=15 dr=2,2,2,2,3 next=123
+roll 7 AllyNewBornElemental dy=3 dmg=11,11,11,10,10 acc=15 dr=2,2,2,2,3 next=123
+roll 7 FrostElemental dy=3 dmg=23,23,23,21,21 acc=25 dr=2,2,2,2,3 next=123
+roll 7 ShockElemental dy=3 dmg=23,23,23,21,21 acc=25 dr=2,2,2,2,3 next=123
+roll 7 ChaosElemental dy=3 dmg=23,23,23,21,21 acc=25 dr=2,2,2,2,3 next=123
+roll 8 Skeleton dy=3 dmg=5,8,4,6,6 acc=12 dr=2,3,1,4,0 next=463
+roll 8 Guard dy=3 dmg=7,10,6,8,8 acc=12 dr=3,4,2,6,1 next=463
+roll 8 DM100 dy=3 dmg=4,7,3,5,5 acc=11 dr=1,2,1,3,0 next=463
+roll 8 Necromancer dy=3 dmg=1,1,1,1,1 acc=0 dr=4,2,0,3,0 next=562
+roll 8 SpectralNecromancer dy=3 dmg=1,1,1,1,1 acc=0 dr=4,2,0,3,0 next=562
+roll 8 NecroSkeleton dy=3 dmg=5,8,4,6,6 acc=12 dr=2,3,1,4,0 next=463
+roll 8 RotHeart dy=3 dmg=0,0,0,0,0 acc=0 dr=4,2,0,3,0 next=562
+roll 8 RotLasher dy=3 dmg=13,18,12,15,15 acc=25 dr=3,4,2,6,1 next=463
+roll 8 Tengu dy=3 dmg=8,11,7,9,9 acc=20 dr=2,3,1,4,0 next=463
+roll 8 Tengu dy=1 dmg=8,11,7,9,9 acc=10 dr=2,3,1,4,0 next=463
+roll 8 FireElemental dy=3 dmg=22,24,21,22,23 acc=25 dr=2,3,1,4,0 next=463
+roll 8 NewbornFireElemental dy=3 dmg=11,12,10,11,11 acc=15 dr=2,3,1,4,0 next=463
+roll 8 AllyNewBornElemental dy=3 dmg=11,12,10,11,11 acc=15 dr=2,3,1,4,0 next=463
+roll 8 FrostElemental dy=3 dmg=22,24,21,22,23 acc=25 dr=2,3,1,4,0 next=463
+roll 8 ShockElemental dy=3 dmg=22,24,21,22,23 acc=25 dr=2,3,1,4,0 next=463
+roll 8 ChaosElemental dy=3 dmg=22,24,21,22,23 acc=25 dr=2,3,1,4,0 next=463
+roll 9 Skeleton dy=3 dmg=6,8,6,8,6 acc=12 dr=3,1,2,3,5 next=2
+roll 9 Guard dy=3 dmg=8,10,8,10,8 acc=12 dr=4,2,2,4,6 next=2
+roll 9 DM100 dy=3 dmg=5,7,5,7,5 acc=11 dr=3,1,1,2,4 next=2
+roll 9 Necromancer dy=3 dmg=1,1,1,1,1 acc=0 dr=4,4,3,1,4 next=676
+roll 9 SpectralNecromancer dy=3 dmg=1,1,1,1,1 acc=0 dr=4,4,3,1,4 next=676
+roll 9 NecroSkeleton dy=3 dmg=6,8,6,8,6 acc=12 dr=3,1,2,3,5 next=2
+roll 9 RotHeart dy=3 dmg=0,0,0,0,0 acc=0 dr=4,4,3,1,4 next=676
+roll 9 RotLasher dy=3 dmg=15,17,15,18,15 acc=25 dr=5,2,3,4,7 next=2
+roll 9 Tengu dy=3 dmg=9,11,9,11,9 acc=20 dr=3,1,2,3,5 next=2
+roll 9 Tengu dy=1 dmg=9,11,9,11,9 acc=10 dr=3,1,2,3,5 next=2
+roll 9 FireElemental dy=3 dmg=22,24,22,24,23 acc=25 dr=3,1,2,3,5 next=2
+roll 9 NewbornFireElemental dy=3 dmg=11,12,11,12,11 acc=15 dr=3,1,2,3,5 next=2
+roll 9 AllyNewBornElemental dy=3 dmg=11,12,11,12,11 acc=15 dr=3,1,2,3,5 next=2
+roll 9 FrostElemental dy=3 dmg=22,24,22,24,23 acc=25 dr=3,1,2,3,5 next=2
+roll 9 ShockElemental dy=3 dmg=22,24,22,24,23 acc=25 dr=3,1,2,3,5 next=2
+roll 9 ChaosElemental dy=3 dmg=22,24,22,24,23 acc=25 dr=3,1,2,3,5 next=2
+ally 20 FireElemental depth=2 def=10 HT=30 dmg=11,15,13,12,14 acc=15 next=235
+ally 20 NewbornFireElemental depth=2 def=10 HT=30 dmg=11,15,13,12,14 acc=15 next=235
+ally 20 AllyNewBornElemental depth=2 def=10 HT=30 dmg=11,15,13,12,14 acc=15 next=235
+ally 20 FrostElemental depth=2 def=10 HT=30 dmg=11,15,13,12,14 acc=15 next=235
+ally 20 ShockElemental depth=2 def=10 HT=30 dmg=11,15,13,12,14 acc=15 next=235
+ally 20 ChaosElemental depth=2 def=10 HT=30 dmg=11,15,13,12,14 acc=15 next=235
+ally 80 FireElemental depth=8 def=10 HT=30 dmg=14,15,14,14,14 acc=15 next=660
+ally 80 NewbornFireElemental depth=8 def=10 HT=30 dmg=14,15,14,14,14 acc=15 next=660
+ally 80 AllyNewBornElemental depth=8 def=10 HT=30 dmg=14,15,14,14,14 acc=15 next=660
+ally 80 FrostElemental depth=8 def=10 HT=30 dmg=14,15,14,14,14 acc=15 next=660
+ally 80 ShockElemental depth=8 def=10 HT=30 dmg=14,15,14,14,14 acc=15 next=660
+ally 80 ChaosElemental depth=8 def=10 HT=30 dmg=14,15,14,14,14 acc=15 next=660
+ally 120 FireElemental depth=12 def=15 HT=45 dmg=19,16,17,18,18 acc=20 next=133
+ally 120 NewbornFireElemental depth=12 def=15 HT=45 dmg=19,16,17,18,18 acc=20 next=133
+ally 120 AllyNewBornElemental depth=12 def=15 HT=45 dmg=19,16,17,18,18 acc=20 next=133
+ally 120 FrostElemental depth=12 def=15 HT=45 dmg=19,16,17,18,18 acc=20 next=133
+ally 120 ShockElemental depth=12 def=15 HT=45 dmg=19,16,17,18,18 acc=20 next=133
+ally 120 ChaosElemental depth=12 def=15 HT=45 dmg=19,16,17,18,18 acc=20 next=133
+ally 170 FireElemental depth=17 def=20 HT=60 dmg=24,23,22,22,22 acc=25 next=69
+ally 170 NewbornFireElemental depth=17 def=20 HT=60 dmg=24,23,22,22,22 acc=25 next=69
+ally 170 AllyNewBornElemental depth=17 def=20 HT=60 dmg=24,23,22,22,22 acc=25 next=69
+ally 170 FrostElemental depth=17 def=20 HT=60 dmg=24,23,22,22,22 acc=25 next=69
+ally 170 ShockElemental depth=17 def=20 HT=60 dmg=24,23,22,22,22 acc=25 next=69
+ally 170 ChaosElemental depth=17 def=20 HT=60 dmg=24,23,22,22,22 acc=25 next=69
+ally 230 FireElemental depth=23 def=25 HT=75 dmg=26,30,27,27,30 acc=30 next=397
+ally 230 NewbornFireElemental depth=23 def=25 HT=75 dmg=26,30,27,27,30 acc=30 next=397
+ally 230 AllyNewBornElemental depth=23 def=25 HT=75 dmg=26,30,27,27,30 acc=30 next=397
+ally 230 FrostElemental depth=23 def=25 HT=75 dmg=26,30,27,27,30 acc=30 next=397
+ally 230 ShockElemental depth=23 def=25 HT=75 dmg=26,30,27,27,30 acc=30 next=397
+ally 230 ChaosElemental depth=23 def=25 HT=75 dmg=26,30,27,27,30 acc=30 next=397
+chance Skeleton count=0 lootChance=0.16670000553131104
+chance Skeleton count=1 lootChance=0.05556666851043701
+chance Skeleton count=2 lootChance=0.018522223457694054
+chance Skeleton count=3 lootChance=0.006174074951559305
+chance Guard count=0 lootChance=0.20000000298023224
+chance Guard count=1 lootChance=0.06666667014360428
+chance Guard count=2 lootChance=0.02222222462296486
+chance Guard count=3 lootChance=0.007407408207654953
+chance DM100 count=0 lootChance=0.25
+chance DM100 count=1 lootChance=0.25
+chance DM100 count=2 lootChance=0.25
+chance DM100 count=3 lootChance=0.25
+chance Necromancer count=0 lootChance=0.20000000298023224
+chance Necromancer count=1 lootChance=0.1666666716337204
+chance Necromancer count=2 lootChance=0.13333334028720856
+chance Necromancer count=3 lootChance=0.10000000149011612
+chance SpectralNecromancer count=0 lootChance=0.20000000298023224
+chance SpectralNecromancer count=1 lootChance=0.1666666716337204
+chance SpectralNecromancer count=2 lootChance=0.13333334028720856
+chance SpectralNecromancer count=3 lootChance=0.10000000149011612
+chance NecroSkeleton count=0 lootChance=0.16670000553131104
+chance NecroSkeleton count=1 lootChance=0.05556666851043701
+chance NecroSkeleton count=2 lootChance=0.018522223457694054
+chance NecroSkeleton count=3 lootChance=0.006174074951559305
+chance RotHeart count=0 lootChance=0.0
+chance RotHeart count=1 lootChance=0.0
+chance RotHeart count=2 lootChance=0.0
+chance RotHeart count=3 lootChance=0.0
+chance RotLasher count=0 lootChance=0.75
+chance RotLasher count=1 lootChance=0.75
+chance RotLasher count=2 lootChance=0.75
+chance RotLasher count=3 lootChance=0.75
+chance Tengu count=0 lootChance=0.0
+chance Tengu count=1 lootChance=0.0
+chance Tengu count=2 lootChance=0.0
+chance Tengu count=3 lootChance=0.0
+chance FireElemental count=0 lootChance=0.125
+chance FireElemental count=1 lootChance=0.125
+chance FireElemental count=2 lootChance=0.125
+chance FireElemental count=3 lootChance=0.125
+chance NewbornFireElemental count=0 lootChance=0.125
+chance NewbornFireElemental count=1 lootChance=0.125
+chance NewbornFireElemental count=2 lootChance=0.125
+chance NewbornFireElemental count=3 lootChance=0.125
+chance AllyNewBornElemental count=0 lootChance=0.125
+chance AllyNewBornElemental count=1 lootChance=0.125
+chance AllyNewBornElemental count=2 lootChance=0.125
+chance AllyNewBornElemental count=3 lootChance=0.125
+chance FrostElemental count=0 lootChance=0.125
+chance FrostElemental count=1 lootChance=0.125
+chance FrostElemental count=2 lootChance=0.125
+chance FrostElemental count=3 lootChance=0.125
+chance ShockElemental count=0 lootChance=0.25
+chance ShockElemental count=1 lootChance=0.25
+chance ShockElemental count=2 lootChance=0.25
+chance ShockElemental count=3 lootChance=0.25
+chance ChaosElemental count=0 lootChance=1.0
+chance ChaosElemental count=1 lootChance=1.0
+chance ChaosElemental count=2 lootChance=1.0
+chance ChaosElemental count=3 lootChance=1.0
+loot 11 Skeleton item=Sai qty=1 level=0 drops=1,0,0 next=915
+loot 11 Guard item=MailArmor qty=1 level=0 drops=0,1,0 next=408
+loot 11 DM100 item=ScrollOfTeleportation qty=1 level=0 drops=0,0,0 next=546
+loot 11 Necromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=546
+loot 11 SpectralNecromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=546
+loot 11 RotLasher item=Seed qty=1 level=0 drops=0,0,0 next=546
+loot 11 FireElemental item=PotionOfLiquidFlame qty=1 level=0 drops=0,0,0 next=299
+loot 11 FrostElemental item=PotionOfFrost qty=1 level=0 drops=0,0,0 next=299
+loot 11 ShockElemental item=ScrollOfRecharging qty=1 level=0 drops=0,0,0 next=299
+loot 11 ChaosElemental item=ScrollOfTransmutation qty=1 level=0 drops=0,0,0 next=299
+loot 12 Skeleton item=Spear qty=1 level=0 drops=1,0,0 next=954
+loot 12 Guard item=LeatherArmor qty=1 level=0 drops=0,1,0 next=695
+loot 12 DM100 item=ScrollOfIdentify qty=1 level=0 drops=0,0,0 next=775
+loot 12 Necromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=775
+loot 12 SpectralNecromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=775
+loot 12 RotLasher item=Seed qty=1 level=0 drops=0,0,0 next=775
+loot 12 FireElemental item=PotionOfLiquidFlame qty=1 level=0 drops=0,0,0 next=46
+loot 12 FrostElemental item=PotionOfFrost qty=1 level=0 drops=0,0,0 next=46
+loot 12 ShockElemental item=ScrollOfRecharging qty=1 level=0 drops=0,0,0 next=46
+loot 12 ChaosElemental item=ScrollOfTransmutation qty=1 level=0 drops=0,0,0 next=46
+loot 13 Skeleton item=Shortsword qty=1 level=0 drops=1,0,0 next=380
+loot 13 Guard item=LeatherArmor qty=1 level=2 drops=0,1,0 next=380
+loot 13 DM100 item=ScrollOfRemoveCurse qty=1 level=0 drops=0,0,0 next=797
+loot 13 Necromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=797
+loot 13 SpectralNecromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=797
+loot 13 RotLasher item=Seed qty=1 level=0 drops=0,0,0 next=797
+loot 13 FireElemental item=PotionOfLiquidFlame qty=1 level=0 drops=0,0,0 next=376
+loot 13 FrostElemental item=PotionOfFrost qty=1 level=0 drops=0,0,0 next=376
+loot 13 ShockElemental item=ScrollOfRecharging qty=1 level=0 drops=0,0,0 next=376
+loot 13 ChaosElemental item=ScrollOfTransmutation qty=1 level=0 drops=0,0,0 next=376
+loot 14 Skeleton item=Sai qty=1 level=0 drops=1,0,0 next=220
+loot 14 Guard item=MailArmor qty=1 level=0 drops=0,1,0 next=987
+loot 14 DM100 item=ScrollOfMirrorImage qty=1 level=0 drops=0,0,0 next=462
+loot 14 Necromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=462
+loot 14 SpectralNecromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=462
+loot 14 RotLasher item=Seed qty=1 level=0 drops=0,0,0 next=462
+loot 14 FireElemental item=PotionOfLiquidFlame qty=1 level=0 drops=0,0,0 next=659
+loot 14 FrostElemental item=PotionOfFrost qty=1 level=0 drops=0,0,0 next=659
+loot 14 ShockElemental item=ScrollOfRecharging qty=1 level=0 drops=0,0,0 next=659
+loot 14 ChaosElemental item=ScrollOfTransmutation qty=1 level=0 drops=0,0,0 next=659
+loot 15 Skeleton item=Whip qty=1 level=0 drops=1,0,0 next=714
+loot 15 Guard item=MailArmor qty=1 level=0 drops=0,1,0 next=33
+loot 15 DM100 item=ScrollOfMagicMapping qty=1 level=0 drops=0,0,0 next=527
+loot 15 Necromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=527
+loot 15 SpectralNecromancer item=PotionOfHealing qty=1 level=0 drops=0,0,1 next=527
+loot 15 RotLasher item=Seed qty=1 level=0 drops=0,0,0 next=527
+loot 15 FireElemental item=PotionOfLiquidFlame qty=1 level=0 drops=0,0,0 next=605
+loot 15 FrostElemental item=PotionOfFrost qty=1 level=0 drops=0,0,0 next=605
+loot 15 ShockElemental item=ScrollOfRecharging qty=1 level=0 drops=0,0,0 next=605
+loot 15 ChaosElemental item=ScrollOfTransmutation qty=1 level=0 drops=0,0,0 next=605
+drop 31 Skeleton lvl=1 [drop WarScythex1 105;sprite drop] next=431
+drop 31 Skeleton lvl=13 [] next=723
+drop 31 Guard lvl=1 [drop PlateArmorx1 105;sprite drop] next=56
+drop 31 Guard lvl=17 [] next=723
+drop 31 DM100 lvl=1 [drop ScrollOfTransmutationx1 105;sprite drop] next=802
+drop 31 DM100 lvl=16 [] next=723
+drop 31 Necromancer lvl=1 [drop PotionOfHealingx1 105;sprite drop] next=802
+drop 31 Necromancer lvl=17 [] next=723
+drop 31 SpectralNecromancer lvl=1 [drop PotionOfHealingx1 105;sprite drop;drop ScrollOfRemoveCursex1 126;sprite drop 105] next=813
+drop 31 SpectralNecromancer lvl=17 [] next=723
+drop 31 NecroSkeleton lvl=1 [] next=723
+drop 31 NecroSkeleton lvl=-2 [] next=723
+drop 31 RotLasher lvl=1 [drop Seedx1 105;sprite drop] next=802
+drop 31 RotLasher lvl=32 [] next=723
+drop 31 FireElemental lvl=1 [] next=813
+drop 31 FireElemental lvl=23 [] next=802
+drop 31 NewbornFireElemental lvl=1 [] next=813
+drop 31 NewbornFireElemental lvl=23 [] next=802
+drop 31 AllyNewBornElemental lvl=1 [] next=813
+drop 31 AllyNewBornElemental lvl=23 [] next=802
+drop 31 FrostElemental lvl=1 [] next=813
+drop 31 FrostElemental lvl=23 [] next=802
+drop 31 ShockElemental lvl=1 [] next=813
+drop 31 ShockElemental lvl=23 [] next=802
+drop 31 ChaosElemental lvl=1 [drop ScrollOfTransmutationx1 105;sprite drop] next=276
+drop 31 ChaosElemental lvl=23 [] next=802
+drop 32 Skeleton lvl=1 [] next=301
+drop 32 Skeleton lvl=13 [] next=670
+drop 32 Guard lvl=1 [] next=301
+drop 32 Guard lvl=17 [] next=670
+drop 32 DM100 lvl=1 [drop ScrollOfLullabyx1 105;sprite drop] next=166
+drop 32 DM100 lvl=16 [] next=670
+drop 32 Necromancer lvl=1 [] next=301
+drop 32 Necromancer lvl=17 [] next=670
+drop 32 SpectralNecromancer lvl=1 [drop ScrollOfRemoveCursex1 124;sprite drop 105] next=166
+drop 32 SpectralNecromancer lvl=17 [] next=670
+drop 32 NecroSkeleton lvl=1 [] next=670
+drop 32 NecroSkeleton lvl=-2 [] next=670
+drop 32 RotLasher lvl=1 [drop Seedx1 105;sprite drop] next=166
+drop 32 RotLasher lvl=32 [] next=670
+drop 32 FireElemental lvl=1 [drop PotionOfLiquidFlamex1 105;sprite drop] next=291
+drop 32 FireElemental lvl=23 [] next=166
+drop 32 NewbornFireElemental lvl=1 [drop PotionOfLiquidFlamex1 105;sprite drop] next=291
+drop 32 NewbornFireElemental lvl=23 [] next=166
+drop 32 AllyNewBornElemental lvl=1 [drop PotionOfLiquidFlamex1 105;sprite drop] next=291
+drop 32 AllyNewBornElemental lvl=23 [] next=166
+drop 32 FrostElemental lvl=1 [drop PotionOfFrostx1 105;sprite drop] next=291
+drop 32 FrostElemental lvl=23 [] next=166
+drop 32 ShockElemental lvl=1 [drop ScrollOfRechargingx1 105;sprite drop] next=291
+drop 32 ShockElemental lvl=23 [] next=166
+drop 32 ChaosElemental lvl=1 [drop ScrollOfTransmutationx1 105;sprite drop] next=291
+drop 32 ChaosElemental lvl=23 [] next=166
+drop 33 Skeleton lvl=1 [] next=137
+drop 33 Skeleton lvl=13 [] next=706
+drop 33 Guard lvl=1 [] next=137
+drop 33 Guard lvl=17 [] next=706
+drop 33 DM100 lvl=1 [] next=137
+drop 33 DM100 lvl=16 [] next=706
+drop 33 Necromancer lvl=1 [] next=137
+drop 33 Necromancer lvl=17 [] next=706
+drop 33 SpectralNecromancer lvl=1 [drop ScrollOfRemoveCursex1 124;sprite drop 105] next=77
+drop 33 SpectralNecromancer lvl=17 [] next=706
+drop 33 NecroSkeleton lvl=1 [] next=706
+drop 33 NecroSkeleton lvl=-2 [] next=706
+drop 33 RotLasher lvl=1 [drop Seedx1 105;sprite drop] next=77
+drop 33 RotLasher lvl=32 [] next=706
+drop 33 FireElemental lvl=1 [] next=823
+drop 33 FireElemental lvl=23 [] next=77
+drop 33 NewbornFireElemental lvl=1 [] next=823
+drop 33 NewbornFireElemental lvl=23 [] next=77
+drop 33 AllyNewBornElemental lvl=1 [] next=823
+drop 33 AllyNewBornElemental lvl=23 [] next=77
+drop 33 FrostElemental lvl=1 [] next=823
+drop 33 FrostElemental lvl=23 [] next=77
+drop 33 ShockElemental lvl=1 [] next=823
+drop 33 ShockElemental lvl=23 [] next=77
+drop 33 ChaosElemental lvl=1 [drop ScrollOfTransmutationx1 105;sprite drop] next=451
+drop 33 ChaosElemental lvl=23 [] next=77
+drop 34 Skeleton lvl=1 [] next=855
+drop 34 Skeleton lvl=13 [] next=607
+drop 34 Guard lvl=1 [] next=855
+drop 34 Guard lvl=17 [] next=607
+drop 34 DM100 lvl=1 [] next=855
+drop 34 DM100 lvl=16 [] next=607
+drop 34 Necromancer lvl=1 [] next=855
+drop 34 Necromancer lvl=17 [] next=607
+drop 34 SpectralNecromancer lvl=1 [drop ScrollOfRemoveCursex1 104;sprite drop 105] next=52
+drop 34 SpectralNecromancer lvl=17 [] next=607
+drop 34 NecroSkeleton lvl=1 [] next=607
+drop 34 NecroSkeleton lvl=-2 [] next=607
+drop 34 RotLasher lvl=1 [] next=855
+drop 34 RotLasher lvl=32 [] next=607
+drop 34 FireElemental lvl=1 [] next=156
+drop 34 FireElemental lvl=23 [] next=431
+drop 34 NewbornFireElemental lvl=1 [] next=156
+drop 34 NewbornFireElemental lvl=23 [] next=431
+drop 34 AllyNewBornElemental lvl=1 [] next=156
+drop 34 AllyNewBornElemental lvl=23 [] next=431
+drop 34 FrostElemental lvl=1 [] next=156
+drop 34 FrostElemental lvl=23 [] next=431
+drop 34 ShockElemental lvl=1 [] next=156
+drop 34 ShockElemental lvl=23 [] next=431
+drop 34 ChaosElemental lvl=1 [drop ScrollOfTransmutationx1 105;sprite drop] next=52
+drop 34 ChaosElemental lvl=23 [] next=431
+drop 35 Skeleton lvl=1 [drop Scimitarx1 105;sprite drop] next=914
+drop 35 Skeleton lvl=13 [] next=218
+drop 35 Guard lvl=1 [drop MailArmorx1 105;sprite drop] next=377
+drop 35 Guard lvl=17 [] next=218
+drop 35 DM100 lvl=1 [drop ScrollOfTeleportationx1 105;sprite drop] next=516
+drop 35 DM100 lvl=16 [] next=218
+drop 35 Necromancer lvl=1 [drop PotionOfHealingx1 105;sprite drop] next=516
+drop 35 Necromancer lvl=17 [] next=218
+drop 35 SpectralNecromancer lvl=1 [drop PotionOfHealingx1 105;sprite drop;drop ScrollOfRemoveCursex1 104;sprite drop 105] next=742
+drop 35 SpectralNecromancer lvl=17 [] next=218
+drop 35 NecroSkeleton lvl=1 [] next=218
+drop 35 NecroSkeleton lvl=-2 [] next=218
+drop 35 RotLasher lvl=1 [drop Seedx1 105;sprite drop] next=516
+drop 35 RotLasher lvl=32 [] next=218
+drop 35 FireElemental lvl=1 [] next=742
+drop 35 FireElemental lvl=23 [] next=516
+drop 35 NewbornFireElemental lvl=1 [] next=742
+drop 35 NewbornFireElemental lvl=23 [] next=516
+drop 35 AllyNewBornElemental lvl=1 [] next=742
+drop 35 AllyNewBornElemental lvl=23 [] next=516
+drop 35 FrostElemental lvl=1 [] next=742
+drop 35 FrostElemental lvl=23 [] next=516
+drop 35 ShockElemental lvl=1 [] next=742
+drop 35 ShockElemental lvl=23 [] next=516
+drop 35 ChaosElemental lvl=1 [drop ScrollOfTransmutationx1 105;sprite drop] next=74
+drop 35 ChaosElemental lvl=23 [] next=516
+drop 36 Skeleton lvl=1 [] next=455
+drop 36 Skeleton lvl=13 [] next=786
+drop 36 Guard lvl=1 [] next=455
+drop 36 Guard lvl=17 [] next=786
+drop 36 DM100 lvl=1 [] next=455
+drop 36 DM100 lvl=16 [] next=786
+drop 36 Necromancer lvl=1 [] next=455
+drop 36 Necromancer lvl=17 [] next=786
+drop 36 SpectralNecromancer lvl=1 [drop ScrollOfRemoveCursex1 104;sprite drop 105] next=873
+drop 36 SpectralNecromancer lvl=17 [] next=786
+drop 36 NecroSkeleton lvl=1 [] next=786
+drop 36 NecroSkeleton lvl=-2 [] next=786
+drop 36 RotLasher lvl=1 [drop Seedx1 105;sprite drop] next=925
+drop 36 RotLasher lvl=32 [] next=786
+drop 36 FireElemental lvl=1 [drop PotionOfLiquidFlamex1 105;sprite drop] next=873
+drop 36 FireElemental lvl=23 [] next=925
+drop 36 NewbornFireElemental lvl=1 [drop PotionOfLiquidFlamex1 105;sprite drop] next=873
+drop 36 NewbornFireElemental lvl=23 [] next=925
+drop 36 AllyNewBornElemental lvl=1 [drop PotionOfLiquidFlamex1 105;sprite drop] next=873
+drop 36 AllyNewBornElemental lvl=23 [] next=925
+drop 36 FrostElemental lvl=1 [drop PotionOfFrostx1 105;sprite drop] next=873
+drop 36 FrostElemental lvl=23 [] next=925
+drop 36 ShockElemental lvl=1 [drop ScrollOfRechargingx1 105;sprite drop] next=873
+drop 36 ShockElemental lvl=23 [] next=925
+drop 36 ChaosElemental lvl=1 [drop ScrollOfTransmutationx1 105;sprite drop] next=873
+drop 36 ChaosElemental lvl=23 [] next=925
+random 1 FrostElemental next=274
+random 2 FireElemental next=223
+random 3 FireElemental next=553
+random 4 FrostElemental next=602
+random 5 FrostElemental next=720
+random 6 FireElemental next=929
+random 7 FrostElemental next=408
+random 8 FrostElemental next=186
+random 9 FrostElemental next=421
+random 10 ShockElemental next=499
+random 11 FrostElemental next=538
+random 12 ShockElemental next=865
+random 13 ShockElemental next=452
+random 14 FrostElemental next=488
+random 15 ShockElemental next=578
+random 16 ShockElemental next=382
+random 17 ShockElemental next=251
+random 18 FrostElemental next=94
+random 19 FrostElemental next=594
+random 20 FrostElemental next=294
+random 21 FrostElemental next=5
+random 22 ShockElemental next=1
+random 23 FrostElemental next=257
+random 24 ShockElemental next=32
+random 25 ShockElemental next=752
+random 26 FrostElemental next=238
+random 27 FrostElemental next=381
+random 28 FrostElemental next=296
+random 29 FrostElemental next=698
+random 30 FireElemental next=692
+random 31 ShockElemental next=992
+random 32 FireElemental next=87
+random 33 FireElemental next=170
+random 34 FrostElemental next=172
+random 35 FrostElemental next=262
+random 36 FireElemental next=358
+random 37 FrostElemental next=71
+random 38 ShockElemental next=800
+random 39 FireElemental next=781
+random 40 ChaosElemental next=143
+random 41 ShockElemental next=307
+random 42 FrostElemental next=633
+random 43 FireElemental next=60
+random 44 FireElemental next=588
+random 45 FrostElemental next=669
+random 46 FireElemental next=401
+random 47 FireElemental next=2
+random 48 ShockElemental next=961
+random 49 FrostElemental next=261
+random 50 FireElemental next=267
+random 51 FireElemental next=254
+random 52 ShockElemental next=195
+random 53 FireElemental next=748
+random 54 FireElemental next=430
+random 55 FrostElemental next=482
+random 56 FrostElemental next=506
+random 57 FrostElemental next=438
+random 58 FireElemental next=404
+random 59 FireElemental next=579
+random 60 ShockElemental next=710
+random 61 FireElemental next=794
+random 62 FrostElemental next=101
+random 63 FrostElemental next=265
+random 64 FireElemental next=207
+random 65 FireElemental next=311
+random 66 ShockElemental next=470
+random 67 FireElemental next=246
+random 68 FrostElemental next=803
+random 69 FireElemental next=417
+random 70 FireElemental next=143
+random 71 FireElemental next=757
+random 72 ShockElemental next=222
+random 73 FrostElemental next=267
+random 74 FireElemental next=953
+random 75 FireElemental next=155
+random 76 FireElemental next=501
+random 77 FrostElemental next=224
+random 78 FireElemental next=588
+random 79 FrostElemental next=652
+random 80 FrostElemental next=421
+restore Skeleton HT=25 def=9 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":25,"seen":false,"target":-1,"max_lvl":10,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Guard HT=40 def=10 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":40,"seen":false,"target":-1,"max_lvl":14,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","chainsused":true}
+restore DM100 HT=20 def=8 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":20,"seen":false,"target":-1,"max_lvl":13,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Necromancer HT=40 def=14 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":40,"summoning_pos":61,"seen":false,"target":-1,"first_summon":false,"max_lvl":14,"pos":0,"using_stealth":false,"my_skeleton":12,"time":0,"id":0,"buffs":[],"state":"SLEEPING","summoning":true}
+restore SpectralNecromancer HT=40 def=14 bundle={"swarm_time":3.4028234663852886E38,"wraith_ids":[4,9],"prev_pos":-1,"HP":3,"HT":40,"summoning_pos":61,"seen":false,"target":-1,"first_summon":false,"max_lvl":14,"pos":0,"using_stealth":false,"my_skeleton":12,"time":0,"id":0,"buffs":[],"state":"SLEEPING","summoning":true}
+restore NecroSkeleton HT=25 def=9 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":25,"seen":false,"target":-1,"max_lvl":-5,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+restore RotHeart HT=80 def=0 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":80,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+restore RotLasher HT=80 def=0 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":80,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+restore Tengu HT=200 def=15 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":200,"seen":false,"ability_cooldown":4,"target":-1,"arena_jumps":1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","last_ability":2,"abilities_used":3}
+restore FireElemental HT=30 def=10 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":30,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":true,"using_stealth":false,"cooldown":7,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore NewbornFireElemental HT=30 def=10 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":30,"seen":false,"target":-1,"targeting_pos":44,"max_lvl":20,"pos":0,"summoned_ally":true,"using_stealth":false,"cooldown":7,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore AllyNewBornElemental HT=30 def=10 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":30,"seen":false,"target":-1,"targeting_pos":44,"max_lvl":20,"pos":0,"summoned_ally":true,"using_stealth":false,"cooldown":7,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore FrostElemental HT=30 def=10 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":30,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":true,"using_stealth":false,"cooldown":7,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore ShockElemental HT=30 def=10 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":30,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":true,"using_stealth":false,"cooldown":7,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore ChaosElemental HT=30 def=10 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":30,"seen":false,"target":-1,"max_lvl":20,"pos":0,"summoned_ally":true,"using_stealth":false,"cooldown":7,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+explode 41 none hp=40,40,36,0 [die;status 5;die;status 4;status 0;status 0] next=569
+explode 41 Chasm hp=40,40,40,2 [] next=907
+explode 42 none hp=40,40,40,0 [die;status 5;die;status 0;status 0;status 0] next=522
+explode 42 Chasm hp=40,40,40,2 [] next=390
+explode 43 none hp=40,40,39,2 [die;status 0;status 1;status 0;status 0] next=345
+explode 43 Chasm hp=40,40,40,2 [] next=482
+explode 44 none hp=34,38,40,2 [die;status 0;status 0;status 6;status 2] next=656
+explode 44 Chasm hp=40,40,40,2 [] next=487
+explode 45 none hp=35,40,39,0 [die;status 5;die;status 1;status 5;status 0] next=372
+explode 45 Chasm hp=40,40,40,2 [] next=729
+zap 51 DM100 dy=3 ret=true HP=36 buffs= cooldown=100 [status 4] next=97
+zap 51 DM100 dy=1 ret=true HP=33 buffs= cooldown=100 [status 7] next=465
+zap 51 FireElemental dy=3 ret=true HP=40 buffs=Burning:0 cooldown=100 [status Burning] next=97
+zap 51 FireElemental dy=1 ret=true HP=16 buffs= cooldown=100 [status 24] next=434
+zap 51 FrostElemental dy=3 ret=true HP=40 buffs=Chill:300 cooldown=100 [status Chilled] next=97
+zap 51 FrostElemental dy=1 ret=true HP=16 buffs= cooldown=100 [status 24] next=434
+zap 51 ShockElemental dy=3 ret=true HP=40 buffs=Blindness:500 cooldown=100 [status Blinded] next=97
+zap 51 ShockElemental dy=1 ret=true HP=16 buffs= cooldown=100 [status 24] next=937
+zap 52 DM100 dy=3 ret=true HP=40 buffs= cooldown=100 [status blocked] next=195
+zap 52 DM100 dy=1 ret=true HP=40 buffs= cooldown=100 [status blocked] next=195
+zap 52 FireElemental dy=3 ret=true HP=40 buffs=Burning:0 cooldown=100 [status Burning] next=208
+zap 52 FireElemental dy=1 ret=true HP=40 buffs= cooldown=100 [status blocked] next=195
+zap 52 FrostElemental dy=3 ret=true HP=40 buffs=Chill:300 cooldown=100 [status Chilled] next=208
+zap 52 FrostElemental dy=1 ret=true HP=40 buffs= cooldown=100 [status blocked] next=195
+zap 52 ShockElemental dy=3 ret=true HP=40 buffs=Blindness:500 cooldown=100 [status Blinded] next=208
+zap 52 ShockElemental dy=1 ret=true HP=40 buffs= cooldown=100 [status blocked] next=195
+zap 53 DM100 dy=3 ret=true HP=35 buffs= cooldown=100 [status 5] next=828
+zap 53 DM100 dy=1 ret=true HP=40 buffs= cooldown=100 [status 0] next=799
+zap 53 FireElemental dy=3 ret=true HP=40 buffs=Burning:0 cooldown=100 [status Burning] next=828
+zap 53 FireElemental dy=1 ret=true HP=23 buffs=Burning:0 cooldown=100 [status Burning;status 17] next=966
+zap 53 FrostElemental dy=3 ret=true HP=40 buffs=Chill:300 cooldown=100 [status Chilled] next=828
+zap 53 FrostElemental dy=1 ret=true HP=23 buffs=Chill:300 cooldown=100 [status Chilled;status 17] next=966
+zap 53 ShockElemental dy=3 ret=true HP=40 buffs=Blindness:500 cooldown=100 [status Blinded] next=828
+zap 53 ShockElemental dy=1 ret=true HP=23 buffs= cooldown=100 [status 17] next=249
+zap 54 DM100 dy=3 ret=true HP=33 buffs= cooldown=100 [status 7] next=907
+zap 54 DM100 dy=1 ret=true HP=38 buffs= cooldown=100 [status 2] next=964
+zap 54 FireElemental dy=3 ret=true HP=40 buffs=Burning:0 cooldown=100 [status Burning] next=907
+zap 54 FireElemental dy=1 ret=true HP=21 buffs=Burning:0 cooldown=100 [status Burning;status 19] next=551
+zap 54 FrostElemental dy=3 ret=true HP=40 buffs=Chill:300 cooldown=100 [status Chilled] next=907
+zap 54 FrostElemental dy=1 ret=true HP=21 buffs= cooldown=100 [status 19] next=551
+zap 54 ShockElemental dy=3 ret=true HP=40 buffs=Blindness:500 cooldown=100 [status Blinded] next=907
+zap 54 ShockElemental dy=1 ret=true HP=21 buffs= cooldown=100 [status 19] next=453
+zap 55 DM100 dy=3 ret=true HP=40 buffs= cooldown=100 [status blocked] next=482
+zap 55 DM100 dy=1 ret=true HP=40 buffs= cooldown=100 [status blocked] next=482
+zap 55 FireElemental dy=3 ret=true HP=40 buffs=Burning:0 cooldown=100 [status Burning] next=651
+zap 55 FireElemental dy=1 ret=true HP=40 buffs= cooldown=100 [status blocked] next=482
+zap 55 FrostElemental dy=3 ret=true HP=40 buffs=Chill:300 cooldown=100 [status Chilled] next=651
+zap 55 FrostElemental dy=1 ret=true HP=40 buffs= cooldown=100 [status blocked] next=482
+zap 55 ShockElemental dy=3 ret=true HP=40 buffs=Blindness:500 cooldown=100 [status Blinded] next=651
+zap 55 ShockElemental dy=1 ret=true HP=40 buffs= cooldown=100 [status blocked] next=482
+zap 56 DM100 dy=3 ret=true HP=30 buffs= cooldown=100 [status 10] next=488
+zap 56 DM100 dy=1 ret=true HP=40 buffs= cooldown=100 [status 0] next=119
+zap 56 FireElemental dy=3 ret=true HP=40 buffs=Burning:0 cooldown=100 [status Burning] next=488
+zap 56 FireElemental dy=1 ret=true HP=22 buffs=Burning:0 cooldown=100 [status Burning;status 18] next=420
+zap 56 FrostElemental dy=3 ret=true HP=40 buffs=Chill:300 cooldown=100 [status Chilled] next=488
+zap 56 FrostElemental dy=1 ret=true HP=22 buffs= cooldown=100 [status 18] next=420
+zap 56 ShockElemental dy=3 ret=true HP=40 buffs=Blindness:500 cooldown=100 [status Blinded] next=488
+zap 56 ShockElemental dy=1 ret=true HP=22 buffs= cooldown=100 [status 18] next=517
+charge 61 dx=3 ret=true targeting=127 cooldown=100 ranged=-1 [interrupt] next=705
+charge 61 dx=4 ret=true targeting=110 cooldown=100 ranged=-1 [interrupt] next=705
+charge 62 dx=3 ret=true targeting=107 cooldown=100 ranged=-1 [interrupt] next=290
+charge 62 dx=4 ret=true targeting=129 cooldown=100 ranged=-1 [interrupt] next=290
+charge 63 dx=3 ret=true targeting=129 cooldown=100 ranged=-1 [interrupt] next=246
+charge 63 dx=4 ret=true targeting=110 cooldown=100 ranged=-1 [interrupt] next=246
+charge 64 dx=3 ret=true targeting=129 cooldown=100 ranged=-1 [interrupt] next=481
+charge 64 dx=4 ret=true targeting=108 cooldown=100 ranged=-1 [interrupt] next=481
+charge 65 dx=3 ret=true targeting=107 cooldown=100 ranged=-1 [interrupt] next=602
+charge 65 dx=4 ret=true targeting=128 cooldown=100 ranged=-1 [interrupt] next=602
+harm 71 FireElemental Frost ret=false HP=28 next=757
+harm 71 FireElemental Chill ret=false HP=28 next=757
+harm 71 FireElemental Burning ret=true HP=60 next=377
+harm 71 FrostElemental Frost ret=true HP=60 next=377
+harm 71 FrostElemental Chill ret=true HP=60 next=377
+harm 71 FrostElemental Burning ret=false HP=28 next=757
+harm 71 ShockElemental Frost ret=true HP=60 next=377
+harm 71 ShockElemental Chill ret=true HP=60 next=377
+harm 71 ShockElemental Burning ret=true HP=60 next=377
+harm 72 FireElemental Frost ret=false HP=25 next=222
+harm 72 FireElemental Chill ret=false HP=25 next=222
+harm 72 FireElemental Burning ret=true HP=60 next=173
+harm 72 FrostElemental Frost ret=true HP=60 next=173
+harm 72 FrostElemental Chill ret=true HP=60 next=173
+harm 72 FrostElemental Burning ret=false HP=25 next=222
+harm 72 ShockElemental Frost ret=true HP=60 next=173
+harm 72 ShockElemental Chill ret=true HP=60 next=173
+harm 72 ShockElemental Burning ret=true HP=60 next=173
+harm 73 FireElemental Frost ret=false HP=27 next=267
+harm 73 FireElemental Chill ret=false HP=27 next=267
+harm 73 FireElemental Burning ret=true HP=60 next=567
+harm 73 FrostElemental Frost ret=true HP=60 next=567
+harm 73 FrostElemental Chill ret=true HP=60 next=567
+harm 73 FrostElemental Burning ret=false HP=27 next=267
+harm 73 ShockElemental Frost ret=true HP=60 next=567
+harm 73 ShockElemental Chill ret=true HP=60 next=567
+harm 73 ShockElemental Burning ret=true HP=60 next=567
+melee 81 FireElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs=Burning:0|| [status Burning] next=128
+melee 81 FireElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs= [] next=128
+melee 81 FrostElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs= [] next=128
+melee 81 FrostElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs=Chill:500|| [status Chilled] next=128
+melee 81 ShockElemental water=0 ally=0 dmg=10 HP=40,36,40 buffs= [status 4] next=186
+melee 81 ShockElemental water=1 ally=0 dmg=10 HP=36,36,40 buffs= [status 4;status 4] next=186
+melee 81 NewbornFireElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs= [] next=299
+melee 81 NewbornFireElemental water=0 ally=1 dmg=10 HP=40,40,40 buffs=Burning:0|| [status Burning] next=128
+melee 81 NewbornFireElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs= [] next=299
+melee 81 NewbornFireElemental water=1 ally=1 dmg=10 HP=40,40,40 buffs= [] next=128
+melee 82 FireElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs=Burning:0|| [status Burning] next=945
+melee 82 FireElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs= [] next=945
+melee 82 FrostElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs= [] next=945
+melee 82 FrostElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs=Chill:500|| [status Chilled] next=945
+melee 82 ShockElemental water=0 ally=0 dmg=10 HP=40,36,40 buffs= [status 4] next=278
+melee 82 ShockElemental water=1 ally=0 dmg=10 HP=36,36,40 buffs= [status 4;status 4] next=278
+melee 82 NewbornFireElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs= [] next=927
+melee 82 NewbornFireElemental water=0 ally=1 dmg=10 HP=40,40,40 buffs=Burning:0|| [status Burning] next=945
+melee 82 NewbornFireElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs= [] next=927
+melee 82 NewbornFireElemental water=1 ally=1 dmg=10 HP=40,40,40 buffs= [] next=945
+melee 83 FireElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs=Burning:0|| [status Burning] next=227
+melee 83 FireElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs= [] next=227
+melee 83 FrostElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs=Chill:300|| [status Chilled] next=227
+melee 83 FrostElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs=Chill:500|| [status Chilled] next=227
+melee 83 ShockElemental water=0 ally=0 dmg=10 HP=40,36,40 buffs= [status 4] next=742
+melee 83 ShockElemental water=1 ally=0 dmg=10 HP=36,36,40 buffs= [status 4;status 4] next=742
+melee 83 NewbornFireElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs= [] next=171
+melee 83 NewbornFireElemental water=0 ally=1 dmg=10 HP=40,40,40 buffs=Burning:0|| [status Burning] next=227
+melee 83 NewbornFireElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs= [] next=171
+melee 83 NewbornFireElemental water=1 ally=1 dmg=10 HP=40,40,40 buffs= [] next=227
+melee 84 FireElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs=Burning:0|| [status Burning] next=934
+melee 84 FireElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs= [] next=934
+melee 84 FrostElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs= [] next=934
+melee 84 FrostElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs=Chill:500|| [status Chilled] next=934
+melee 84 ShockElemental water=0 ally=0 dmg=10 HP=40,36,40 buffs= [status 4] next=744
+melee 84 ShockElemental water=1 ally=0 dmg=10 HP=36,36,40 buffs= [status 4;status 4] next=744
+melee 84 NewbornFireElemental water=0 ally=0 dmg=10 HP=40,40,40 buffs= [] next=596
+melee 84 NewbornFireElemental water=0 ally=1 dmg=10 HP=40,40,40 buffs=Burning:0|| [status Burning] next=934
+melee 84 NewbornFireElemental water=1 ally=0 dmg=10 HP=40,40,40 buffs= [] next=596
+melee 84 NewbornFireElemental water=1 ally=1 dmg=10 HP=40,40,40 buffs= [] next=934
+chain 91 far3 ret=true rat=125 target=125 used=true buffs=Cripple:400 pos=105 cooldown=0 [place 125;status Crippled] next=208
+chain 91 far4 ret=true rat=125 target=125 used=true buffs=Cripple:400 pos=105 cooldown=0 [place 125;status Crippled] next=208
+chain 91 far5 ret=true rat=205 target=205 used=false buffs= pos=125 cooldown=100 [place 125] next=208
+chain 91 wall ret=true rat=165 target=165 used=false buffs= pos=125 cooldown=100 [place 125] next=208
+chain 91 blocked ret=true rat=165 target=165 used=false buffs= pos=124 cooldown=100 [place 124] next=208
+chain 91 used ret=true rat=165 target=165 used=true buffs= pos=125 cooldown=100 [place 125] next=208
+chain 91 adjacent ret=true rat=125 target=125 used=false buffs= pos=105 cooldown=100 [status 7] next=179
+chain 92 far3 ret=true rat=125 target=125 used=true buffs=Cripple:400 pos=105 cooldown=0 [place 125;status Crippled] next=196
+chain 92 far4 ret=true rat=125 target=125 used=true buffs=Cripple:400 pos=105 cooldown=0 [place 125;status Crippled] next=196
+chain 92 far5 ret=true rat=205 target=205 used=false buffs= pos=125 cooldown=100 [place 125] next=196
+chain 92 wall ret=true rat=165 target=165 used=false buffs= pos=125 cooldown=100 [place 125] next=196
+chain 92 blocked ret=true rat=165 target=165 used=false buffs= pos=124 cooldown=100 [place 124] next=196
+chain 92 used ret=true rat=165 target=165 used=true buffs= pos=125 cooldown=100 [place 125] next=196
+chain 92 adjacent ret=true rat=125 target=125 used=false buffs= pos=105 cooldown=100 [status 7] next=991
+chain 93 far3 ret=true rat=125 target=125 used=true buffs=Cripple:400 pos=105 cooldown=0 [place 125;status Crippled] next=406
+chain 93 far4 ret=true rat=125 target=125 used=true buffs=Cripple:400 pos=105 cooldown=0 [place 125;status Crippled] next=406
+chain 93 far5 ret=true rat=205 target=205 used=false buffs= pos=125 cooldown=100 [place 125] next=406
+chain 93 wall ret=true rat=165 target=165 used=false buffs= pos=125 cooldown=100 [place 125] next=406
+chain 93 blocked ret=true rat=165 target=165 used=false buffs= pos=124 cooldown=100 [place 124] next=406
+chain 93 used ret=true rat=165 target=165 used=true buffs= pos=125 cooldown=100 [place 125] next=406
+chain 93 adjacent ret=true rat=125 target=125 used=false buffs= pos=105 cooldown=100 [status 10;status 1;die] next=44
+necro 101 open 0:HUNTING,205,true,208,-,100,[zap 208] 1:HUNTING,205,false,208,208/20,100,[finish] 2:HUNTING,205,false,208,208/20,200,[] 3:HUNTING,205,false,208,208/20,300,[] 4:HUNTING,205,false,208,208/20,400,[] rat=-1 next=606
+necro 101 blocked 0:HUNTING,205,true,208,-,100,[zap 208] 1:HUNTING,205,false,208,208/20,100,[finish] 2:HUNTING,205,false,208,208/20,200,[] 3:HUNTING,205,false,208,208/20,300,[] 4:HUNTING,205,false,208,208/20,400,[] rat=189 next=606
+necro 102 open 0:HUNTING,205,true,208,-,100,[zap 208] 1:HUNTING,205,false,208,208/20,100,[finish] 2:HUNTING,205,false,208,208/20,200,[] 3:HUNTING,205,false,208,208/20,300,[] 4:HUNTING,205,false,208,208/20,400,[] rat=-1 next=825
+necro 102 blocked 0:HUNTING,205,true,208,-,100,[zap 208] 1:HUNTING,205,false,208,208/20,100,[finish] 2:HUNTING,205,false,208,208/20,200,[] 3:HUNTING,205,false,208,208/20,300,[] 4:HUNTING,205,false,208,208/20,400,[] rat=189 next=825
+necro 103 open 0:HUNTING,205,true,208,-,100,[zap 208] 1:HUNTING,205,false,208,208/20,100,[finish] 2:HUNTING,205,false,208,208/20,200,[] 3:HUNTING,205,false,208,208/20,300,[] 4:HUNTING,205,false,208,208/20,400,[] rat=-1 next=717
+necro 103 blocked 0:HUNTING,205,true,208,-,100,[zap 208] 1:HUNTING,205,false,208,208/20,100,[finish] 2:HUNTING,205,false,208,208/20,200,[] 3:HUNTING,205,false,208,208/20,300,[] 4:HUNTING,205,false,208,208/20,400,[] rat=189 next=717
+necro 104 open 0:HUNTING,205,true,208,-,100,[zap 208] 1:HUNTING,205,false,208,208/20,100,[finish] 2:HUNTING,205,false,208,208/20,200,[] 3:HUNTING,205,false,208,208/20,300,[] 4:HUNTING,205,false,208,208/20,400,[] rat=-1 next=134
+necro 104 blocked 0:HUNTING,205,true,208,-,100,[zap 208] 1:HUNTING,205,false,208,208/20,100,[finish] 2:HUNTING,205,false,208,208/20,200,[] 3:HUNTING,205,false,208,208/20,300,[] 4:HUNTING,205,false,208,208/20,400,[] rat=189 next=134
+ability 111 HP=200 jumps=0 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=1 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=1 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=1 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=2 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=2 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=2 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=2 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=3 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=3 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=3 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=3 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=4 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=4 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=4 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=200 jumps=4 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=100 jumps=0 used=0 uses=0,1,0,0,0,1,0,1 cooldowns=1,0,3,2,1,0,1,0 next=212
+ability 111 HP=100 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=100 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=100 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=100 jumps=1 used=0 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=527
+ability 111 HP=100 jumps=1 used=1 uses=0,1,0,0,0,1,0,1 cooldowns=1,0,3,2,1,0,1,0 next=212
+ability 111 HP=100 jumps=1 used=2 uses=0,1,0,0,0,1,0,1 cooldowns=1,0,3,2,1,0,1,0 next=212
+ability 111 HP=100 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=100 jumps=2 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=2 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=2 used=2 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=527
+ability 111 HP=100 jumps=2 used=3 uses=0,1,0,0,0,1,0,1 cooldowns=1,0,3,2,1,0,1,0 next=212
+ability 111 HP=100 jumps=3 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=3 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=3 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=3 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=4 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=4 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=4 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=100 jumps=4 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=0 used=0 uses=0,1,0,0,0,1,0,1 cooldowns=1,0,3,2,1,0,1,0 next=212
+ability 111 HP=90 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=90 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=90 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=90 jumps=1 used=0 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=527
+ability 111 HP=90 jumps=1 used=1 uses=0,1,0,0,0,1,0,1 cooldowns=1,0,3,2,1,0,1,0 next=212
+ability 111 HP=90 jumps=1 used=2 uses=0,1,0,0,0,1,0,1 cooldowns=1,0,3,2,1,0,1,0 next=212
+ability 111 HP=90 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=527
+ability 111 HP=90 jumps=2 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=2 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=2 used=2 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=527
+ability 111 HP=90 jumps=2 used=3 uses=0,1,0,0,0,1,0,1 cooldowns=1,0,3,2,1,0,1,0 next=212
+ability 111 HP=90 jumps=3 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=3 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=3 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=3 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=4 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=4 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=4 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 111 HP=90 jumps=4 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=527
+ability 112 HP=200 jumps=0 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=1 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=1 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=1 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=2 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=2 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=2 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=2 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=3 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=3 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=3 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=3 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=4 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=4 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=4 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=200 jumps=4 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=100 jumps=0 used=0 uses=0,1,0,0,0,0,1,0 cooldowns=1,0,4,3,2,1,0,3 next=760
+ability 112 HP=100 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=100 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=100 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=100 jumps=1 used=0 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=871
+ability 112 HP=100 jumps=1 used=1 uses=0,1,0,0,0,0,1,0 cooldowns=1,0,4,3,2,1,0,3 next=760
+ability 112 HP=100 jumps=1 used=2 uses=0,1,0,0,0,0,1,0 cooldowns=1,0,4,3,2,1,0,3 next=760
+ability 112 HP=100 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=100 jumps=2 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=2 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=2 used=2 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=871
+ability 112 HP=100 jumps=2 used=3 uses=0,1,0,0,0,0,1,0 cooldowns=1,0,4,3,2,1,0,3 next=760
+ability 112 HP=100 jumps=3 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=3 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=3 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=3 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=4 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=4 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=4 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=100 jumps=4 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=0 used=0 uses=0,1,0,0,0,0,1,0 cooldowns=1,0,4,3,2,1,0,3 next=760
+ability 112 HP=90 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=90 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=90 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=90 jumps=1 used=0 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=871
+ability 112 HP=90 jumps=1 used=1 uses=0,1,0,0,0,0,1,0 cooldowns=1,0,4,3,2,1,0,3 next=760
+ability 112 HP=90 jumps=1 used=2 uses=0,1,0,0,0,0,1,0 cooldowns=1,0,4,3,2,1,0,3 next=760
+ability 112 HP=90 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=871
+ability 112 HP=90 jumps=2 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=2 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=2 used=2 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=871
+ability 112 HP=90 jumps=2 used=3 uses=0,1,0,0,0,0,1,0 cooldowns=1,0,4,3,2,1,0,3 next=760
+ability 112 HP=90 jumps=3 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=3 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=3 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=3 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=4 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=4 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=4 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 112 HP=90 jumps=4 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=871
+ability 113 HP=200 jumps=0 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=1 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=1 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=1 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=2 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=2 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=2 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=2 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=3 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=3 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=3 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=3 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=4 used=0 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=4 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=4 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=200 jumps=4 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=100 jumps=0 used=0 uses=0,1,0,0,1,0,1,0 cooldowns=1,0,2,1,0,1,0,3 next=618
+ability 113 HP=100 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=100 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=100 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=100 jumps=1 used=0 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=408
+ability 113 HP=100 jumps=1 used=1 uses=0,1,0,0,1,0,1,0 cooldowns=1,0,2,1,0,1,0,3 next=618
+ability 113 HP=100 jumps=1 used=2 uses=0,1,0,0,1,0,1,0 cooldowns=1,0,2,1,0,1,0,3 next=618
+ability 113 HP=100 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=100 jumps=2 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=2 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=2 used=2 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=408
+ability 113 HP=100 jumps=2 used=3 uses=0,1,0,0,1,0,1,0 cooldowns=1,0,2,1,0,1,0,3 next=618
+ability 113 HP=100 jumps=3 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=3 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=3 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=3 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=4 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=4 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=4 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=100 jumps=4 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=0 used=0 uses=0,1,0,0,1,0,1,0 cooldowns=1,0,2,1,0,1,0,3 next=618
+ability 113 HP=90 jumps=0 used=1 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=90 jumps=0 used=2 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=90 jumps=0 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=90 jumps=1 used=0 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=408
+ability 113 HP=90 jumps=1 used=1 uses=0,1,0,0,1,0,1,0 cooldowns=1,0,2,1,0,1,0,3 next=618
+ability 113 HP=90 jumps=1 used=2 uses=0,1,0,0,1,0,1,0 cooldowns=1,0,2,1,0,1,0,3 next=618
+ability 113 HP=90 jumps=1 used=3 uses=0,0,0,0,0,0,0,0 cooldowns=2,2,2,2,2,2,2,2 next=408
+ability 113 HP=90 jumps=2 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=2 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=2 used=2 uses=0,1,0,1,0,1,0,1 cooldowns=1,0,1,0,1,0,1,0 next=408
+ability 113 HP=90 jumps=2 used=3 uses=0,1,0,0,1,0,1,0 cooldowns=1,0,2,1,0,1,0,3 next=618
+ability 113 HP=90 jumps=3 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=3 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=3 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=3 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=4 used=0 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=4 used=1 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=4 used=2 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+ability 113 HP=90 jumps=4 used=3 uses=1,1,1,1,1,1,1,1 cooldowns=0,0,0,0,0,0,0,0 next=408
+tengu FIGHT_START hits=30,30 HP=176,151 actors=1,2 lock=34.0,50.0
+tengu FIGHT_START hits=10,24,1,26 HP=190,166,165,139 actors=1,2,2,3 lock=20.0,44.0,45.0,50.0
+tengu FIGHT_ARENA hits=30,30,60,5,100,40 HP=176,151,126,121,76,51 actors=1,2,3,4,5,6 lock=34.0,50.0,50.0,50.0,50.0,50.0
+tengu FIGHT_ARENA hits=10,24,1,26,80 HP=190,166,165,139,101 actors=1,2,2,3,4 lock=20.0,44.0,45.0,50.0,50.0
+heart 121 open HP=80 gas=29 lasher=true quest=0 [] next=850
+heart 121 walled HP=80 gas=17 lasher=true quest=0 [] next=850
+heart 121 burn HP=0 gas=0 lasher=false quest=0 [status 4;drop Seedx1 168;sprite drop;status 1;die;die] next=295
+heart 121 die HP=0 gas=0 lasher=false quest=2000 [status 4;drop Seedx1 168;sprite drop;status 1;die;die;drop Seedx1 105;sprite drop] next=675
+heart 122 open HP=80 gas=29 lasher=true quest=0 [] next=453
+heart 122 walled HP=80 gas=17 lasher=true quest=0 [] next=453
+heart 122 burn HP=0 gas=0 lasher=false quest=0 [status 4;drop Seedx1 168;sprite drop;status 1;die;die] next=961
+heart 122 die HP=0 gas=0 lasher=false quest=2000 [status 4;drop Seedx1 168;sprite drop;status 1;die;die;drop Seedx1 105;sprite drop] next=683
+lasher 131 heal HP=75 dmg=0 state=HUNTING buffs= cooldown=100 [status 5] next=846
+lasher 131 near HP=75 dmg=0 state=HUNTING buffs= cooldown=100 [status 5] next=846
+lasher 131 proc HP=70 dmg=10 state=WANDERING buffs=Cripple:200 cooldown=0 [status Crippled] next=480
+lasher 132 heal HP=75 dmg=0 state=HUNTING buffs= cooldown=100 [status 5] next=739
+lasher 132 near HP=75 dmg=0 state=HUNTING buffs= cooldown=100 [status 5] next=739
+lasher 132 proc HP=70 dmg=10 state=WANDERING buffs=Cripple:200 cooldown=0 [status Crippled] next=373
+lasher 133 heal HP=75 dmg=0 state=HUNTING buffs= cooldown=100 [status 5] next=78
+lasher 133 near HP=75 dmg=0 state=HUNTING buffs= cooldown=100 [status 5] next=78
+lasher 133 proc HP=70 dmg=10 state=WANDERING buffs=Cripple:200 cooldown=0 [status Crippled] next=59
+fire 161 east turns=[on|184/204/224|184:1/204:1/224:1 on|165/185/205/225/245|165:1/185:1/205:1/225:1/245:1 on|146/166/186/206/226/246/266|146:1/166:1/186:1/206:1/226:1/246:1/266:1 on|127/147/167/187/207/227/247/267/287|127:1/147:1/167:1/187:1/207:1/227:1/247:1/267:1/287:1 on|108/128/148/168/188/248/268/288/308|108:1/128:1/148:1/168:1/188:1/248:1/268:1/288:1/308:1 on|89/109/129/149/169/189/209/229/249/269/289/309/329|89:1/109:1/129:1/149:1/169:1/189:1/209:1/229:1/249:1/269:1/289:1/309:1/329:1 on|70/90/110/130/150/170/190/210/230/250/270/290/310/330/350|70:1/90:1/110:1/130:1/150:1/170:1/190:1/210:1/230:1/250:1/270:1/290:1/310:1/330:1/350:1 on|51/71/91/111/131/151/171/191/211/231/251/271/291/311/331/351/371|51:1/71:1/91:1/111:1/131:1/151:1/171:1/191:1/211:1/231:1/251:1/271:1/291:1/311:1/331:1/351:1/371:1 on|32/52/72/92/112/132/152/172/192/212/232/252/272/292/312/332/352/372|32:1/52:1/72:1/92:1/112:1/132:1/152:1/172:1/192:1/212:1/232:1/252:1/272:1/292:1/312:1/332:1/352:1/372:1] buffs=Burning:0;Burning:0;Burning:0 scores=-100,false next=18
+fire 161 southwest turns=[on|94/114/115|94:1/114:1/115:1 on|93/113/133/134/135|93:1/113:1/133:1/134:1/135:1 on|92/112/132/152/153/154/155|92:1/112:1/132:1/152:1/153:1/154:1/155:1 on|91/111/131/151/172/173/174/175|91:1/111:1/131:1/151:1/172:1/173:1/174:1/175:1 on|90/110/130/150/170/191/192/193/194/195|90:1/110:1/130:1/150:1/170:1/191:1/192:1/193:1/194:1/195:1 on|89/109/129/149/169/189/190/210/211/212/213/214/215|89:1/109:1/129:1/149:1/169:1/189:1/190:1/210:1/211:1/212:1/213:1/214:1/215:1 on|88/108/128/148/168/188/208/209/229/230/231/232/233/234/235|88:1/108:1/128:1/148:1/168:1/188:1/208:1/209:1/229:1/230:1/231:1/232:1/233:1/234:1/235:1 on|87/107/127/147/167/187/207/227/228/248/249/250/251/252/253/254/255|87:1/107:1/127:1/147:1/167:1/187:1/207:1/227:1/228:1/248:1/249:1/250:1/251:1/252:1/253:1/254:1/255:1 on|86/106/126/146/166/186/206/226/246/247/267/268/269/270/271/272/273/274/275|86:1/106:1/126:1/146:1/166:1/186:1/206:1/226:1/246:1/247:1/267:1/268:1/269:1/270:1/271:1/272:1/273:1/274:1/275:1] buffs=Burning:0;Burning:0;Burning:0 scores=-100,false next=18
+fire 161 west turns=[on|276/296/316|276:1/296:1/316:1 on|255/275/295/315/335|255:1/275:1/295:1/315:1/335:1 on|234/254/274/294/314/334/354|234:1/254:1/274:1/294:1/314:1/334:1/354:1 on|213/233/253/293/313/333/353/373|213:1/233:1/253:1/293:1/313:1/333:1/353:1/373:1 on|192/212/232/252/272/292/312/332/352/372|192:1/212:1/232:1/252:1/272:1/292:1/312:1/332:1/352:1/372:1 on|171/191/211/231/251/271/291/311/331/351/371|171:1/191:1/211:1/231:1/251:1/271:1/291:1/311:1/331:1/351:1/371:1 on|150/170/190/210/230/250/270/290/310/330/350/370|150:1/170:1/190:1/210:1/230:1/250:1/270:1/290:1/310:1/330:1/350:1/370:1 on|129/149/169/189/209/229/249/269/289/309/329/349/369|129:1/149:1/169:1/189:1/209:1/229:1/249:1/269:1/289:1/309:1/329:1/349:1/369:1 on|108/128/148/168/188/208/228/248/268/288/308/328/348/368|108:1/128:1/148:1/168:1/188:1/208:1/228:1/248:1/268:1/288:1/308:1/328:1/348:1/368:1] buffs=Burning:0;Burning:0;Burning:0 scores=-100,false next=360
+fire 161 northwest turns=[on|315/316/335|315:1/316:1/335:1 on|294/295/296/314/334|294:1/295:1/296:1/314:1/334:1 on|273/274/275/276/293/313/333|273:1/274:1/275:1/276:1/293:1/313:1/333:1 on|253/254/255/256/272/292/312/332|253:1/254:1/255:1/256:1/272:1/292:1/312:1/332:1 on|232/233/234/235/236/251/271/291/311/331|232:1/233:1/234:1/235:1/236:1/251:1/271:1/291:1/311:1/331:1 on|211/212/213/214/215/216/230/231/250/270/290/310/330|211:1/212:1/213:1/214:1/215:1/216:1/230:1/231:1/250:1/270:1/290:1/310:1/330:1 on|190/191/192/193/194/195/196/209/210/229/249/269/289/309/329|190:1/191:1/192:1/193:1/194:1/195:1/196:1/209:1/210:1/229:1/249:1/269:1/289:1/309:1/329:1 on|169/170/171/172/173/174/175/176/188/189/208/228/248/268/288/308/328|169:1/170:1/171:1/172:1/173:1/174:1/175:1/176:1/188:1/189:1/208:1/228:1/248:1/268:1/288:1/308:1/328:1 on|148/149/150/151/152/153/154/155/156/167/168/187/207/227/247/267/287/307/327|148:1/149:1/150:1/151:1/152:1/153:1/154:1/155:1/156:1/167:1/168:1/187:1/207:1/227:1/247:1/267:1/287:1/307:1/327:1] buffs=Burning:0;Burning:0;Burning:0 scores=-100,false next=18
+fire 162 east turns=[on|184/204/224|184:1/204:1/224:1 on|165/185/205/225/245|165:1/185:1/205:1/225:1/245:1 on|146/166/186/206/226/246/266|146:1/166:1/186:1/206:1/226:1/246:1/266:1 on|127/147/167/187/207/227/247/267/287|127:1/147:1/167:1/187:1/207:1/227:1/247:1/267:1/287:1 on|108/128/148/168/188/248/268/288/308|108:1/128:1/148:1/168:1/188:1/248:1/268:1/288:1/308:1 on|89/109/129/149/169/189/209/229/249/269/289/309/329|89:1/109:1/129:1/149:1/169:1/189:1/209:1/229:1/249:1/269:1/289:1/309:1/329:1 on|70/90/110/130/150/170/190/210/230/250/270/290/310/330/350|70:1/90:1/110:1/130:1/150:1/170:1/190:1/210:1/230:1/250:1/270:1/290:1/310:1/330:1/350:1 on|51/71/91/111/131/151/171/191/211/231/251/271/291/311/331/351/371|51:1/71:1/91:1/111:1/131:1/151:1/171:1/191:1/211:1/231:1/251:1/271:1/291:1/311:1/331:1/351:1/371:1 on|32/52/72/92/112/132/152/172/192/212/232/252/272/292/312/332/352/372|32:1/52:1/72:1/92:1/112:1/132:1/152:1/172:1/192:1/212:1/232:1/252:1/272:1/292:1/312:1/332:1/352:1/372:1] buffs=Burning:0;Burning:0;Burning:0 scores=-100,false next=897
+fire 162 southwest turns=[on|94/114/115|94:1/114:1/115:1 on|93/113/133/134/135|93:1/113:1/133:1/134:1/135:1 on|92/112/132/152/153/154/155|92:1/112:1/132:1/152:1/153:1/154:1/155:1 on|91/111/131/151/172/173/174/175|91:1/111:1/131:1/151:1/172:1/173:1/174:1/175:1 on|90/110/130/150/170/191/192/193/194/195|90:1/110:1/130:1/150:1/170:1/191:1/192:1/193:1/194:1/195:1 on|89/109/129/149/169/189/190/210/211/212/213/214/215|89:1/109:1/129:1/149:1/169:1/189:1/190:1/210:1/211:1/212:1/213:1/214:1/215:1 on|88/108/128/148/168/188/208/209/229/230/231/232/233/234/235|88:1/108:1/128:1/148:1/168:1/188:1/208:1/209:1/229:1/230:1/231:1/232:1/233:1/234:1/235:1 on|87/107/127/147/167/187/207/227/228/248/249/250/251/252/253/254/255|87:1/107:1/127:1/147:1/167:1/187:1/207:1/227:1/228:1/248:1/249:1/250:1/251:1/252:1/253:1/254:1/255:1 on|86/106/126/146/166/186/206/226/246/247/267/268/269/270/271/272/273/274/275|86:1/106:1/126:1/146:1/166:1/186:1/206:1/226:1/246:1/247:1/267:1/268:1/269:1/270:1/271:1/272:1/273:1/274:1/275:1] buffs=Burning:0;Burning:0;Burning:0 scores=-100,false next=897
+fire 162 west turns=[on|276/296/316|276:1/296:1/316:1 on|255/275/295/315/335|255:1/275:1/295:1/315:1/335:1 on|234/254/274/294/314/334/354|234:1/254:1/274:1/294:1/314:1/334:1/354:1 on|213/233/253/293/313/333/353/373|213:1/233:1/253:1/293:1/313:1/333:1/353:1/373:1 on|192/212/232/252/272/292/312/332/352/372|192:1/212:1/232:1/252:1/272:1/292:1/312:1/332:1/352:1/372:1 on|171/191/211/231/251/271/291/311/331/351/371|171:1/191:1/211:1/231:1/251:1/271:1/291:1/311:1/331:1/351:1/371:1 on|150/170/190/210/230/250/270/290/310/330/350/370|150:1/170:1/190:1/210:1/230:1/250:1/270:1/290:1/310:1/330:1/350:1/370:1 on|129/149/169/189/209/229/249/269/289/309/329/349/369|129:1/149:1/169:1/189:1/209:1/229:1/249:1/269:1/289:1/309:1/329:1/349:1/369:1 on|108/128/148/168/188/208/228/248/268/288/308/328/348/368|108:1/128:1/148:1/168:1/188:1/208:1/228:1/248:1/268:1/288:1/308:1/328:1/348:1/368:1] buffs=Burning:0;Burning:0;Burning:0 scores=-100,false next=61
+fire 162 northwest turns=[on|315/316/335|315:1/316:1/335:1 on|294/295/296/314/334|294:1/295:1/296:1/314:1/334:1 on|273/274/275/276/293/313/333|273:1/274:1/275:1/276:1/293:1/313:1/333:1 on|253/254/255/256/272/292/312/332|253:1/254:1/255:1/256:1/272:1/292:1/312:1/332:1 on|232/233/234/235/236/251/271/291/311/331|232:1/233:1/234:1/235:1/236:1/251:1/271:1/291:1/311:1/331:1 on|211/212/213/214/215/216/230/231/250/270/290/310/330|211:1/212:1/213:1/214:1/215:1/216:1/230:1/231:1/250:1/270:1/290:1/310:1/330:1 on|190/191/192/193/194/195/196/209/210/229/249/269/289/309/329|190:1/191:1/192:1/193:1/194:1/195:1/196:1/209:1/210:1/229:1/249:1/269:1/289:1/309:1/329:1 on|169/170/171/172/173/174/175/176/188/189/208/228/248/268/288/308/328|169:1/170:1/171:1/172:1/173:1/174:1/175:1/176:1/188:1/189:1/208:1/228:1/248:1/268:1/288:1/308:1/328:1 on|148/149/150/151/152/153/154/155/156/167/168/187/207/227/247/267/287/307/327|148:1/149:1/150:1/151:1/152:1/153:1/154:1/155:1/156:1/167:1/168:1/187:1/207:1/227:1/247:1/267:1/287:1/307:1/327:1] buffs=Burning:0;Burning:0;Burning:0 scores=-100,false next=897
+shock 171 open turns=[false|190:1/209:1/211:1/230:1|8,40,500 true|189:1/191:1/229:1/231:1|0,40,500 false|190:1/209:1/211:1/230:1|0,30,490 true|189:1/191:1/229:1/231:1|0,30,490 false|190:1/209:1/211:1/230:1|0,20,480] scores=-200,false next=502
+shock 171 walled turns=[false|190:1/209:1|8,40,500 true|189:1/191:1/229:1/231:1|0,40,500 false|190:1/209:1|0,30,490 true|189:1/191:1/229:1/231:1|0,30,490 false|190:1/209:1|0,20,480] scores=-200,false next=502
+shock 172 open turns=[true|189:1/191:1/229:1/231:1|8,40,500 false|190:1/209:1/211:1/230:1|8,30,490 true|189:1/191:1/229:1/231:1|0,30,490 false|190:1/209:1/211:1/230:1|0,20,480 true|189:1/191:1/229:1/231:1|0,20,480] scores=-200,false next=82
+shock 172 walled turns=[true|189:1/191:1/229:1/231:1|8,40,500 false|190:1/209:1|8,30,490 true|189:1/191:1/229:1/231:1|0,30,490 false|190:1/209:1|0,20,480 true|189:1/191:1/229:1/231:1|0,20,480] scores=-200,false next=82
+shock 173 open turns=[false|190:1/209:1/211:1/230:1|8,40,500 true|189:1/191:1/229:1/231:1|0,40,500 false|190:1/209:1/211:1/230:1|0,30,490 true|189:1/191:1/229:1/231:1|0,30,490 false|190:1/209:1/211:1/230:1|0,20,480] scores=-200,false next=24
+shock 173 walled turns=[false|190:1/209:1|8,40,500 true|189:1/191:1/229:1/231:1|0,40,500 false|190:1/209:1|0,30,490 true|189:1/191:1/229:1/231:1|0,30,490 false|190:1/209:1|0,20,480] scores=-200,false next=24
+jump 151 start HP=200 [845 781/812/839/840/874/903/904/908/909/937/939/970/971/972|843 775/777/778/779/780/808/812/840/845/873/877/905/908/909/938/941/968/971/972/973] arenaJumps=0 [move 874 845;move 845 843] next=826
+jump 151 start HP=150 [845 775/778/779/780/807/809/812/813/839/840/841/871/872/873/874/875/876/877/904/905/907/909/936/938/967/969/970/971/972|903 775/780/810/811/839/840/842/845/872/875/876/905/907/936/939/940/941/967/969/971/972/973] arenaJumps=0 [move 874 845;move 845 903] next=727
+jump 151 start HP=101 [845 775/777/778/779/781/807/809/811/813/839/840/842/844/871/872/873/874/875/876/877/903/904/905/907/935/936/937/939/940/941/967/968/969/970/972/973|968 775/778/779/807/808/810/811/813/839/842/843/844/845/871/874/875/876/904/905/906/907/908/909/935/938/939/940/941/967/969/970/971/972/973] arenaJumps=0 [move 874 845;move 845 968] next=116
+jump 151 arena HP=200 [516 -|561 -] arenaJumps=2 [move 528 516;move 516 561] next=727
+jump 151 other HP=200 [346 -|90 -] arenaJumps=0 [move 252 346;move 346 90] next=635
+jump 152 start HP=200 [907 775/777/778/780/811/813/841/842/845/872/874/904/905/906/909/936/938/940/941/967/968/969/972|971 809/811/813/845/872/875/876/903/904/905/906/935/940/941/970/972] arenaJumps=0 [move 874 907;move 907 971] next=716
+jump 152 start HP=150 [907 775/777/778/779/807/808/811/812/813/839/840/842/845/871/872/873/874/876/904/908/909/935/936/937/938/940/941/970/971/973|971 775/777/778/781/808/812/813/841/842/843/872/903/904/905/906/909/935/937/938/941/967/968/969/970/972] arenaJumps=0 [move 874 907;move 907 971] next=732
+jump 152 start HP=101 [907 779/780/781/807/809/810/811/812/813/840/841/842/843/844/872/873/874/875/877/903/905/908/909/935/938/939/940/968/969/970/971/972/973|968 775/778/779/780/781/807/810/811/812/813/839/843/844/845/874/875/877/905/907/908/909/936/937/938/939/940/941/967/970/971/972/973] arenaJumps=0 [move 874 907;move 907 968] next=809
+jump 152 arena HP=200 [142 -|165 -] arenaJumps=2 [move 528 142;move 142 165] next=809
+jump 152 other HP=200 [191 -|62 -] arenaJumps=0 [move 252 191;move 191 62] next=274
+jump 153 start HP=200 [812 778/808/840/842/843/872/873/875/876/877/903/907/909/936/937/938/939/941/971|876 778/809/841/844/874/904/905/908/937/938/940/941/967/968/969/970/971/972] arenaJumps=0 [move 874 812;move 812 876] next=467
+jump 153 start HP=150 [812 777/778/779/780/781/807/809/811/813/839/841/844/871/875/877/903/905/906/908/909/936/937/938/939/940/967/968/971/972/973|780 778/779/781/808/811/813/839/841/842/874/875/876/903/904/905/906/907/909/935/937/938/939/940/967/973] arenaJumps=0 [move 874 812;move 812 780] next=516
+jump 153 start HP=101 [812 775/778/779/781/808/809/810/811/813/840/841/844/874/875/876/877/903/905/906/907/909/935/937/938/940/968/970/971/972/973|903 775/778/779/780/781/810/811/839/840/843/844/845/871/872/873/875/876/906/907/908/936/938/939/940/941/968/971/972/973] arenaJumps=0 [move 874 812;move 812 903] next=657
+jump 153 arena HP=200 [451 -|367 -] arenaJumps=2 [move 528 451;move 451 367] next=907
+jump 153 other HP=200 [52 -|145 -] arenaJumps=0 [move 252 52;move 52 145] next=12
+traps 181 tengu=775 hero=973 fill=0.4000000059604645 challenged=false cells=778/779/781/811/842/844/875/904/906/908/909/937/941/968 next=420
+traps 181 tengu=775 hero=973 fill=0.4000000059604645 challenged=true cells=776/779/807/811/812/813/839/840/842/843/845/871/873/875/877/906/908/909/935/937/938/941/967/968/971/972 next=119
+traps 181 tengu=775 hero=973 fill=0.6499999761581421 challenged=false cells=776/779/780/808/809/810/811/813/839/841/842/843/845/871/872/874/875/876/877/904/905/907/908/935/938/940/967/969/970/971 next=869
+traps 181 tengu=775 hero=973 fill=0.8999999761581421 challenged=false cells=776/778/779/780/781/807/809/810/811/812/813/839/840/842/844/845/871/872/873/875/876/877/903/904/905/906/909/935/936/937/939/940/967/968/969/970/971/972 next=52
+traps 181 tengu=874 hero=876 fill=0.4000000059604645 challenged=false cells=775/776/777/778/807/839/840/841/842/843/872/873/875/877/905/907/936/937/938/941/970/973 next=487
+traps 181 tengu=874 hero=876 fill=0.4000000059604645 challenged=true cells=775/777/779/780/807/808/810/839/842/843/844/872/873/875/904/905/906/907/908/935/936/937/939/941/967/968/969/970/971/972 next=281
+traps 181 tengu=874 hero=876 fill=0.6499999761581421 challenged=false cells=775/779/780/781/809/810/811/812/813/840/841/843/844/845/875/877/906/907/909/935/937/940/941/967/968/969/973 next=169
+traps 181 tengu=874 hero=876 fill=0.8999999761581421 challenged=false cells=775/776/777/779/780/781/807/808/810/812/813/839/840/842/843/871/873/875/877/904/906/907/908/909/935/936/937/938/939/940/941/967/968/969/970/971/972 next=592
+traps 181 tengu=781 hero=807 fill=0.4000000059604645 challenged=false cells=778/779/811/842/844/875/904/906/908/909/937/941/968 next=334
+traps 181 tengu=781 hero=807 fill=0.4000000059604645 challenged=true cells=775/779/780/808/810/839/841/842/843/844/845/871/873/874/876/903/904/906/907/908/909/935/936/937/938/939/940/941/967/968/969/970/971/972/973 next=851
+traps 181 tengu=781 hero=807 fill=0.6499999761581421 challenged=false cells=776/778/779/808/810/839/841/844/872/873/875/876/903/904/906/907/908/909/935/936/937/938/939/940/967/968/969/970/972 next=635
+traps 181 tengu=781 hero=807 fill=0.8999999761581421 challenged=false cells=775/776/777/778/779/780/808/809/810/813/839/841/843/844/845/872/874/875/876/877/903/904/905/907/908/909/935/936/937/938/940/941/967/968/969/971/972/973 next=530
+traps 181 tengu=874 hero=875 fill=0.4000000059604645 challenged=false cells=935/938/967/972 next=790
+traps 181 tengu=874 hero=875 fill=0.4000000059604645 challenged=true cells=775/777/843/844/845/873/905 next=108
+traps 181 tengu=874 hero=875 fill=0.6499999761581421 challenged=false cells=839/877/903/935/969/970 next=381
+traps 181 tengu=874 hero=875 fill=0.8999999761581421 challenged=false cells=778/779/781/808/876/908/941/969 next=527
+traps 182 tengu=775 hero=973 fill=0.4000000059604645 challenged=false cells=776/780/807/811/839/840/872/875/876/905/937/938/968 next=853
+traps 182 tengu=775 hero=973 fill=0.4000000059604645 challenged=true cells=777/778/779/780/781/807/809/811/812/813/839/842/845/871/872/873/874/877/904/906/907/909/936/937/940/967/968/969/972 next=424
+traps 182 tengu=775 hero=973 fill=0.6499999761581421 challenged=false cells=776/778/779/808/809/811/812/813/842/843/844/845/874/875/876/903/905/907/908/909/935/967/972 next=780
+traps 182 tengu=775 hero=973 fill=0.8999999761581421 challenged=false cells=776/777/778/779/780/807/810/811/812/813/840/842/843/844/845/873/875/876/877/903/904/906/909/935/936/937/938/939/941/967/968/969/970/972 next=114
+traps 182 tengu=874 hero=876 fill=0.4000000059604645 challenged=false cells=775/776/777/778/781/807/808/809/810/813/839/840/841/843/871/873/875/905/907/935/937/969/972 next=824
+traps 182 tengu=874 hero=876 fill=0.4000000059604645 challenged=true cells=775/777/778/780/781/807/808/811/839/840/842/843/844/871/872/873/875/877/903/904/905/906/907/908/909/935/936/937/939/940/941/968/969/970/971/973 next=783
+traps 182 tengu=874 hero=876 fill=0.6499999761581421 challenged=false cells=776/777/779/780/807/809/812/813/839/841/842/843/844/845/871/873/875/877/903/906/907/936/937/940/967/968/969/970/971/972 next=850
+traps 182 tengu=874 hero=876 fill=0.8999999761581421 challenged=false cells=775/777/778/779/780/781/807/808/809/810/811/812/839/840/841/842/843/844/845/871/872/873/875/877/903/904/906/907/908/937/941/967/968/970/971/972/973 next=784
+traps 182 tengu=781 hero=807 fill=0.4000000059604645 challenged=false cells=775/777/778/779/780/808/809/810/813/842/845/873/876/904/906/908/909/935/936/939/967/972/973 next=587
+traps 182 tengu=781 hero=807 fill=0.4000000059604645 challenged=true cells=775/777/778/780/813/840/841/842/843/844/845/871/872/874/875/877/903/904/905/906/907/909/935/936/937/939/940/967/968/969/970/971/972/973 next=824
+traps 182 tengu=781 hero=807 fill=0.6499999761581421 challenged=false cells=777/778/808/811/839/840/842/843/871/872/873/874/875/877/903/904/905/906/907/908/935/936/937/939/941/968/969/970/971/973 next=335
+traps 182 tengu=781 hero=807 fill=0.8999999761581421 challenged=false cells=775/778/779/780/809/813/839/840/841/844/845/871/872/873/874/875/876/877/903/904/905/906/907/908/909/935/936/937/938/940/941/967/968/969/970/971/972/973 next=393
+traps 182 tengu=874 hero=875 fill=0.4000000059604645 challenged=false cells=777/781/812/839/844/871/873/935 next=662
+traps 182 tengu=874 hero=875 fill=0.4000000059604645 challenged=true cells=779/810/841/876/877/969 next=782
+traps 182 tengu=874 hero=875 fill=0.6499999761581421 challenged=false cells=807/810/812/813/839/904/905/968 next=643
+traps 182 tengu=874 hero=875 fill=0.8999999761581421 challenged=false cells=807/811/840/845/872/877/907/973 next=37
+bomb 141 open acts=2/100/true,1/200/true,0/300/true,0/300/false HP=0,15,482,8 heap=Item scores=-100,false next=207
+bomb 141 walled acts=2/100/true,1/200/true,0/300/true,0/300/false HP=0,28,500,8 heap=Item scores=0,true next=576
+bomb 142 open acts=2/100/true,1/200/true,0/300/true,0/300/false HP=0,28,484,8 heap=Item scores=-100,false next=608
+bomb 142 walled acts=2/100/true,1/200/true,0/300/true,0/300/false HP=0,26,500,8 heap=Item scores=0,true next=894
+bomb 143 open acts=2/100/true,1/200/true,0/300/true,0/300/false HP=0,22,481,8 heap=Item scores=-100,false next=767
+bomb 143 walled acts=2/100/true,1/200/true,0/300/true,0/300/false HP=0,25,500,8 heap=Item scores=0,true next=345
+bomb 144 open acts=2/100/true,1/200/true,0/300/true,0/300/false HP=0,18,481,8 heap=Item scores=-100,false next=586
+bomb 144 walled acts=2/100/true,1/200/true,0/300/true,0/300/false HP=0,27,500,8 heap=Item scores=0,true next=31

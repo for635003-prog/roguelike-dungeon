@@ -1,0 +1,493 @@
+# Input scenarios for issue #27, run through the original by tools/oracle/run-input.sh (its output
+# is tests/fixtures/input.txt) and through the port by tests/spec/input.spec.luau.
+#
+# The scene:
+#   scenario TITLE              clears every pointer, key and scroll listener and added processor
+#   screen W H                  Game.width/height, then Camera.reset() (Camera.main at zoom 1)
+#   camera NAME X Y W H ZOOM    a camera added to the list; "main" is Camera.main
+#   scrollcam NAME X Y          the camera's scroll
+#   area NAME CAM X Y W H       a PointerArea(x, y, w, h) on that camera that prints its callbacks
+#   scrollarea NAME CAM X Y W H the same as a ScrollArea, which prints onScroll too
+#   target NAME CAM X Y W H     a PointerArea over a Visual(x, y, w, h) on that camera
+#   scale NAME SX SY            the area's target's scale
+#   block NAME LEVEL / active NAME BOOL / priority NAME / destroy NAME / resetarea NAME
+#   plistener|klistener|slistener NAME RET   a pointer, key or scroll listener answering RET
+#   processor NAME RET / unprocessor NAME    an input processor put first in the chain
+#   on NAME HOOK COMMAND...     runs COMMAND once, inside NAME's next HOOK callback
+# The platform, calling the processor chain as a libGDX backend does:
+#   down|up|cancel X Y POINTER BUTTON, drag X Y POINTER, move X Y, keydown|keyup CODE,
+#   scroll AMOUNTX AMOUNTY, frame (InputHandler.processAllEvents)
+# Bindings and queries: bindings defaults|none, bindingkey BOOL, controllertype TYPE,
+#   ctrlpointer BOOL, ctrlupdate X Y SEND, ctrlpos, hover, keystr, keyname CODES, isbound CODES,
+#   action CODES, iskbd CODES, actions, defaults, getbindings, keysfor,
+#   keyfile none | keyfile[-partial] SUB.ACTION=CODE..., load, loadkeep, save
+
+scenario a wheel turn before any hover is at the centre of the screen
+screen 480 320
+slistener S false
+hover
+scroll 0 1
+frame
+hover
+
+scenario a tap on an area: down, up, click
+plistener L false
+area A main 0 0 100 100
+down 10 20 0 0
+frame
+up 12 22 0 0
+frame
+
+scenario drag ticks: a nil event per move, onDrag for the area that holds the pointer
+plistener L false
+area A main 0 0 100 100
+down 10 10 0 0
+frame
+drag 20 20 0
+frame
+drag 150 30 0
+drag 160 40 0
+frame
+up 170 40 0 0
+frame
+
+scenario drags queued before the down is processed are dropped
+plistener L false
+area A main 0 0 100 100
+down 10 10 0 0
+drag 20 20 0
+up 30 30 0 0
+frame
+drag 20 20 0
+frame
+
+scenario a second down on a pressed pointer is a drag tick
+area A main 0 0 100 100
+plistener L false
+down 10 10 0 0
+frame
+down 15 15 0 0
+frame
+up 15 15 0 0
+frame
+
+scenario cancel: the pointer goes up without a click
+area A main 0 0 100 100
+down 10 10 0 0
+frame
+cancel 10 10 0 0
+frame
+cancel 10 10 0 0
+frame
+
+scenario cancel outside the area
+area A main 0 0 100 100
+down 10 10 0 0
+frame
+cancel 300 10 0 0
+frame
+
+scenario an up with no down reaches every listener
+plistener L false
+area A main 0 0 100 100
+up 10 10 3 0
+frame
+
+scenario two pointers at once
+area A main 0 0 100 100
+area B main 200 0 100 100
+plistener L false
+down 10 10 0 0
+down 210 10 1 0
+frame
+drag 220 20 1
+frame
+up 20 20 0 0
+frame
+up 220 20 1 0
+frame
+
+scenario presses off the screen are dropped
+area A main 0 0 1000 1000
+down 481 10 0 0
+down -1 10 0 0
+down 10 321 0 0
+down 10 -1 0 0
+down 480 320 0 0
+frame
+up 480 320 0 0
+frame
+
+scenario the newest area hears first and a down stops the older ones
+plistener L false
+area A main 0 0 100 100
+area B main 50 50 100 100
+down 60 60 0 0
+frame
+up 60 60 0 0
+frame
+down 10 10 1 0
+frame
+up 10 10 1 0
+frame
+
+scenario release over a newer area: it hears the up, the older one clicks
+plistener L false
+area A main 0 0 200 100
+area B main 100 0 100 100
+down 10 10 0 0
+frame
+drag 150 10 0
+frame
+up 150 10 0 0
+frame
+
+scenario NEVER_BLOCK lets the event through
+plistener L false
+area A main 0 0 100 100
+area B main 0 0 100 100
+block B 2
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+
+scenario inactive areas: ALWAYS_BLOCK still blocks, BLOCK_WHEN_ACTIVE does not
+plistener L false
+area A main 0 0 100 100
+area B main 0 0 100 100
+active B false
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+block B 0
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+down 200 10 0 0
+frame
+up 200 10 0 0
+frame
+
+scenario a window's button that closes it takes the whole tap; in an inactive window it does not
+plistener L false
+area ITEM main 0 0 100 100
+area CANCEL main 0 0 100 100
+on CANCEL click destroy CANCEL
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+area SHADOW main 0 0 100 100
+active SHADOW false
+on SHADOW click destroy SHADOW
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+
+scenario a listener that answers true stops the event
+area A main 0 0 100 100
+plistener L true
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+
+scenario hovers start and end, and a handled hover ends the hover underneath
+area A main 0 0 100 100
+area B main 50 0 100 100
+move 10 10
+frame
+move 60 10
+frame
+move 120 10
+frame
+move 300 10
+frame
+move 10 10
+move 60 10
+move 300 10
+frame
+
+scenario a press that destroys an older area: it is skipped at once
+plistener L false
+area A main 0 0 100 100
+area B main 0 0 100 100
+block B 2
+on B down destroy A
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+
+scenario an area made while a press is dispatched hears only the next one
+plistener L false
+area A main 0 0 100 100
+on A down area C main 0 0 100 100
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+down 10 10 1 0
+frame
+up 10 10 1 0
+frame
+
+scenario givePointerPriority moves an older area to the front
+area A main 0 0 100 100
+area B main 0 0 100 100
+priority A
+down 10 10 0 0
+frame
+up 10 10 0 0
+frame
+
+scenario reset forgets the press: no click
+area A main 0 0 100 100
+down 10 10 0 0
+frame
+resetarea A
+up 10 10 0 0
+frame
+
+scenario a zoomed, offset and scrolled camera
+camera W 100 50 100 60 2
+scrollcam W 10 5
+area A W 20 10 30 20
+plistener L false
+down 140 60 0 0
+frame
+up 140 60 0 0
+frame
+down 99 60 1 0
+frame
+up 99 60 1 0
+frame
+down 200 60 2 0
+frame
+up 200 60 2 0
+frame
+down 159 89 3 0
+frame
+up 159 89 3 0
+frame
+down 299 109 4 0
+down 300 109 5 0
+frame
+up 299 109 4 0
+up 300 109 5 0
+frame
+
+scenario a PointerArea over a scaled target visual
+target T main 10 10 20 20
+scale T 2 2
+down 45 45 0 0
+frame
+up 45 45 0 0
+frame
+down 55 45 1 0
+frame
+up 55 45 1 0
+frame
+
+scenario scroll areas: the newest first, a hit stops the wheel
+slistener S false
+scrollarea R main 0 0 100 100
+scrollarea Q main 50 0 100 100
+move 60 10
+frame
+scroll 0 1
+scroll 0 -2.5
+frame
+move 10 10
+frame
+scroll 0 1
+frame
+move 300 10
+frame
+scroll 1 0
+frame
+active Q false
+move 60 10
+frame
+scroll 0 1
+frame
+block Q 0
+scroll 0 1
+frame
+destroy Q
+scroll 0 1
+frame
+down 60 10 0 0
+up 60 10 0 0
+frame
+
+scenario a hover at 0,0 reads as the centre
+slistener S false
+move 0 0
+frame
+hover
+scroll 0 1
+frame
+
+scenario unbound keys are refused, bound ones reach the newest listener first
+bindings none
+klistener K1 false
+klistener K2 true
+keydown 51
+frame
+bindings defaults
+keydown 51
+keyup 51
+keydown 39
+keydown 66
+keydown 4
+keydown 300
+frame
+bindings none
+keydown 4
+keydown 82
+keydown 58
+keydown 66
+frame
+
+scenario every key is bound while a binding is being picked
+klistener K false
+bindingkey true
+keydown 39
+keydown 0
+keydown 255
+keydown 256
+keydown 999
+keydown 1000
+keydown -1
+frame
+bindingkey false
+
+scenario mouse buttons 4 and 5 are keys only when bound
+klistener K false
+plistener L false
+down 10 10 0 3
+up 10 10 0 3
+down 10 10 0 4
+frame
+bindingkey true
+down 10 10 0 3
+up 10 10 0 3
+cancel 10 10 0 4
+frame
+bindingkey false
+
+scenario keys bound to clicks press the controller pointer where the cursor is
+bindings defaults
+plistener L false
+klistener K false
+area A main 0 0 100 100
+move 30 40
+frame
+keydown 105
+frame
+frame
+move 35 45
+frame
+frame
+keyup 105
+frame
+frame
+keydown 104
+keyup 104
+frame
+frame
+bindingkey true
+keydown 107
+frame
+frame
+keyup 107
+frame
+frame
+bindingkey false
+
+scenario the controller pointer: moves read its position, updates hover as pointer 10000
+area A main 0 0 100 100
+move 50 60
+frame
+ctrlpointer true
+ctrlpos
+ctrlupdate 70 80 true
+frame
+ctrlpos
+hover
+ctrlupdate 90 100 false
+hover
+move 5 5
+frame
+ctrlpointer false
+hover
+down 10 10 0 0
+up 10 10 0 0
+frame
+ctrlpointer false
+
+scenario processors added later hear first; a true answer stops the chain
+plistener L false
+klistener K false
+slistener S false
+processor P1 false
+processor P2 true
+down 10 10 0 0
+keydown 51
+keydown 39
+scroll 0 1
+move 3 4
+frame
+unprocessor P2
+down 10 10 0 0
+up 10 10 0 0
+drag 1 2 0
+cancel 1 2 0 0
+keydown 51
+keyup 39
+move 6 7
+scroll 0 -1
+frame
+
+scenario actions, default bindings and key names
+actions
+defaults
+bindings defaults
+getbindings
+keysfor
+isbound -1 0 4 51 66 82 105 255 256 999 1000 1003 1019 5000
+action 4 51 66 82 105 39 58 1019 1003
+iskbd 0 1 51 95 96 110 111 1018 1019 1022 1023
+controllertype OTHER
+keyname 0 4 29 51 66 67 81 96 97 99 100 102 104 105 112 255 1003 1004 1019 1020 1021 1022 1023 -1 256
+controllertype PLAYSTATION
+keyname 96 97 99 100 102 1019
+controllertype XBOX
+keyname 96 102 103 104 105 1022
+controllertype NINTENDO
+keyname 96 102
+controllertype OTHER
+keystr
+
+scenario keybinds.dat keeps only what differs from the defaults
+bindings none
+keyfile none
+load
+loadkeep
+save
+keyfile first_keys.n=29 second_keys.n=0 first_keys.inventory=45 third_keys.w=111 first_keys.examine=105 first_keys_controller.back=96 second_keys_controller.tag_attack=51 first_keys_controller.journal=0 second_keys.zoom_in=0 first_keys.tag_loot=31
+load
+keysfor
+save
+keyfile-partial first_keys.n=29
+load
+save

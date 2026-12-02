@@ -1,0 +1,1141 @@
+A	huntress.SpectralBlades	spectral blades	The Huntress throws _Spectral Blades_ at a target, inflicting damage depending on her currently equipped melee weapon.	The Huntress throws out a spectral blade at an enemy, which acts like a ranged strike from her melee weapon. All of the normal effects of a melee weapon will activate, including enchantments.\n\nCharge cost: _25_	25	FAN_OF_BLADES,PROJECTING_BLADES,SPIRIT_BLADES,HEROIC_ENERGY	Choose a location to target	true	25.0	25.0,22.0,19.25,17.0,15.000001
+A	huntress.NaturesPower	nature's power	The Huntress calls upon _Nature's Power_, increasing her movement speed and her bow's rate of fire for a short time.	The Huntress temporarily empowers herself and her bow with the power of nature! This lasts for 8 turns.\n\nDuring this time, the Huntress moves at 2x speed, and attacks 33% faster with her bow. The bonus bow effects do not trigger if the Sniper is using her special attacks.\n\nCharge cost: _35_	26	GROWING_POWER,NATURES_WRATH,WILD_MOMENTUM,HEROIC_ENERGY	null	false	35.0	35.0,30.8,26.949999,23.800001,21.0
+A	huntress.SpiritHawk	spirit hawk	The Huntress summons a _Spirit Hawk_ familiar, which can help her scout locations and distract enemies.	The Huntress summons a spirit hawk familiar, which can be directed by using the ability again while it is summoned. The hawk lasts for 100 turns, directing the hawk does not cost any charge.\n\nThe hawk has minimal health and attacking power, but is fast, evasive, and accurate. It shares its entire field of vision with the Huntress at all times. It is immune to all area-bound effects, such as fire and poison gas. It will not attack unless specifically directed to.\n\nCharge cost: _35_	27	EAGLE_EYE,GO_FOR_THE_EYES,SWIFT_SPIRIT,HEROIC_ENERGY	null	false	35.0	35.0,30.8,26.949999,23.800001,21.0
+A	duelist.Challenge	challenge	The Duelist _Challenges_ a nearby enemy to a duel, temporarily freezing all other enemies.	The Duelist challenges a nearby enemy to a duel. That enemy is compelled to fight her while all other enemies are temporarily frozen in time.\n\nThe target must be reachable and within 5 tiles of the Duelist. The duel lasts until 10 turns pass, the enemy dies, or the Duelist is more than 5 tiles away from the enemy.\n\nFrozen enemies are invulnerable. The Duelist's allies are not frozen by this ability, but if a boss is targeted its minions will not be frozen either.\n\nCharge cost: _50_	28	CLOSE_THE_GAP,INVIGORATING_VICTORY,ELIMINATION_MATCH,HEROIC_ENERGY	Choose an enemy to challenge	true	50.0	50.0,44.0,38.5,34.0,30.000002
+A	duelist.ElementalStrike	elemental strike	The Duelist performs an _Elemental Strike_, spreading an effect in a conical AOE based on her weapon enchantment.	The Duelist strikes an enemy or location, performing a regular attack that's guaranteed to hit and spreading a magical effect that travels up to 4 tiles in a 65 degree cone. This magical effect varies based on the enchantment on the Duelist's primary weapon.\n\nAn elemental strike with no enchantment will release a small burst of magic, dealing 6-12 damage to all enemies in range.\n\nCharge cost: _25_	29	ELEMENTAL_REACH,STRIKING_FORCE,DIRECTED_POWER,HEROIC_ENERGY	Choose a location to target	true	25.0	25.0,22.0,19.25,17.0,15.000001
+A	duelist.Feint	feint	The Duelist _Feints_, faking an attack while dashing to an adjacent tile. Enemies will attack her afterimage, leaving them open to a counterattack.	The Duelist fakes an attack while dashing to an adjacent tile, leaving behind a momentary afterimage of herself. Enemies that were attacking the Duelist will attack her afterimage instead.\n\nEnemies that attack the afterimage become confused, which cancels their next action and leaves them open to a surprise attack.\n\nCharge cost: _35_	30	FEIGNED_RETREAT,EXPOSE_WEAKNESS,COUNTER_ABILITY,HEROIC_ENERGY	Choose a location to dash to	false	35.0	35.0,30.8,26.949999,23.800001,21.0
+A	cleric.AscendedForm	ascended form	The Cleric assumes an _Ascended Form_, gaining new spells, attack range, and shielding.	The Cleric projects holy energy from themselves, assuming an extended radiant form for 10 turns. While in this form the Cleric can cast new spells, gains 2 attack range, 30 shielding, and any additional spells they cast will grant 10 shielding per holy tome charge used.\n\nThe shielding from ascended form and its spells does not decay normally, but will immediately fade once ascended form ends. The ability can be re-used to refresh ascended form's duration.\n\nCharge cost: _50_	31	DIVINE_INTERVENTION,JUDGEMENT,FLASH,HEROIC_ENERGY	null	false	50.0	50.0,44.0,38.5,34.0,30.000002
+A	cleric.PowerOfMany	power of many	The Cleric channels the _Power of Many_, empowering an existing ally or creating a new one.	The Cleric channels the _Power of Many_, which either empowers an existing ally or creates a new empowered one for 100 turns. Targeting an empty space creates a new ally.\n\nWhile empowered by Power of Many, any ally deals +25% damage, takes -25% damage, and shares their vision with the Cleric. They also gain 25 shielding when the ability is used.\n\nThe Cleric also gains three new spells that can only be cast with an empowered ally. Power of Many won't end while one of these spells is active.\n\nCharge cost: _35_	33	BEAMING_RAY,LIFE_LINK,STASIS,HEROIC_ENERGY	Choose an ally or location	false	35.0	35.0,30.8,26.949999,23.800001,21.0
+A	cleric.Trinity	trinity	The Cleric gains a _Trinity_ of abilities, which emulate equipment they have seen and can be assigned by using new spells.	The Cleric gains a _Trinity_ of armor abilities, which can be assigned to various item effects by using three new spells. Each of these spells focuses on emulating the effects of different kinds of equipment that the Cleric has identified during this run: body form (weapons and armor), mind form (wands and thrown weapons), and spirit form (rings and artifacts).\n\nEach Trinity form can be imbued with one effect at a time, and the Cleric chooses which one to activate when using Trinity. Trinity will not duplicate the effect of something you already have equipped.\n\nThe charge cost of this ability varies, but is most often _25._	32	BODY_FORM,MIND_FORM,SPIRIT_FORM,HEROIC_ENERGY	null	false	25.0	25.0,22.0,19.25,17.0,15.000001
+B	huntress.SpiritHawk - -	35.0	null	false
+B	huntress.SpiritHawk - K	0.0	Choose a location to target	false
+B	huntress.SpiritHawk HEROIC_ENERGY=3 K	0.0	Choose a location to target	false
+B	duelist.Challenge ELIMINATION_MATCH=1 -	50.0	Choose an enemy to challenge	true
+B	duelist.Challenge ELIMINATION_MATCH=1 E	42.0	Choose an enemy to challenge	true
+B	duelist.Challenge ELIMINATION_MATCH=3 E	29.6352	Choose an enemy to challenge	true
+B	duelist.Challenge ELIMINATION_MATCH=4,HEROIC_ENERGY=2 E	19.168047	Choose an enemy to challenge	true
+B	duelist.Challenge - E	50.0	Choose an enemy to challenge	true
+B	cleric.PowerOfMany - -	35.0	Choose an ally or location	false
+B	cleric.PowerOfMany - L	0.0	Direct your light ally	false
+B	cleric.PowerOfMany HEROIC_ENERGY=2 P	26.949999	null	false
+B	cleric.Trinity HEROIC_ENERGY=1 -	22.0	null	false
+M	12	10	4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,4,4,1,1,1,1,13,1,1,4,1,1,4,4,1,1,1,1,1,1,1,4,1,1,4,4,1,1,1,1,1,1,1,5,1,1,4,4,1,1,1,1,1,1,1,4,1,1,4,4,1,1,29,29,1,1,1,16,1,1,4,4,1,1,1,1,2,15,1,4,1,1,4,4,1,1,9,1,1,1,1,4,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4
+C	0	1	huntress.SpectralBlades HUNTRESS - 2,4 null - -	-
+CH	0	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	0	1	 blobs plants mapped			563295106
+C	0	2	huntress.SpectralBlades HUNTRESS - 2,4 null - -	-
+CH	0	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	0	2	 blobs plants mapped			-425182167
+C	0	3	huntress.SpectralBlades HUNTRESS - 2,4 null - -	-
+CH	0	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	0	3	 blobs plants mapped			-1865844006
+C	1	1	huntress.SpectralBlades HUNTRESS - 2,4 2,4 - -	-
+CH	1	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	1	1	 blobs plants mapped		glog ** You can't target yourself!	1464533368
+C	1	2	huntress.SpectralBlades HUNTRESS - 2,4 2,4 - -	-
+CH	1	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	1	2	 blobs plants mapped		glog ** You can't target yourself!	446296449
+C	1	3	huntress.SpectralBlades HUNTRESS - 2,4 2,4 - -	-
+CH	1	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	1	3	 blobs plants mapped		glog ** You can't target yourself!	-1502618889
+C	2	1	huntress.SpectralBlades HUNTRESS - 2,4 6,4 - -	-
+CH	2	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	2	1	 blobs plants mapped		glog ** There's nothing to target there!	1930381200
+C	2	2	huntress.SpectralBlades HUNTRESS - 2,4 6,4 - -	-
+CH	2	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	2	2	 blobs plants mapped		glog ** There's nothing to target there!	-319665443
+C	2	3	huntress.SpectralBlades HUNTRESS - 2,4 6,4 - -	-
+CH	2	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	2	3	 blobs plants mapped		glog ** There's nothing to target there!	1248121932
+C	3	1	huntress.SpectralBlades HUNTRESS - 2,4 6,4 5,4:20:20:E -	53:20:20:E
+CH	3	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	3	1	Rat@53:20/20:true:ENEMY:0.0:-
+CL	3	1	 blobs plants mapped		missile sprite 53 cb|zap 53	462411431
+C	3	2	huntress.SpectralBlades HUNTRESS - 2,4 6,4 5,4:20:20:E -	53:20:20:E
+CH	3	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	3	2	Rat@53:19/20:true:ENEMY:0.0:-
+CL	3	2	 blobs plants mapped		missile sprite 53 cb|zap 53	-1241353802
+C	3	3	huntress.SpectralBlades HUNTRESS - 2,4 6,4 5,4:20:20:E -	53:20:20:E
+CH	3	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	3	3	Rat@53:19/20:true:ENEMY:0.0:-
+CL	3	3	 blobs plants mapped		missile sprite 53 cb|zap 53	-145114452
+C	4	1	huntress.SpectralBlades HUNTRESS FAN_OF_BLADES=2,PROJECTING_BLADES=1,SPIRIT_BLADES=2 2,4 6,4 5,4:20:20:E/5,3:20:20:E/6,5:20:20:E/4,4:20:20:A -	53:20:20:E,41:20:20:E,66:20:20:E,52:20:20:A
+CH	4	1	Hero@50:20/20:true:ALLY:1.0:SpiritBladesTracker:0.0	50	75.0	-:-:-	-	-
+CC	4	1	Rat@53:19/20:true:ENEMY:0.0:-
+CC	4	1	Rat@41:19/20:true:ENEMY:0.0:-
+CC	4	1	Rat@66:20/20:true:ENEMY:0.0:-
+CC	4	1	Rat@52:20/20:true:ALLY:0.0:-
+CL	4	1	 blobs plants mapped		missile sprite 41 cb|missile sprite 53 cb|missile sprite 66 cb|zap 53	-1526181817
+C	4	2	huntress.SpectralBlades HUNTRESS FAN_OF_BLADES=2,PROJECTING_BLADES=1,SPIRIT_BLADES=2 2,4 6,4 5,4:20:20:E/5,3:20:20:E/6,5:20:20:E/4,4:20:20:A -	53:20:20:E,41:20:20:E,66:20:20:E,52:20:20:A
+CH	4	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	4	2	Rat@53:19/20:true:ENEMY:0.0:-
+CC	4	2	Rat@41:20/20:true:ENEMY:0.0:-
+CC	4	2	Rat@66:19/20:true:ENEMY:0.0:-
+CC	4	2	Rat@52:20/20:true:ALLY:0.0:-
+CL	4	2	 blobs plants mapped		missile sprite 41 cb|missile sprite 53 cb|missile sprite 66 cb|zap 53	-873790641
+C	4	3	huntress.SpectralBlades HUNTRESS FAN_OF_BLADES=2,PROJECTING_BLADES=1,SPIRIT_BLADES=2 2,4 6,4 5,4:20:20:E/5,3:20:20:E/6,5:20:20:E/4,4:20:20:A -	53:20:20:E,41:20:20:E,66:20:20:E,52:20:20:A
+CH	4	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	4	3	Rat@53:19/20:true:ENEMY:0.0:-
+CC	4	3	Rat@41:20/20:true:ENEMY:0.0:-
+CC	4	3	Rat@66:19/20:true:ENEMY:0.0:-
+CC	4	3	Rat@52:20/20:true:ALLY:0.0:-
+CL	4	3	 blobs plants mapped		missile sprite 53 cb|missile sprite 41 cb|missile sprite 66 cb|zap 53	1106815290
+C	5	1	huntress.SpectralBlades HUNTRESS PROJECTING_BLADES=2 2,4 10,2 10,2:20:20:E -	34:20:20:E
+CH	5	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	5	1	Rat@34:20/20:true:ENEMY:0.0:-
+CL	5	1	 blobs plants mapped		missile sprite 34 cb|zap 34	-704685123
+C	5	2	huntress.SpectralBlades HUNTRESS PROJECTING_BLADES=2 2,4 10,2 10,2:20:20:E -	34:20:20:E
+CH	5	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	5	2	Rat@34:19/20:true:ENEMY:0.0:-
+CL	5	2	 blobs plants mapped		missile sprite 34 cb|zap 34	751170820
+C	5	3	huntress.SpectralBlades HUNTRESS PROJECTING_BLADES=2 2,4 10,2 10,2:20:20:E -	34:20:20:E
+CH	5	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	5	3	Rat@34:19/20:true:ENEMY:0.0:-
+CL	5	3	 blobs plants mapped		missile sprite 34 cb|zap 34	1792671315
+C	6	1	huntress.SpectralBlades HUNTRESS - 2,4 10,2 10,2:20:20:E -	34:20:20:E
+CH	6	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	6	1	Rat@34:20/20:true:ENEMY:0.0:-
+CL	6	1	 blobs plants mapped		glog ** There's nothing to target there!	1820334049
+C	6	2	huntress.SpectralBlades HUNTRESS - 2,4 10,2 10,2:20:20:E -	34:20:20:E
+CH	6	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	6	2	Rat@34:20/20:true:ENEMY:0.0:-
+CL	6	2	 blobs plants mapped		glog ** There's nothing to target there!	776166378
+C	6	3	huntress.SpectralBlades HUNTRESS - 2,4 10,2 10,2:20:20:E -	34:20:20:E
+CH	6	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	6	3	Rat@34:20/20:true:ENEMY:0.0:-
+CL	6	3	 blobs plants mapped		glog ** There's nothing to target there!	-2063986298
+C	7	1	huntress.SpectralBlades HUNTRESS FAN_OF_BLADES=4 2,4 6,4 5,4:20:20:E/5,3:20:20:E/5,5:20:20:E/6,2:20:20:E/6,6:20:20:E/7,4:20:20:E/4,3:20:20:E -	53:20:20:E,41:20:20:E,65:20:20:E,30:20:20:E,78:20:20:E,55:20:20:E,40:20:20:E
+CH	7	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	7	1	Rat@53:19/20:true:ENEMY:0.0:-
+CC	7	1	Rat@41:19/20:true:ENEMY:0.0:-
+CC	7	1	Rat@65:19/20:true:ENEMY:0.0:-
+CC	7	1	Rat@30:20/20:true:ENEMY:0.0:-
+CC	7	1	Rat@78:20/20:true:ENEMY:0.0:-
+CC	7	1	Rat@55:19/20:true:ENEMY:0.0:-
+CC	7	1	Rat@40:19/20:true:ENEMY:0.0:-
+CL	7	1	 blobs plants mapped		missile sprite 53 cb|missile sprite 55 cb|missile sprite 41 cb|missile sprite 40 cb|missile sprite 65 cb|zap 53	17605199
+C	7	2	huntress.SpectralBlades HUNTRESS FAN_OF_BLADES=4 2,4 6,4 5,4:20:20:E/5,3:20:20:E/5,5:20:20:E/6,2:20:20:E/6,6:20:20:E/7,4:20:20:E/4,3:20:20:E -	53:20:20:E,41:20:20:E,65:20:20:E,30:20:20:E,78:20:20:E,55:20:20:E,40:20:20:E
+CH	7	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	7	2	Rat@53:19/20:true:ENEMY:0.0:-
+CC	7	2	Rat@41:19/20:true:ENEMY:0.0:-
+CC	7	2	Rat@65:20/20:true:ENEMY:0.0:-
+CC	7	2	Rat@30:20/20:true:ENEMY:0.0:-
+CC	7	2	Rat@78:20/20:true:ENEMY:0.0:-
+CC	7	2	Rat@55:20/20:true:ENEMY:0.0:-
+CC	7	2	Rat@40:19/20:true:ENEMY:0.0:-
+CL	7	2	 blobs plants mapped		missile sprite 65 cb|missile sprite 41 cb|missile sprite 55 cb|missile sprite 40 cb|missile sprite 53 cb|zap 53	133578743
+C	7	3	huntress.SpectralBlades HUNTRESS FAN_OF_BLADES=4 2,4 6,4 5,4:20:20:E/5,3:20:20:E/5,5:20:20:E/6,2:20:20:E/6,6:20:20:E/7,4:20:20:E/4,3:20:20:E -	53:20:20:E,41:20:20:E,65:20:20:E,30:20:20:E,78:20:20:E,55:20:20:E,40:20:20:E
+CH	7	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	-:-:-	-	-
+CC	7	3	Rat@53:20/20:true:ENEMY:0.0:-
+CC	7	3	Rat@41:20/20:true:ENEMY:0.0:-
+CC	7	3	Rat@65:19/20:true:ENEMY:0.0:-
+CC	7	3	Rat@30:20/20:true:ENEMY:0.0:-
+CC	7	3	Rat@78:20/20:true:ENEMY:0.0:-
+CC	7	3	Rat@55:19/20:true:ENEMY:0.0:-
+CC	7	3	Rat@40:19/20:true:ENEMY:0.0:-
+CL	7	3	 blobs plants mapped		missile sprite 65 cb|missile sprite 53 cb|missile sprite 55 cb|missile sprite 41 cb|missile sprite 40 cb|zap 53	1891147458
+C	8	1	huntress.NaturesPower HUNTRESS - 2,4 null - -	-
+CH	8	1	Hero@50:20/20:true:ALLY:1.0:naturesPowerTracker:8.0	50	65.0	-:-:-	-	-
+CL	8	1	 blobs plants mapped		operate 50	-1439204022
+C	8	2	huntress.NaturesPower HUNTRESS - 2,4 null - -	-
+CH	8	2	Hero@50:20/20:true:ALLY:1.0:naturesPowerTracker:8.0	50	65.0	-:-:-	-	-
+CL	8	2	 blobs plants mapped		operate 50	604689963
+C	8	3	huntress.NaturesPower HUNTRESS - 2,4 null - -	-
+CH	8	3	Hero@50:20/20:true:ALLY:1.0:naturesPowerTracker:8.0	50	65.0	-:-:-	-	-
+CL	8	3	 blobs plants mapped		operate 50	-1529830740
+C	9	1	huntress.SpiritHawk HUNTRESS EAGLE_EYE=2,SWIFT_SPIRIT=3 2,4 null - scene	-
+CH	9	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-:-:-	-	-
+CL	9	1	 blobs plants mapped	HawkAlly@49:10/10:true:ALLY:0.0:-:true		992168662
+C	9	2	huntress.SpiritHawk HUNTRESS EAGLE_EYE=2,SWIFT_SPIRIT=3 2,4 null - scene	-
+CH	9	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-:-:-	-	-
+CL	9	2	 blobs plants mapped	HawkAlly@38:10/10:true:ALLY:0.0:-:true		1058546432
+C	9	3	huntress.SpiritHawk HUNTRESS EAGLE_EYE=2,SWIFT_SPIRIT=3 2,4 null - scene	-
+CH	9	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-:-:-	-	-
+CL	9	3	 blobs plants mapped	HawkAlly@62:10/10:true:ALLY:0.0:-:true		1196673536
+C	10	1	huntress.SpiritHawk HUNTRESS - 1,1 null 2,1:20:20:E/1,2:20:20:E/2,2:20:20:E scene	14:20:20:E,25:20:20:E,26:20:20:E
+CH	10	1	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CC	10	1	Rat@14:20/20:true:ENEMY:0.0:-
+CC	10	1	Rat@25:20/20:true:ENEMY:0.0:-
+CC	10	1	Rat@26:20/20:true:ENEMY:0.0:-
+CL	10	1	 blobs plants mapped		glog ** There is no free space near you.	-1659899343
+C	10	2	huntress.SpiritHawk HUNTRESS - 1,1 null 2,1:20:20:E/1,2:20:20:E/2,2:20:20:E scene	14:20:20:E,25:20:20:E,26:20:20:E
+CH	10	2	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CC	10	2	Rat@14:20/20:true:ENEMY:0.0:-
+CC	10	2	Rat@25:20/20:true:ENEMY:0.0:-
+CC	10	2	Rat@26:20/20:true:ENEMY:0.0:-
+CL	10	2	 blobs plants mapped		glog ** There is no free space near you.	1353619426
+C	10	3	huntress.SpiritHawk HUNTRESS - 1,1 null 2,1:20:20:E/1,2:20:20:E/2,2:20:20:E scene	14:20:20:E,25:20:20:E,26:20:20:E
+CH	10	3	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CC	10	3	Rat@14:20/20:true:ENEMY:0.0:-
+CC	10	3	Rat@25:20/20:true:ENEMY:0.0:-
+CC	10	3	Rat@26:20/20:true:ENEMY:0.0:-
+CL	10	3	 blobs plants mapped		glog ** There is no free space near you.	880491964
+C	11	1	huntress.SpiritHawk HUNTRESS - 2,4 6,4 6,4:20:20:E hawk=3,4	54:20:20:E
+CH	11	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	11	1	Rat@54:20/20:true:ENEMY:0.0:-
+CL	11	1	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to attack!	-1701042214
+C	11	2	huntress.SpiritHawk HUNTRESS - 2,4 6,4 6,4:20:20:E hawk=3,4	54:20:20:E
+CH	11	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	11	2	Rat@54:20/20:true:ENEMY:0.0:-
+CL	11	2	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to attack!	1272332251
+C	11	3	huntress.SpiritHawk HUNTRESS - 2,4 6,4 6,4:20:20:E hawk=3,4	54:20:20:E
+CH	11	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	11	3	Rat@54:20/20:true:ENEMY:0.0:-
+CL	11	3	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to attack!	623759391
+C	12	1	huntress.SpiritHawk HUNTRESS - 2,4 6,5 - hawk=3,4	-
+CH	12	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	12	1	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to that position.	-794678586
+C	12	2	huntress.SpiritHawk HUNTRESS - 2,4 6,5 - hawk=3,4	-
+CH	12	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	12	2	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to that position.	1226598474
+C	12	3	huntress.SpiritHawk HUNTRESS - 2,4 6,5 - hawk=3,4	-
+CH	12	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	12	3	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to that position.	-541974268
+C	13	1	huntress.SpiritHawk HUNTRESS - 2,4 2,4 - hawk=3,4	-
+CH	13	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	13	1	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to follow you.	-1865478458
+C	13	2	huntress.SpiritHawk HUNTRESS - 2,4 2,4 - hawk=3,4	-
+CH	13	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	13	2	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to follow you.	545838215
+C	13	3	huntress.SpiritHawk HUNTRESS - 2,4 2,4 - hawk=3,4	-
+CH	13	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	13	3	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true	glog Your hawk moves to follow you.	-1376170718
+C	14	1	huntress.SpiritHawk HUNTRESS - 2,4 null - hawk=3,4	-
+CH	14	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	14	1	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true		-1457895408
+C	14	2	huntress.SpiritHawk HUNTRESS - 2,4 null - hawk=3,4	-
+CH	14	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	14	2	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true		1973015426
+C	14	3	huntress.SpiritHawk HUNTRESS - 2,4 null - hawk=3,4	-
+CH	14	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	14	3	 blobs plants mapped	HawkAlly@51:10/10:true:ALLY:0.0:-:true		1457044387
+C	15	1	duelist.Challenge DUELIST - 2,4 null - -	-
+CH	15	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	15	1	 blobs plants mapped			-232687044
+C	15	2	duelist.Challenge DUELIST - 2,4 null - -	-
+CH	15	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	15	2	 blobs plants mapped			-1975834004
+C	15	3	duelist.Challenge DUELIST - 2,4 null - -	-
+CH	15	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	15	3	 blobs plants mapped			1758251672
+C	16	1	duelist.Challenge DUELIST - 2,4 5,4 - -	-
+CH	16	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	16	1	 blobs plants mapped		glog ** There's nothing to target there!	-1751266753
+C	16	2	duelist.Challenge DUELIST - 2,4 5,4 - -	-
+CH	16	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	16	2	 blobs plants mapped		glog ** There's nothing to target there!	-1474278226
+C	16	3	duelist.Challenge DUELIST - 2,4 5,4 - -	-
+CH	16	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	16	3	 blobs plants mapped		glog ** There's nothing to target there!	-1788867939
+C	17	1	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	17	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	17	1	Rat@53:20/20:true:ALLY:0.0:-
+CL	17	1	 blobs plants mapped		glog ** You can only challenge enemies.	-573872591
+C	17	2	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	17	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	17	2	Rat@53:20/20:true:ALLY:0.0:-
+CL	17	2	 blobs plants mapped		glog ** You can only challenge enemies.	-918793271
+C	17	3	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	17	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	17	3	Rat@53:20/20:true:ALLY:0.0:-
+CL	17	3	 blobs plants mapped		glog ** You can only challenge enemies.	-89124410
+C	18	1	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E/6,6:20:20:E/3,7:20:20:A -	53:20:20:E,78:20:20:E,87:20:20:A
+CH	18	1	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	50.0	-:-:-	-	-
+CC	18	1	Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CC	18	1	Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0
+CC	18	1	Rat@87:20/20:true:ALLY:0.0:-
+CL	18	1	 blobs plants mapped		zap 53	1199470794
+C	18	2	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E/6,6:20:20:E/3,7:20:20:A -	53:20:20:E,78:20:20:E,87:20:20:A
+CH	18	2	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	50.0	-:-:-	-	-
+CC	18	2	Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CC	18	2	Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0
+CC	18	2	Rat@87:20/20:true:ALLY:0.0:-
+CL	18	2	 blobs plants mapped		zap 53	-1499759397
+C	18	3	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E/6,6:20:20:E/3,7:20:20:A -	53:20:20:E,78:20:20:E,87:20:20:A
+CH	18	3	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	50.0	-:-:-	-	-
+CC	18	3	Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CC	18	3	Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0
+CC	18	3	Rat@87:20/20:true:ALLY:0.0:-
+CL	18	3	 blobs plants mapped		zap 53	-262588803
+C	19	1	duelist.Challenge DUELIST CLOSE_THE_GAP=2,INVIGORATING_VICTORY=2,ELIMINATION_MATCH=1 2,4 6,4 6,4:20:20:E/7,7:20:20:E -	54:20:20:E,91:20:20:E
+CH	19	1	Hero@53:20/20:true:ALLY:0.0:DuelParticipant:0.0	53	50.0	-:-:-	-	-
+CC	19	1	Rat@54:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CC	19	1	Rat@91:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0
+CL	19	1	 blobs plants mapped		zap 54	941667925
+C	19	2	duelist.Challenge DUELIST CLOSE_THE_GAP=2,INVIGORATING_VICTORY=2,ELIMINATION_MATCH=1 2,4 6,4 6,4:20:20:E/7,7:20:20:E -	54:20:20:E,91:20:20:E
+CH	19	2	Hero@53:20/20:true:ALLY:0.0:DuelParticipant:0.0	53	50.0	-:-:-	-	-
+CC	19	2	Rat@54:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CC	19	2	Rat@91:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0
+CL	19	2	 blobs plants mapped		zap 54	865430871
+C	19	3	duelist.Challenge DUELIST CLOSE_THE_GAP=2,INVIGORATING_VICTORY=2,ELIMINATION_MATCH=1 2,4 6,4 6,4:20:20:E/7,7:20:20:E -	54:20:20:E,91:20:20:E
+CH	19	3	Hero@53:20/20:true:ALLY:0.0:DuelParticipant:0.0	53	50.0	-:-:-	-	-
+CC	19	3	Rat@54:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CC	19	3	Rat@91:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0
+CL	19	3	 blobs plants mapped		zap 54	981041288
+C	20	1	duelist.Challenge DUELIST - 1,1 7,7 7,7:20:20:E -	91:20:20:E
+CH	20	1	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CC	20	1	Rat@91:20/20:true:ENEMY:0.0:-
+CL	20	1	 blobs plants mapped		glog ** That enemy is too far away to challenge.	-1494529980
+C	20	2	duelist.Challenge DUELIST - 1,1 7,7 7,7:20:20:E -	91:20:20:E
+CH	20	2	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CC	20	2	Rat@91:20/20:true:ENEMY:0.0:-
+CL	20	2	 blobs plants mapped		glog ** That enemy is too far away to challenge.	-182014800
+C	20	3	duelist.Challenge DUELIST - 1,1 7,7 7,7:20:20:E -	91:20:20:E
+CH	20	3	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CC	20	3	Rat@91:20/20:true:ENEMY:0.0:-
+CL	20	3	 blobs plants mapped		glog ** That enemy is too far away to challenge.	62435314
+C	21	1	duelist.Challenge DUELIST - 2,4 9,4 9,4:20:20:E/8,4:20:20:E -	57:20:20:E,56:20:20:E
+CH	21	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	21	1	Rat@57:20/20:true:ENEMY:0.0:-
+CC	21	1	Rat@56:20/20:true:ENEMY:0.0:-
+CL	21	1	 blobs plants mapped		glog ** You must be able to reach your target.	-1190514254
+C	21	2	duelist.Challenge DUELIST - 2,4 9,4 9,4:20:20:E/8,4:20:20:E -	57:20:20:E,56:20:20:E
+CH	21	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	21	2	Rat@57:20/20:true:ENEMY:0.0:-
+CC	21	2	Rat@56:20/20:true:ENEMY:0.0:-
+CL	21	2	 blobs plants mapped		glog ** You must be able to reach your target.	-230269145
+C	21	3	duelist.Challenge DUELIST - 2,4 9,4 9,4:20:20:E/8,4:20:20:E -	57:20:20:E,56:20:20:E
+CH	21	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	21	3	Rat@57:20/20:true:ENEMY:0.0:-
+CC	21	3	Rat@56:20/20:true:ENEMY:0.0:-
+CL	21	3	 blobs plants mapped		glog ** You must be able to reach your target.	2050978312
+C	22	1	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E duel	53:20:20:E
+CH	22	1	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	100.0	-:-:-	-	-
+CC	22	1	Rat@53:20/20:true:ENEMY:0.0:-
+CL	22	1	 blobs plants mapped		glog ** You can only be in one duel at a time.	-693759606
+C	22	2	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E duel	53:20:20:E
+CH	22	2	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	100.0	-:-:-	-	-
+CC	22	2	Rat@53:20/20:true:ENEMY:0.0:-
+CL	22	2	 blobs plants mapped		glog ** You can only be in one duel at a time.	905218334
+C	22	3	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E duel	53:20:20:E
+CH	22	3	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	100.0	-:-:-	-	-
+CC	22	3	Rat@53:20/20:true:ENEMY:0.0:-
+CL	22	3	 blobs plants mapped		glog ** You can only be in one duel at a time.	1173878455
+C	23	1	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E dark=5,4	53:20:20:E
+CH	23	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	23	1	Rat@53:20/20:true:ENEMY:0.0:-
+CL	23	1	 blobs plants mapped		glog ** There's nothing to target there!	589893394
+C	23	2	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E dark=5,4	53:20:20:E
+CH	23	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	23	2	Rat@53:20/20:true:ENEMY:0.0:-
+CL	23	2	 blobs plants mapped		glog ** There's nothing to target there!	196541882
+C	23	3	duelist.Challenge DUELIST - 2,4 5,4 5,4:20:20:E dark=5,4	53:20:20:E
+CH	23	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	23	3	Rat@53:20/20:true:ENEMY:0.0:-
+CL	23	3	 blobs plants mapped		glog ** There's nothing to target there!	426866673
+C	24	1	duelist.Challenge DUELIST CLOSE_THE_GAP=1 2,4 6,4 6,4:20:20:E rooted	54:20:20:E
+CH	24	1	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	50.0	-:-:-	-	-
+CC	24	1	Rat@54:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CL	24	1	 blobs plants mapped		zap 54	301853201
+C	24	2	duelist.Challenge DUELIST CLOSE_THE_GAP=1 2,4 6,4 6,4:20:20:E rooted	54:20:20:E
+CH	24	2	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	50.0	-:-:-	-	-
+CC	24	2	Rat@54:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CL	24	2	 blobs plants mapped		zap 54	2079451708
+C	24	3	duelist.Challenge DUELIST CLOSE_THE_GAP=1 2,4 6,4 6,4:20:20:E rooted	54:20:20:E
+CH	24	3	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	50.0	-:-:-	-	-
+CC	24	3	Rat@54:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CL	24	3	 blobs plants mapped		zap 54	-1142011563
+C	25	1	duelist.Challenge DUELIST ELIMINATION_MATCH=2 2,4 4,4 4,4:20:20:E elim	52:20:20:E
+CH	25	1	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	64.72	-:-:-	-	-
+CC	25	1	Rat@52:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CL	25	1	 blobs plants mapped		zap 52	-1489553468
+C	25	2	duelist.Challenge DUELIST ELIMINATION_MATCH=2 2,4 4,4 4,4:20:20:E elim	52:20:20:E
+CH	25	2	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	64.72	-:-:-	-	-
+CC	25	2	Rat@52:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CL	25	2	 blobs plants mapped		zap 52	457033051
+C	25	3	duelist.Challenge DUELIST ELIMINATION_MATCH=2 2,4 4,4 4,4:20:20:E elim	52:20:20:E
+CH	25	3	Hero@50:20/20:true:ALLY:0.0:DuelParticipant:0.0	50	64.72	-:-:-	-	-
+CC	25	3	Rat@52:20/20:true:ENEMY:0.0:DuelParticipant:0.0
+CL	25	3	 blobs plants mapped		zap 52	-1548795153
+C	26	1	duelist.ElementalStrike DUELIST - 2,4 null - -	-
+CH	26	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	26	1	 blobs plants mapped			2071064765
+C	26	2	duelist.ElementalStrike DUELIST - 2,4 null - -	-
+CH	26	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	26	2	 blobs plants mapped			-495225699
+C	26	3	duelist.ElementalStrike DUELIST - 2,4 null - -	-
+CH	26	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	26	3	 blobs plants mapped			-233411972
+C	27	1	duelist.ElementalStrike DUELIST - 4,4 5,4 5,4:30:30:E/3,5:20:20:A -	53:30:30:E,63:20:20:A
+CH	27	1	Hero@52:20/20:true:ALLY:1.0:-	52	75.0	-:-:-	-	-
+CC	27	1	Rat@53:22/30:true:ENEMY:0.0:-
+CC	27	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	27	1	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|attack 53	381126667
+C	27	2	duelist.ElementalStrike DUELIST - 4,4 5,4 5,4:30:30:E/3,5:20:20:A -	53:30:30:E,63:20:20:A
+CH	27	2	Hero@52:20/20:true:ALLY:1.0:-	52	75.0	-:-:-	-	-
+CC	27	2	Rat@53:19/30:true:ENEMY:0.0:-
+CC	27	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	27	2	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|attack 53	-1662492379
+C	27	3	duelist.ElementalStrike DUELIST - 4,4 5,4 5,4:30:30:E/3,5:20:20:A -	53:30:30:E,63:20:20:A
+CH	27	3	Hero@52:20/20:true:ALLY:1.0:-	52	75.0	-:-:-	-	-
+CC	27	3	Rat@53:21/30:true:ENEMY:0.0:-
+CC	27	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	27	3	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|attack 53	-192291474
+C	28	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=2,DIRECTED_POWER=3 4,4 5,4 5,4:30:30:E/3,5:20:20:A wep=Sword:0:-	53:30:30:E,63:20:20:A
+CH	28	1	Hero@52:20/20:true:ALLY:2.0736:DirectedPowerTracker:0.0	52	75.0	0.90000004:-:-	-	-
+CC	28	1	Rat@53:0/30:false:ENEMY:0.0:-
+CC	28	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	28	1	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|attack 53	541332613
+C	28	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=2,DIRECTED_POWER=3 4,4 5,4 5,4:30:30:E/3,5:20:20:A wep=Sword:0:-	53:30:30:E,63:20:20:A
+CH	28	2	Hero@52:20/20:true:ALLY:2.0736:DirectedPowerTracker:0.0	52	75.0	0.90000004:-:-	-	-
+CC	28	2	Rat@53:6/30:true:ENEMY:0.0:-
+CC	28	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	28	2	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|attack 53	-1772725556
+C	28	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=2,DIRECTED_POWER=3 4,4 5,4 5,4:30:30:E/3,5:20:20:A wep=Sword:0:-	53:30:30:E,63:20:20:A
+CH	28	3	Hero@52:20/20:true:ALLY:2.0736:DirectedPowerTracker:0.0	52	75.0	0.90000004:-:-	-	-
+CC	28	3	Rat@53:0/30:false:ENEMY:0.0:-
+CC	28	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	28	3	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|attack 53	180619055
+C	29	1	duelist.ElementalStrike DUELIST ELEMENTAL_REACH=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:1:enchantments.Blazing	54:30:30:E,63:20:20:A
+CH	29	1	Hero@52:20/20:true:ALLY:1.728:-	52	75.0	-:-:-	-	-
+CC	29	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	29	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	29	1	 blobs Fire:128:19=8,30=8,31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,78=8,79=8,91=8, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|attack 53	1777309454
+C	29	2	duelist.ElementalStrike DUELIST ELEMENTAL_REACH=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:1:enchantments.Blazing	54:30:30:E,63:20:20:A
+CH	29	2	Hero@52:20/20:true:ALLY:1.728:-	52	75.0	-:-:-	-	-
+CC	29	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	29	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	29	2	 blobs Fire:128:19=8,30=8,31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,78=8,79=8,91=8, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|attack 53	1299812127
+C	29	3	duelist.ElementalStrike DUELIST ELEMENTAL_REACH=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:1:enchantments.Blazing	54:30:30:E,63:20:20:A
+CH	29	3	Hero@52:20/20:true:ALLY:1.728:-	52	75.0	-:-:-	-	-
+CC	29	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	29	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	29	3	 blobs Fire:128:19=8,30=8,31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,78=8,79=8,91=8, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|attack 53	-1793439889
+C	30	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Chilling	54:30:30:E,63:20:20:A
+CH	30	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	30	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	30	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	30	1	 blobs Freezing:96:31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,79=8, plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|attack 53	-671049316
+C	30	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Chilling	54:30:30:E,63:20:20:A
+CH	30	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	30	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	30	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	30	2	 blobs Freezing:96:31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,79=8, plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|attack 53	829498714
+C	30	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Chilling	54:30:30:E,63:20:20:A
+CH	30	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	30	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	30	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	30	3	 blobs Freezing:96:31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,79=8, plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|attack 53	1433226569
+C	31	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=1 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Kinetic;kinetic=9	54:30:30:E,63:20:20:A
+CH	31	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	31	1	Rat@54:25/30:true:ENEMY:0.0:-
+CC	31	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	31	1	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	440469105
+C	31	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=1 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Kinetic;kinetic=9	54:30:30:E,63:20:20:A
+CH	31	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	31	2	Rat@54:25/30:true:ENEMY:0.0:-
+CC	31	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	31	2	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	-617011048
+C	31	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=1 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Kinetic;kinetic=9	54:30:30:E,63:20:20:A
+CH	31	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	31	3	Rat@54:25/30:true:ENEMY:0.0:-
+CC	31	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	31	3	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	-334829920
+C	32	1	duelist.ElementalStrike DUELIST - 4,4 5,4 5,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Kinetic;kinetic=9	53:30:30:E,63:20:20:A
+CH	32	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	32	1	Rat@53:11/30:true:ENEMY:0.0:-
+CC	32	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	32	1	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	-2099081120
+C	32	2	duelist.ElementalStrike DUELIST - 4,4 5,4 5,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Kinetic;kinetic=9	53:30:30:E,63:20:20:A
+CH	32	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	32	2	Rat@53:18/30:true:ENEMY:0.0:-
+CC	32	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	32	2	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	1626465496
+C	32	3	duelist.ElementalStrike DUELIST - 4,4 5,4 5,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Kinetic;kinetic=9	53:30:30:E,63:20:20:A
+CH	32	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	32	3	Rat@53:5/30:true:ENEMY:0.0:-
+CC	32	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	32	3	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	92289758
+C	33	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Shocking	54:30:30:E,63:20:20:A
+CH	33	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	33	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	33	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	33	1	 blobs Electricity:96:31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,79=8, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|attack 53	-1650853524
+C	33	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Shocking	54:30:30:E,63:20:20:A
+CH	33	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	33	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	33	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	33	2	 blobs Electricity:96:31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,79=8, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|attack 53	-74503269
+C	33	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Shocking	54:30:30:E,63:20:20:A
+CH	33	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	33	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	33	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	33	3	 blobs Electricity:96:31=8,41=8,42=8,43=8,53=8,54=8,55=8,56=8,65=8,66=8,67=8,79=8, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|attack 53	-1707021122
+C	34	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=3 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Venomous	54:30:30:E,63:20:20:A
+CH	34	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	34	1	Rat@54:30/30:true:ENEMY:0.0:Poison:3.0
+CC	34	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	34	1	 blobs plants mapped		missile 114|missile 114|missile 114|missile 114|missile 114|missile 114|missile 114|attack 53	365091707
+C	34	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=3 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Venomous	54:30:30:E,63:20:20:A
+CH	34	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	34	2	Rat@54:30/30:true:ENEMY:0.0:Poison:3.0
+CC	34	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	34	2	 blobs plants mapped		missile 114|missile 114|missile 114|missile 114|missile 114|missile 114|missile 114|attack 53	-554519147
+C	34	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=3 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Venomous	54:30:30:E,63:20:20:A
+CH	34	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	34	3	Rat@54:30/30:true:ENEMY:0.0:Poison:3.0
+CC	34	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	34	3	 blobs plants mapped		missile 114|missile 114|missile 114|missile 114|missile 114|missile 114|missile 114|attack 53	-1899789526
+C	35	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Blocking	54:30:30:E,63:20:20:A
+CH	35	1	Hero@52:20/20:true:ALLY:2.0736:Barrier:0.0:s10	52	75.0	-:-:-	-	-
+CC	35	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	35	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	35	1	 blobs plants mapped		missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|attack 53	667576063
+C	35	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Blocking	54:30:30:E,63:20:20:A
+CH	35	2	Hero@52:20/20:true:ALLY:2.0736:Barrier:0.0:s10	52	75.0	-:-:-	-	-
+CC	35	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	35	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	35	2	 blobs plants mapped		missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|attack 53	-798333898
+C	35	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Blocking	54:30:30:E,63:20:20:A
+CH	35	3	Hero@52:20/20:true:ALLY:2.0736:Barrier:0.0:s10	52	75.0	-:-:-	-	-
+CC	35	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	35	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	35	3	 blobs plants mapped		missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|attack 53	663093182
+C	36	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Blooming	54:30:30:E,63:20:20:A
+CH	36	1	Hero@52:20/20:true:ALLY:2.0736:ElementalStrikeFurrowCounter:0.0	52	75.0	-:1.0:-	-	-
+CC	36	1	Rat@54:30/30:true:ENEMY:0.0:Roots:6.0
+CC	36	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	36	1	31=15,41=15,42=15,43=15,53=15,54=2,55=15,65=2,66=15,67=2,79=15 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|attack 53	1423381482
+C	36	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Blooming	54:30:30:E,63:20:20:A
+CH	36	2	Hero@52:20/20:true:ALLY:2.0736:ElementalStrikeFurrowCounter:0.0	52	75.0	-:1.0:-	-	-
+CC	36	2	Rat@54:30/30:true:ENEMY:0.0:Roots:6.0
+CC	36	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	36	2	31=15,41=2,42=15,43=2,53=15,54=15,55=15,65=15,66=2,67=15,79=15 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|attack 53	267694518
+C	36	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Blooming	54:30:30:E,63:20:20:A
+CH	36	3	Hero@52:20/20:true:ALLY:2.0736:ElementalStrikeFurrowCounter:0.0	52	75.0	-:1.0:-	-	-
+CC	36	3	Rat@54:30/30:true:ENEMY:0.0:Roots:6.0
+CC	36	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	36	3	31=2,41=15,42=15,43=15,53=15,54=15,55=2,65=15,66=15,67=15,79=2 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|attack 53	-1643742685
+C	37	1	duelist.ElementalStrike DUELIST - 4,4 5,4 - wep=Sword:0:enchantments.Blooming	-
+CH	37	1	Hero@52:20/20:true:ALLY:2.0736:ElementalStrikeFurrowCounter:0.0	52	75.0	-:4.0:-	-	-
+CL	37	1	31=15,41=15,42=15,43=15,53=15,54=2,55=2,65=15,66=15,67=15,79=2 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|attack 53	-1676475821
+C	37	2	duelist.ElementalStrike DUELIST - 4,4 5,4 - wep=Sword:0:enchantments.Blooming	-
+CH	37	2	Hero@52:20/20:true:ALLY:2.0736:ElementalStrikeFurrowCounter:0.0	52	75.0	-:4.0:-	-	-
+CL	37	2	31=2,41=15,42=15,43=15,53=2,54=15,55=15,65=15,66=2,67=15,79=15 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|attack 53	1071485708
+C	37	3	duelist.ElementalStrike DUELIST - 4,4 5,4 - wep=Sword:0:enchantments.Blooming	-
+CH	37	3	Hero@52:20/20:true:ALLY:2.0736:ElementalStrikeFurrowCounter:0.0	52	75.0	-:4.0:-	-	-
+CL	37	3	31=15,41=15,42=15,43=2,53=15,54=15,55=15,65=15,66=15,67=2,79=2 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|attack 53	-343336215
+C	38	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Elastic	54:30:30:E,63:20:20:A
+CH	38	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	Rat@54>56
+CC	38	1	Rat@56:27/30:true:ENEMY:0.0:Paralysis:2.0
+CC	38	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	38	1	56=6 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	1959141090
+C	38	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Elastic	54:30:30:E,63:20:20:A
+CH	38	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	Rat@54>56
+CC	38	2	Rat@56:27/30:true:ENEMY:0.0:Paralysis:2.0
+CC	38	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	38	2	56=6 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	1237655711
+C	38	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Elastic	54:30:30:E,63:20:20:A
+CH	38	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	Rat@54>56
+CC	38	3	Rat@56:27/30:true:ENEMY:0.0:Paralysis:2.0
+CC	38	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	38	3	56=6 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|attack 53	-1706366404
+C	39	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Eldritch	54:30:30:E,63:20:20:A
+CH	39	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	39	1	Rat@54:30/30:true:ENEMY:0.0:Terror:10.0
+CC	39	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	39	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-1752992687
+C	39	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Eldritch	54:30:30:E,63:20:20:A
+CH	39	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	39	2	Rat@54:30/30:true:ENEMY:0.0:Terror:10.0
+CC	39	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	39	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	618051186
+C	39	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Eldritch	54:30:30:E,63:20:20:A
+CH	39	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	39	3	Rat@54:30/30:true:ENEMY:0.0:Terror:10.0
+CC	39	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	39	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1703490818
+C	40	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Lucky	54:30:30:E,63:20:20:A
+CH	40	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	40	1	Rat@54:30/30:true:ENEMY:0.0:ElementalStrikeLuckyTracker:0.0
+CC	40	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	40	1	 blobs plants mapped		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|attack 53|drop Goldx37 54|sprite drop	-2119950942
+C	40	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Lucky	54:30:30:E,63:20:20:A
+CH	40	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	40	2	Rat@54:30/30:true:ENEMY:0.0:ElementalStrikeLuckyTracker:0.0
+CC	40	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	40	2	 blobs plants mapped		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|attack 53|drop StoneOfClairvoyancex2 54|sprite drop	-872613676
+C	40	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Lucky	54:30:30:E,63:20:20:A
+CH	40	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	40	3	Rat@54:30/30:true:ENEMY:0.0:ElementalStrikeLuckyTracker:0.0
+CC	40	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	40	3	 blobs plants mapped		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|attack 53|drop PotionOfLiquidFlamex1 54|sprite drop	-1591385335
+C	41	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Projecting	54:30:30:E,63:20:20:A
+CH	41	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	41	1	Rat@54:28/30:true:ENEMY:0.0:-
+CC	41	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	41	1	 blobs plants mapped		missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|attack 53	573998702
+C	41	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Projecting	54:30:30:E,63:20:20:A
+CH	41	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	41	2	Rat@54:26/30:true:ENEMY:0.0:-
+CC	41	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	41	2	 blobs plants mapped		missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|attack 53	-527980480
+C	41	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Projecting	54:30:30:E,63:20:20:A
+CH	41	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	41	3	Rat@54:25/30:true:ENEMY:0.0:-
+CC	41	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	41	3	 blobs plants mapped		missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|attack 53	-2146747049
+C	42	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Unstable	54:30:30:E,63:20:20:A
+CH	42	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	Rat@54>56
+CC	42	1	Rat@56:28/30:true:ENEMY:0.0:Paralysis:2.0
+CC	42	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	42	1	56=6 blobs plants mapped		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|attack 53	-722866134
+C	42	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Unstable	54:30:30:E,63:20:20:A
+CH	42	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	42	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	42	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	42	2	 blobs plants mapped		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|attack 53	31711572
+C	42	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Unstable	54:30:30:E,63:20:20:A
+CH	42	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	42	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	42	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	42	3	 blobs plants mapped		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|attack 53	-672237041
+C	43	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Vorpal	54:30:30:E,63:20:20:A
+CH	43	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	43	1	Rat@54:30/30:true:ENEMY:0.0:Bleeding:0.0
+CC	43	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	43	1	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|attack 53	703503057
+C	43	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Vorpal	54:30:30:E,63:20:20:A
+CH	43	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	43	2	Rat@54:30/30:true:ENEMY:0.0:Bleeding:0.0
+CC	43	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	43	2	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|attack 53	-778504153
+C	43	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Vorpal	54:30:30:E,63:20:20:A
+CH	43	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	43	3	Rat@54:30/30:true:ENEMY:0.0:Bleeding:0.0
+CC	43	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	43	3	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|attack 53	-770117228
+C	44	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:5:30:E wep=Sword:0:enchantments.Corrupting	54:5:30:E
+CH	44	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	44	1	Rat@54:5/30:true:ENEMY:0.0:-
+CL	44	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1358147627
+C	44	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:5:30:E wep=Sword:0:enchantments.Corrupting	54:5:30:E
+CH	44	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	44	2	Rat@54:5/30:true:ENEMY:0.0:-
+CL	44	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	953056390
+C	44	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:5:30:E wep=Sword:0:enchantments.Corrupting	54:5:30:E
+CH	44	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	44	3	Rat@54:5/30:true:ENEMY:0.0:-
+CL	44	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	2015372245
+C	45	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Crystal	54:30:30:E,63:20:20:A
+CH	45	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	45	1	Rat@54:18/30:true:ENEMY:0.0:-
+CC	45	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	45	1	 blobs plants mapped		missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|attack 53	205915392
+C	45	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Crystal	54:30:30:E,63:20:20:A
+CH	45	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	45	2	Rat@54:19/30:true:ENEMY:0.0:-
+CC	45	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	45	2	 blobs plants mapped		missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|attack 53	-673135202
+C	45	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Crystal	54:30:30:E,63:20:20:A
+CH	45	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	45	3	Rat@54:16/30:true:ENEMY:0.0:-
+CC	45	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	45	3	 blobs plants mapped		missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|missile 1002|attack 53	1096202212
+C	46	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:3:30:E wep=Sword:0:enchantments.Grim	54:3:30:E
+CH	46	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	46	1	Rat@54:0/30:false:ENEMY:0.0:-
+CL	46	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	914927454
+C	46	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:3:30:E wep=Sword:0:enchantments.Grim	54:3:30:E
+CH	46	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	46	2	Rat@54:0/30:false:ENEMY:0.0:-
+CL	46	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	809762671
+C	46	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:3:30:E wep=Sword:0:enchantments.Grim	54:3:30:E
+CH	46	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	46	3	Rat@54:0/30:false:ENEMY:0.0:-
+CL	46	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1531525555
+C	47	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=1 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Vampiric;hp=5	54:30:30:E,63:20:20:A
+CH	47	1	Hero@52:8/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	47	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	47	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	47	1	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|attack 53	-1760945267
+C	47	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=1 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Vampiric;hp=5	54:30:30:E,63:20:20:A
+CH	47	2	Hero@52:8/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	47	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	47	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	47	2	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|attack 53	-1930520927
+C	47	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=1 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:enchantments.Vampiric;hp=5	54:30:30:E,63:20:20:A
+CH	47	3	Hero@52:8/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	47	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	47	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	47	3	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|attack 53	-473464154
+C	48	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Annoying	54:30:30:E,63:20:20:A
+CH	48	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	48	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	48	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	48	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-945656383
+C	48	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Annoying	54:30:30:E,63:20:20:A
+CH	48	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	48	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	48	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	48	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-877759394
+C	48	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=4 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Annoying	54:30:30:E,63:20:20:A
+CH	48	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	48	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	48	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	48	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	945967017
+C	49	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Displacing	54:30:30:E,63:20:20:A
+CH	49	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	49	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	49	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	49	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53|glog ** The teleportation magic fails.	-1286620745
+C	49	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Displacing	54:30:30:E,63:20:20:A
+CH	49	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	49	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	49	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	49	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1489257604
+C	49	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Displacing	54:30:30:E,63:20:20:A
+CH	49	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	49	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	49	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	49	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	181386299
+C	50	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Dazzling	54:30:30:E,63:20:20:A
+CH	50	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	50	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	50	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	50	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	169080641
+C	50	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Dazzling	54:30:30:E,63:20:20:A
+CH	50	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	50	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	50	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	50	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-580209992
+C	50	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Dazzling	54:30:30:E,63:20:20:A
+CH	50	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	50	3	Rat@54:30/30:true:ENEMY:0.0:Blindness:6.0
+CC	50	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	50	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	423939550
+C	51	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Explosive	54:30:30:E,63:20:20:A
+CH	51	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	51	1	Rat@54:19/30:true:ENEMY:0.0:-
+CC	51	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	51	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-1595230963
+C	51	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Explosive	54:30:30:E,63:20:20:A
+CH	51	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	51	2	Rat@54:17/30:true:ENEMY:0.0:-
+CC	51	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	51	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-2054090973
+C	51	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Explosive	54:30:30:E,63:20:20:A
+CH	51	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	51	3	Rat@54:17/30:true:ENEMY:0.0:-
+CC	51	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	51	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	2146986662
+C	52	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Friendly	54:30:30:E,63:20:20:A
+CH	52	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	52	1	Rat@54:30/30:true:ENEMY:0.0:Charm:6.0
+CC	52	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	52	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-841809372
+C	52	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Friendly	54:30:30:E,63:20:20:A
+CH	52	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	52	2	Rat@54:30/30:true:ENEMY:0.0:Charm:6.0
+CC	52	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	52	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1682113662
+C	52	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Friendly	54:30:30:E,63:20:20:A
+CH	52	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	52	3	Rat@54:30/30:true:ENEMY:0.0:Charm:6.0
+CC	52	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	52	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1319229269
+C	53	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Polarized	54:30:30:E,63:20:20:A
+CH	53	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	53	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	53	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	53	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-878006983
+C	53	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Polarized	54:30:30:E,63:20:20:A
+CH	53	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	53	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	53	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	53	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-1906408170
+C	53	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Polarized	54:30:30:E,63:20:20:A
+CH	53	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	53	3	Rat@54:0/30:false:ENEMY:0.0:-
+CC	53	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	53	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-736689199
+C	54	1	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Pressurized	54:30:30:E,63:20:20:A
+CH	54	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	Rat@54>56
+CC	54	1	Rat@56:27/30:true:ENEMY:0.0:Paralysis:2.0
+CC	54	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	54	1	31=29,41=29,43=29,54=29,55=29,56=6,65=29,66=29,67=29,79=29 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-1774903317
+C	54	2	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Pressurized	54:30:30:E,63:20:20:A
+CH	54	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	Rat@54>56
+CC	54	2	Rat@56:27/30:true:ENEMY:0.0:Paralysis:2.0
+CC	54	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	54	2	31=29,41=29,42=29,43=29,53=29,54=29,55=29,56=6,65=29,66=29,67=29,79=29 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-1487590270
+C	54	3	duelist.ElementalStrike DUELIST STRIKING_FORCE=2 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Pressurized	54:30:30:E,63:20:20:A
+CH	54	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	Rat@54>56
+CC	54	3	Rat@56:27/30:true:ENEMY:0.0:Paralysis:2.0
+CC	54	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	54	3	41=29,42=29,43=29,54=29,55=29,56=6,65=29,66=29,67=29,79=29 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1630351925
+C	55	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Sacrificial	54:30:30:E,63:20:20:A
+CH	55	1	Hero@52:20/20:true:ALLY:2.0736:Bleeding:0.0	52	75.0	-:-:-	-	-
+CC	55	1	Rat@54:30/30:true:ENEMY:0.0:Bleeding:0.0
+CC	55	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	55	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53|glog ** You are bleeding!	68635394
+C	55	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Sacrificial	54:30:30:E,63:20:20:A
+CH	55	2	Hero@52:20/20:true:ALLY:2.0736:Bleeding:0.0	52	75.0	-:-:-	-	-
+CC	55	2	Rat@54:30/30:true:ENEMY:0.0:Bleeding:0.0
+CC	55	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	55	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53|glog ** You are bleeding!	-272327629
+C	55	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Sacrificial	54:30:30:E,63:20:20:A
+CH	55	3	Hero@52:20/20:true:ALLY:2.0736:Bleeding:0.0	52	75.0	-:-:-	-	-
+CC	55	3	Rat@54:30/30:true:ENEMY:0.0:Bleeding:0.0
+CC	55	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	55	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53|glog ** You are bleeding!	-1299065024
+C	56	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wayward	54:30:30:E,63:20:20:A
+CH	56	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	56	1	Rat@54:30/30:true:ENEMY:0.0:Hex:6.0
+CC	56	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	56	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1967440598
+C	56	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wayward	54:30:30:E,63:20:20:A
+CH	56	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	56	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	56	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	56	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1776813690
+C	56	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wayward	54:30:30:E,63:20:20:A
+CH	56	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	56	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	56	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	56	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1960849733
+C	57	1	duelist.Feint DUELIST - 2,4 null - -	-
+CH	57	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	57	1	 blobs plants mapped			-1691292856
+C	57	2	duelist.Feint DUELIST - 2,4 null - -	-
+CH	57	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	57	2	 blobs plants mapped			-2069430918
+C	57	3	duelist.Feint DUELIST - 2,4 null - -	-
+CH	57	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	57	3	 blobs plants mapped			-153500748
+C	58	1	duelist.Feint DUELIST - 2,4 4,4 - -	-
+CH	58	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	58	1	 blobs plants mapped		glog ** That location is not adjacent to you.	132759758
+C	58	2	duelist.Feint DUELIST - 2,4 4,4 - -	-
+CH	58	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	58	2	 blobs plants mapped		glog ** That location is not adjacent to you.	187690804
+C	58	3	duelist.Feint DUELIST - 2,4 4,4 - -	-
+CH	58	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	58	3	 blobs plants mapped		glog ** That location is not adjacent to you.	-63098751
+C	59	1	duelist.Feint DUELIST - 2,4 3,4 - rooted	-
+CH	59	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	59	1	 blobs plants mapped		glog ** You can't move to that location.	-1630000620
+C	59	2	duelist.Feint DUELIST - 2,4 3,4 - rooted	-
+CH	59	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	59	2	 blobs plants mapped		glog ** You can't move to that location.	-386212511
+C	59	3	duelist.Feint DUELIST - 2,4 3,4 - rooted	-
+CH	59	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	59	3	 blobs plants mapped		glog ** You can't move to that location.	-125909926
+C	60	1	duelist.Feint DUELIST - 1,1 0,1 - -	-
+CH	60	1	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CL	60	1	 blobs plants mapped		glog ** You can't move to that location.	-1756196065
+C	60	2	duelist.Feint DUELIST - 1,1 0,1 - -	-
+CH	60	2	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CL	60	2	 blobs plants mapped		glog ** You can't move to that location.	-1053734850
+C	60	3	duelist.Feint DUELIST - 1,1 0,1 - -	-
+CH	60	3	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-:-:-	-	-
+CL	60	3	 blobs plants mapped		glog ** You can't move to that location.	-46181807
+C	61	1	duelist.Feint DUELIST - 2,4 3,4 3,4:20:20:E -	51:20:20:E
+CH	61	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	61	1	Rat@51:20/20:true:ENEMY:0.0:-
+CL	61	1	 blobs plants mapped		glog ** You can't move to that location.	1589200121
+C	61	2	duelist.Feint DUELIST - 2,4 3,4 3,4:20:20:E -	51:20:20:E
+CH	61	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	61	2	Rat@51:20/20:true:ENEMY:0.0:-
+CL	61	2	 blobs plants mapped		glog ** You can't move to that location.	-1388004231
+C	61	3	duelist.Feint DUELIST - 2,4 3,4 3,4:20:20:E -	51:20:20:E
+CH	61	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	61	3	Rat@51:20/20:true:ENEMY:0.0:-
+CL	61	3	 blobs plants mapped		glog ** You can't move to that location.	1626707637
+C	62	1	duelist.Feint DUELIST - 2,4 2,5 4,4:20:20:EH/5,5:20:20:E/7,7:20:20:EH scene	52:20:20:EH,65:20:20:E,91:20:20:EH
+CH	62	1	Hero@62:20/20:true:ALLY:1.0:-	62	65.0	-:-:-	-	-
+CC	62	1	Rat@52:20/20:true:ENEMY:0.0:-
+CC	62	1	Rat@65:20/20:true:ENEMY:0.0:-
+CC	62	1	Rat@91:20/20:true:ENEMY:0.0:-
+CL	62	1	 blobs plants mapped	AfterImage@50:1/1:true:ALLY:1.0:-:true	jump 50>62 later|delayer	-1969925914
+C	62	2	duelist.Feint DUELIST - 2,4 2,5 4,4:20:20:EH/5,5:20:20:E/7,7:20:20:EH scene	52:20:20:EH,65:20:20:E,91:20:20:EH
+CH	62	2	Hero@62:20/20:true:ALLY:1.0:-	62	65.0	-:-:-	-	-
+CC	62	2	Rat@52:20/20:true:ENEMY:0.0:-
+CC	62	2	Rat@65:20/20:true:ENEMY:0.0:-
+CC	62	2	Rat@91:20/20:true:ENEMY:0.0:-
+CL	62	2	 blobs plants mapped	AfterImage@50:1/1:true:ALLY:1.0:-:true	jump 50>62 later|delayer	1768881842
+C	62	3	duelist.Feint DUELIST - 2,4 2,5 4,4:20:20:EH/5,5:20:20:E/7,7:20:20:EH scene	52:20:20:EH,65:20:20:E,91:20:20:EH
+CH	62	3	Hero@62:20/20:true:ALLY:1.0:-	62	65.0	-:-:-	-	-
+CC	62	3	Rat@52:20/20:true:ENEMY:0.0:-
+CC	62	3	Rat@65:20/20:true:ENEMY:0.0:-
+CC	62	3	Rat@91:20/20:true:ENEMY:0.0:-
+CL	62	3	 blobs plants mapped	AfterImage@50:1/1:true:ALLY:1.0:-:true	jump 50>62 later|delayer	1041935698
+C	63	1	duelist.Feint DUELIST - 2,4 3,3 2,6:20:20:EH/3,6:20:20:E scene	74:20:20:EH,75:20:20:E
+CH	63	1	Hero@39:20/20:true:ALLY:1.0:-	39	65.0	-:-:-	-	-
+CC	63	1	Rat@74:20/20:true:ENEMY:0.0:-
+CC	63	1	Rat@75:20/20:true:ENEMY:0.0:-
+CL	63	1	 blobs plants mapped	AfterImage@50:1/1:true:ALLY:1.0:-:true	jump 50>39 later|delayer	-2020643795
+C	63	2	duelist.Feint DUELIST - 2,4 3,3 2,6:20:20:EH/3,6:20:20:E scene	74:20:20:EH,75:20:20:E
+CH	63	2	Hero@39:20/20:true:ALLY:1.0:-	39	65.0	-:-:-	-	-
+CC	63	2	Rat@74:20/20:true:ENEMY:0.0:-
+CC	63	2	Rat@75:20/20:true:ENEMY:0.0:-
+CL	63	2	 blobs plants mapped	AfterImage@50:1/1:true:ALLY:1.0:-:true	jump 50>39 later|delayer	-416482821
+C	63	3	duelist.Feint DUELIST - 2,4 3,3 2,6:20:20:EH/3,6:20:20:E scene	74:20:20:EH,75:20:20:E
+CH	63	3	Hero@39:20/20:true:ALLY:1.0:-	39	65.0	-:-:-	-	-
+CC	63	3	Rat@74:20/20:true:ENEMY:0.0:-
+CC	63	3	Rat@75:20/20:true:ENEMY:0.0:-
+CL	63	3	 blobs plants mapped	AfterImage@50:1/1:true:ALLY:1.0:-:true	jump 50>39 later|delayer	1550010882
+C	64	1	cleric.AscendedForm CLERIC - 2,4 null - -	-
+CH	64	1	Hero@50:20/20:true:ALLY:1.0:AscendBuff:0.0:s30	50	50.0	-:-:-	-	-
+CL	64	1	 blobs plants mapped		operate 50	670122891
+C	64	2	cleric.AscendedForm CLERIC - 2,4 null - -	-
+CH	64	2	Hero@50:20/20:true:ALLY:1.0:AscendBuff:0.0:s30	50	50.0	-:-:-	-	-
+CL	64	2	 blobs plants mapped		operate 50	904285935
+C	64	3	cleric.AscendedForm CLERIC - 2,4 null - -	-
+CH	64	3	Hero@50:20/20:true:ALLY:1.0:AscendBuff:0.0:s30	50	50.0	-:-:-	-	-
+CL	64	3	 blobs plants mapped		operate 50	-1195379394
+C	65	1	cleric.PowerOfMany CLERIC - 2,4 null - -	-
+CH	65	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	65	1	 blobs plants mapped			-999852061
+C	65	2	cleric.PowerOfMany CLERIC - 2,4 null - -	-
+CH	65	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	65	2	 blobs plants mapped			493034676
+C	65	3	cleric.PowerOfMany CLERIC - 2,4 null - -	-
+CH	65	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	65	3	 blobs plants mapped			907188492
+C	66	1	cleric.PowerOfMany CLERIC - 2,4 5,4 - dark=5,4	-
+CH	66	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	66	1	 blobs plants mapped		glog ** You can't target a location you can't see.	-1487494660
+C	66	2	cleric.PowerOfMany CLERIC - 2,4 5,4 - dark=5,4	-
+CH	66	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	66	2	 blobs plants mapped		glog ** You can't target a location you can't see.	-1897217030
+C	66	3	cleric.PowerOfMany CLERIC - 2,4 5,4 - dark=5,4	-
+CH	66	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	66	3	 blobs plants mapped		glog ** You can't target a location you can't see.	-1811031525
+C	67	1	cleric.PowerOfMany CLERIC - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	67	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	67	1	Rat@53:20/20:true:ENEMY:0.0:-
+CL	67	1	 blobs plants mapped		glog ** You can only empower allies.	-1487497608
+C	67	2	cleric.PowerOfMany CLERIC - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	67	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	67	2	Rat@53:20/20:true:ENEMY:0.0:-
+CL	67	2	 blobs plants mapped		glog ** You can only empower allies.	2082313430
+C	67	3	cleric.PowerOfMany CLERIC - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	67	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	67	3	Rat@53:20/20:true:ENEMY:0.0:-
+CL	67	3	 blobs plants mapped		glog ** You can only empower allies.	-1019196044
+C	68	1	cleric.PowerOfMany CLERIC - 2,4 2,4 - -	-
+CH	68	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	68	1	 blobs plants mapped		glog ** You can only empower allies.	-1844355366
+C	68	2	cleric.PowerOfMany CLERIC - 2,4 2,4 - -	-
+CH	68	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	68	2	 blobs plants mapped		glog ** You can only empower allies.	-740678032
+C	68	3	cleric.PowerOfMany CLERIC - 2,4 2,4 - -	-
+CH	68	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	68	3	 blobs plants mapped		glog ** You can only empower allies.	-1836536218
+C	69	1	cleric.PowerOfMany CLERIC HEROIC_ENERGY=2 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	69	1	Hero@50:20/20:true:ALLY:1.0:-	50	73.05	-:-:-	-	-
+CC	69	1	Rat@53:20/20:true:ALLY:0.0:PowerBuff:100.0;Barrier:0.0:s25
+CL	69	1	 blobs plants mapped		zap 53	-63870145
+C	69	2	cleric.PowerOfMany CLERIC HEROIC_ENERGY=2 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	69	2	Hero@50:20/20:true:ALLY:1.0:-	50	73.05	-:-:-	-	-
+CC	69	2	Rat@53:20/20:true:ALLY:0.0:PowerBuff:100.0;Barrier:0.0:s25
+CL	69	2	 blobs plants mapped		zap 53	686997160
+C	69	3	cleric.PowerOfMany CLERIC HEROIC_ENERGY=2 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	69	3	Hero@50:20/20:true:ALLY:1.0:-	50	73.05	-:-:-	-	-
+CC	69	3	Rat@53:20/20:true:ALLY:0.0:PowerBuff:100.0;Barrier:0.0:s25
+CL	69	3	 blobs plants mapped		zap 53	606102347
+C	70	1	cleric.PowerOfMany CLERIC - 2,4 5,4 - scene;lvl=7	-
+CH	70	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-:-:-	-	-
+CL	70	1	 blobs plants mapped	LightAlly@53:80/80:true:ALLY:0.0:PowerBuff:100.0;Barrier:0.0:s25:true	zap 53	911636397
+C	70	2	cleric.PowerOfMany CLERIC - 2,4 5,4 - scene;lvl=7	-
+CH	70	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-:-:-	-	-
+CL	70	2	 blobs plants mapped	LightAlly@53:80/80:true:ALLY:0.0:PowerBuff:100.0;Barrier:0.0:s25:true	zap 53	-1019738623
+C	70	3	cleric.PowerOfMany CLERIC - 2,4 5,4 - scene;lvl=7	-
+CH	70	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-:-:-	-	-
+CL	70	3	 blobs plants mapped	LightAlly@53:80/80:true:ALLY:0.0:PowerBuff:100.0;Barrier:0.0:s25:true	zap 53	1777887477
+C	71	1	cleric.PowerOfMany CLERIC - 2,4 8,2 - -	-
+CH	71	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	71	1	 blobs plants mapped		glog ** You can't target that location.	-2064741633
+C	71	2	cleric.PowerOfMany CLERIC - 2,4 8,2 - -	-
+CH	71	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	71	2	 blobs plants mapped		glog ** You can't target that location.	-1841046619
+C	71	3	cleric.PowerOfMany CLERIC - 2,4 8,2 - -	-
+CH	71	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	71	3	 blobs plants mapped		glog ** You can't target that location.	-575808416
+C	72	1	cleric.PowerOfMany CLERIC - 2,4 5,4 - pow=3,3	-
+CH	72	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	72	1	 blobs plants mapped	Rat@39:20/20:true:ALLY:0.0:PowerBuff:100.0:true	glog ** You already have an empowered ally.	1315993989
+C	72	2	cleric.PowerOfMany CLERIC - 2,4 5,4 - pow=3,3	-
+CH	72	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	72	2	 blobs plants mapped	Rat@39:20/20:true:ALLY:0.0:PowerBuff:100.0:true	glog ** You already have an empowered ally.	1411619319
+C	72	3	cleric.PowerOfMany CLERIC - 2,4 5,4 - pow=3,3	-
+CH	72	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	72	3	 blobs plants mapped	Rat@39:20/20:true:ALLY:0.0:PowerBuff:100.0:true	glog ** You already have an empowered ally.	-1974676065
+C	73	1	cleric.PowerOfMany CLERIC - 2,4 6,4 6,4:20:20:E light=3,4	54:20:20:E
+CH	73	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	73	1	Rat@54:20/20:true:ENEMY:0.0:-
+CL	73	1	 blobs plants mapped	LightAlly@51:80/80:true:ALLY:0.0:PowerBuff:100.0:true	glog Your ally moves to attack!	1557589618
+C	73	2	cleric.PowerOfMany CLERIC - 2,4 6,4 6,4:20:20:E light=3,4	54:20:20:E
+CH	73	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	73	2	Rat@54:20/20:true:ENEMY:0.0:-
+CL	73	2	 blobs plants mapped	LightAlly@51:80/80:true:ALLY:0.0:PowerBuff:100.0:true	glog Your ally moves to attack!	-183228002
+C	73	3	cleric.PowerOfMany CLERIC - 2,4 6,4 6,4:20:20:E light=3,4	54:20:20:E
+CH	73	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CC	73	3	Rat@54:20/20:true:ENEMY:0.0:-
+CL	73	3	 blobs plants mapped	LightAlly@51:80/80:true:ALLY:0.0:PowerBuff:100.0:true	glog Your ally moves to attack!	-1657153964
+C	74	1	cleric.PowerOfMany CLERIC - 2,4 null - light=3,4	-
+CH	74	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	74	1	 blobs plants mapped	LightAlly@51:80/80:true:ALLY:0.0:PowerBuff:100.0:true		1651782325
+C	74	2	cleric.PowerOfMany CLERIC - 2,4 null - light=3,4	-
+CH	74	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	74	2	 blobs plants mapped	LightAlly@51:80/80:true:ALLY:0.0:PowerBuff:100.0:true		472201081
+C	74	3	cleric.PowerOfMany CLERIC - 2,4 null - light=3,4	-
+CH	74	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	74	3	 blobs plants mapped	LightAlly@51:80/80:true:ALLY:0.0:PowerBuff:100.0:true		-1625974621
+C	75	1	cleric.Trinity CLERIC - 2,4 null - -	-
+CH	75	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	75	1	 blobs plants mapped		glog ** Trinity has no effect set for any of its forms currently, use one of its spells!	1594925926
+C	75	2	cleric.Trinity CLERIC - 2,4 null - -	-
+CH	75	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	75	2	 blobs plants mapped		glog ** Trinity has no effect set for any of its forms currently, use one of its spells!	830724523
+C	75	3	cleric.Trinity CLERIC - 2,4 null - -	-
+CH	75	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-:-:-	-	-
+CL	75	3	 blobs plants mapped		glog ** Trinity has no effect set for any of its forms currently, use one of its spells!	-872810915
+C	76	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	76	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	76	1	Rat@54:30/30:true:ENEMY:0.0:HazardAssistTracker:50.0
+CC	76	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	76	1	 blobs plants mapped	Sheep@28:1/1:true:NEUTRAL:4.3773403:-:false,Sheep@30:1/1:true:NEUTRAL:6.832367:-:false,Sheep@31:1/1:true:NEUTRAL:6.014159:-:false,Sheep@40:1/1:true:NEUTRAL:5.447077:-:false,Sheep@41:1/1:true:NEUTRAL:5.3323565:-:false,Sheep@42:1/1:true:NEUTRAL:5.5799475:-:false,Sheep@43:1/1:true:NEUTRAL:7.315852:-:false,Sheep@53:1/1:true:NEUTRAL:6.2980175:-:false,Sheep@55:1/1:true:NEUTRAL:4.9222445:-:false,Sheep@64:1/1:true:NEUTRAL:6.7783575:-:false,Sheep@65:1/1:true:NEUTRAL:6.863824:-:false,Sheep@66:1/1:true:NEUTRAL:7.8100286:-:false,Sheep@67:1/1:true:NEUTRAL:7.957282:-:false,Sheep@76:1/1:true:NEUTRAL:5.7101297:-:false,Sheep@77:1/1:true:NEUTRAL:4.2874184:-:false,Sheep@78:1/1:true:NEUTRAL:5.7064657:-:false,Sheep@79:1/1:true:NEUTRAL:6.552168:-:false	missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1232746924
+C	76	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	76	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	76	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	76	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	76	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-1289825602
+C	76	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	76	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	76	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	76	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	76	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	222583976
+C	77	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	77	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	77	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	77	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	77	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	422671851
+C	77	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	77	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	77	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	77	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	77	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-2063260226
+C	77	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	77	3	Hero@52:20/20:true:ALLY:2.0736:Ooze:0.0	52	75.0	-:-:-	-	-
+CC	77	3	Rat@54:30/30:true:ENEMY:0.0:Ooze:0.0
+CC	77	3	Rat@63:20/20:true:ALLY:0.0:Ooze:0.0
+CL	77	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53|glog ** Caustic ooze eats your flesh. Wash it away!	1265545612
+C	78	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	78	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	78	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	78	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	78	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	1070168557
+C	78	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	78	2	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	78	2	Rat@54:30/30:true:ENEMY:0.0:-
+CC	78	2	Rat@63:20/20:true:ALLY:0.0:-
+CL	78	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-1529773342
+C	78	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	78	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	78	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	78	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	78	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-980719163
+C	79	1	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	79	1	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	79	1	Rat@54:30/30:true:ENEMY:0.0:-
+CC	79	1	Rat@63:20/20:true:ALLY:0.0:-
+CL	79	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	324081014
+C	79	2	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	79	2	Hero@52:13/20:true:ALLY:2.0736:Recharging:10.0;Paralysis:5.0	52	75.0	-:-:-	-	-
+CC	79	2	Rat@54:22/30:true:ENEMY:0.0:Paralysis:5.0
+CC	79	2	Rat@63:12/20:true:ALLY:0.0:Paralysis:5.0
+CL	79	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53|glog ** You are paralysed!	-2010898467
+C	79	3	duelist.ElementalStrike DUELIST - 4,4 5,4 6,4:30:30:E/3,5:20:20:A wep=Sword:0:curses.Wondrous	54:30:30:E,63:20:20:A
+CH	79	3	Hero@52:20/20:true:ALLY:2.0736:-	52	75.0	-:-:-	-	-
+CC	79	3	Rat@54:30/30:true:ENEMY:0.0:-
+CC	79	3	Rat@63:20/20:true:ALLY:0.0:-
+CL	79	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|attack 53	-468868459
+TH	-	6,2.0,10/10,60,60 60,60,60,60,60,60,60,60,60, 6,10,9,7, 7 Rat@52:20/20:true:ENEMY:0.0:-	A magical hawk, summoned by the Huntress. It glows a bright ethereal blue, its head constantly shifts around as it surveys the area.\n\nWhile it isn't much of a fighter its speed and vision make it excellent for scouting and distracting enemies.\n\nTurns remaining: 100.	69.5:30.5	0:69.5:6:2.0	true:HawkAlly@51:0/10:false:ALLY:30.5:-:false:false		-1898646745
+TH	EAGLE_EYE=1,SWIFT_SPIRIT=1,GO_FOR_THE_EYES=1	7,2.5,10/10,60,60 1000000,1000000,60,60,60,60,60,60,60, 9,8,8,8, 7 Rat@52:20/20:true:ENEMY:0.0:Blindness:2.0	A magical hawk, summoned by the Huntress. It glows a bright ethereal blue, its head constantly shifts around as it surveys the area.\n\nWhile it isn't much of a fighter its speed and vision make it excellent for scouting and distracting enemies.\n\nTurns remaining: 100.	69.5:30.5	2:69.5:7:2.5	true:HawkAlly@51:0/10:false:ALLY:30.5:-:false:false		-1218163325
+TH	GO_FOR_THE_EYES=2	6,2.0,10/10,60,60 60,60,60,60,60,60,60,60,60, 6,6,6,6, 7 Rat@52:20/20:true:ENEMY:0.0:Blindness:5.0	A magical hawk, summoned by the Huntress. It glows a bright ethereal blue, its head constantly shifts around as it surveys the area.\n\nWhile it isn't much of a fighter its speed and vision make it excellent for scouting and distracting enemies.\n\nTurns remaining: 100.	69.5:30.5	0:69.5:6:2.0	true:HawkAlly@51:0/10:false:ALLY:30.5:-:false:false		-384841579
+TH	EAGLE_EYE=3,SWIFT_SPIRIT=2,GO_FOR_THE_EYES=3	8,3.0,10/10,60,60 1000000,1000000,1000000,1000000,60,60,60,60,60, 10,6,7,6, 7 Rat@52:20/20:true:ENEMY:0.0:Blindness:5.0;Cripple:2.0	A magical hawk, summoned by the Huntress. It glows a bright ethereal blue, its head constantly shifts around as it surveys the area.\n\nWhile it isn't much of a fighter its speed and vision make it excellent for scouting and distracting enemies.\n\nTurns remaining: 100.	69.5:30.5	4:69.5:8:3.0	true:HawkAlly@51:0/10:false:ALLY:30.5:-:false:false		977768842
+TH	EAGLE_EYE=4,SWIFT_SPIRIT=4,GO_FOR_THE_EYES=4	8,4.0,10/10,60,60 1000000,1000000,1000000,1000000,1000000,1000000,1000000,1000000,60, 7,5,6,8, 7 Rat@52:20/20:true:ENEMY:0.0:Blindness:5.0;Cripple:5.0	A magical hawk, summoned by the Huntress. It glows a bright ethereal blue, its head constantly shifts around as it surveys the area.\n\nWhile it isn't much of a fighter its speed and vision make it excellent for scouting and distracting enemies.\n\nTurns remaining: 100.	69.5:30.5	8:69.5:8:4.0	true:HawkAlly@51:0/10:false:ALLY:30.5:-:false:false		270887771
+THD	A magical hawk, summoned by the Huntress. It glows a bright ethereal blue, its head constantly shifts around as it surveys the area.\n\nWhile it isn't much of a fighter its speed and vision make it excellent for scouting and distracting enemies.
+TN	58:0.0 11.0:1:0.0,11.0:1:0.0,11.0:1:0.0,13.0:0:0.0,13.0:0:0.0,
+TC	-	K	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:10/20:true:ALLY:0.0:-,Rat@53:0/20:false:ENEMY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	9:8	zap 53	674067004
+TC	-	A	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:10/20:true:ALLY:0.0:-,Rat@53:20/20:true:ALLY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	10:8	zap 53	757192488
+TC	-	L	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:10/20:true:ALLY:0.0:-,Rat@53:20/20:true:ENEMY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	-1:8	zap 53	1728451540
+TC	INVIGORATING_VICTORY=1	K	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:20/20:true:ALLY:0.0:-,Rat@53:0/20:false:ENEMY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	9:8	zap 53	1406812477
+TC	INVIGORATING_VICTORY=1	A	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:17/20:true:ALLY:0.0:-,Rat@53:20/20:true:ALLY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	10:8	zap 53	1070406060
+TC	INVIGORATING_VICTORY=1	L	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:10/20:true:ALLY:0.0:-,Rat@53:20/20:true:ENEMY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	-1:8	zap 53	-364604145
+TC	INVIGORATING_VICTORY=3,ELIMINATION_MATCH=2	K	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:20/20:true:ALLY:0.0:EliminationMatchTracker:6.0,Rat@53:0/20:false:ENEMY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	9:8	zap 53	1625861864
+TC	INVIGORATING_VICTORY=3,ELIMINATION_MATCH=2	A	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:20/20:true:ALLY:0.0:EliminationMatchTracker:3.0,Rat@53:20/20:true:ALLY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	10:8	zap 53	1100737951
+TC	INVIGORATING_VICTORY=3,ELIMINATION_MATCH=2	L	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:10/20:true:ALLY:0.0:EliminationMatchTracker:6.0,Rat@53:20/20:true:ENEMY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	-1:8	zap 53	355310332
+TC	INVIGORATING_VICTORY=4	K	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:20/20:true:ALLY:0.0:-,Rat@53:0/20:false:ENEMY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	9:8	zap 53	1808507538
+TC	INVIGORATING_VICTORY=4	A	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:20/20:true:ALLY:0.0:-,Rat@53:20/20:true:ALLY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	10:8	zap 53	823365896
+TC	INVIGORATING_VICTORY=4	L	67:10:0.0:This character is participating in a duel. They, and any of their allies or minions, are allowed to act normally while others are frozen.\n\nThe duel will last for a set amount of time, until one participant dies, or until the participants move more than 5 tiles away from eachother.\n\nTurns remaining: 10.	Hero@50:10/20:true:ALLY:0.0:DuelParticipant:0.0,Rat@53:20/20:true:ENEMY:0.0:DuelParticipant:0.0,Rat@78:20/20:true:ENEMY:10.0:SpectatorFreeze:10.0,Rat@87:20/20:true:ALLY:0.0:-	Hero@50:10/20:true:ALLY:0.0:-,Rat@53:20/20:true:ENEMY:0.0:-,Rat@78:20/20:true:ENEMY:0.0:-,Rat@87:20/20:true:ALLY:0.0:-	-1:8	zap 53	1227698547
+TF	-	0,0,false,false,true,true,false,1,true	Hero@50:20/20:true:ALLY:1.5:-,Rat@52:20/20:true:ENEMY:0.0:FeintConfusion:1.0,Rat@39:20/20:true:ALLY:0.0:-	1.5:1.5	true:false:false	
+TF	FEIGNED_RETREAT=2	0,0,false,false,true,true,false,1,true	Hero@50:20/20:true:ALLY:1.5:Haste:4.0,Rat@52:20/20:true:ENEMY:0.0:FeintConfusion:1.0,Rat@39:20/20:true:ALLY:0.0:-	1.5:1.5	true:false:false	
+TF	EXPOSE_WEAKNESS=3,COUNTER_ABILITY=1	0,0,false,false,true,true,false,1,true	Hero@50:20/20:true:ALLY:1.5:CounterAbilityTacker:3.0,Rat@52:20/20:true:ENEMY:0.0:FeintConfusion:1.0;Vulnerable:6.0;Weakness:6.0,Rat@39:20/20:true:ALLY:0.0:-	1.5:1.5	true:false:false	
+TF	FEIGNED_RETREAT=4,EXPOSE_WEAKNESS=4,COUNTER_ABILITY=2	0,0,false,false,true,true,false,1,true	Hero@50:20/20:true:ALLY:1.5:Haste:8.0;CounterAbilityTacker:3.0,Rat@52:20/20:true:ENEMY:0.0:FeintConfusion:1.0;Vulnerable:8.0;Weakness:8.0,Rat@39:20/20:true:ALLY:0.0:-	1.5:1.5	true:false:false	
+TA	79:13:0.0:Radiant energy is emanating from the Cleric's body. While in this form the Cleric gains 2 attack range (from the holy energy projecting from them), and 10 shielding whenever they spend a holy tome charge. They are also able to cast the spells which are unlocked via ascended form's talents.\n\nThe shield granted by ascended form and its spells will not decay normally, but will instantly fade when ascended form ends.\n\nCurrent shielding: 30.\nTurns remaining: 13. Hero@50:20/20:true:ALLY:0.0:AscendBuff:0.0:s18 Hero@50:0/20:false:ALLY:0.0:- 13:2:1:true:0 12,11,10,9,8,7,6,5,4,3,2,1,0,-1,	Hero@50:0/20:false:ALLY:0.0:-		-585476164
+TP	1	ROGUE,80/80,5,10 25,25,9,25,4,3,3,1, 2.0,1.0,1.0,1.0	ROGUE:5:80/80	83:0.39:true	LightAlly@78:80/80:true:ALLY:0.0:-:true	true:LightAlly@78:0/80:false:ALLY:0.0:-:false	glog Your ally moves to that position.|glog Your ally moves to follow you.|glog Your ally moves to attack!	102003240
+TP	12	HUNTRESS,80/80,16,21 6,22,23,21,2,4,4,2, 2.0,1.0,1.0,1.0	HUNTRESS:16:80/80	83:0.39:true	LightAlly@78:80/80:true:ALLY:0.0:-:true	true:LightAlly@78:0/80:false:ALLY:0.0:-:false	glog Your ally moves to that position.|glog Your ally moves to follow you.|glog Your ally moves to attack!	176914462
+TT	0	25.0,50.0,50.0,50.0,25.0,50.0,50.0,50.0,25.0,25.0,25.0,25.0,50.0,50.0,50.0,35.0,35.0,35.0,25.0,25.0,25.0,25.0,25.0,25.0
+TTX	0	weapon.enchantments.Blazing	Trinity will apply this effect for _13 turns_ at the cost of _25 charge._
+TTX	0	weapon.enchantments.Grim	Trinity will apply this _powerful_ effect for _13 turns_ at the cost of _50 charge._
+TTX	0	weapon.enchantments.Vampiric	Trinity will apply this _powerful_ effect for _13 turns_ at the cost of _50 charge._
+TTX	0	armor.glyphs.Thorns	Trinity will apply this _powerful_ effect for _13 turns_ at the cost of _50 charge._
+TTX	0	armor.glyphs.Stone	Trinity will apply this effect for _13 turns_ at the cost of _25 charge._
+TTX	0	armor.glyphs.AntiMagic	Trinity will apply this _powerful_ effect for _13 turns_ at the cost of _50 charge._
+TTX	0	wands.WandOfFireblast	Trinity will zap this _multi-charge_ wand at _+2_ at the cost of _50 charge._
+TTX	0	wands.WandOfRegrowth	Trinity will zap this _multi-charge_ wand at _+2_ at the cost of _50 charge._
+TTX	0	wands.WandOfMagicMissile	Trinity will zap this wand at _+2_ at the cost of _25 charge._
+TTX	0	weapon.missiles.Shuriken	Trinity will throw this weapon at _+2_ at the cost of _25 charge._
+TTX	0	weapon.missiles.darts.PoisonDart	Trinity will throw this weapon at _+2_ at the cost of _25 charge._
+TTX	0	rings.RingOfHaste	Trinity will apply this ring's effect at _+0_ for 20 turns, at the cost of _25 charge._
+TTX	0	artifacts.DriedRose	Trinity will use this artifact's effect to summon a corrupted friendly wraith with the HP of a _+2_ ghost, at the cost of _50 charge._
+TTX	0	artifacts.UnstableSpellbook	Trinity will apply this artifact's random scroll effect with a _2/10_ chance to offer the exotic version at no additional cost, at the cost of _50 charge._
+TTX	0	artifacts.SkeletonKey	Trinity will apply this artifact's insert effect, at the cost of _50 charge._
+TTX	0	artifacts.EtherealChains	Trinity will apply this artifact's chain-casting effect with reach at _+2_, at the cost of _35 charge._
+TTX	0	artifacts.TalismanOfForesight	Trinity will apply this artifact's scry effect at _+2_, at the cost of _35 charge._
+TTX	0	artifacts.TimekeepersHourglass	Trinity will apply this artifact's time freeze effect with a _2_ turn duration, at the cost of _35 charge._
+TTX	0	artifacts.ChaliceOfBlood	Trinity will apply this artifact's passive health regen effect at _+2_ for 20 turns, at the cost of _25 charge._
+TTX	0	artifacts.HornOfPlenty	Trinity will apply this artifact's snacking effect, at the cost of _25 charge._
+TTX	0	artifacts.AlchemistsToolkit	Trinity will apply this artifact's remote alchemy effect, at the cost of _25 charge._
+TTX	0	artifacts.MasterThievesArmband	Trinity will apply this artifact's enemy robbing effect at _+2_, at the cost of _25 charge._
+TTX	0	artifacts.SandalsOfNature	Trinity will apply this artifact's root effect with a random harmful seed, at the cost of _25 charge._
+TTX	0	potions.PotionOfHealing	error!
+TT	2	19.25,38.5,38.5,38.5,19.25,38.5,38.5,38.5,19.25,19.25,19.25,19.25,38.5,38.5,38.5,26.949999,26.949999,26.949999,19.25,19.25,19.25,19.25,19.25,19.25
+TTX	2	weapon.enchantments.Blazing	Trinity will apply this effect for _13 turns_ at the cost of _19.25 charge._
+TTX	2	weapon.enchantments.Grim	Trinity will apply this _powerful_ effect for _13 turns_ at the cost of _38.5 charge._
+TTX	2	weapon.enchantments.Vampiric	Trinity will apply this _powerful_ effect for _13 turns_ at the cost of _38.5 charge._
+TTX	2	armor.glyphs.Thorns	Trinity will apply this _powerful_ effect for _13 turns_ at the cost of _38.5 charge._
+TTX	2	armor.glyphs.Stone	Trinity will apply this effect for _13 turns_ at the cost of _19.25 charge._
+TTX	2	armor.glyphs.AntiMagic	Trinity will apply this _powerful_ effect for _13 turns_ at the cost of _38.5 charge._
+TTX	2	wands.WandOfFireblast	Trinity will zap this _multi-charge_ wand at _+2_ at the cost of _38.5 charge._
+TTX	2	wands.WandOfRegrowth	Trinity will zap this _multi-charge_ wand at _+2_ at the cost of _38.5 charge._
+TTX	2	wands.WandOfMagicMissile	Trinity will zap this wand at _+2_ at the cost of _19.25 charge._
+TTX	2	weapon.missiles.Shuriken	Trinity will throw this weapon at _+2_ at the cost of _19.25 charge._
+TTX	2	weapon.missiles.darts.PoisonDart	Trinity will throw this weapon at _+2_ at the cost of _19.25 charge._
+TTX	2	rings.RingOfHaste	Trinity will apply this ring's effect at _+0_ for 20 turns, at the cost of _19.25 charge._
+TTX	2	artifacts.DriedRose	Trinity will use this artifact's effect to summon a corrupted friendly wraith with the HP of a _+2_ ghost, at the cost of _38.5 charge._
+TTX	2	artifacts.UnstableSpellbook	Trinity will apply this artifact's random scroll effect with a _2/10_ chance to offer the exotic version at no additional cost, at the cost of _38.5 charge._
+TTX	2	artifacts.SkeletonKey	Trinity will apply this artifact's insert effect, at the cost of _38.5 charge._
+TTX	2	artifacts.EtherealChains	Trinity will apply this artifact's chain-casting effect with reach at _+2_, at the cost of _26.95 charge._
+TTX	2	artifacts.TalismanOfForesight	Trinity will apply this artifact's scry effect at _+2_, at the cost of _26.95 charge._
+TTX	2	artifacts.TimekeepersHourglass	Trinity will apply this artifact's time freeze effect with a _2_ turn duration, at the cost of _26.95 charge._
+TTX	2	artifacts.ChaliceOfBlood	Trinity will apply this artifact's passive health regen effect at _+2_ for 20 turns, at the cost of _19.25 charge._
+TTX	2	artifacts.HornOfPlenty	Trinity will apply this artifact's snacking effect, at the cost of _19.25 charge._
+TTX	2	artifacts.AlchemistsToolkit	Trinity will apply this artifact's remote alchemy effect, at the cost of _19.25 charge._
+TTX	2	artifacts.MasterThievesArmband	Trinity will apply this artifact's enemy robbing effect at _+2_, at the cost of _19.25 charge._
+TTX	2	artifacts.SandalsOfNature	Trinity will apply this artifact's root effect with a random harmful seed, at the cost of _19.25 charge._
+TTX	2	potions.PotionOfHealing	error!
+TTP	-	52,78,50,52,13,
+TTP	wands.WandOfMagicMissile	52,91,37,52,13,
+TTP	weapon.missiles.Shuriken	52,78,50,52,13,
+TTA	glog ** Trinity has no effect set for any of its forms currently, use one of its spells!	100.0
+TTB	null:null:null	Blazing:WandOfLightning:RingOfHaste
+TSA	2	true:1:false	Hero@50:20/20:true:ALLY:0.0:AscendBuff:1.0:s30;DivineShield:0.0:s10	Rat@52:20/20:true:ALLY:0.0:DivineShield:0.0:s5	Rat@54:20/20:true:ENEMY:0.0:DivineShield:0.0:s5	
+TSA	1	true:0:false	Hero@50:20/20:true:ALLY:0.0:-	Rat@52:20/20:true:ALLY:0.0:-	Rat@54:20/20:true:ENEMY:0.0:-	
+TSP	-	Rat@53:20/20:true:ALLY:0.0:PowerBuff:5.0	true:Rat@53:20/20:true:ALLY:0.0:-	false	
+TSP	BeamingRayBoost	Rat@53:20/20:true:ALLY:0.0:PowerBuff:5.0;BeamingRayBoost:3.0	true:Rat@53:20/20:true:ALLY:0.0:PowerBuff:6.0;BeamingRayBoost:3.0	true	
+TSP	LifeLinkSpellBuff	Rat@53:20/20:true:ALLY:0.0:PowerBuff:5.0;LifeLinkSpellBuff:3.0	true:Rat@53:20/20:true:ALLY:0.0:PowerBuff:6.0;LifeLinkSpellBuff:3.0	true	
+TSS	Choose an ally or location:true	null:true	100.0	Hero@50:20/20:true:ALLY:0.0:StasisBuff:30.0	glog ** You already have an empowered ally.

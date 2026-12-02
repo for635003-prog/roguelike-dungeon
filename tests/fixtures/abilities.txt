@@ -1,0 +1,1133 @@
+A	warrior.HeroicLeap	heroic leap	The Warrior performs a _Heroic Leap_ towards a targeted location, sailing above enemies and hazards.	The Warrior leaps toward a targeted location, going over any enemies or hazards in the way. He cannot leap over walls or other solid terrain however.\n\nCharge cost: _35_	16	BODY_SLAM,IMPACT_WAVE,DOUBLE_JUMP,HEROIC_ENERGY	Choose direction to leap	true	35.0	35.0,30.8,26.949999,23.800001,21.0
+A	warrior.Shockwave	shockwave	The Warrior releases a _Shockwave_ in a conical AOE by slamming the ground. Enemies caught in the shockwave are damaged and crippled.	The Warrior slams the ground, producing a shockwave that travels up to 5 tiles in a 60 degree cone.\n\nEnemies caught in this shockwave are crippled for 5 turns. They also take 5-10 damage, plus an additional 1-2 damage for every point of strength the Warrior has above 10.\n\nCharge cost: _35_	17	EXPANDING_WAVE,STRIKING_WAVE,SHOCK_FORCE,HEROIC_ENERGY	Choose a location to target	true	35.0	35.0,30.8,26.949999,23.800001,21.0
+A	warrior.Endure	endure	The Warrior _Endures_, skipping several turns but gaining high damage resistance. He then deals bonus damage based on what he endured.	The Warrior endures for 3 turns, taking half damage from all sources. This reduction is applied before damage resisting effects like armor.\n\nAfter enduring, the warrior's next hit within 10 turns gains bonus damage. This bonus damage is equal to half of all the damage inflicted on him while enduring, before any damage reduction effects!\n\nIf the Warrior has any combo, using this ability increases its remaining time by 3 turns.\n\nCharge cost: _50_	18	SUSTAINED_RETRIBUTION,SHRUG_IT_OFF,EVEN_THE_ODDS,HEROIC_ENERGY	null	false	50.0	50.0,44.0,38.5,34.0,30.000002
+A	Ratmogrify	ratmogrify	The hero _Ratmogrifies_ an enemy! This temporarily turns them into a rat with no abilities.	The hero transforms an enemy into a rat for 6 turns! Bosses, allies, and rats cannot be ratmogrified.\n\nRatmogrified enemies retain their original stats, but do not have any abilities.\n\nCharge cost: _50_	34	RATSISTANCE,RATLOMACY,RATFORCEMENTS,HEROIC_ENERGY	Choose a location to target	true	50.0	50.0,44.0,38.5,34.0,30.000002
+A	mage.ElementalBlast	elemental blast	The Mage emits an _Elemental Blast_ from his staff, covering a large area around him in an effect that varies based on the wand in his staff.	The Mage emits a blast of magic, which covers a circular region up to 4 tiles away and deals up to 15-25 damage. The specific effect of elemental blast will vary by the wand imbued in the Mage's staff.\n\nThe effect of elemental blast will be similar to the effect of the wand when zapped at an enemy or ally.\n\nCharge cost: _35_	19	BLAST_RADIUS,ELEMENTAL_POWER,REACTIVE_BARRIER,HEROIC_ENERGY	null	false	35.0	35.0,30.8,26.949999,23.800001,21.0
+A	mage.WildMagic	wild magic	The Mage unleashes the _Wild Magic_ contained in his wands, randomly firing them multiple times at a chosen target over a single turn.	The Mage unleashes the power in his wands, randomly firing them up to 4 times in a single turn. The Mage's staff is not included in this effect.\n\nEach wand also has its level boosted by 2, up to +3. This ability uses half a wand charge for each zap, and no one wand can be fired more than 2 times.\n\nCharge cost: _25_	20	WILD_POWER,FIRE_EVERYTHING,CONSERVED_MAGIC,HEROIC_ENERGY	Choose a location to target	true	25.0	25.0,22.0,19.25,17.0,15.000001
+A	mage.WarpBeacon	warp beacon	The Mage places a _Warping Beacon_ at his current location, which he can instantly teleport back to.	The Mage places a beacon, which can then be warped to at will. Placing the beacon takes 1 turn, but warping to it is instantaneous.\n\nThe Mage cannot warp between floors by default, or use the beacon to reach inaccessible places such as locked rooms. The Mage can teleport into enemies, which will push them aside.\n\nCharge cost: _35_	21	TELEFRAG,REMOTE_BEACON,LONGRANGE_WARP,HEROIC_ENERGY	null	false	35.0	35.0,30.8,26.949999,23.800001,21.0
+A	rogue.SmokeBomb	smoke bomb	The Rogue throws down a _Smoke Bomb_ while blinking away. He blinds enemies near his old location.	The Rogue throws down a smoke bomb and blinks up to 6 tiles away. He can blink through hazards and enemies, but not through solid terrain like walls.\n\nEnemies that are adjacent to the Rogue's old position will be blinded for 5 turns.\n\nCharge cost: _50_	22	HASTY_RETREAT,BODY_REPLACEMENT,SHADOW_STEP,HEROIC_ENERGY	Choose a location to jump to	false	50.0	50.0,44.0,38.5,34.0,30.000002
+A	rogue.DeathMark	death mark	The Rogue places a _Death Mark_ on a chosen enemy. Marked enemies take bonus damage, but cannot die until the mark ends.	The Rogue places a mark on a chosen enemy, causing them to take 25% extra damage. The mark is applied instantly and lasts for 5 turns.\n\nMarked enemies take bonus damage but are unable to die until the mark expires. If an enemy has 0 HP when the mark ends, they will immediately die.\n\nCharge cost: _25_	23	FEAR_THE_REAPER,DEATHLY_DURABILITY,DOUBLE_MARK,HEROIC_ENERGY	Choose a location to target	true	25.0	25.0,22.0,19.25,17.0,15.000001
+A	rogue.ShadowClone	shadow clone	The Rogue summons a _Shadow Clone_, which can be directed to aid him in combat.	The Rogue summons a shadowy mimic of himself, which can be directed to aid him in combat. Directing the shadow clone does not cost any charge.\n\nThe clone has 80 HP, no armor, and deals 10-20 damage. All of these traits can be improved with talents, such that the clone benefits from weapons and armor the hero has.\n\nCharge cost: _35_	24	SHADOW_BLADE,CLONED_ARMOR,PERFECT_COPY,HEROIC_ENERGY	null	false	35.0	35.0,30.8,26.949999,23.800001,21.0
+B	warrior.HeroicLeap DOUBLE_JUMP=1 -	35.0	Choose direction to leap	true
+B	warrior.HeroicLeap DOUBLE_JUMP=1 D	29.4	Choose direction to leap	true
+B	warrior.HeroicLeap DOUBLE_JUMP=3 D	20.74464	Choose direction to leap	true
+B	warrior.HeroicLeap DOUBLE_JUMP=4,HEROIC_ENERGY=2 D	13.417633	Choose direction to leap	true
+B	warrior.HeroicLeap - D	35.0	Choose direction to leap	true
+B	rogue.DeathMark DOUBLE_MARK=2 -	25.0	Choose a location to target	true
+B	rogue.DeathMark DOUBLE_MARK=2 M	12.496225	Choose a location to target	true
+B	rogue.DeathMark DOUBLE_MARK=4,HEROIC_ENERGY=3 M	4.247433	Choose a location to target	true
+B	rogue.SmokeBomb SHADOW_STEP=2 -	50.0	Choose a location to jump to	false
+B	rogue.SmokeBomb SHADOW_STEP=2 I	35.28	Choose a location to jump to	false
+B	rogue.SmokeBomb SHADOW_STEP=4,HEROIC_ENERGY=1 I	21.90634	Choose a location to jump to	false
+B	rogue.SmokeBomb - I	50.0	Choose a location to jump to	false
+B	rogue.ShadowClone - -	35.0	null	false
+B	rogue.ShadowClone - C	0.0	Choose a location to target	false
+B	mage.WarpBeacon - -	35.0	null	false
+B	mage.WarpBeacon REMOTE_BEACON=1 -	35.0	Choose a location to target	true
+B	mage.WarpBeacon REMOTE_BEACON=1 W	35.0	null	false
+B	Ratmogrify RATSISTANCE=1 -	50.0	Choose a location to target	true
+M	12	10	4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,4,4,1,1,1,1,13,1,1,4,1,1,4,4,1,1,1,1,1,1,1,4,1,1,4,4,1,1,1,1,1,1,1,5,1,1,4,4,1,1,1,1,1,1,1,4,1,1,4,4,1,1,29,29,1,1,1,16,1,1,4,4,1,1,1,1,2,15,1,4,1,1,4,4,1,1,9,1,1,1,1,4,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4
+C	0	1	warrior.HeroicLeap WARRIOR - 2,4 6,4 - -	-
+CH	0	1	Hero@54:20/20:true:ALLY:1.0:-	54	65.0	-	-	-
+CL	0	1	 blobs plants mapped		jump 50>54	-572629811
+C	0	2	warrior.HeroicLeap WARRIOR - 2,4 6,4 - -	-
+CH	0	2	Hero@54:20/20:true:ALLY:1.0:-	54	65.0	-	-	-
+CL	0	2	 blobs plants mapped		jump 50>54	-1291097160
+C	0	3	warrior.HeroicLeap WARRIOR - 2,4 6,4 - -	-
+CH	0	3	Hero@54:20/20:true:ALLY:1.0:-	54	65.0	-	-	-
+CL	0	3	 blobs plants mapped		jump 50>54	-936109489
+C	1	1	warrior.HeroicLeap WARRIOR BODY_SLAM=3,IMPACT_WAVE=2,DOUBLE_JUMP=1 2,4 6,4 7,4:20:20:E/6,3:20:20:E/5,5:20:20:A -	55:20:20:E,42:20:20:E,65:20:20:A
+CH	1	1	Hero@54:20/20:true:ALLY:1.0:DoubleJumpTracker:3.0	54	65.0	-	-	Rat@55>56,Rat@42>18
+CC	1	1	Rat@56:15/20:true:ENEMY:0.0:Paralysis:1.5
+CC	1	1	Rat@18:11/20:true:ENEMY:0.0:Vulnerable:5.0;Paralysis:2.0
+CC	1	1	Rat@65:20/20:true:ALLY:0.0:-
+CL	1	1	56=6 blobs plants mapped		jump 50>54	-722108379
+C	1	2	warrior.HeroicLeap WARRIOR BODY_SLAM=3,IMPACT_WAVE=2,DOUBLE_JUMP=1 2,4 6,4 7,4:20:20:E/6,3:20:20:E/5,5:20:20:A -	55:20:20:E,42:20:20:E,65:20:20:A
+CH	1	2	Hero@54:20/20:true:ALLY:1.0:DoubleJumpTracker:3.0	54	65.0	-	-	Rat@55>56,Rat@42>18
+CC	1	2	Rat@56:10/20:true:ENEMY:0.0:Paralysis:1.5
+CC	1	2	Rat@18:13/20:true:ENEMY:0.0:Vulnerable:5.0;Paralysis:2.0
+CC	1	2	Rat@65:20/20:true:ALLY:0.0:-
+CL	1	2	56=6 blobs plants mapped		jump 50>54	1585660838
+C	1	3	warrior.HeroicLeap WARRIOR BODY_SLAM=3,IMPACT_WAVE=2,DOUBLE_JUMP=1 2,4 6,4 7,4:20:20:E/6,3:20:20:E/5,5:20:20:A -	55:20:20:E,42:20:20:E,65:20:20:A
+CH	1	3	Hero@54:20/20:true:ALLY:1.0:DoubleJumpTracker:3.0	54	65.0	-	-	Rat@55>56,Rat@42>18
+CC	1	3	Rat@56:9/20:true:ENEMY:0.0:Vulnerable:5.0;Paralysis:1.5
+CC	1	3	Rat@18:8/20:true:ENEMY:0.0:Paralysis:2.0
+CC	1	3	Rat@65:20/20:true:ALLY:0.0:-
+CL	1	3	56=6 blobs plants mapped		jump 50>54	1562832842
+C	2	1	warrior.HeroicLeap WARRIOR IMPACT_WAVE=4,BODY_SLAM=1 2,4 5,4 5,4:20:20:E/6,4:20:20:E -	53:20:20:E,54:20:20:E
+CH	2	1	Hero@52:20/20:true:ALLY:1.0:-	52	65.0	-	-	-
+CC	2	1	Rat@53:18/20:true:ENEMY:0.0:Vulnerable:5.0
+CC	2	1	Rat@54:20/20:true:ENEMY:0.0:-
+CL	2	1	 blobs plants mapped		jump 50>52	1811536629
+C	2	2	warrior.HeroicLeap WARRIOR IMPACT_WAVE=4,BODY_SLAM=1 2,4 5,4 5,4:20:20:E/6,4:20:20:E -	53:20:20:E,54:20:20:E
+CH	2	2	Hero@52:20/20:true:ALLY:1.0:-	52	65.0	-	-	-
+CC	2	2	Rat@53:18/20:true:ENEMY:0.0:Vulnerable:5.0
+CC	2	2	Rat@54:20/20:true:ENEMY:0.0:-
+CL	2	2	 blobs plants mapped		jump 50>52	632574095
+C	2	3	warrior.HeroicLeap WARRIOR IMPACT_WAVE=4,BODY_SLAM=1 2,4 5,4 5,4:20:20:E/6,4:20:20:E -	53:20:20:E,54:20:20:E
+CH	2	3	Hero@52:20/20:true:ALLY:1.0:-	52	65.0	-	-	-
+CC	2	3	Rat@53:17/20:true:ENEMY:0.0:Vulnerable:5.0
+CC	2	3	Rat@54:20/20:true:ENEMY:0.0:-
+CL	2	3	 blobs plants mapped		jump 50>52	-510601597
+C	3	1	warrior.HeroicLeap WARRIOR - 2,4 6,4 - rooted	-
+CH	3	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	3	1	 blobs plants mapped			74992137
+C	3	2	warrior.HeroicLeap WARRIOR - 2,4 6,4 - rooted	-
+CH	3	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	3	2	 blobs plants mapped			-1589839031
+C	3	3	warrior.HeroicLeap WARRIOR - 2,4 6,4 - rooted	-
+CH	3	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	3	3	 blobs plants mapped			-920064834
+C	4	1	warrior.HeroicLeap WARRIOR DOUBLE_JUMP=2 2,4 10,4 - dj	-
+CH	4	1	Hero@56:20/20:true:ALLY:1.0:-	56	75.304	-	-	-
+CL	4	1	56=6 blobs plants mapped		jump 50>56	1739488221
+C	4	2	warrior.HeroicLeap WARRIOR DOUBLE_JUMP=2 2,4 10,4 - dj	-
+CH	4	2	Hero@56:20/20:true:ALLY:1.0:-	56	75.304	-	-	-
+CL	4	2	56=6 blobs plants mapped		jump 50>56	-704691330
+C	4	3	warrior.HeroicLeap WARRIOR DOUBLE_JUMP=2 2,4 10,4 - dj	-
+CH	4	3	Hero@56:20/20:true:ALLY:1.0:-	56	75.304	-	-	-
+CL	4	3	56=6 blobs plants mapped		jump 50>56	-1412709426
+C	5	1	warrior.Shockwave WARRIOR - 2,4 2,4 - -	-
+CH	5	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	5	1	 blobs plants mapped		glog ** You can't target yourself!	-706971643
+C	5	2	warrior.Shockwave WARRIOR - 2,4 2,4 - -	-
+CH	5	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	5	2	 blobs plants mapped		glog ** You can't target yourself!	107585884
+C	5	3	warrior.Shockwave WARRIOR - 2,4 2,4 - -	-
+CH	5	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	5	3	 blobs plants mapped		glog ** You can't target yourself!	-1949509129
+C	6	1	warrior.Shockwave WARRIOR - 2,4 6,4 4,4:30:30:E/5,3:30:30:E/6,6:30:30:E -	52:30:30:E,41:30:30:E,78:30:30:E
+CH	6	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	6	1	Rat@52:26/30:true:ENEMY:0.0:Cripple:5.0
+CC	6	1	Rat@41:22/30:true:ENEMY:0.0:Cripple:5.0
+CC	6	1	Rat@78:23/30:true:ENEMY:0.0:Cripple:5.0
+CL	6	1	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 54|missile 105 cb	-846557226
+C	6	2	warrior.Shockwave WARRIOR - 2,4 6,4 4,4:30:30:E/5,3:30:30:E/6,6:30:30:E -	52:30:30:E,41:30:30:E,78:30:30:E
+CH	6	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	6	2	Rat@52:25/30:true:ENEMY:0.0:Cripple:5.0
+CC	6	2	Rat@41:20/30:true:ENEMY:0.0:Cripple:5.0
+CC	6	2	Rat@78:24/30:true:ENEMY:0.0:Cripple:5.0
+CL	6	2	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 54|missile 105 cb	957175257
+C	6	3	warrior.Shockwave WARRIOR - 2,4 6,4 4,4:30:30:E/5,3:30:30:E/6,6:30:30:E -	52:30:30:E,41:30:30:E,78:30:30:E
+CH	6	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	6	3	Rat@52:23/30:true:ENEMY:0.0:Cripple:5.0
+CC	6	3	Rat@41:22/30:true:ENEMY:0.0:Cripple:5.0
+CC	6	3	Rat@78:22/30:true:ENEMY:0.0:Cripple:5.0
+CL	6	3	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 54|missile 105 cb	-355787837
+C	7	1	warrior.Shockwave WARRIOR EXPANDING_WAVE=2,STRIKING_WAVE=3,SHOCK_FORCE=3 2,4 7,4 4,4:30:30:E/5,3:30:30:E/6,6:30:30:E/3,4:30:30:A str=14	52:30:30:E,41:30:30:E,78:30:30:E,51:30:30:A
+CH	7	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	7	1	Rat@52:9/30:true:ENEMY:0.0:Cripple:5.0
+CC	7	1	Rat@41:6/30:true:ENEMY:0.0:Cripple:5.0
+CC	7	1	Rat@78:8/30:true:ENEMY:0.0:Paralysis:5.0
+CC	7	1	Rat@51:30/30:true:ALLY:0.0:-
+CL	7	1	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 55|missile 105 cb	-1632072864
+C	7	2	warrior.Shockwave WARRIOR EXPANDING_WAVE=2,STRIKING_WAVE=3,SHOCK_FORCE=3 2,4 7,4 4,4:30:30:E/5,3:30:30:E/6,6:30:30:E/3,4:30:30:A str=14	52:30:30:E,41:30:30:E,78:30:30:E,51:30:30:A
+CH	7	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	7	2	Rat@52:4/30:true:ENEMY:0.0:Cripple:5.0
+CC	7	2	Rat@41:8/30:true:ENEMY:0.0:Paralysis:5.0
+CC	7	2	Rat@78:3/30:true:ENEMY:0.0:Paralysis:5.0
+CC	7	2	Rat@51:30/30:true:ALLY:0.0:-
+CL	7	2	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 55|missile 105 cb	957734465
+C	7	3	warrior.Shockwave WARRIOR EXPANDING_WAVE=2,STRIKING_WAVE=3,SHOCK_FORCE=3 2,4 7,4 4,4:30:30:E/5,3:30:30:E/6,6:30:30:E/3,4:30:30:A str=14	52:30:30:E,41:30:30:E,78:30:30:E,51:30:30:A
+CH	7	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	7	3	Rat@52:12/30:true:ENEMY:0.0:Paralysis:5.0
+CC	7	3	Rat@41:13/30:true:ENEMY:0.0:Paralysis:5.0
+CC	7	3	Rat@78:4/30:true:ENEMY:0.0:Paralysis:5.0
+CC	7	3	Rat@51:30/30:true:ALLY:0.0:-
+CL	7	3	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 55|missile 105 cb	16779445
+C	8	1	warrior.Shockwave WARRIOR STRIKING_WAVE=4,SHOCK_FORCE=4 2,4 5,5 4,5:30:30:E/3,5:30:30:N -	64:30:30:E,63:30:30:N
+CH	8	1	Hero@50:20/20:true:ALLY:1.0:StrikingWaveTracker:0.0	50	65.0	-	-	-
+CC	8	1	Rat@64:14/30:true:ENEMY:0.0:Paralysis:5.0
+CC	8	1	Snake@63:17/30:true:ENEMY:0.0:Paralysis:5.0
+CL	8	1	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 65|missile 105 cb	1915455157
+C	8	2	warrior.Shockwave WARRIOR STRIKING_WAVE=4,SHOCK_FORCE=4 2,4 5,5 4,5:30:30:E/3,5:30:30:N -	64:30:30:E,63:30:30:N
+CH	8	2	Hero@50:20/20:true:ALLY:1.0:StrikingWaveTracker:0.0	50	65.0	-	-	-
+CC	8	2	Rat@64:17/30:true:ENEMY:0.0:Paralysis:5.0
+CC	8	2	Snake@63:17/30:true:ENEMY:0.0:Paralysis:5.0
+CL	8	2	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 65|missile 105 cb	-270295036
+C	8	3	warrior.Shockwave WARRIOR STRIKING_WAVE=4,SHOCK_FORCE=4 2,4 5,5 4,5:30:30:E/3,5:30:30:N -	64:30:30:E,63:30:30:N
+CH	8	3	Hero@50:20/20:true:ALLY:1.0:StrikingWaveTracker:0.0	50	65.0	-	-	-
+CC	8	3	Rat@64:17/30:true:ENEMY:0.0:Paralysis:5.0
+CC	8	3	Snake@63:17/30:true:ENEMY:0.0:Paralysis:5.0
+CL	8	3	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|zap 65|missile 105 cb	-1359549618
+C	9	1	warrior.Endure WARRIOR - 2,4 null - -	-
+CH	9	1	Hero@50:20/20:true:ALLY:3.0:EndureTracker:12.0	50	50.0	-	-	-
+CL	9	1	 blobs plants mapped		operate 50	1693323460
+C	9	2	warrior.Endure WARRIOR - 2,4 null - -	-
+CH	9	2	Hero@50:20/20:true:ALLY:3.0:EndureTracker:12.0	50	50.0	-	-	-
+CL	9	2	 blobs plants mapped		operate 50	812099848
+C	9	3	warrior.Endure WARRIOR - 2,4 null - -	-
+CH	9	3	Hero@50:20/20:true:ALLY:3.0:EndureTracker:12.0	50	50.0	-	-	-
+CL	9	3	 blobs plants mapped		operate 50	-564358839
+C	10	1	warrior.Endure WARRIOR SHRUG_IT_OFF=2 2,4 null - endure	-
+CH	10	1	Hero@50:20/20:true:ALLY:3.0:EndureTracker:12.0	50	50.0	-	-	-
+CL	10	1	 blobs plants mapped		operate 50	-1659899343
+C	10	2	warrior.Endure WARRIOR SHRUG_IT_OFF=2 2,4 null - endure	-
+CH	10	2	Hero@50:20/20:true:ALLY:3.0:EndureTracker:12.0	50	50.0	-	-	-
+CL	10	2	 blobs plants mapped		operate 50	1353619426
+C	10	3	warrior.Endure WARRIOR SHRUG_IT_OFF=2 2,4 null - endure	-
+CH	10	3	Hero@50:20/20:true:ALLY:3.0:EndureTracker:12.0	50	50.0	-	-	-
+CL	10	3	 blobs plants mapped		operate 50	880491964
+C	11	1	Ratmogrify WARRIOR - 2,4 5,4 - -	-
+CH	11	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	11	1	 blobs plants mapped		glog ** There's nothing to target there!	-1701042214
+C	11	2	Ratmogrify WARRIOR - 2,4 5,4 - -	-
+CH	11	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	11	2	 blobs plants mapped		glog ** There's nothing to target there!	1272332251
+C	11	3	Ratmogrify WARRIOR - 2,4 5,4 - -	-
+CH	11	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	11	3	 blobs plants mapped		glog ** There's nothing to target there!	623759391
+C	12	1	Ratmogrify WARRIOR - 2,4 2,4 - -	-
+CH	12	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	12	1	 blobs plants mapped		glog ** You can't target yourself!	-794678586
+C	12	2	Ratmogrify WARRIOR - 2,4 2,4 - -	-
+CH	12	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	12	2	 blobs plants mapped		glog ** You can't target yourself!	1226598474
+C	12	3	Ratmogrify WARRIOR - 2,4 2,4 - -	-
+CH	12	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	12	3	 blobs plants mapped		glog ** You can't target yourself!	-541974268
+C	13	1	Ratmogrify WARRIOR RATFORCEMENTS=3 2,4 2,4 3,4:20:20:E scene	51:20:20:E
+CH	13	1	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	13	1	Rat@51:20/20:true:ENEMY:0.0:-
+CL	13	1	 blobs plants mapped	Rat@37:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true,Rat@49:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true,Rat@61:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true		-242989633
+C	13	2	Ratmogrify WARRIOR RATFORCEMENTS=3 2,4 2,4 3,4:20:20:E scene	51:20:20:E
+CH	13	2	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	13	2	Rat@51:20/20:true:ENEMY:0.0:-
+CL	13	2	 blobs plants mapped	Rat@38:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true,Rat@62:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true,Rat@63:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true		709311500
+C	13	3	Ratmogrify WARRIOR RATFORCEMENTS=3 2,4 2,4 3,4:20:20:E scene	51:20:20:E
+CH	13	3	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	13	3	Rat@51:20/20:true:ENEMY:0.0:-
+CL	13	3	 blobs plants mapped	Rat@38:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true,Rat@62:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true,Rat@63:8/8:true:ALLY:0.0:AscensionBuffBlocker:0.0:true		-6812866
+C	14	1	Ratmogrify WARRIOR - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	14	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	14	1	Rat@53:20/20:true:ENEMY:0.0:-
+CL	14	1	 blobs plants mapped		glog ** You can't ratmogrify that!	-1457895408
+C	14	2	Ratmogrify WARRIOR - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	14	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	14	2	Rat@53:20/20:true:ENEMY:0.0:-
+CL	14	2	 blobs plants mapped		glog ** You can't ratmogrify that!	1973015426
+C	14	3	Ratmogrify WARRIOR - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	14	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	14	3	Rat@53:20/20:true:ENEMY:0.0:-
+CL	14	3	 blobs plants mapped		glog ** You can't ratmogrify that!	1457044387
+C	15	1	Ratmogrify WARRIOR - 2,4 5,4 5,4:15:15:NH -	53:15:15:NH
+CH	15	1	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	15	1	Snake@53:15/15:true:ENEMY:0.0:-
+CL	15	1	 blobs plants mapped	TransmogRat@53:15/15:true:ENEMY:0.0:-:false	erase	-232687044
+C	15	2	Ratmogrify WARRIOR - 2,4 5,4 5,4:15:15:NH -	53:15:15:NH
+CH	15	2	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	15	2	Snake@53:15/15:true:ENEMY:0.0:-
+CL	15	2	 blobs plants mapped	TransmogRat@53:15/15:true:ENEMY:0.0:-:false	erase	-1975834004
+C	15	3	Ratmogrify WARRIOR - 2,4 5,4 5,4:15:15:NH -	53:15:15:NH
+CH	15	3	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	15	3	Snake@53:15/15:true:ENEMY:0.0:-
+CL	15	3	 blobs plants mapped	TransmogRat@53:15/15:true:ENEMY:0.0:-:false	erase	1758251672
+C	16	1	Ratmogrify WARRIOR - 2,4 5,4 5,4:100:100:B -	53:100:100:B
+CH	16	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	16	1	Goo@53:100/100:true:ENEMY:0.0:-
+CL	16	1	 blobs plants mapped		glog ** That enemy is too strong to ratmogrify!	-1751266753
+C	16	2	Ratmogrify WARRIOR - 2,4 5,4 5,4:100:100:B -	53:100:100:B
+CH	16	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	16	2	Goo@53:100/100:true:ENEMY:0.0:-
+CL	16	2	 blobs plants mapped		glog ** That enemy is too strong to ratmogrify!	-1474278226
+C	16	3	Ratmogrify WARRIOR - 2,4 5,4 5,4:100:100:B -	53:100:100:B
+CH	16	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	16	3	Goo@53:100/100:true:ENEMY:0.0:-
+CL	16	3	 blobs plants mapped		glog ** That enemy is too strong to ratmogrify!	-1788867939
+C	17	1	Ratmogrify WARRIOR RATLOMACY=2 2,4 5,4 5,4:15:15:T -	53:15:15:T
+CH	17	1	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	17	1	TransmogRat@53:15/15:true:ALLY:0.0:Adrenaline:2.0
+CL	17	1	 blobs plants mapped			-184578954
+C	17	2	Ratmogrify WARRIOR RATLOMACY=2 2,4 5,4 5,4:15:15:T -	53:15:15:T
+CH	17	2	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	17	2	TransmogRat@53:15/15:true:ALLY:0.0:Adrenaline:2.0
+CL	17	2	 blobs plants mapped			-1377362479
+C	17	3	Ratmogrify WARRIOR RATLOMACY=2 2,4 5,4 5,4:15:15:T -	53:15:15:T
+CH	17	3	Hero@50:20/20:true:ALLY:1.0:-	50	50.0	-	-	-
+CC	17	3	TransmogRat@53:15/15:true:ALLY:0.0:Adrenaline:2.0
+CL	17	3	 blobs plants mapped			-25360698
+C	18	1	mage.ElementalBlast MAGE - 2,4 null - -	-
+CH	18	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	18	1	 blobs plants mapped		glog ** You can't use this ability without your staff.	1199470794
+C	18	2	mage.ElementalBlast MAGE - 2,4 null - -	-
+CH	18	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	18	2	 blobs plants mapped		glog ** You can't use this ability without your staff.	-1499759397
+C	18	3	mage.ElementalBlast MAGE - 2,4 null - -	-
+CH	18	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	18	3	 blobs plants mapped		glog ** You can't use this ability without your staff.	-262588803
+C	19	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=MagicMissile	52:30:30:E,75:30:30:E,62:20:20:A
+CH	19	1	Hero@50:20/20:true:ALLY:1.0:Recharging:15.0	50	65.0	-	-	-
+CC	19	1	Rat@52:17/30:true:ENEMY:0.0:-
+CC	19	1	Rat@75:19/30:true:ENEMY:0.0:-
+CC	19	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	19	1	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100 cb|operate 50	1050776742
+C	19	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=MagicMissile	52:30:30:E,75:30:30:E,62:20:20:A
+CH	19	2	Hero@50:20/20:true:ALLY:1.0:Recharging:15.0	50	65.0	-	-	-
+CC	19	2	Rat@52:22/30:true:ENEMY:0.0:-
+CC	19	2	Rat@75:19/30:true:ENEMY:0.0:-
+CC	19	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	19	2	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100 cb|operate 50	-1047173047
+C	19	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=MagicMissile	52:30:30:E,75:30:30:E,62:20:20:A
+CH	19	3	Hero@50:20/20:true:ALLY:1.0:Recharging:15.0	50	65.0	-	-	-
+CC	19	3	Rat@52:20/30:true:ENEMY:0.0:-
+CC	19	3	Rat@75:19/30:true:ENEMY:0.0:-
+CC	19	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	19	3	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100 cb|operate 50	282758298
+C	20	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Lightning	52:30:30:E,75:30:30:E,62:20:20:A
+CH	20	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	20	1	Rat@52:11/30:true:ENEMY:0.0:Paralysis:5.0
+CC	20	1	Rat@75:14/30:true:ENEMY:0.0:Paralysis:5.0
+CC	20	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	20	1	 blobs Electricity:8:75=4,76=4, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112 cb|operate 50	1792287385
+C	20	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Lightning	52:30:30:E,75:30:30:E,62:20:20:A
+CH	20	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	20	2	Rat@52:15/30:true:ENEMY:0.0:Paralysis:5.0
+CC	20	2	Rat@75:8/30:true:ENEMY:0.0:Paralysis:5.0
+CC	20	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	20	2	 blobs Electricity:8:75=4,76=4, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112 cb|operate 50	562147732
+C	20	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Lightning	52:30:30:E,75:30:30:E,62:20:20:A
+CH	20	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	20	3	Rat@52:11/30:true:ENEMY:0.0:Paralysis:5.0
+CC	20	3	Rat@75:7/30:true:ENEMY:0.0:Paralysis:5.0
+CC	20	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	20	3	 blobs Electricity:8:75=4,76=4, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112 cb|operate 50	-704926512
+C	21	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Disintegration	52:30:30:E,75:30:30:E,62:20:20:A
+CH	21	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	21	1	Rat@52:10/30:true:ENEMY:0.0:-
+CC	21	1	Rat@75:11/30:true:ENEMY:0.0:-
+CC	21	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	21	1	 blobs plants mapped		missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111 cb|operate 50	-78109657
+C	21	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Disintegration	52:30:30:E,75:30:30:E,62:20:20:A
+CH	21	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	21	2	Rat@52:10/30:true:ENEMY:0.0:-
+CC	21	2	Rat@75:5/30:true:ENEMY:0.0:-
+CC	21	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	21	2	 blobs plants mapped		missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111 cb|operate 50	269733488
+C	21	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Disintegration	52:30:30:E,75:30:30:E,62:20:20:A
+CH	21	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	21	3	Rat@52:9/30:true:ENEMY:0.0:-
+CC	21	3	Rat@75:7/30:true:ENEMY:0.0:-
+CC	21	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	21	3	 blobs plants mapped		missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111|missile 111 cb|operate 50	2003877435
+C	22	1	mage.ElementalBlast MAGE BLAST_RADIUS=2 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Fireblast	52:30:30:E,75:30:30:E,62:20:20:A
+CH	22	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	22	1	Rat@52:8/30:true:ENEMY:0.0:Burning:0.0
+CC	22	1	Rat@75:11/30:true:ENEMY:0.0:Burning:0.0
+CC	22	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	22	1	56=6 blobs Fire:12:56=4,89=4,90=4, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102 cb|operate 50	919264911
+C	22	2	mage.ElementalBlast MAGE BLAST_RADIUS=2 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Fireblast	52:30:30:E,75:30:30:E,62:20:20:A
+CH	22	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	22	2	Rat@52:13/30:true:ENEMY:0.0:Burning:0.0
+CC	22	2	Rat@75:12/30:true:ENEMY:0.0:Burning:0.0
+CC	22	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	22	2	56=6 blobs Fire:12:56=4,89=4,90=4, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102 cb|operate 50	-1996085663
+C	22	3	mage.ElementalBlast MAGE BLAST_RADIUS=2 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Fireblast	52:30:30:E,75:30:30:E,62:20:20:A
+CH	22	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	22	3	Rat@52:9/30:true:ENEMY:0.0:Burning:0.0
+CC	22	3	Rat@75:12/30:true:ENEMY:0.0:Burning:0.0
+CC	22	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	22	3	56=6 blobs Fire:12:56=4,89=4,90=4, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102 cb|operate 50	-809574802
+C	23	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Corrosion	52:30:30:E,75:30:30:E,62:20:20:A
+CH	23	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	23	1	Rat@52:30/30:true:ENEMY:0.0:Corrosion:0.0
+CC	23	1	Rat@75:30/30:true:ENEMY:0.0:Corrosion:0.0
+CC	23	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	23	1	 blobs plants mapped		missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103 cb|operate 50	885913032
+C	23	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Corrosion	52:30:30:E,75:30:30:E,62:20:20:A
+CH	23	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	23	2	Rat@52:30/30:true:ENEMY:0.0:Corrosion:0.0
+CC	23	2	Rat@75:30/30:true:ENEMY:0.0:Corrosion:0.0
+CC	23	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	23	2	 blobs plants mapped		missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103 cb|operate 50	-736665451
+C	23	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Corrosion	52:30:30:E,75:30:30:E,62:20:20:A
+CH	23	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	23	3	Rat@52:30/30:true:ENEMY:0.0:Corrosion:0.0
+CC	23	3	Rat@75:30/30:true:ENEMY:0.0:Corrosion:0.0
+CC	23	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	23	3	 blobs plants mapped		missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103|missile 103 cb|operate 50	467818092
+C	24	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=BlastWave	52:30:30:E,75:30:30:E,62:20:20:A
+CH	24	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>55,Rat@75>100
+CC	24	1	Rat@55:15/30:true:ENEMY:0.0:-
+CC	24	1	Rat@100:15/30:true:ENEMY:0.0:Paralysis:2.0
+CC	24	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	24	1	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	1467194435
+C	24	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=BlastWave	52:30:30:E,75:30:30:E,62:20:20:A
+CH	24	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>55,Rat@75>100
+CC	24	2	Rat@55:16/30:true:ENEMY:0.0:-
+CC	24	2	Rat@100:14/30:true:ENEMY:0.0:Paralysis:2.0
+CC	24	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	24	2	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	400501282
+C	24	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=BlastWave	52:30:30:E,75:30:30:E,62:20:20:A
+CH	24	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>55,Rat@75>100
+CC	24	3	Rat@55:14/30:true:ENEMY:0.0:-
+CC	24	3	Rat@100:14/30:true:ENEMY:0.0:Paralysis:2.0
+CC	24	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	24	3	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	-1786253111
+C	25	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=LivingEarth	52:30:30:E,75:30:30:E,62:20:20:A
+CH	25	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	25	1	Rat@52:18/30:true:ENEMY:0.0:-
+CC	25	1	Rat@75:20/30:true:ENEMY:0.0:-
+CC	25	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	25	1	 blobs plants mapped		missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109 cb|operate 50	556973130
+C	25	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=LivingEarth	52:30:30:E,75:30:30:E,62:20:20:A
+CH	25	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	25	2	Rat@52:20/30:true:ENEMY:0.0:-
+CC	25	2	Rat@75:22/30:true:ENEMY:0.0:-
+CC	25	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	25	2	 blobs plants mapped		missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109 cb|operate 50	-337328377
+C	25	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=LivingEarth	52:30:30:E,75:30:30:E,62:20:20:A
+CH	25	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	25	3	Rat@52:20/30:true:ENEMY:0.0:-
+CC	25	3	Rat@75:20/30:true:ENEMY:0.0:-
+CC	25	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	25	3	 blobs plants mapped		missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109|missile 109 cb|operate 50	-108853935
+C	26	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Frost	52:30:30:E,75:30:30:E,62:20:20:A
+CH	26	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	26	1	Rat@52:9/30:true:ENEMY:0.0:Frost:10.0
+CC	26	1	Rat@75:10/30:true:ENEMY:0.0:Frost:10.0
+CC	26	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	26	1	 blobs plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101 cb|operate 50	379740380
+C	26	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Frost	52:30:30:E,75:30:30:E,62:20:20:A
+CH	26	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	26	2	Rat@52:7/30:true:ENEMY:0.0:Frost:10.0
+CC	26	2	Rat@75:12/30:true:ENEMY:0.0:Frost:10.0
+CC	26	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	26	2	 blobs plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101 cb|operate 50	1701098922
+C	26	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Frost	52:30:30:E,75:30:30:E,62:20:20:A
+CH	26	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	26	3	Rat@52:8/30:true:ENEMY:0.0:Frost:10.0
+CC	26	3	Rat@75:5/30:true:ENEMY:0.0:Frost:10.0
+CC	26	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	26	3	 blobs plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101 cb|operate 50	-1527750604
+C	27	1	mage.ElementalBlast MAGE BLAST_RADIUS=3 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=PrismaticLight	52:30:30:E,75:30:30:E,62:20:20:A
+CH	27	1	Hero@50:20/20:true:ALLY:1.0:Light:50.0	50	65.0	-	-	-
+CC	27	1	Rat@52:16/30:true:ENEMY:0.0:Blindness:5.0
+CC	27	1	Rat@75:19/30:true:ENEMY:0.0:Blindness:5.0
+CC	27	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	27	1	80=5 blobs plants mapped 0 1 2 3 4 5 6 12 13 14 15 16 17 18 19 20 24 25 26 27 28 29 30 31 32 36 37 38 39 40 41 42 43 44 45 48 49 50 51 52 53 54 55 56 57 60 61 62 63 64 65 66 67 68 69 72 73 74 75 76 77 78 79 80 84 85 86 87 88 89 90 91 92 96 97 98 99 100 101 102 103 104 108 109 110 111 112 113 114 115 116		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108 cb|operate 50	-1188219708
+C	27	2	mage.ElementalBlast MAGE BLAST_RADIUS=3 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=PrismaticLight	52:30:30:E,75:30:30:E,62:20:20:A
+CH	27	2	Hero@50:20/20:true:ALLY:1.0:Light:50.0	50	65.0	-	-	-
+CC	27	2	Rat@52:15/30:true:ENEMY:0.0:Blindness:5.0
+CC	27	2	Rat@75:19/30:true:ENEMY:0.0:Blindness:5.0
+CC	27	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	27	2	80=5 blobs plants mapped 0 1 2 3 4 5 6 12 13 14 15 16 17 18 19 20 24 25 26 27 28 29 30 31 32 36 37 38 39 40 41 42 43 44 45 48 49 50 51 52 53 54 55 56 57 60 61 62 63 64 65 66 67 68 69 72 73 74 75 76 77 78 79 80 84 85 86 87 88 89 90 91 92 96 97 98 99 100 101 102 103 104 108 109 110 111 112 113 114 115 116		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108 cb|operate 50	-1052703389
+C	27	3	mage.ElementalBlast MAGE BLAST_RADIUS=3 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=PrismaticLight	52:30:30:E,75:30:30:E,62:20:20:A
+CH	27	3	Hero@50:20/20:true:ALLY:1.0:Light:50.0	50	65.0	-	-	-
+CC	27	3	Rat@52:18/30:true:ENEMY:0.0:Blindness:5.0
+CC	27	3	Rat@75:17/30:true:ENEMY:0.0:Blindness:5.0
+CC	27	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	27	3	80=5 blobs plants mapped 0 1 2 3 4 5 6 12 13 14 15 16 17 18 19 20 24 25 26 27 28 29 30 31 32 36 37 38 39 40 41 42 43 44 45 48 49 50 51 52 53 54 55 56 57 60 61 62 63 64 65 66 67 68 69 72 73 74 75 76 77 78 79 80 84 85 86 87 88 89 90 91 92 96 97 98 99 100 101 102 103 104 108 109 110 111 112 113 114 115 116		missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108|missile 108 cb|operate 50	-1487972134
+C	28	1	mage.ElementalBlast MAGE - 2,4 null 4,4:8:8:W/3,6:30:30:E staff=Warding	52:8:8:W,75:30:30:E
+CH	28	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	28	1	Ward@52:8/8:true:ALLY:0.0:-
+CC	28	1	Rat@75:30/30:true:ENEMY:0.0:-
+CL	28	1	 blobs plants mapped		missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110 cb|operate 50	-1451760251
+C	28	2	mage.ElementalBlast MAGE - 2,4 null 4,4:8:8:W/3,6:30:30:E staff=Warding	52:8:8:W,75:30:30:E
+CH	28	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	28	2	Ward@52:8/8:true:ALLY:0.0:-
+CC	28	2	Rat@75:30/30:true:ENEMY:0.0:-
+CL	28	2	 blobs plants mapped		missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110 cb|operate 50	-488348426
+C	28	3	mage.ElementalBlast MAGE - 2,4 null 4,4:8:8:W/3,6:30:30:E staff=Warding	52:8:8:W,75:30:30:E
+CH	28	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	28	3	Ward@52:8/8:true:ALLY:0.0:-
+CC	28	3	Rat@75:30/30:true:ENEMY:0.0:-
+CL	28	3	 blobs plants mapped		missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110|missile 110 cb|operate 50	2082312032
+C	29	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:15:20:A staff=Transfusion	52:30:30:E,75:30:30:E,62:15:20:A
+CH	29	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	29	1	Rat@52:30/30:true:ENEMY:0.0:Charm:5.0
+CC	29	1	Rat@75:30/30:true:ENEMY:0.0:Charm:5.0
+CC	29	1	Rat@62:20/20:true:ALLY:0.0:Barrier:0.0:s5
+CL	29	1	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113 cb|operate 50	-811513480
+C	29	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:15:20:A staff=Transfusion	52:30:30:E,75:30:30:E,62:15:20:A
+CH	29	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	29	2	Rat@52:30/30:true:ENEMY:0.0:Charm:5.0
+CC	29	2	Rat@75:30/30:true:ENEMY:0.0:Charm:5.0
+CC	29	2	Rat@62:20/20:true:ALLY:0.0:Barrier:0.0:s5
+CL	29	2	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113 cb|operate 50	721439527
+C	29	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:15:20:A staff=Transfusion	52:30:30:E,75:30:30:E,62:15:20:A
+CH	29	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	29	3	Rat@52:30/30:true:ENEMY:0.0:Charm:5.0
+CC	29	3	Rat@75:30/30:true:ENEMY:0.0:Charm:5.0
+CC	29	3	Rat@62:20/20:true:ALLY:0.0:Barrier:0.0:s5
+CL	29	3	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113 cb|operate 50	-516252994
+C	30	1	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Corruption	52:30:30:E,75:30:30:E,62:20:20:A
+CH	30	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	30	1	Rat@52:30/30:true:ENEMY:0.0:Amok:5.0
+CC	30	1	Rat@75:30/30:true:ENEMY:0.0:Amok:5.0
+CC	30	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	30	1	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107 cb|operate 50	-332324644
+C	30	2	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Corruption	52:30:30:E,75:30:30:E,62:20:20:A
+CH	30	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	30	2	Rat@52:30/30:true:ENEMY:0.0:Amok:5.0
+CC	30	2	Rat@75:30/30:true:ENEMY:0.0:Amok:5.0
+CC	30	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	30	2	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107 cb|operate 50	-2129276391
+C	30	3	mage.ElementalBlast MAGE - 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Corruption	52:30:30:E,75:30:30:E,62:20:20:A
+CH	30	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	30	3	Rat@52:30/30:true:ENEMY:0.0:Amok:5.0
+CC	30	3	Rat@75:30/30:true:ENEMY:0.0:Amok:5.0
+CC	30	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	30	3	 blobs plants mapped		missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107|missile 107 cb|operate 50	260187345
+C	31	1	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Regrowth	52:30:30:E,75:30:30:E,62:20:20:A
+CH	31	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	31	1	Rat@52:30/30:true:ENEMY:0.0:Roots:7.5
+CC	31	1	Rat@75:30/30:true:ENEMY:0.0:Roots:7.5
+CC	31	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	31	1	16=15,17=15,27=15,40=15,41=15,49=15,52=15,53=15,54=15,61=15,64=15,65=15,66=15,78=15,87=15,89=15,97=15 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104 cb|operate 50	-853745208
+C	31	2	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Regrowth	52:30:30:E,75:30:30:E,62:20:20:A
+CH	31	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	31	2	Rat@52:30/30:true:ENEMY:0.0:Roots:7.5
+CC	31	2	Rat@75:30/30:true:ENEMY:0.0:Roots:7.5
+CC	31	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	31	2	15=15,16=15,25=15,26=15,38=15,39=15,40=15,42=15,49=15,54=15,65=15,66=15,86=15,87=15,88=15,89=15,97=15,98=15,99=15 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104 cb|operate 50	1915077290
+C	31	3	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Regrowth	52:30:30:E,75:30:30:E,62:20:20:A
+CH	31	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	31	3	Rat@52:30/30:true:ENEMY:0.0:Roots:7.5
+CC	31	3	Rat@75:30/30:true:ENEMY:0.0:Roots:7.5
+CC	31	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	31	3	14=15,17=15,26=15,27=15,28=15,37=15,38=15,39=15,41=15,42=15,49=15,51=15,52=15,53=15,63=15,65=15,74=15,77=15,78=15,85=15,86=15,87=15,88=15,97=15,99=15 blobs plants mapped		missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104|missile 104 cb|operate 50	-1073674315
+C	32	1	mage.ElementalBlast MAGE ELEMENTAL_POWER=3,REACTIVE_BARRIER=2 2,4 null 4,4:30:30:E/3,6:30:30:E/4,3:30:30:E staff=MagicMissile	52:30:30:E,75:30:30:E,40:30:30:E
+CH	32	1	Hero@50:20/20:true:ALLY:1.0:Recharging:26.25;Barrier:0.0:s15	50	65.0	-	-	-
+CC	32	1	Rat@52:12/30:true:ENEMY:0.0:-
+CC	32	1	Rat@75:11/30:true:ENEMY:0.0:-
+CC	32	1	Rat@40:13/30:true:ENEMY:0.0:-
+CL	32	1	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100 cb|operate 50	1125184515
+C	32	2	mage.ElementalBlast MAGE ELEMENTAL_POWER=3,REACTIVE_BARRIER=2 2,4 null 4,4:30:30:E/3,6:30:30:E/4,3:30:30:E staff=MagicMissile	52:30:30:E,75:30:30:E,40:30:30:E
+CH	32	2	Hero@50:20/20:true:ALLY:1.0:Recharging:26.25;Barrier:0.0:s15	50	65.0	-	-	-
+CC	32	2	Rat@52:13/30:true:ENEMY:0.0:-
+CC	32	2	Rat@75:9/30:true:ENEMY:0.0:-
+CC	32	2	Rat@40:10/30:true:ENEMY:0.0:-
+CL	32	2	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100 cb|operate 50	446269724
+C	32	3	mage.ElementalBlast MAGE ELEMENTAL_POWER=3,REACTIVE_BARRIER=2 2,4 null 4,4:30:30:E/3,6:30:30:E/4,3:30:30:E staff=MagicMissile	52:30:30:E,75:30:30:E,40:30:30:E
+CH	32	3	Hero@50:20/20:true:ALLY:1.0:Recharging:26.25;Barrier:0.0:s15	50	65.0	-	-	-
+CC	32	3	Rat@52:11/30:true:ENEMY:0.0:-
+CC	32	3	Rat@75:14/30:true:ENEMY:0.0:-
+CC	32	3	Rat@40:16/30:true:ENEMY:0.0:-
+CL	32	3	 blobs plants mapped		missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100|missile 100 cb|operate 50	937763758
+C	33	1	mage.ElementalBlast MAGE REACTIVE_BARRIER=4,BLAST_RADIUS=1 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Lightning	52:30:30:E,75:30:30:E,62:20:20:A
+CH	33	1	Hero@50:20/20:true:ALLY:1.0:Barrier:0.0:s20	50	65.0	-	-	-
+CC	33	1	Rat@52:14/30:true:ENEMY:0.0:Paralysis:5.0
+CC	33	1	Rat@75:11/30:true:ENEMY:0.0:Paralysis:5.0
+CC	33	1	Rat@62:20/20:true:ALLY:0.0:-
+CL	33	1	 blobs Electricity:8:75=4,76=4, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112 cb|operate 50	1722788156
+C	33	2	mage.ElementalBlast MAGE REACTIVE_BARRIER=4,BLAST_RADIUS=1 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Lightning	52:30:30:E,75:30:30:E,62:20:20:A
+CH	33	2	Hero@50:20/20:true:ALLY:1.0:Barrier:0.0:s20	50	65.0	-	-	-
+CC	33	2	Rat@52:11/30:true:ENEMY:0.0:Paralysis:5.0
+CC	33	2	Rat@75:7/30:true:ENEMY:0.0:Paralysis:5.0
+CC	33	2	Rat@62:20/20:true:ALLY:0.0:-
+CL	33	2	 blobs Electricity:8:75=4,76=4, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112 cb|operate 50	-288611376
+C	33	3	mage.ElementalBlast MAGE REACTIVE_BARRIER=4,BLAST_RADIUS=1 2,4 null 4,4:30:30:E/3,6:30:30:E/2,5:20:20:A staff=Lightning	52:30:30:E,75:30:30:E,62:20:20:A
+CH	33	3	Hero@50:20/20:true:ALLY:1.0:Barrier:0.0:s20	50	65.0	-	-	-
+CC	33	3	Rat@52:10/30:true:ENEMY:0.0:Paralysis:5.0
+CC	33	3	Rat@75:14/30:true:ENEMY:0.0:Paralysis:5.0
+CC	33	3	Rat@62:20/20:true:ALLY:0.0:-
+CL	33	3	 blobs Electricity:8:75=4,76=4, plants mapped		missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112|missile 112 cb|operate 50	-1975944528
+C	34	1	mage.ElementalBlast MAGE ELEMENTAL_POWER=1 7,4 null 5,4:30:30:E/6,6:30:30:E staff=Frost	53:30:30:E,78:30:30:E
+CH	34	1	Hero@55:20/20:true:ALLY:1.0:-	55	65.0	-	-	-
+CC	34	1	Rat@53:10/30:true:ENEMY:0.0:Frost:12.5
+CC	34	1	Rat@78:4/30:true:ENEMY:0.0:Frost:12.5
+CL	34	1	 blobs plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101 cb|operate 55	-1751968516
+C	34	2	mage.ElementalBlast MAGE ELEMENTAL_POWER=1 7,4 null 5,4:30:30:E/6,6:30:30:E staff=Frost	53:30:30:E,78:30:30:E
+CH	34	2	Hero@55:20/20:true:ALLY:1.0:-	55	65.0	-	-	-
+CC	34	2	Rat@53:4/30:true:ENEMY:0.0:Frost:12.5
+CC	34	2	Rat@78:7/30:true:ENEMY:0.0:Frost:12.5
+CL	34	2	 blobs plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101 cb|operate 55	185359898
+C	34	3	mage.ElementalBlast MAGE ELEMENTAL_POWER=1 7,4 null 5,4:30:30:E/6,6:30:30:E staff=Frost	53:30:30:E,78:30:30:E
+CH	34	3	Hero@55:20/20:true:ALLY:1.0:-	55	65.0	-	-	-
+CC	34	3	Rat@53:0/30:false:ENEMY:0.0:-
+CC	34	3	Rat@78:1/30:true:ENEMY:0.0:Frost:12.5
+CL	34	3	 blobs plants mapped		missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101|missile 101 cb|operate 55	-1938988004
+C	35	1	mage.ElementalBlast MAGE - 4,7 null 5,5:30:30:E staff=Fireblast	65:30:30:E
+CH	35	1	Hero@88:20/20:true:ALLY:1.0:-	88	65.0	-	-	-
+CC	35	1	Rat@65:11/30:true:ENEMY:0.0:Burning:0.0
+CL	35	1	 blobs Fire:8:89=4,90=4, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102 cb|operate 88	-1550338569
+C	35	2	mage.ElementalBlast MAGE - 4,7 null 5,5:30:30:E staff=Fireblast	65:30:30:E
+CH	35	2	Hero@88:20/20:true:ALLY:1.0:-	88	65.0	-	-	-
+CC	35	2	Rat@65:6/30:true:ENEMY:0.0:Burning:0.0
+CL	35	2	 blobs Fire:8:89=4,90=4, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102 cb|operate 88	921716817
+C	35	3	mage.ElementalBlast MAGE - 4,7 null 5,5:30:30:E staff=Fireblast	65:30:30:E
+CH	35	3	Hero@88:20/20:true:ALLY:1.0:-	88	65.0	-	-	-
+CC	35	3	Rat@65:13/30:true:ENEMY:0.0:Burning:0.0
+CL	35	3	 blobs Fire:8:89=4,90=4, plants mapped		missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102|missile 102 cb|operate 88	-1403300596
+C	36	1	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E -	54:40:40:E
+CH	36	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	36	1	Rat@54:40/40:true:ENEMY:0.0:-
+CL	36	1	 blobs plants mapped		glog ** You have no wands to zap with!	-1067037952
+C	36	2	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E -	54:40:40:E
+CH	36	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	36	2	Rat@54:40/40:true:ENEMY:0.0:-
+CL	36	2	 blobs plants mapped		glog ** You have no wands to zap with!	471644510
+C	36	3	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E -	54:40:40:E
+CH	36	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	36	3	Rat@54:40/40:true:ENEMY:0.0:-
+CL	36	3	 blobs plants mapped		glog ** You have no wands to zap with!	1580798012
+C	37	1	mage.WildMagic MAGE - 2,4 2,4 - wand=MagicMissile:2	-
+CH	37	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	WandOfMagicMissile:2:0.0	-	-
+CL	37	1	 blobs plants mapped		glog ** You can't target yourself!	1143483491
+C	37	2	mage.WildMagic MAGE - 2,4 2,4 - wand=MagicMissile:2	-
+CH	37	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	WandOfMagicMissile:2:0.0	-	-
+CL	37	2	 blobs plants mapped		glog ** You can't target yourself!	-935129681
+C	37	3	mage.WildMagic MAGE - 2,4 2,4 - wand=MagicMissile:2	-
+CH	37	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	WandOfMagicMissile:2:0.0	-	-
+CL	37	3	 blobs plants mapped		glog ** You can't target yourself!	-1882197692
+C	38	1	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=MagicMissile:2,wand=Frost:1	54:40:40:E
+CH	38	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:1:0.0,WandOfFrost:0:0.0	-	-
+CC	38	1	Rat@54:21/40:true:ENEMY:0.0:Chill:4.0
+CL	38	1	 blobs plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer	907131100
+C	38	2	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=MagicMissile:2,wand=Frost:1	54:40:40:E
+CH	38	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:1:0.0,WandOfFrost:0:0.0	-	-
+CC	38	2	Rat@54:23/40:true:ENEMY:0.0:Chill:4.0
+CL	38	2	 blobs plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer	-1797516517
+C	38	3	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=MagicMissile:2,wand=Frost:1	54:40:40:E
+CH	38	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:1:0.0,WandOfFrost:0:0.0	-	-
+CC	38	3	Rat@54:27/40:true:ENEMY:0.0:Chill:4.0
+CL	38	3	 blobs plants mapped		zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer	849784707
+C	39	1	mage.WildMagic MAGE FIRE_EVERYTHING=2,CONSERVED_MAGIC=2 2,4 6,4 6,4:60:60:E wand=MagicMissile:3,wand=Frost:3	54:60:60:E
+CH	39	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:2:0.5511,WandOfFrost:2:0.32665002	-	-
+CC	39	1	Rat@54:38/60:true:ENEMY:0.0:Chill:6.0
+CL	39	1	 blobs plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer	1229738702
+C	39	2	mage.WildMagic MAGE FIRE_EVERYTHING=2,CONSERVED_MAGIC=2 2,4 6,4 6,4:60:60:E wand=MagicMissile:3,wand=Frost:3	54:60:60:E
+CH	39	2	Hero@50:20/20:true:ALLY:0.0:-	50	75.0	WandOfMagicMissile:2:0.32665002,WandOfFrost:2:0.32665002	-	-
+CC	39	2	Rat@54:29/60:true:ENEMY:0.0:Chill:6.0
+CL	39	2	 blobs plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer	-1806821067
+C	39	3	mage.WildMagic MAGE FIRE_EVERYTHING=2,CONSERVED_MAGIC=2 2,4 6,4 6,4:60:60:E wand=MagicMissile:3,wand=Frost:3	54:60:60:E
+CH	39	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:2:0.32665002,WandOfFrost:2:0.32665002	-	-
+CC	39	3	Rat@54:31/60:true:ENEMY:0.0:Chill:6.0
+CL	39	3	 blobs plants mapped		zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer	198001723
+C	40	1	mage.WildMagic MAGE CONSERVED_MAGIC=3 2,4 6,5 - wand=MagicMissile:1,wand=Frost:0	-
+CH	40	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:0:0.699237,WandOfFrost:0:0.0	-	-
+CL	40	1	 blobs plants mapped		zap 66|missile 0 cb|delayer|actor|zap 66|missile 0 cb|delayer	670635253
+C	40	2	mage.WildMagic MAGE CONSERVED_MAGIC=3 2,4 6,5 - wand=MagicMissile:1,wand=Frost:0	-
+CH	40	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:0:0.699237,WandOfFrost:0:0.0	-	-
+CL	40	2	 blobs plants mapped		zap 66|missile 0 cb|delayer|actor|zap 66|missile 0 cb|delayer	331243596
+C	40	3	mage.WildMagic MAGE CONSERVED_MAGIC=3 2,4 6,5 - wand=MagicMissile:1,wand=Frost:0	-
+CH	40	3	Hero@50:20/20:true:ALLY:0.0:-	50	75.0	WandOfMagicMissile:0:0.699237,WandOfFrost:0:0.0	-	-
+CL	40	3	 blobs plants mapped		zap 66|missile 0 cb|delayer|actor|zap 66|missile 0 cb|delayer	1831284770
+C	41	1	mage.WarpBeacon MAGE - 2,4 5,4 - -	-
+CH	41	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	41	1	 blobs plants mapped		glog ** That location is too far!	1564271351
+C	41	2	mage.WarpBeacon MAGE - 2,4 5,4 - -	-
+CH	41	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	41	2	 blobs plants mapped		glog ** That location is too far!	-1530501960
+C	41	3	mage.WarpBeacon MAGE - 2,4 5,4 - -	-
+CH	41	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	41	3	 blobs plants mapped		glog ** That location is too far!	1630602418
+C	42	1	mage.WarpBeacon MAGE REMOTE_BEACON=1 2,4 5,4 - -	-
+CH	42	1	Hero@50:20/20:true:ALLY:1.0:WarpBeaconTracker:0.0	50	100.0	-	-	-
+CL	42	1	 blobs plants mapped		operate 53	479378975
+C	42	2	mage.WarpBeacon MAGE REMOTE_BEACON=1 2,4 5,4 - -	-
+CH	42	2	Hero@50:20/20:true:ALLY:1.0:WarpBeaconTracker:0.0	50	100.0	-	-	-
+CL	42	2	 blobs plants mapped		operate 53	-364843351
+C	42	3	mage.WarpBeacon MAGE REMOTE_BEACON=1 2,4 5,4 - -	-
+CH	42	3	Hero@50:20/20:true:ALLY:1.0:WarpBeaconTracker:0.0	50	100.0	-	-	-
+CL	42	3	 blobs plants mapped		operate 53	-1270529878
+C	43	1	mage.WarpBeacon MAGE REMOTE_BEACON=2 2,4 0,0 - -	-
+CH	43	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	43	1	 blobs plants mapped		glog ** You can't place a beacon there!	24957724
+C	43	2	mage.WarpBeacon MAGE REMOTE_BEACON=2 2,4 0,0 - -	-
+CH	43	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	43	2	 blobs plants mapped		glog ** You can't place a beacon there!	-735269657
+C	43	3	mage.WarpBeacon MAGE REMOTE_BEACON=2 2,4 0,0 - -	-
+CH	43	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	43	3	 blobs plants mapped		glog ** You can't place a beacon there!	-1729356487
+C	44	1	mage.WarpBeacon MAGE - 2,4 2,4 - -	-
+CH	44	1	Hero@50:20/20:true:ALLY:1.0:WarpBeaconTracker:0.0	50	100.0	-	-	-
+CL	44	1	 blobs plants mapped		operate 50	-1848531080
+C	44	2	mage.WarpBeacon MAGE - 2,4 2,4 - -	-
+CH	44	2	Hero@50:20/20:true:ALLY:1.0:WarpBeaconTracker:0.0	50	100.0	-	-	-
+CL	44	2	 blobs plants mapped		operate 50	-1271745833
+C	44	3	mage.WarpBeacon MAGE - 2,4 2,4 - -	-
+CH	44	3	Hero@50:20/20:true:ALLY:1.0:WarpBeaconTracker:0.0	50	100.0	-	-	-
+CL	44	3	 blobs plants mapped		operate 50	-1712606905
+C	45	1	rogue.SmokeBomb ROGUE - 2,4 6,4 3,4:20:20:EH/3,3:20:20:A/7,7:20:20:E -	51:20:20:EH,39:20:20:A,91:20:20:E
+CH	45	1	Hero@54:20/20:true:ALLY:1.0:-	54	50.0	-	-	-
+CC	45	1	Rat@51:20/20:true:ENEMY:0.0:Blindness:5.0
+CC	45	1	Rat@39:20/20:true:ALLY:0.0:-
+CC	45	1	Rat@91:20/20:true:ENEMY:0.0:-
+CL	45	1	 blobs plants mapped			-1331535555
+C	45	2	rogue.SmokeBomb ROGUE - 2,4 6,4 3,4:20:20:EH/3,3:20:20:A/7,7:20:20:E -	51:20:20:EH,39:20:20:A,91:20:20:E
+CH	45	2	Hero@54:20/20:true:ALLY:1.0:-	54	50.0	-	-	-
+CC	45	2	Rat@51:20/20:true:ENEMY:0.0:Blindness:5.0
+CC	45	2	Rat@39:20/20:true:ALLY:0.0:-
+CC	45	2	Rat@91:20/20:true:ENEMY:0.0:-
+CL	45	2	 blobs plants mapped			1737500455
+C	45	3	rogue.SmokeBomb ROGUE - 2,4 6,4 3,4:20:20:EH/3,3:20:20:A/7,7:20:20:E -	51:20:20:EH,39:20:20:A,91:20:20:E
+CH	45	3	Hero@54:20/20:true:ALLY:1.0:-	54	50.0	-	-	-
+CC	45	3	Rat@51:20/20:true:ENEMY:0.0:Blindness:5.0
+CC	45	3	Rat@39:20/20:true:ALLY:0.0:-
+CC	45	3	Rat@91:20/20:true:ENEMY:0.0:-
+CL	45	3	 blobs plants mapped			-1379178892
+C	46	1	rogue.SmokeBomb ROGUE HASTY_RETREAT=2,BODY_REPLACEMENT=2 2,4 6,4 3,4:20:20:EH/3,3:20:20:A -	51:20:20:EH,39:20:20:A
+CH	46	1	Hero@54:20/20:true:ALLY:1.0:Haste:2.67;Invisibility:2.67	54	50.0	-	-	-
+CC	46	1	Rat@51:20/20:true:ENEMY:0.0:Blindness:5.0
+CC	46	1	Rat@39:20/20:true:ALLY:0.0:-
+CL	46	1	 blobs plants mapped	NinjaLog@50:40/40:true:ALLY:0.0:-:false		1502507341
+C	46	2	rogue.SmokeBomb ROGUE HASTY_RETREAT=2,BODY_REPLACEMENT=2 2,4 6,4 3,4:20:20:EH/3,3:20:20:A -	51:20:20:EH,39:20:20:A
+CH	46	2	Hero@54:20/20:true:ALLY:1.0:Haste:2.67;Invisibility:2.67	54	50.0	-	-	-
+CC	46	2	Rat@51:20/20:true:ENEMY:0.0:Blindness:5.0
+CC	46	2	Rat@39:20/20:true:ALLY:0.0:-
+CL	46	2	 blobs plants mapped	NinjaLog@50:40/40:true:ALLY:0.0:-:false		667870163
+C	46	3	rogue.SmokeBomb ROGUE HASTY_RETREAT=2,BODY_REPLACEMENT=2 2,4 6,4 3,4:20:20:EH/3,3:20:20:A -	51:20:20:EH,39:20:20:A
+CH	46	3	Hero@54:20/20:true:ALLY:1.0:Haste:2.67;Invisibility:2.67	54	50.0	-	-	-
+CC	46	3	Rat@51:20/20:true:ENEMY:0.0:Blindness:5.0
+CC	46	3	Rat@39:20/20:true:ALLY:0.0:-
+CL	46	3	 blobs plants mapped	NinjaLog@50:40/40:true:ALLY:0.0:-:false		1894307069
+C	47	1	rogue.SmokeBomb ROGUE SHADOW_STEP=2 2,4 6,4 3,4:20:20:EH invis	51:20:20:EH
+CH	47	1	Hero@54:20/20:true:ALLY:0.0:-	54	64.72	-	-	-
+CC	47	1	Rat@51:20/20:true:ENEMY:0.0:-
+CL	47	1	 blobs plants mapped			-1760945267
+C	47	2	rogue.SmokeBomb ROGUE SHADOW_STEP=2 2,4 6,4 3,4:20:20:EH invis	51:20:20:EH
+CH	47	2	Hero@54:20/20:true:ALLY:0.0:-	54	64.72	-	-	-
+CC	47	2	Rat@51:20/20:true:ENEMY:0.0:-
+CL	47	2	 blobs plants mapped			-1930520927
+C	47	3	rogue.SmokeBomb ROGUE SHADOW_STEP=2 2,4 6,4 3,4:20:20:EH invis	51:20:20:EH
+CH	47	3	Hero@54:20/20:true:ALLY:0.0:-	54	64.72	-	-	-
+CC	47	3	Rat@51:20/20:true:ENEMY:0.0:-
+CL	47	3	 blobs plants mapped			-473464154
+C	48	1	rogue.SmokeBomb ROGUE - 2,4 9,4 - -	-
+CH	48	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	48	1	 blobs plants mapped		glog ** You can only jump to an empty location in your field of view.	-1378970780
+C	48	2	rogue.SmokeBomb ROGUE - 2,4 9,4 - -	-
+CH	48	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	48	2	 blobs plants mapped		glog ** You can only jump to an empty location in your field of view.	1952647405
+C	48	3	rogue.SmokeBomb ROGUE - 2,4 9,4 - -	-
+CH	48	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	48	3	 blobs plants mapped		glog ** You can only jump to an empty location in your field of view.	-1425985514
+C	49	1	rogue.SmokeBomb ROGUE - 2,4 6,4 - rooted	-
+CH	49	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	49	1	 blobs plants mapped			2132230103
+C	49	2	rogue.SmokeBomb ROGUE - 2,4 6,4 - rooted	-
+CH	49	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	49	2	 blobs plants mapped			-983390256
+C	49	3	rogue.SmokeBomb ROGUE - 2,4 6,4 - rooted	-
+CH	49	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	49	3	 blobs plants mapped			-1383261856
+C	50	1	rogue.DeathMark ROGUE - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	50	1	Hero@50:20/20:true:ALLY:0.0:-	50	75.0	-	-	-
+CC	50	1	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	50	1	 blobs plants mapped		zap 53	-1224333337
+C	50	2	rogue.DeathMark ROGUE - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	50	2	Hero@50:20/20:true:ALLY:0.0:-	50	75.0	-	-	-
+CC	50	2	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	50	2	 blobs plants mapped		zap 53	-471634964
+C	50	3	rogue.DeathMark ROGUE - 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	50	3	Hero@50:20/20:true:ALLY:0.0:-	50	75.0	-	-	-
+CC	50	3	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	50	3	 blobs plants mapped		zap 53	619080095
+C	51	1	rogue.DeathMark ROGUE DOUBLE_MARK=2 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	51	1	Hero@50:20/20:true:ALLY:0.0:DoubleMarkTracker:0.01	50	75.0	-	-	-
+CC	51	1	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	51	1	 blobs plants mapped		zap 53	372572356
+C	51	2	rogue.DeathMark ROGUE DOUBLE_MARK=2 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	51	2	Hero@50:20/20:true:ALLY:0.0:DoubleMarkTracker:0.01	50	75.0	-	-	-
+CC	51	2	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	51	2	 blobs plants mapped		zap 53	-1921895716
+C	51	3	rogue.DeathMark ROGUE DOUBLE_MARK=2 2,4 5,4 5,4:20:20:E -	53:20:20:E
+CH	51	3	Hero@50:20/20:true:ALLY:0.0:DoubleMarkTracker:0.01	50	75.0	-	-	-
+CC	51	3	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	51	3	 blobs plants mapped		zap 53	-1265802660
+C	52	1	rogue.DeathMark ROGUE DOUBLE_MARK=2 2,4 5,4 5,4:20:20:E dm	53:20:20:E
+CH	52	1	Hero@50:20/20:true:ALLY:0.0:-	50	87.50378	-	-	-
+CC	52	1	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	52	1	 blobs plants mapped		zap 53	2057482794
+C	52	2	rogue.DeathMark ROGUE DOUBLE_MARK=2 2,4 5,4 5,4:20:20:E dm	53:20:20:E
+CH	52	2	Hero@50:20/20:true:ALLY:0.0:-	50	87.50378	-	-	-
+CC	52	2	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	52	2	 blobs plants mapped		zap 53	263400027
+C	52	3	rogue.DeathMark ROGUE DOUBLE_MARK=2 2,4 5,4 5,4:20:20:E dm	53:20:20:E
+CH	52	3	Hero@50:20/20:true:ALLY:0.0:-	50	87.50378	-	-	-
+CC	52	3	Rat@53:20/20:true:ENEMY:0.0:DeathMarkTracker:5.0
+CL	52	3	 blobs plants mapped		zap 53	853866952
+C	53	1	rogue.DeathMark ROGUE - 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	53	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	53	1	Rat@53:20/20:true:ALLY:0.0:-
+CL	53	1	 blobs plants mapped		glog ** You can only mark enemies	-1061105179
+C	53	2	rogue.DeathMark ROGUE - 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	53	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	53	2	Rat@53:20/20:true:ALLY:0.0:-
+CL	53	2	 blobs plants mapped		glog ** You can only mark enemies	-1963508538
+C	53	3	rogue.DeathMark ROGUE - 2,4 5,4 5,4:20:20:A -	53:20:20:A
+CH	53	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CC	53	3	Rat@53:20/20:true:ALLY:0.0:-
+CL	53	3	 blobs plants mapped		glog ** You can only mark enemies	1642895475
+C	54	1	rogue.ShadowClone ROGUE - 2,4 null - scene	-
+CH	54	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CL	54	1	 blobs plants mapped	ShadowAlly@61:80/80:true:ALLY:0.0:-:true		553816247
+C	54	2	rogue.ShadowClone ROGUE - 2,4 null - scene	-
+CH	54	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CL	54	2	 blobs plants mapped	ShadowAlly@61:80/80:true:ALLY:0.0:-:true		1286132014
+C	54	3	rogue.ShadowClone ROGUE - 2,4 null - scene	-
+CH	54	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CL	54	3	 blobs plants mapped	ShadowAlly@51:80/80:true:ALLY:0.0:-:true		-1519470768
+C	55	1	rogue.ShadowClone ROGUE PERFECT_COPY=2 2,4 null 3,4:20:20:E scene,lvl=6	51:20:20:E
+CH	55	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	55	1	Rat@51:20/20:true:ENEMY:0.0:-
+CL	55	1	 blobs plants mapped	ShadowAlly@39:89/89:true:ALLY:0.0:-:true		1375058354
+C	55	2	rogue.ShadowClone ROGUE PERFECT_COPY=2 2,4 null 3,4:20:20:E scene,lvl=6	51:20:20:E
+CH	55	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	55	2	Rat@51:20/20:true:ENEMY:0.0:-
+CL	55	2	 blobs plants mapped	ShadowAlly@62:89/89:true:ALLY:0.0:-:true		-1967438932
+C	55	3	rogue.ShadowClone ROGUE PERFECT_COPY=2 2,4 null 3,4:20:20:E scene,lvl=6	51:20:20:E
+CH	55	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	55	3	Rat@51:20/20:true:ENEMY:0.0:-
+CL	55	3	 blobs plants mapped	ShadowAlly@37:89/89:true:ALLY:0.0:-:true		601645910
+C	56	1	rogue.ShadowClone ROGUE - 1,1 null 2,1:20:20:E/1,2:20:20:E/2,2:20:20:E scene	14:20:20:E,25:20:20:E,26:20:20:E
+CH	56	1	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-	-	-
+CC	56	1	Rat@14:20/20:true:ENEMY:0.0:-
+CC	56	1	Rat@25:20/20:true:ENEMY:0.0:-
+CC	56	1	Rat@26:20/20:true:ENEMY:0.0:-
+CL	56	1	 blobs plants mapped		glog ** There is no free space near you.	2037072963
+C	56	2	rogue.ShadowClone ROGUE - 1,1 null 2,1:20:20:E/1,2:20:20:E/2,2:20:20:E scene	14:20:20:E,25:20:20:E,26:20:20:E
+CH	56	2	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-	-	-
+CC	56	2	Rat@14:20/20:true:ENEMY:0.0:-
+CC	56	2	Rat@25:20/20:true:ENEMY:0.0:-
+CC	56	2	Rat@26:20/20:true:ENEMY:0.0:-
+CL	56	2	 blobs plants mapped		glog ** There is no free space near you.	-276135959
+C	56	3	rogue.ShadowClone ROGUE - 1,1 null 2,1:20:20:E/1,2:20:20:E/2,2:20:20:E scene	14:20:20:E,25:20:20:E,26:20:20:E
+CH	56	3	Hero@13:20/20:true:ALLY:0.0:-	13	100.0	-	-	-
+CC	56	3	Rat@14:20/20:true:ENEMY:0.0:-
+CC	56	3	Rat@25:20/20:true:ENEMY:0.0:-
+CC	56	3	Rat@26:20/20:true:ENEMY:0.0:-
+CL	56	3	 blobs plants mapped		glog ** There is no free space near you.	-1781813091
+C	57	1	rogue.DeathMark ROGUE - 2,4 5,4 - -	-
+CH	57	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	57	1	 blobs plants mapped		glog ** There's nothing to target there!	-1691292856
+C	57	2	rogue.DeathMark ROGUE - 2,4 5,4 - -	-
+CH	57	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	57	2	 blobs plants mapped		glog ** There's nothing to target there!	-2069430918
+C	57	3	rogue.DeathMark ROGUE - 2,4 5,4 - -	-
+CH	57	3	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	-	-	-
+CL	57	3	 blobs plants mapped		glog ** There's nothing to target there!	-153500748
+C	58	1	warrior.HeroicLeap WARRIOR BODY_SLAM=3 2,4 6,4 7,4:40:40:E/6,3:40:40:E/5,5:40:40:E armor=Mail:1,str=16	55:40:40:E,42:40:40:E,65:40:40:E
+CH	58	1	Hero@54:20/20:true:ALLY:1.0:-	54	65.0	-	-	-
+CC	58	1	Rat@55:31/40:true:ENEMY:0.0:-
+CC	58	1	Rat@42:26/40:true:ENEMY:0.0:-
+CC	58	1	Rat@65:31/40:true:ENEMY:0.0:-
+CL	58	1	 blobs plants mapped		jump 50>54	-474320560
+C	58	2	warrior.HeroicLeap WARRIOR BODY_SLAM=3 2,4 6,4 7,4:40:40:E/6,3:40:40:E/5,5:40:40:E armor=Mail:1,str=16	55:40:40:E,42:40:40:E,65:40:40:E
+CH	58	2	Hero@54:20/20:true:ALLY:1.0:-	54	65.0	-	-	-
+CC	58	2	Rat@55:29/40:true:ENEMY:0.0:-
+CC	58	2	Rat@42:30/40:true:ENEMY:0.0:-
+CC	58	2	Rat@65:30/40:true:ENEMY:0.0:-
+CL	58	2	 blobs plants mapped		jump 50>54	1803324603
+C	58	3	warrior.HeroicLeap WARRIOR BODY_SLAM=3 2,4 6,4 7,4:40:40:E/6,3:40:40:E/5,5:40:40:E armor=Mail:1,str=16	55:40:40:E,42:40:40:E,65:40:40:E
+CH	58	3	Hero@54:20/20:true:ALLY:1.0:-	54	65.0	-	-	-
+CC	58	3	Rat@55:29/40:true:ENEMY:0.0:-
+CC	58	3	Rat@42:28/40:true:ENEMY:0.0:-
+CC	58	3	Rat@65:31/40:true:ENEMY:0.0:-
+CL	58	3	 blobs plants mapped		jump 50>54	-97957373
+C	59	1	warrior.HeroicLeap WARRIOR BODY_SLAM=1,IMPACT_WAVE=1 2,4 5,4 6,4:40:40:E armor=Scale:2,str=16	54:40:40:E
+CH	59	1	Hero@53:20/20:true:ALLY:1.0:-	53	65.0	-	-	Rat@54>56
+CC	59	1	Rat@56:34/40:true:ENEMY:0.0:Paralysis:2.0
+CL	59	1	56=6 blobs plants mapped		jump 50>53	-60167588
+C	59	2	warrior.HeroicLeap WARRIOR BODY_SLAM=1,IMPACT_WAVE=1 2,4 5,4 6,4:40:40:E armor=Scale:2,str=16	54:40:40:E
+CH	59	2	Hero@53:20/20:true:ALLY:1.0:-	53	65.0	-	-	Rat@54>56
+CC	59	2	Rat@56:33/40:true:ENEMY:0.0:Paralysis:2.0
+CL	59	2	56=6 blobs plants mapped		jump 50>53	613210602
+C	59	3	warrior.HeroicLeap WARRIOR BODY_SLAM=1,IMPACT_WAVE=1 2,4 5,4 6,4:40:40:E armor=Scale:2,str=16	54:40:40:E
+CH	59	3	Hero@53:20/20:true:ALLY:1.0:-	53	65.0	-	-	Rat@54>56
+CC	59	3	Rat@56:31/40:true:ENEMY:0.0:Paralysis:2.0
+CL	59	3	56=6 blobs plants mapped		jump 50>53	36282941
+C	60	1	mage.ElementalBlast MAGE ELEMENTAL_POWER=1 2,4 null 4,4:30:30:E/2,7:30:30:E/5,6:30:30:E staff=BlastWave	52:30:30:E,86:30:30:E,77:30:30:E
+CH	60	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>55,Rat@86>98,Rat@77>91
+CC	60	1	Rat@55:13/30:true:ENEMY:0.0:-
+CC	60	1	Rat@98:15/30:true:ENEMY:0.0:Paralysis:1.5
+CC	60	1	Rat@91:12/30:true:ENEMY:0.0:Paralysis:2.0
+CL	60	1	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	-254290227
+C	60	2	mage.ElementalBlast MAGE ELEMENTAL_POWER=1 2,4 null 4,4:30:30:E/2,7:30:30:E/5,6:30:30:E staff=BlastWave	52:30:30:E,86:30:30:E,77:30:30:E
+CH	60	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>55,Rat@86>98,Rat@77>91
+CC	60	2	Rat@55:15/30:true:ENEMY:0.0:-
+CC	60	2	Rat@98:14/30:true:ENEMY:0.0:Paralysis:1.5
+CC	60	2	Rat@91:14/30:true:ENEMY:0.0:Paralysis:2.0
+CL	60	2	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	995385119
+C	60	3	mage.ElementalBlast MAGE ELEMENTAL_POWER=1 2,4 null 4,4:30:30:E/2,7:30:30:E/5,6:30:30:E staff=BlastWave	52:30:30:E,86:30:30:E,77:30:30:E
+CH	60	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>55,Rat@86>98,Rat@77>91
+CC	60	3	Rat@55:13/30:true:ENEMY:0.0:-
+CC	60	3	Rat@98:11/30:true:ENEMY:0.0:Paralysis:1.5
+CC	60	3	Rat@91:12/30:true:ENEMY:0.0:Paralysis:2.0
+CL	60	3	 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	655383407
+C	61	1	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:E/2,7:30:30:E/3,5:30:30:E staff=BlastWave	52:30:30:E,86:30:30:E,63:30:30:E
+CH	61	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>56,Rat@86>98,Rat@63>102
+CC	61	1	Rat@56:6/30:true:ENEMY:0.0:Paralysis:3.0
+CC	61	1	Rat@98:7/30:true:ENEMY:0.0:Paralysis:1.5
+CC	61	1	Rat@102:4/30:true:ENEMY:0.0:Paralysis:2.5
+CL	61	1	56=6 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	-1252493880
+C	61	2	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:E/2,7:30:30:E/3,5:30:30:E staff=BlastWave	52:30:30:E,86:30:30:E,63:30:30:E
+CH	61	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>56,Rat@86>98,Rat@63>102
+CC	61	2	Rat@56:7/30:true:ENEMY:0.0:Paralysis:3.0
+CC	61	2	Rat@98:8/30:true:ENEMY:0.0:Paralysis:1.5
+CC	61	2	Rat@102:3/30:true:ENEMY:0.0:Paralysis:2.5
+CL	61	2	56=6 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	1945235913
+C	61	3	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:E/2,7:30:30:E/3,5:30:30:E staff=BlastWave	52:30:30:E,86:30:30:E,63:30:30:E
+CH	61	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	Rat@52>56,Rat@86>98,Rat@63>102
+CC	61	3	Rat@56:4/30:true:ENEMY:0.0:Paralysis:3.0
+CC	61	3	Rat@98:11/30:true:ENEMY:0.0:Paralysis:1.5
+CC	61	3	Rat@102:3/30:true:ENEMY:0.0:Paralysis:2.5
+CL	61	3	56=6 blobs plants mapped		missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105|missile 105 cb|operate 50	-1338005010
+C	62	1	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=MagicMissile:2:c	54:40:40:E
+CH	62	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:1:0.0	-	-
+CC	62	1	Rat@54:40/40:true:ENEMY:0.0:-
+CL	62	1	 blobs Regrowth:60:54=60, plants mapped		zap 54|missile 8 cb|delayer|actor|zap 54|missile 8 cb|delayer	-1076504703
+C	62	2	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=MagicMissile:2:c	54:40:40:E
+CH	62	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:1:0.0	-	-
+CC	62	2	Rat@54:40/40:true:ENEMY:0.0:-
+CL	62	2	54=2 blobs plants 54=Sungrass mapped		zap 54|missile 8 cb|delayer|actor|zap 54|missile 8 cb|delayer	733891922
+C	62	3	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=MagicMissile:2:c	54:40:40:E
+CH	62	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:1:0.0	-	-
+CC	62	3	Rat@54:16/40:true:ENEMY:0.0:-
+CL	62	3	 blobs plants mapped		zap 54|missile 8 cb|delayer|actor|zap 54|missile 8 cb|delayer	-899063358
+C	63	1	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=Frost:1:c,wand=MagicMissile:1	54:40:40:E
+CH	63	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfFrost:0:0.0,WandOfMagicMissile:0:0.0	-	Rat@54>76
+CC	63	1	Rat@76:31/40:true:ENEMY:0.0:-
+CL	63	1	28=29,31=29,41=29,42=29,43=29,53=29,54=29,55=29,64=29,65=29,66=29,67=29 blobs ToxicGas:500:54=500, plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 8 cb|delayer|actor|zap 54|missile 8 cb|delayer	-1209841362
+C	63	2	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=Frost:1:c,wand=MagicMissile:1	54:40:40:E
+CH	63	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfFrost:0:0.0,WandOfMagicMissile:0:0.0	-	Rat@54>78
+CC	63	2	Rat@78:25/40:true:ENEMY:0.0:-
+CL	63	2	28=29,30=29,31=29,41=29,42=29,43=29,52=29,53=29,54=29,55=29,64=29,65=29,66=29,67=29,79=29 blobs plants mapped		zap 54|missile 8 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 8 cb|delayer	-1629050462
+C	63	3	mage.WildMagic MAGE - 2,4 6,4 6,4:40:40:E wand=Frost:1:c,wand=MagicMissile:1	54:40:40:E
+CH	63	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfFrost:0:0.0,WandOfMagicMissile:0:0.0	-	-
+CC	63	3	Rat@54:31/40:true:ENEMY:0.0:Hex:6.0
+CL	63	3	 blobs plants mapped		zap 54|missile 7 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|delayer	813790161
+C	64	1	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:U/3,6:30:30:E staff=Transfusion	52:30:30:U,75:30:30:E
+CH	64	1	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	64	1	Wraith@52:1/30:true:ENEMY:0.0:-
+CC	64	1	Rat@75:30/30:true:ENEMY:0.0:Charm:7.5
+CL	64	1	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113 cb|operate 50	947208093
+C	64	2	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:U/3,6:30:30:E staff=Transfusion	52:30:30:U,75:30:30:E
+CH	64	2	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	64	2	Wraith@52:7/30:true:ENEMY:0.0:-
+CC	64	2	Rat@75:30/30:true:ENEMY:0.0:Charm:7.5
+CL	64	2	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113 cb|operate 50	-1422600530
+C	64	3	mage.ElementalBlast MAGE ELEMENTAL_POWER=2 2,4 null 4,4:30:30:U/3,6:30:30:E staff=Transfusion	52:30:30:U,75:30:30:E
+CH	64	3	Hero@50:20/20:true:ALLY:1.0:-	50	65.0	-	-	-
+CC	64	3	Wraith@52:0/30:false:ENEMY:0.0:-
+CC	64	3	Rat@75:30/30:true:ENEMY:0.0:Charm:7.5
+CL	64	3	 blobs plants mapped		missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113|missile 113 cb|operate 50	-1337841318
+C	65	1	mage.WildMagic MAGE FIRE_EVERYTHING=1 2,4 6,4 6,4:80:80:E wand=MagicMissile:3,wand=Frost:3	54:80:80:E
+CH	65	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:2:0.0,WandOfFrost:1:0.5	-	-
+CC	65	1	Rat@54:58/80:true:ENEMY:0.0:Chill:6.0
+CL	65	1	 blobs plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer	438449374
+C	65	2	mage.WildMagic MAGE FIRE_EVERYTHING=1 2,4 6,4 6,4:80:80:E wand=MagicMissile:3,wand=Frost:3	54:80:80:E
+CH	65	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:2:0.0,WandOfFrost:1:0.5	-	-
+CC	65	2	Rat@54:53/80:true:ENEMY:0.0:Chill:6.0
+CL	65	2	 blobs plants mapped		zap 54|missile 1 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 1 cb|delayer	962496375
+C	65	3	mage.WildMagic MAGE FIRE_EVERYTHING=1 2,4 6,4 6,4:80:80:E wand=MagicMissile:3,wand=Frost:3	54:80:80:E
+CH	65	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:1:0.5,WandOfFrost:2:0.0	-	-
+CC	65	3	Rat@54:56/80:true:ENEMY:0.0:Chill:4.0
+CL	65	3	 blobs plants mapped		zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 1 cb|delayer|actor|zap 54|missile 0 cb|delayer	1043059706
+C	66	1	mage.WildMagic MAGE FIRE_EVERYTHING=2 2,4 6,4 6,4:80:80:E wand=MagicMissile:4,wand=Lightning:3	54:80:80:E
+CH	66	1	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:2:0.5,WandOfLightning:1:0.5	-	-
+CC	66	1	Rat@54:43/80:true:ENEMY:0.0:-
+CL	66	1	 blobs plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|delayer|actor|zap 54|delayer|actor|zap 54|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer	-1171235106
+C	66	2	mage.WildMagic MAGE FIRE_EVERYTHING=2 2,4 6,4 6,4:80:80:E wand=MagicMissile:4,wand=Lightning:3	54:80:80:E
+CH	66	2	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:2:0.5,WandOfLightning:2:0.0	-	-
+CC	66	2	Rat@54:54/80:true:ENEMY:0.0:-
+CL	66	2	 blobs plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|delayer|actor|zap 54|missile 0 cb|delayer|actor|zap 54|delayer	411362179
+C	66	3	mage.WildMagic MAGE FIRE_EVERYTHING=2 2,4 6,4 6,4:80:80:E wand=MagicMissile:4,wand=Lightning:3	54:80:80:E
+CH	66	3	Hero@50:20/20:true:ALLY:1.0:-	50	75.0	WandOfMagicMissile:3:0.0,WandOfLightning:1:0.5	-	-
+CC	66	3	Rat@54:50/80:true:ENEMY:0.0:-
+CL	66	3	 blobs plants mapped		zap 54|missile 0 cb|delayer|actor|zap 54|delayer|actor|zap 54|delayer|actor|zap 54|delayer|actor|zap 54|missile 0 cb|delayer	1486797354
+TE	-	0	5.0,3.5,1.5,0.25,9 9:1:true:20 false:9:1 19.0,19.0,19.0,19.0,19.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 9\nHits Left: -4	
+TE	-	2	5.0,3.5,1.5,0.25,9 9:1:true:20 false:9:1 19.0,19.0,19.0,19.0,19.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 9\nHits Left: -4	
+TE	SHRUG_IT_OFF=1	0	4.0,2.8,1.2,0.2,9 9:1:true:20 false:9:1 19.0,19.0,19.0,19.0,19.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 9\nHits Left: -4	
+TE	SHRUG_IT_OFF=1	2	4.0,2.8,1.2,0.2,9 9:1:true:20 false:9:1 19.0,19.0,19.0,19.0,19.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 9\nHits Left: -4	
+TE	SHRUG_IT_OFF=4	0	2.048,1.4336001,0.6144,0.102400005,9 9:1:true:20 false:9:1 19.0,19.0,19.0,19.0,19.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 9\nHits Left: -4	
+TE	SHRUG_IT_OFF=4	2	2.048,1.4336001,0.6144,0.102400005,9 9:1:true:20 false:9:1 19.0,19.0,19.0,19.0,19.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 9\nHits Left: -4	
+TE	SUSTAINED_RETRIBUTION=2	0	5.0,3.5,1.5,0.25,9 3:3:true:20 false:3:3 13.0,13.0,13.0,13.0,13.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 3\nHits Left: -2	
+TE	SUSTAINED_RETRIBUTION=2	2	5.0,3.5,1.5,0.25,9 3:3:true:20 false:3:3 13.0,13.0,13.0,13.0,13.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 3\nHits Left: -2	
+TE	SUSTAINED_RETRIBUTION=3,EVEN_THE_ODDS=2	0	5.0,3.5,1.5,0.25,9 3:4:true:20 false:3:4 13.0,13.0,13.0,13.0,13.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 3\nHits Left: -1	
+TE	SUSTAINED_RETRIBUTION=3,EVEN_THE_ODDS=2	2	5.0,3.5,1.5,0.25,9 3:4:true:20 false:3:4 13.0,13.0,13.0,13.0,13.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 3\nHits Left: -1	
+TE	EVEN_THE_ODDS=4,SHRUG_IT_OFF=2	0	3.2000003,2.2400002,0.96000004,0.16000001,9 9:1:true:20 false:9:1 19.0,19.0,19.0,19.0,19.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 9\nHits Left: -4	
+TE	EVEN_THE_ODDS=4,SHRUG_IT_OFF=2	2	3.2000003,2.2400002,0.96000004,0.16000001,9 12:1:true:20 false:12:1 22.0,22.0,22.0,22.0,22.0,true 4.0	The Warrior is now dealing bonus damage based on the damage he endured.\n\nBonus Damage: 12\nHits Left: -4	
+TD	-	true:57	Rat@53:0/20:true:ENEMY:0.0:DeathMarkTracker:5.0,Rat@54:20/20:true:ENEMY:0.0:-,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:-,true	Rat@53:0/20:false:ENEMY:0.0:-,Rat@54:20/20:true:ENEMY:0.0:-,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:-,	Hero@50:20/20:true:ALLY:0.0:-	16		1507693739
+TD	FEAR_THE_REAPER=1	true:57	Rat@53:0/20:true:ENEMY:0.0:DeathMarkTracker:5.0;Cripple:5.0,Rat@54:20/20:true:ENEMY:0.0:-,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:-,true	Rat@53:0/20:false:ENEMY:0.0:-,Rat@54:20/20:true:ENEMY:0.0:-,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:-,	Hero@50:20/20:true:ALLY:0.0:-	16		1672905985
+TD	FEAR_THE_REAPER=2,DEATHLY_DURABILITY=1	true:57	Rat@53:0/20:true:ENEMY:0.0:DeathMarkTracker:5.0;Terror:5.0;Cripple:5.0,Rat@54:20/20:true:ENEMY:0.0:-,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:-,true	Rat@53:0/20:false:ENEMY:0.0:-,Rat@54:20/20:true:ENEMY:0.0:-,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:-,	Hero@50:20/20:true:ALLY:0.0:Barrier:0.0:s2	16		1304927005
+TD	FEAR_THE_REAPER=3,DEATHLY_DURABILITY=2	true:57	Rat@53:0/20:true:ENEMY:0.0:DeathMarkTracker:5.0;Terror:5.0;Cripple:5.0,Rat@54:20/20:true:ENEMY:0.0:Cripple:5.0,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:Cripple:5.0,true	Rat@53:0/20:false:ENEMY:0.0:-,Rat@54:20/20:true:ENEMY:0.0:Cripple:5.0,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:Cripple:5.0,	Hero@50:20/20:true:ALLY:0.0:Barrier:0.0:s4	16		2021792258
+TD	FEAR_THE_REAPER=4,DEATHLY_DURABILITY=3	true:57	Rat@53:0/20:true:ENEMY:0.0:DeathMarkTracker:5.0;Terror:5.0;Cripple:5.0,Rat@54:20/20:true:ENEMY:0.0:Terror:5.0;Cripple:5.0,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:Terror:5.0;Cripple:5.0,true	Rat@53:0/20:false:ENEMY:0.0:-,Rat@54:20/20:true:ENEMY:0.0:Terror:5.0;Cripple:5.0,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:Terror:5.0;Cripple:5.0,	Hero@50:20/20:true:ALLY:0.0:Barrier:0.0:s6	16		297848620
+TD	DEATHLY_DURABILITY=3	true:57	Rat@53:0/20:true:ENEMY:0.0:DeathMarkTracker:5.0,Rat@54:20/20:true:ENEMY:0.0:-,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:-,true	Rat@53:0/20:false:ENEMY:0.0:-,Rat@54:20/20:true:ENEMY:0.0:-,Rat@65:20/20:true:ALLY:0.0:-,Rat@57:20/20:true:ENEMY:0.0:-,Rat@90:20/20:true:ENEMY:0.0:-,	Hero@50:20/20:true:ALLY:0.0:Barrier:0.0:s6	16		-1122397789
+TDD	0	Rat@53:0/20:false:ENEMY:0.0:-	false	Hero@50:20/20:true:ALLY:0.0:-		1144755503
+TDD	1	Rat@53:0/20:false:ENEMY:0.0:-	false	Hero@50:20/20:true:ALLY:0.0:Barrier:0.0:s3		-1349053718
+TDD	2	Rat@53:0/20:false:ENEMY:0.0:-	false	Hero@50:20/20:true:ALLY:0.0:Barrier:0.0:s5		686913717
+TDD	3	Rat@53:0/20:false:ENEMY:0.0:-	false	Hero@50:20/20:true:ALLY:0.0:Barrier:0.0:s8		1404717378
+TR	SLEEPING	0	3/4	25	2	7	Sleeping	ratmogrified sewer snake	ENEMY	2,1,3,2,3,1,0,0,0,10,1.0	-1730492959
+TRB	SLEEPING	0	false	ENEMY	25	2	Snake	3/4	53	Sleeping	6.0
+TR	SLEEPING	2	3/4	25	2	7	Sleeping	ratmogrified sewer snake	ENEMY	1,0,2,1,1,2,0,0,0,10,1.0	-1070708707
+TRB	SLEEPING	2	false	ENEMY	25	2	Snake	3/4	53	Sleeping	6.0
+TR	SLEEPING	4	3/4	25	2	7	Sleeping	ratmogrified sewer snake	ENEMY	1,1,1,2,1,2,0,0,0,10,1.0	-1041480598
+TRB	SLEEPING	4	false	ENEMY	25	2	Snake	3/4	53	Sleeping	6.0
+TR	HUNTING	0	3/4	25	2	7	Hunting	ratmogrified sewer snake	ENEMY	2,2,3,1,2,2,0,0,0,10,1.0	1817914855
+TRB	HUNTING	0	false	ENEMY	25	2	Snake	3/4	53	Hunting	6.0
+TR	HUNTING	2	3/4	25	2	7	Hunting	ratmogrified sewer snake	ENEMY	1,1,2,1,0,1,0,0,0,10,1.0	1770464162
+TRB	HUNTING	2	false	ENEMY	25	2	Snake	3/4	53	Hunting	6.0
+TR	HUNTING	4	3/4	25	2	7	Hunting	ratmogrified sewer snake	ENEMY	1,1,1,1,1,0,0,0,0,10,1.0	712886644
+TRB	HUNTING	4	false	ENEMY	25	2	Snake	3/4	53	Hunting	6.0
+TR	WANDERING	0	3/4	25	2	7	Wandering	ratmogrified sewer snake	ENEMY	3,4,1,4,4,3,0,0,0,10,1.0	-384652127
+TRB	WANDERING	0	false	ENEMY	25	2	Snake	3/4	53	Wandering	6.0
+TR	WANDERING	2	3/4	25	2	7	Wandering	ratmogrified sewer snake	ENEMY	1,2,1,2,3,1,0,0,0,10,1.0	370460301
+TRB	WANDERING	2	false	ENEMY	25	2	Snake	3/4	53	Wandering	6.0
+TR	WANDERING	4	3/4	25	2	7	Wandering	ratmogrified sewer snake	ENEMY	1,1,2,1,2,2,0,0,0,10,1.0	-1125330905
+TRB	WANDERING	4	false	ENEMY	25	2	Snake	3/4	53	Wandering	6.0
+TRA	0	true	TransmogRat@54:12/15:true:ENEMY:1.0:-	true		5.0		-968899452
+TRA	1	true	TransmogRat@54:0/15:false:ENEMY:0.0:-	false	Snake@54:12/4:true:ENEMY:0.0:-:false	0.0	erase	-1709299793
+TRM	0	false	ENEMY	1.0	TransmogRat@55:12/15:true:ENEMY:5.0:-	55	false	ENEMY	6.0	-	ENEMY	1346746417
+TRM	1	true	ALLY	Infinity	TransmogRat@55:12/15:true:ALLY:5.0:-	55	true	ALLY	6.0	Enthralled:0.0	ALLY	1456202707
+TN	0	0/0	ALLY	0	0,0,0,0,0,0,	1112060272
+TN	1	20/20	ALLY	0	3,3,1,1,3,3,	222856237
+TN	2	40/40	ALLY	0	5,3,2,4,3,3,	1607056472
+TN	3	60/60	ALLY	0	4,8,6,4,6,8,	-480450060
+TS	-	1	80/80	5	12,11,12,13,17,0,0,0,0,0,	2.0,1.0	false,10,true	80/80:5	470598621
+TS	-	12	80/80	16	12,18,16,14,13,0,0,0,0,0,	2.0,1.0	false,21,true	80/80:16	-506485187
+TS	PERFECT_COPY=1	1	82/82	5	19,18,14,11,17,0,0,0,0,0,	2.0,1.0	false,10,true	82/82:5	1909608335
+TS	PERFECT_COPY=1	12	88/88	16	17,17,13,14,15,0,0,0,0,0,	2.0,1.0	false,21,true	88/88:16	-1728594261
+TS	PERFECT_COPY=3,SHADOW_BLADE=2,CLONED_ARMOR=2	1	86/86	5	16,15,17,10,19,0,0,0,0,0,	2.0,1.0	true,10,true	86/86:5	-1332047944
+TS	PERFECT_COPY=3,SHADOW_BLADE=2,CLONED_ARMOR=2	12	103/103	16	17,14,15,18,12,0,0,0,0,0,	2.0,1.0	true,21,true	103/103:16	-74149497
+TS	SHADOW_BLADE=4,CLONED_ARMOR=4	1	80/80	5	19,15,12,17,15,0,0,0,0,0,	2.0,1.0	false,10,true	80/80:5	996748684
+TS	SHADOW_BLADE=4,CLONED_ARMOR=4	12	80/80	16	15,18,19,13,20,0,0,0,0,0,	2.0,1.0	false,21,true	80/80:16	-1502264774
+TSS	1	0	1.0	1.0
+TSS	1	1	1.0	1.0
+TSS	2	0	2.0	1.0
+TSS	2	1	1.0	1.0
+TSS	3	0	2.0	1.0
+TSS	3	1	1.0	1.0
+TSW	SHADOW_BLADE=4,CLONED_ARMOR=4	Gauntlet:0:Blazing:Mail:1:Thorns	0.5 15,20,19,21,25, 2,1,2,1,1, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:Burning:0.0;Bleeding:0.0		890649537
+TSW	SHADOW_BLADE=4,CLONED_ARMOR=4	Glaive:1:-:Plate:0:Thorns	1.5 24,18,18,21,22, 0,4,1,3,4, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:Bleeding:0.0		494070036
+TSW	SHADOW_BLADE=4,CLONED_ARMOR=4	Scimitar:2:Blazing:Leather:3:-	0.8 17,22,24,21,20, 4,3,5,3,2, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:59/60:true:ENEMY:0.0:Burning:0.0		1029007758
+TSW	SHADOW_BLADE=4,CLONED_ARMOR=4	Sword:0:-:Cloth:0:-	1.0 22,22,20,18,19, 1,0,0,0,0, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:-		-144649326
+TSW	SHADOW_BLADE=2,CLONED_ARMOR=2	Gauntlet:0:Blazing:Mail:1:Thorns	0.5 20,17,21,21,24, 1,1,1,1,0, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:-		2066624687
+TSW	SHADOW_BLADE=2,CLONED_ARMOR=2	Glaive:1:-:Plate:0:Thorns	1.5 19,18,19,21,13, 0,0,0,0,1, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:-		-1375652419
+TSW	SHADOW_BLADE=2,CLONED_ARMOR=2	Scimitar:2:Blazing:Leather:3:-	0.8 21,21,22,18,15, 2,2,1,2,1, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:58/60:true:ENEMY:0.0:Burning:0.0		1124437570
+TSW	SHADOW_BLADE=2,CLONED_ARMOR=2	Sword:0:-:Cloth:0:-	1.0 17,16,17,20,15, 0,0,0,0,0, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:-		-987954637
+TSW	SHADOW_BLADE=1,CLONED_ARMOR=3	Gauntlet:0:Blazing:Mail:1:Thorns	0.5 18,19,17,18,15, 1,1,3,1,1, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:Bleeding:0.0		2132790309
+TSW	SHADOW_BLADE=1,CLONED_ARMOR=3	Glaive:1:-:Plate:0:Thorns	1.5 15,16,16,12,12, 0,3,1,2,2, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:-		1265463239
+TSW	SHADOW_BLADE=1,CLONED_ARMOR=3	Scimitar:2:Blazing:Leather:3:-	0.8 12,16,16,13,18, 1,3,2,3,1, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:-		-1149085919
+TSW	SHADOW_BLADE=1,CLONED_ARMOR=3	Sword:0:-:Cloth:0:-	1.0 16,18,20,15,16, 0,0,0,1,0, 10,10,10,10, 10,10,10,10,	ShadowAlly@53:80/80:true:ALLY:0.0:-	Rat@54:60/60:true:ENEMY:0.0:-		-1963533710
+TW	53	7	1	true
+WT	Warp Beacon	Your beacon is currently placed on floor 5.	teleport to beacon	clear beacon	cancel
+W	0	1	- 6,4 3 0 100 0 - 0	-
+WH	0	1	Hero@54:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	-	null:-1:-1:-1:false
+WL	0	1			1151823067
+W	0	2	- 6,4 3 0 100 0 - 0	-
+WH	0	2	Hero@54:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	-	null:-1:-1:-1:false
+WL	0	2			540290579
+W	1	1	- 6,4 3 0 100 0 - 1	-
+WH	1	1	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	false	-	-	null:-1:-1:-1:false
+WL	1	1			1063861384
+W	1	2	- 6,4 3 0 100 0 - 1	-
+WH	1	2	Hero@50:20/20:true:ALLY:0.0:-	50	100.0	false	-	-	null:-1:-1:-1:false
+WL	1	2			3354907
+W	2	1	- 6,4 3 0 100 0 - 2	-
+WH	2	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	100.0	true	-	-	null:-1:-1:-1:false
+WL	2	1			-2139413462
+W	2	2	- 6,4 3 0 100 0 - 2	-
+WH	2	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	100.0	true	-	-	null:-1:-1:-1:false
+WL	2	2			-95155606
+W	3	1	- 6,4 5 0 100 0 - 0	-
+WH	3	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	100.0	true	-	-	null:-1:-1:-1:false
+WL	3	1		glog ** You can't warp between depths!	-1295482838
+W	3	2	- 6,4 5 0 100 0 - 0	-
+WH	3	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	100.0	true	-	-	null:-1:-1:-1:false
+WL	3	2		glog ** You can't warp between depths!	-1333959895
+W	4	1	LONGRANGE_WARP=1 6,4 5 0 100 0 - 0	-
+WH	4	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	47.5	true	-	-	RETURN:5:0:54:true
+WL	4	1			-1974811097
+W	4	2	LONGRANGE_WARP=1 6,4 5 0 100 0 - 0	-
+WH	4	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	47.5	true	-	-	RETURN:5:0:54:true
+WL	4	2			1003562308
+W	5	1	LONGRANGE_WARP=1 6,4 5 0 50 0 - 0	-
+WH	5	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	50.0	true	-	-	null:-1:-1:-1:false
+WL	5	1		glog ** The armor does not have enough charge to use its special power!	1242412029
+W	5	2	LONGRANGE_WARP=1 6,4 5 0 50 0 - 0	-
+WH	5	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	50.0	true	-	-	null:-1:-1:-1:false
+WL	5	2		glog ** The armor does not have enough charge to use its special power!	-1497139043
+W	6	1	LONGRANGE_WARP=3,HEROIC_ENERGY=2 6,4 5 0 30 0 - 0	-
+WH	6	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	7.5237026	true	-	-	RETURN:5:0:54:true
+WL	6	1			1629829460
+W	6	2	LONGRANGE_WARP=3,HEROIC_ENERGY=2 6,4 5 0 30 0 - 0	-
+WH	6	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	7.5237026	true	-	-	RETURN:5:0:54:true
+WL	6	2			-1244855768
+W	7	1	LONGRANGE_WARP=2 6,4 1 0 40 0 - 0	-
+WH	7	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	40.0	true	-	-	null:-1:-1:-1:false
+WL	7	1		glog ** The armor does not have enough charge to use its special power!	-377517180
+W	7	2	LONGRANGE_WARP=2 6,4 1 0 40 0 - 0	-
+WH	7	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	40.0	true	-	-	null:-1:-1:-1:false
+WL	7	2		glog ** The armor does not have enough charge to use its special power!	-329956045
+W	8	1	- 6,4 3 0 20 0 - 0	-
+WH	8	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	20.0	true	-	-	null:-1:-1:-1:false
+WL	8	1		glog ** The armor does not have enough charge to use its special power!	1187620274
+W	8	2	- 6,4 3 0 20 0 - 0	-
+WH	8	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	20.0	true	-	-	null:-1:-1:-1:false
+WL	8	2		glog ** The armor does not have enough charge to use its special power!	1000438708
+W	9	1	- 6,4 3 1 100 0 - 0	-
+WH	9	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	65.0	true	-	-	RETURN:3:1:54:true
+WL	9	1			557416456
+W	9	2	- 6,4 3 1 100 0 - 0	-
+WH	9	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	65.0	true	-	-	RETURN:3:1:54:true
+WL	9	2			32273961
+W	10	1	- 6,4 3 0 100 0 6,4:20:20:E 0	54:20:20:E
+WH	10	1	Hero@54:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	Rat@54>65	null:-1:-1:-1:false
+WC	10	1	Rat@65:20/20:true:ENEMY:0.0:-
+WL	10	1		attack candidate 65	1496551205
+W	10	2	- 6,4 3 0 100 0 6,4:20:20:E 0	54:20:20:E
+WH	10	2	Hero@54:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	Rat@54>53	null:-1:-1:-1:false
+WC	10	2	Rat@53:20/20:true:ENEMY:0.0:-
+WL	10	2		attack candidate 53	1549934240
+W	11	1	TELEFRAG=1 6,4 3 0 100 0 6,4:30:30:E 0	54:30:30:E
+WH	11	1	Hero@54:15/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	Rat@54>53	null:-1:-1:-1:false
+WC	11	1	Rat@53:17/30:true:ENEMY:0.0:-
+WL	11	1		attack candidate 53	-464773368
+W	11	2	TELEFRAG=1 6,4 3 0 100 0 6,4:30:30:E 0	54:30:30:E
+WH	11	2	Hero@54:15/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	Rat@54>53	null:-1:-1:-1:false
+WC	11	2	Rat@53:20/30:true:ENEMY:0.0:-
+WL	11	2		attack candidate 53	-507640676
+W	12	1	TELEFRAG=3 6,4 3 0 100 0 6,4:20:20:E 0	54:20:20:E
+WH	12	1	Hero@54:5/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	-	null:-1:-1:-1:false
+WC	12	1	Rat@54:0/20:false:ENEMY:0.0:-
+WL	12	1			-372482976
+W	12	2	TELEFRAG=3 6,4 3 0 100 0 6,4:20:20:E 0	54:20:20:E
+WH	12	2	Hero@54:5/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	-	null:-1:-1:-1:false
+WC	12	2	Rat@54:0/20:false:ENEMY:0.0:-
+WL	12	2			705966265
+W	13	1	TELEFRAG=2 6,4 3 0 100 4 6,4:30:30:E 0	54:30:30:E
+WH	13	1	Hero@54:1/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	Rat@54>65	null:-1:-1:-1:false
+WC	13	1	Rat@65:3/30:true:ENEMY:0.0:-
+WL	13	1		attack candidate 65	-80186460
+W	13	2	TELEFRAG=2 6,4 3 0 100 4 6,4:30:30:E 0	54:30:30:E
+WH	13	2	Hero@54:1/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	Rat@54>43	null:-1:-1:-1:false
+WC	13	2	Rat@43:8/30:true:ENEMY:0.0:-
+WL	13	2		attack candidate 43	2128889347
+W	14	1	TELEFRAG=4 6,4 3 0 100 0 6,4:100:100:E 0	54:100:100:E
+WH	14	1	Hero@54:1/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	Rat@54>65	null:-1:-1:-1:false
+WC	14	1	Rat@65:46/100:true:ENEMY:0.0:-
+WL	14	1		attack candidate 65	2066580854
+W	14	2	TELEFRAG=4 6,4 3 0 100 0 6,4:100:100:E 0	54:100:100:E
+WH	14	2	Hero@54:1/20:true:ALLY:0.0:WarpBeaconTracker:0.0	54	65.0	true	-	Rat@54>55	null:-1:-1:-1:false
+WC	14	2	Rat@55:51/100:true:ENEMY:0.0:-
+WL	14	2		attack candidate 55	-204743022
+W	15	1	- 6,4 3 0 100 0 6,4:8:8:W 0	54:8:8:W
+WH	15	1	Hero@65:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	65	65.0	true	-	Hero@54>65	null:-1:-1:-1:false
+WC	15	1	Ward@54:8/8:true:ALLY:0.0:-
+WL	15	1			1164718872
+W	15	2	- 6,4 3 0 100 0 6,4:8:8:W 0	54:8:8:W
+WH	15	2	Hero@42:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	42	65.0	true	-	Hero@54>42	null:-1:-1:-1:false
+WC	15	2	Ward@54:8/8:true:ALLY:0.0:-
+WL	15	2			1252846625
+W	16	1	- 1,1 3 0 100 0 1,1:20:20:E/2,1:20:20:E/1,2:20:20:E/2,2:20:20:E 0	13:20:20:E,14:20:20:E,25:20:20:E,26:20:20:E
+WH	16	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	65.0	true	-	-	null:-1:-1:-1:false
+WC	16	1	Rat@13:20/20:true:ENEMY:0.0:-
+WC	16	1	Rat@14:20/20:true:ENEMY:0.0:-
+WC	16	1	Rat@25:20/20:true:ENEMY:0.0:-
+WC	16	1	Rat@26:20/20:true:ENEMY:0.0:-
+WL	16	1		glog ** The teleportation magic fails.	-1328935117
+W	16	2	- 1,1 3 0 100 0 1,1:20:20:E/2,1:20:20:E/1,2:20:20:E/2,2:20:20:E 0	13:20:20:E,14:20:20:E,25:20:20:E,26:20:20:E
+WH	16	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	65.0	true	-	-	null:-1:-1:-1:false
+WC	16	2	Rat@13:20/20:true:ENEMY:0.0:-
+WC	16	2	Rat@14:20/20:true:ENEMY:0.0:-
+WC	16	2	Rat@25:20/20:true:ENEMY:0.0:-
+WC	16	2	Rat@26:20/20:true:ENEMY:0.0:-
+WL	16	2		glog ** The teleportation magic fails.	-1903035110
+W	17	1	- 2,4 3 0 100 0 - 0	-
+WH	17	1	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	65.0	true	-	-	null:-1:-1:-1:false
+WL	17	1			-98018994
+W	17	2	- 2,4 3 0 100 0 - 0	-
+WH	17	2	Hero@50:20/20:true:ALLY:0.0:WarpBeaconTracker:0.0	50	65.0	true	-	-	null:-1:-1:-1:false
+WL	17	2			-819034382

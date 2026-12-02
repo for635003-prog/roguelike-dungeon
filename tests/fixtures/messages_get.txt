@@ -1,0 +1,46 @@
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	name		albino rat
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	desc		This is a rare breed of marsupial rat, with pure white fur and jagged teeth.
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	discover_hint		You can rarely find this enemy in a specific region of the dungeon.
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	died		You hear something die in the distance.
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	rage		#$%^
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	kill	s:the albino	the albino killed you...
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	rankings_desc	s:the albino	Slain by: the albino
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	nope		!!!NO TEXT FOUND!!!
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	NAME		albino rat
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	Def_Verb		dodged
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Rat	discover_hint		You can find this enemy in a specific region of the dungeon.
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Rat	name		marsupial rat
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Mob	name		!!!NO TEXT FOUND!!!
+G	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Mob	rankings_desc	i:7	Slain by: 7
+G	com.shatteredpixel.shatteredpixeldungeon.actors.Char	def_verb		dodged
+G	com.shatteredpixel.shatteredpixeldungeon.actors.Char	defeat	s:a rat|s:extra	you defeated a rat.
+G	com.shatteredpixel.shatteredpixeldungeon.actors.Actor	name		!!!NO TEXT FOUND!!!
+G	com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ChampionEnemy$Blazing	name		blazing champion
+G	com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ChampionEnemy$Blazing	warn		You sense a deadly presence.
+G	com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ChampionEnemy$Blazing	heromsg		
+G	com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ChampionEnemy	heromsg		
+G	com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ChampionEnemy	name		!!!NO TEXT FOUND!!!
+G	com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Buff	heromsg		
+G	com.shatteredpixel.shatteredpixeldungeon.actors.buffs.Buff	warn		!!!NO TEXT FOUND!!!
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	name		worn shortsword
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	discover_hint		One of the heroes starts with this item.
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	ac_ability		ABILITY
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	excess_str	i:3	Because of your excess strength, you will deal _0-3 bonus damage_ with this weapon.
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	rankings_desc	s:a sword	Killed by: a sword
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	custom_note	s:hi	This item has a custom note: "_hi_"
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	stats_known	i:1|i:2|i:5|i:10	This _tier-1_ melee weapon deals _2-5 damage_ and requires _10 strength_ to use properly.
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	missing	i:5	!!!NO TEXT FOUND!!!
+G	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.MeleeWeapon	name		!!!NO TEXT FOUND!!!
+G	com.shatteredpixel.shatteredpixeldungeon.items.Item	ac_drop		DROP
+G	com.shatteredpixel.shatteredpixeldungeon.items.Item	curse		curse
+G	-	actors.char.kill		%s killed you...
+G	-	actors.char.kill	s:a rat	a rat killed you...
+G	-	ACTORS.Char.KILL		%s killed you...
+G	-	no.such.key		!!!NO TEXT FOUND!!!
+G	-			!!!NO TEXT FOUND!!!
+G	-	actors.mobs.mob.rage		#$%^
+G	-	items.item.ac_throw	i:1|i:2	THROW
+O	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	name		albino rat
+O	com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Albino	died		You hear something die in the distance.
+O	com.shatteredpixel.shatteredpixeldungeon.actors.buffs.ChampionEnemy$Blazing	warn		You sense a deadly presence.
+O	com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword	custom_note	s:x	This item has a custom note: "_x_"

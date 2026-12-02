@@ -1,0 +1,38 @@
+type DEFAULT gdx/cursor_mouse.png
+type CONTROLLER gdx/cursor_controller.png
+start: captured=false pointer=false controller=false delta=3,-4
+catched true
+captured: captured=true pointer=false controller=false delta=3,-4
+event while captured at 150,150
+catched false
+released: captured=false pointer=false controller=false delta=3,-4
+event while released at 10,20
+catched true
+pointer on: captured=false pointer=true controller=true delta=3,-4
+catched true
+captured with the pointer: captured=true pointer=false controller=true delta=3,-4
+pointer off while captured: captured=true pointer=false controller=true delta=3,-4
+catched true
+pointer on again: captured=true pointer=false controller=true delta=3,-4
+pointer at 150.5,100
+released with the pointer: captured=false pointer=true controller=true delta=3,-4
+catched false
+cursor at 150,100
+pointer off: captured=false pointer=false controller=true delta=3,-4
+setCustomCursor DEFAULT 3
+newCursor 64x64 at 0,0
+setCursor
+setCustomCursor DEFAULT 3
+setCustomCursor DEFAULT 2
+dispose 64x64
+newCursor 32x32 at 0,0
+setCursor
+setCustomCursor CONTROLLER 2
+dispose 32x32
+newCursor 32x32 at 0,0
+setCursor
+setCustomCursor CONTROLLER 2
+setCustomCursor DEFAULT 5
+dispose 32x32
+newCursor 128x128 at 0,0
+setCursor

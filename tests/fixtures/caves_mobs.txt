@@ -1,0 +1,843 @@
+mob 1 Bat HP=30 HT=30 def=15 EXP=7 maxLvl=15 lootChance=0.16670000553131104 loot=cls:PotionOfHealing props= imm= res= baseSpeed=2.0 flying=true state=SLEEPING sprite=BatSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":30,"HT":30,"seen":false,"target":-1,"max_lvl":15,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Brute HP=40 HT=40 def=15 EXP=8 maxLvl=16 lootChance=0.5 loot=cls:Gold props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=BruteSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"has_raged":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 ArmoredBrute HP=40 HT=40 def=15 EXP=8 maxLvl=16 lootChance=1.0 loot=cat:ARMOR props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShieldedSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"has_raged":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 RedShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Red next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 BlueShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Blue next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 PurpleShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Purple next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Spinner HP=50 HT=50 def=17 EXP=9 maxLvl=17 lootChance=0.125 loot=cls:MysteryMeat props= imm=Web res=Poison baseSpeed=1.0 flying=false state=SLEEPING sprite=SpinnerSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":50,"HT":50,"seen":false,"target":-1,"max_lvl":17,"pos":0,"web_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 DM200 HP=80 HT=80 def=12 EXP=9 maxLvl=17 lootChance=0.20000000298023224 loot=cat:ARMOR props=INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=DM200Sprite next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"vent_cooldown":0,"HT":80,"seen":false,"target":-1,"max_lvl":17,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 DM201 HP=120 HT=120 def=12 EXP=9 maxLvl=17 lootChance=0.20000000298023224 loot=cat:ARMOR props=IMMOVABLE,INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=DM201Sprite next=391 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":120,"vent_cooldown":0,"HT":120,"seen":false,"target":-1,"max_lvl":17,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Bat HP=30 HT=30 def=15 EXP=7 maxLvl=15 lootChance=0.16670000553131104 loot=cls:PotionOfHealing props= imm= res= baseSpeed=2.0 flying=true state=SLEEPING sprite=BatSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":30,"HT":30,"seen":false,"target":-1,"max_lvl":15,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Brute HP=40 HT=40 def=15 EXP=8 maxLvl=16 lootChance=0.5 loot=cls:Gold props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=BruteSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"has_raged":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 ArmoredBrute HP=40 HT=40 def=15 EXP=8 maxLvl=16 lootChance=1.0 loot=cat:ARMOR props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShieldedSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"has_raged":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 RedShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Red next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 BlueShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Blue next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 PurpleShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Purple next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Spinner HP=50 HT=50 def=17 EXP=9 maxLvl=17 lootChance=0.125 loot=cls:MysteryMeat props= imm=Web res=Poison baseSpeed=1.0 flying=false state=SLEEPING sprite=SpinnerSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":50,"HT":50,"seen":false,"target":-1,"max_lvl":17,"pos":0,"web_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 DM200 HP=80 HT=80 def=12 EXP=9 maxLvl=17 lootChance=0.20000000298023224 loot=cat:ARMOR props=INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=DM200Sprite next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"vent_cooldown":0,"HT":80,"seen":false,"target":-1,"max_lvl":17,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 DM201 HP=120 HT=120 def=12 EXP=9 maxLvl=17 lootChance=0.20000000298023224 loot=cat:ARMOR props=IMMOVABLE,INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=DM201Sprite next=522 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":120,"vent_cooldown":0,"HT":120,"seen":false,"target":-1,"max_lvl":17,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Bat HP=30 HT=30 def=15 EXP=7 maxLvl=15 lootChance=0.16670000553131104 loot=cls:PotionOfHealing props= imm= res= baseSpeed=2.0 flying=true state=SLEEPING sprite=BatSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":30,"HT":30,"seen":false,"target":-1,"max_lvl":15,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Brute HP=40 HT=40 def=15 EXP=8 maxLvl=16 lootChance=0.5 loot=cls:Gold props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=BruteSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"has_raged":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 ArmoredBrute HP=40 HT=40 def=15 EXP=8 maxLvl=16 lootChance=1.0 loot=cat:ARMOR props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShieldedSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":40,"HT":40,"seen":false,"has_raged":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 RedShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Red next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 BlueShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Blue next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 PurpleShaman HP=35 HT=35 def=15 EXP=8 maxLvl=16 lootChance=0.029999999329447746 loot=cat:WAND props= imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=ShamanSprite$Purple next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":35,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Spinner HP=50 HT=50 def=17 EXP=9 maxLvl=17 lootChance=0.125 loot=cls:MysteryMeat props= imm=Web res=Poison baseSpeed=1.0 flying=false state=SLEEPING sprite=SpinnerSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":50,"HT":50,"seen":false,"target":-1,"max_lvl":17,"pos":0,"web_cooldown":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 DM200 HP=80 HT=80 def=12 EXP=9 maxLvl=17 lootChance=0.20000000298023224 loot=cat:WEAPON props=INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=DM200Sprite next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":80,"vent_cooldown":0,"HT":80,"seen":false,"target":-1,"max_lvl":17,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 DM201 HP=120 HT=120 def=12 EXP=9 maxLvl=17 lootChance=0.20000000298023224 loot=cat:WEAPON props=IMMOVABLE,INORGANIC,LARGE imm= res= baseSpeed=1.0 flying=false state=SLEEPING sprite=DM201Sprite next=832 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":120,"vent_cooldown":0,"HT":120,"seen":false,"target":-1,"max_lvl":17,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+roll 7 Bat dmg=12,12,12,7,7 acc=16 dr=1,2,1,2,3 next=123
+roll 7 Brute dmg=16,16,16,9,8 acc=20 dr=3,3,3,3,5 next=123
+roll 7 Brute+rage dmg=28,28,29,19,19 acc=20 dr=3,3,3,3,5 next=123
+roll 7 ArmoredBrute dmg=16,16,16,9,8 acc=20 dr=7,7,7,7,9 next=123
+roll 7 ArmoredBrute+rage dmg=28,28,29,19,19 acc=20 dr=7,7,7,7,9 next=123
+roll 7 RedShaman dmg=8,8,8,6,6 acc=18 dr=2,2,2,3,4 next=123
+roll 7 BlueShaman dmg=8,8,8,6,6 acc=18 dr=2,2,2,3,4 next=123
+roll 7 PurpleShaman dmg=8,8,8,6,6 acc=18 dr=2,2,2,3,4 next=123
+roll 7 Spinner dmg=15,15,16,12,11 acc=22 dr=2,2,2,3,4 next=123
+roll 7 DM200 dmg=18,18,18,13,12 acc=20 dr=3,3,3,3,5 next=123
+roll 7 DM201 dmg=20,20,21,17,16 acc=20 dr=3,3,3,3,5 next=123
+roll 8 Bat dmg=9,15,8,11,12 acc=16 dr=1,2,1,3,0 next=463
+roll 8 Brute dmg=12,20,10,15,16 acc=20 dr=3,4,2,6,1 next=463
+roll 8 Brute+rage dmg=23,34,21,27,29 acc=20 dr=3,4,2,6,1 next=463
+roll 8 ArmoredBrute dmg=12,20,10,15,16 acc=20 dr=7,8,6,10,5 next=463
+roll 8 ArmoredBrute+rage dmg=23,34,21,27,29 acc=20 dr=7,8,6,10,5 next=463
+roll 8 RedShaman dmg=7,9,6,7,8 acc=18 dr=2,3,1,5,0 next=463
+roll 8 BlueShaman dmg=7,9,6,7,8 acc=18 dr=2,3,1,5,0 next=463
+roll 8 PurpleShaman dmg=7,9,6,7,8 acc=18 dr=2,3,1,5,0 next=463
+roll 8 Spinner dmg=13,18,12,15,15 acc=22 dr=2,3,1,5,0 next=463
+roll 8 DM200 dmg=15,22,14,17,18 acc=20 dr=3,4,2,6,1 next=463
+roll 8 DM201 dmg=18,23,17,20,20 acc=20 dr=3,4,2,6,1 next=463
+roll 9 Bat dmg=11,15,11,15,12 acc=16 dr=3,1,1,2,4 next=2
+roll 9 Brute dmg=15,20,14,20,15 acc=20 dr=5,2,3,4,7 next=2
+roll 9 Brute+rage dmg=27,33,27,34,28 acc=20 dr=5,2,3,4,7 next=2
+roll 9 ArmoredBrute dmg=15,20,14,20,15 acc=20 dr=9,6,7,8,11 next=2
+roll 9 ArmoredBrute+rage dmg=27,33,27,34,28 acc=20 dr=9,6,7,8,11 next=2
+roll 9 RedShaman dmg=7,9,7,9,8 acc=18 dr=4,1,2,3,5 next=2
+roll 9 BlueShaman dmg=7,9,7,9,8 acc=18 dr=4,1,2,3,5 next=2
+roll 9 PurpleShaman dmg=7,9,7,9,8 acc=18 dr=4,1,2,3,5 next=2
+roll 9 Spinner dmg=15,17,15,18,15 acc=22 dr=4,1,2,3,5 next=2
+roll 9 DM200 dmg=17,21,17,22,18 acc=20 dr=5,2,3,4,7 next=2
+roll 9 DM201 dmg=20,22,20,23,20 acc=20 dr=5,2,3,4,7 next=2
+chance Bat count=0 lootChance=0.16670000553131104
+chance Bat count=1 lootChance=0.1428857147693634
+chance Bat count=2 lootChance=0.11907143890857697
+chance Bat count=3 lootChance=0.09525714814662933
+chance Brute count=0 lootChance=0.5
+chance Brute count=1 lootChance=0.5
+chance Brute count=2 lootChance=0.5
+chance Brute count=3 lootChance=0.5
+chance ArmoredBrute count=0 lootChance=1.0
+chance ArmoredBrute count=1 lootChance=1.0
+chance ArmoredBrute count=2 lootChance=1.0
+chance ArmoredBrute count=3 lootChance=1.0
+chance RedShaman count=0 lootChance=0.029999999329447746
+chance RedShaman count=1 lootChance=0.009999999776482582
+chance RedShaman count=2 lootChance=0.0033333334140479565
+chance RedShaman count=3 lootChance=0.0011111112544313073
+chance BlueShaman count=0 lootChance=0.029999999329447746
+chance BlueShaman count=1 lootChance=0.009999999776482582
+chance BlueShaman count=2 lootChance=0.0033333334140479565
+chance BlueShaman count=3 lootChance=0.0011111112544313073
+chance PurpleShaman count=0 lootChance=0.029999999329447746
+chance PurpleShaman count=1 lootChance=0.009999999776482582
+chance PurpleShaman count=2 lootChance=0.0033333334140479565
+chance PurpleShaman count=3 lootChance=0.0011111112544313073
+chance Spinner count=0 lootChance=0.125
+chance Spinner count=1 lootChance=0.125
+chance Spinner count=2 lootChance=0.125
+chance Spinner count=3 lootChance=0.125
+chance DM200 count=0 lootChance=0.20000000298023224
+chance DM200 count=1 lootChance=0.06666667014360428
+chance DM200 count=2 lootChance=0.02222222462296486
+chance DM200 count=3 lootChance=0.007407408207654953
+chance DM201 count=0 lootChance=0.20000000298023224
+chance DM201 count=1 lootChance=0.06666667014360428
+chance DM201 count=2 lootChance=0.02222222462296486
+chance DM201 count=3 lootChance=0.007407408207654953
+loot 11 Bat item=PotionOfHealing qty=1 level=0 drops=1,0,0 next=546
+loot 11 Brute item=Gold qty=248 level=0 drops=0,0,0 next=546
+loot 11 ArmoredBrute item=ScaleArmor qty=1 level=0 drops=0,0,0 next=408
+loot 11 RedShaman item=WandOfPrismaticLight qty=1 level=0 drops=0,1,0 next=299
+loot 11 BlueShaman item=WandOfPrismaticLight qty=1 level=0 drops=0,1,0 next=299
+loot 11 PurpleShaman item=WandOfPrismaticLight qty=1 level=0 drops=0,1,0 next=299
+loot 11 Spinner item=MysteryMeat qty=1 level=0 drops=0,0,0 next=9
+loot 11 DM200 item=PlateArmor qty=1 level=0 drops=0,0,1 next=915
+loot 11 DM201 item=PlateArmor qty=1 level=0 drops=0,0,1 next=915
+loot 12 Bat item=PotionOfHealing qty=1 level=0 drops=1,0,0 next=775
+loot 12 Brute item=Gold qty=215 level=0 drops=0,0,0 next=775
+loot 12 ArmoredBrute item=PlateArmor qty=1 level=0 drops=0,0,0 next=695
+loot 12 RedShaman item=WandOfMagicMissile qty=1 level=0 drops=0,1,0 next=46
+loot 12 BlueShaman item=WandOfMagicMissile qty=1 level=0 drops=0,1,0 next=46
+loot 12 PurpleShaman item=WandOfMagicMissile qty=1 level=0 drops=0,1,0 next=46
+loot 12 Spinner item=MysteryMeat qty=1 level=0 drops=0,0,0 next=426
+loot 12 DM200 item=Greataxe qty=1 level=0 drops=0,0,1 next=883
+loot 12 DM201 item=Greataxe qty=1 level=0 drops=0,0,1 next=883
+loot 13 Bat item=PotionOfHealing qty=1 level=0 drops=1,0,0 next=797
+loot 13 Brute item=Gold qty=293 level=0 drops=0,0,0 next=797
+loot 13 ArmoredBrute item=PlateArmor qty=1 level=2 drops=0,0,0 next=380
+loot 13 RedShaman item=WandOfFireblast qty=1 level=0 drops=0,1,0 next=376
+loot 13 BlueShaman item=WandOfFireblast qty=1 level=0 drops=0,1,0 next=376
+loot 13 PurpleShaman item=WandOfFireblast qty=1 level=0 drops=0,1,0 next=376
+loot 13 Spinner item=MysteryMeat qty=1 level=0 drops=0,0,0 next=571
+loot 13 DM200 item=Crossbow qty=1 level=0 drops=0,0,1 next=648
+loot 13 DM201 item=Crossbow qty=1 level=0 drops=0,0,1 next=648
+loot 14 Bat item=PotionOfHealing qty=1 level=0 drops=1,0,0 next=462
+loot 14 Brute item=Gold qty=275 level=0 drops=0,0,0 next=462
+loot 14 ArmoredBrute item=ScaleArmor qty=1 level=0 drops=0,0,0 next=987
+loot 14 RedShaman item=WandOfBlastWave qty=1 level=1 drops=0,1,0 next=987
+loot 14 BlueShaman item=WandOfBlastWave qty=1 level=1 drops=0,1,0 next=987
+loot 14 PurpleShaman item=WandOfBlastWave qty=1 level=1 drops=0,1,0 next=987
+loot 14 Spinner item=MysteryMeat qty=1 level=0 drops=0,0,0 next=605
+loot 14 DM200 item=Glaive qty=1 level=0 drops=0,0,1 next=177
+loot 14 DM201 item=Glaive qty=1 level=0 drops=0,0,1 next=177
+loot 15 Bat item=PotionOfHealing qty=1 level=0 drops=1,0,0 next=527
+loot 15 Brute item=Gold qty=211 level=0 drops=0,0,0 next=527
+loot 15 ArmoredBrute item=ScaleArmor qty=1 level=0 drops=0,0,0 next=33
+loot 15 RedShaman item=WandOfWarding qty=1 level=0 drops=0,1,0 next=605
+loot 15 BlueShaman item=WandOfWarding qty=1 level=0 drops=0,1,0 next=605
+loot 15 PurpleShaman item=WandOfWarding qty=1 level=0 drops=0,1,0 next=605
+loot 15 Spinner item=MysteryMeat qty=1 level=0 drops=0,0,0 next=945
+loot 15 DM200 item=PlateArmor qty=1 level=0 drops=0,0,1 next=714
+loot 15 DM201 item=PlateArmor qty=1 level=0 drops=0,0,1 next=714
+loot 16 Bat item=PotionOfHealing qty=1 level=0 drops=1,0,0 next=804
+loot 16 Brute item=Gold qty=174 level=0 drops=0,0,0 next=804
+loot 16 ArmoredBrute item=ScaleArmor qty=1 level=0 drops=0,0,0 next=89
+loot 16 RedShaman item=WandOfFireblast qty=1 level=1 drops=0,1,0 next=89
+loot 16 BlueShaman item=WandOfFireblast qty=1 level=1 drops=0,1,0 next=89
+loot 16 PurpleShaman item=WandOfFireblast qty=1 level=1 drops=0,1,0 next=89
+loot 16 Spinner item=MysteryMeat qty=1 level=0 drops=0,0,0 next=309
+loot 16 DM200 item=Gauntlet qty=1 level=0 drops=0,0,1 next=213
+loot 16 DM201 item=Gauntlet qty=1 level=0 drops=0,0,1 next=213
+drop 31 Bat lvl=1 [drop PotionOfHealingx1 105;sprite drop] drops=1,0,0 next=802
+drop 31 Bat lvl=18 [] drops=0,0,0 next=723
+drop 31 Brute lvl=1 [drop Goldx210 105;sprite drop] drops=0,0,0 next=802
+drop 31 Brute lvl=19 [] drops=0,0,0 next=723
+drop 31 ArmoredBrute lvl=1 [drop ScaleArmorx1 105;sprite drop] drops=0,0,0 next=56
+drop 31 ArmoredBrute lvl=19 [] drops=0,0,0 next=723
+drop 31 RedShaman lvl=1 [] drops=0,0,0 next=117
+drop 31 RedShaman lvl=19 [] drops=0,0,0 next=723
+drop 31 BlueShaman lvl=1 [] drops=0,0,0 next=117
+drop 31 BlueShaman lvl=19 [] drops=0,0,0 next=723
+drop 31 PurpleShaman lvl=1 [] drops=0,0,0 next=117
+drop 31 PurpleShaman lvl=19 [] drops=0,0,0 next=723
+drop 31 Spinner lvl=1 [] drops=0,0,0 next=117
+drop 31 Spinner lvl=20 [] drops=0,0,0 next=723
+drop 31 DM200 lvl=1 [] drops=0,0,0 next=802
+drop 31 DM200 lvl=20 [] drops=0,0,0 next=117
+drop 31 DM201 lvl=1 [drop MetalShardx1 126;sprite drop 105] drops=0,0,0 next=813
+drop 31 DM201 lvl=20 [] drops=0,0,0 next=117
+drop 32 Bat lvl=1 [] drops=0,0,0 next=301
+drop 32 Bat lvl=18 [] drops=0,0,0 next=670
+drop 32 Brute lvl=1 [drop Goldx215 105;sprite drop] drops=0,0,0 next=166
+drop 32 Brute lvl=19 [] drops=0,0,0 next=670
+drop 32 ArmoredBrute lvl=1 [drop ScaleArmorx1 105;sprite drop] drops=0,0,0 next=261
+drop 32 ArmoredBrute lvl=19 [] drops=0,0,0 next=670
+drop 32 RedShaman lvl=1 [] drops=0,0,0 next=301
+drop 32 RedShaman lvl=19 [] drops=0,0,0 next=670
+drop 32 BlueShaman lvl=1 [] drops=0,0,0 next=301
+drop 32 BlueShaman lvl=19 [] drops=0,0,0 next=670
+drop 32 PurpleShaman lvl=1 [] drops=0,0,0 next=301
+drop 32 PurpleShaman lvl=19 [] drops=0,0,0 next=670
+drop 32 Spinner lvl=1 [] drops=0,0,0 next=301
+drop 32 Spinner lvl=20 [] drops=0,0,0 next=670
+drop 32 DM200 lvl=1 [] drops=0,0,0 next=166
+drop 32 DM200 lvl=20 [] drops=0,0,0 next=301
+drop 32 DM201 lvl=1 [drop MetalShardx1 125;sprite drop 105] drops=0,0,0 next=291
+drop 32 DM201 lvl=20 [] drops=0,0,0 next=301
+drop 33 Bat lvl=1 [] drops=0,0,0 next=137
+drop 33 Bat lvl=18 [] drops=0,0,0 next=706
+drop 33 Brute lvl=1 [drop Goldx240 105;sprite drop] drops=0,0,0 next=77
+drop 33 Brute lvl=19 [] drops=0,0,0 next=706
+drop 33 ArmoredBrute lvl=1 [drop ScaleArmorx1 105;sprite drop] drops=0,0,0 next=142
+drop 33 ArmoredBrute lvl=19 [] drops=0,0,0 next=706
+drop 33 RedShaman lvl=1 [] drops=0,0,0 next=137
+drop 33 RedShaman lvl=19 [] drops=0,0,0 next=706
+drop 33 BlueShaman lvl=1 [] drops=0,0,0 next=137
+drop 33 BlueShaman lvl=19 [] drops=0,0,0 next=706
+drop 33 PurpleShaman lvl=1 [] drops=0,0,0 next=137
+drop 33 PurpleShaman lvl=19 [] drops=0,0,0 next=706
+drop 33 Spinner lvl=1 [] drops=0,0,0 next=137
+drop 33 Spinner lvl=20 [] drops=0,0,0 next=706
+drop 33 DM200 lvl=1 [] drops=0,0,0 next=77
+drop 33 DM200 lvl=20 [] drops=0,0,0 next=137
+drop 33 DM201 lvl=1 [drop MetalShardx1 125;sprite drop 105] drops=0,0,0 next=451
+drop 33 DM201 lvl=20 [] drops=0,0,0 next=137
+drop 34 Bat lvl=1 [] drops=0,0,0 next=855
+drop 34 Bat lvl=18 [] drops=0,0,0 next=607
+drop 34 Brute lvl=1 [] drops=0,0,0 next=855
+drop 34 Brute lvl=19 [] drops=0,0,0 next=607
+drop 34 ArmoredBrute lvl=1 [drop PlateArmorx1 105;sprite drop] drops=0,0,0 next=219
+drop 34 ArmoredBrute lvl=19 [] drops=0,0,0 next=607
+drop 34 RedShaman lvl=1 [] drops=0,0,0 next=855
+drop 34 RedShaman lvl=19 [] drops=0,0,0 next=607
+drop 34 BlueShaman lvl=1 [] drops=0,0,0 next=855
+drop 34 BlueShaman lvl=19 [] drops=0,0,0 next=607
+drop 34 PurpleShaman lvl=1 [] drops=0,0,0 next=855
+drop 34 PurpleShaman lvl=19 [] drops=0,0,0 next=607
+drop 34 Spinner lvl=1 [] drops=0,0,0 next=855
+drop 34 Spinner lvl=20 [] drops=0,0,0 next=607
+drop 34 DM200 lvl=1 [drop PlateArmorx1 105;sprite drop] drops=0,0,1 next=931
+drop 34 DM200 lvl=20 [] drops=0,0,0 next=855
+drop 34 DM201 lvl=1 [drop PlateArmorx1 105;sprite drop;drop MetalShardx1 126;sprite drop 105] drops=0,0,1 next=149
+drop 34 DM201 lvl=20 [] drops=0,0,0 next=855
+drop 35 Bat lvl=1 [drop PotionOfHealingx1 105;sprite drop] drops=1,0,0 next=516
+drop 35 Bat lvl=18 [] drops=0,0,0 next=218
+drop 35 Brute lvl=1 [drop Goldx191 105;sprite drop] drops=0,0,0 next=516
+drop 35 Brute lvl=19 [] drops=0,0,0 next=218
+drop 35 ArmoredBrute lvl=1 [drop ScaleArmorx1 105;sprite drop] drops=0,0,0 next=377
+drop 35 ArmoredBrute lvl=19 [] drops=0,0,0 next=218
+drop 35 RedShaman lvl=1 [] drops=0,0,0 next=359
+drop 35 RedShaman lvl=19 [] drops=0,0,0 next=218
+drop 35 BlueShaman lvl=1 [] drops=0,0,0 next=359
+drop 35 BlueShaman lvl=19 [] drops=0,0,0 next=218
+drop 35 PurpleShaman lvl=1 [] drops=0,0,0 next=359
+drop 35 PurpleShaman lvl=19 [] drops=0,0,0 next=218
+drop 35 Spinner lvl=1 [] drops=0,0,0 next=359
+drop 35 Spinner lvl=20 [] drops=0,0,0 next=218
+drop 35 DM200 lvl=1 [] drops=0,0,0 next=516
+drop 35 DM200 lvl=20 [] drops=0,0,0 next=359
+drop 35 DM201 lvl=1 [drop MetalShardx1 106;sprite drop 105] drops=0,0,0 next=914
+drop 35 DM201 lvl=20 [] drops=0,0,0 next=359
+drop 36 Bat lvl=1 [] drops=0,0,0 next=455
+drop 36 Bat lvl=18 [] drops=0,0,0 next=786
+drop 36 Brute lvl=1 [drop Goldx276 105;sprite drop] drops=0,0,0 next=925
+drop 36 Brute lvl=19 [] drops=0,0,0 next=786
+drop 36 ArmoredBrute lvl=1 [drop PlateArmorx1 105;sprite drop] drops=0,0,0 next=710
+drop 36 ArmoredBrute lvl=19 [] drops=0,0,0 next=786
+drop 36 RedShaman lvl=1 [] drops=0,0,0 next=455
+drop 36 RedShaman lvl=19 [] drops=0,0,0 next=786
+drop 36 BlueShaman lvl=1 [] drops=0,0,0 next=455
+drop 36 BlueShaman lvl=19 [] drops=0,0,0 next=786
+drop 36 PurpleShaman lvl=1 [] drops=0,0,0 next=455
+drop 36 PurpleShaman lvl=19 [] drops=0,0,0 next=786
+drop 36 Spinner lvl=1 [] drops=0,0,0 next=455
+drop 36 Spinner lvl=20 [] drops=0,0,0 next=786
+drop 36 DM200 lvl=1 [drop Flailx1 105;sprite drop] drops=0,0,1 next=831
+drop 36 DM200 lvl=20 [] drops=0,0,0 next=455
+drop 36 DM201 lvl=1 [drop Flailx1 105;sprite drop;drop MetalShardx1 124;sprite drop 105] drops=0,0,1 next=721
+drop 36 DM201 lvl=20 [] drops=0,0,0 next=455
+random 1 BlueShaman next=391
+random 2 BlueShaman next=522
+random 3 RedShaman next=832
+random 4 RedShaman next=801
+random 5 BlueShaman next=772
+random 6 BlueShaman next=447
+random 7 BlueShaman next=814
+random 8 RedShaman next=916
+random 9 RedShaman next=559
+random 10 BlueShaman next=312
+random 11 RedShaman next=674
+random 12 PurpleShaman next=193
+restore Bat bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":30,"seen":false,"target":-1,"max_lvl":15,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Brute bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":40,"seen":false,"has_raged":true,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore ArmoredBrute bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":40,"seen":false,"has_raged":true,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore RedShaman bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore BlueShaman bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore PurpleShaman bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":35,"seen":false,"target":-1,"max_lvl":16,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Spinner bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":77,"prev_pos":-1,"HP":3,"HT":50,"seen":false,"target":-1,"max_lvl":17,"pos":0,"web_cooldown":4,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore DM200 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"vent_cooldown":12,"HT":80,"seen":false,"target":-1,"max_lvl":17,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore DM201 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"vent_cooldown":12,"HT":120,"seen":false,"target":-1,"max_lvl":17,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+bat HP=30 dmg=3 ret=3 after=30 []
+bat HP=30 dmg=5 ret=5 after=30 []
+bat HP=30 dmg=8 ret=8 after=30 []
+bat HP=30 dmg=20 ret=20 after=30 []
+bat HP=25 dmg=3 ret=3 after=25 []
+bat HP=25 dmg=5 ret=5 after=26 [status 1]
+bat HP=25 dmg=8 ret=8 after=29 [status 4]
+bat HP=25 dmg=20 ret=20 after=30 [status 5]
+bat HP=10 dmg=3 ret=3 after=10 []
+bat HP=10 dmg=5 ret=5 after=11 [status 1]
+bat HP=10 dmg=8 ret=8 after=14 [status 4]
+bat HP=10 dmg=20 ret=20 after=26 [status 16]
+rage Brute hp=0 alive=true shields=24,20,16,12,8,4,0 end=false time=100 [status 20;glog You hear something die in the distance.;die]
+rage Brute hp=5 alive=true shields=24,0 end=true time=100 [status 20]
+rage ArmoredBrute hp=0 alive=true shields=21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0 end=false time=100 [status 20;glog You hear something die in the distance.;die]
+rage ArmoredBrute hp=5 alive=true shields=21,0 end=true time=100 [status 20]
+zap 51 RedShaman dy=3 ret=true HP=493 buffs=Weakness:2000 cooldown=100 [status Weakened;status 7] next=458
+zap 51 RedShaman dy=1 ret=true HP=490 buffs= cooldown=100 [status 10] next=465
+zap 51 BlueShaman dy=3 ret=true HP=493 buffs=Vulnerable:2000 cooldown=100 [status Vulnerable;status 7] next=458
+zap 51 BlueShaman dy=1 ret=true HP=490 buffs= cooldown=100 [status 10] next=465
+zap 51 PurpleShaman dy=3 ret=true HP=493 buffs=Hex:3000 cooldown=100 [status Hexed;status 7] next=458
+zap 51 PurpleShaman dy=1 ret=true HP=490 buffs= cooldown=100 [status 10] next=465
+zap 52 RedShaman dy=3 ret=true HP=485 buffs=Weakness:2000 cooldown=100 [status Weakened;status 15] next=233
+zap 52 RedShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=685
+zap 52 BlueShaman dy=3 ret=true HP=485 buffs=Vulnerable:2000 cooldown=100 [status Vulnerable;status 15] next=233
+zap 52 BlueShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=685
+zap 52 PurpleShaman dy=3 ret=true HP=485 buffs=Hex:3000 cooldown=100 [status Hexed;status 15] next=233
+zap 52 PurpleShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=685
+zap 53 RedShaman dy=3 ret=true HP=488 buffs=Weakness:2000 cooldown=100 [status Weakened;status 12] next=6
+zap 53 RedShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=799
+zap 53 BlueShaman dy=3 ret=true HP=488 buffs=Vulnerable:2000 cooldown=100 [status Vulnerable;status 12] next=6
+zap 53 BlueShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=799
+zap 53 PurpleShaman dy=3 ret=true HP=488 buffs=Hex:3000 cooldown=100 [status Hexed;status 12] next=6
+zap 53 PurpleShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=799
+zap 54 RedShaman dy=3 ret=true HP=488 buffs= cooldown=100 [status 12] next=938
+zap 54 RedShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=964
+zap 54 BlueShaman dy=3 ret=true HP=488 buffs= cooldown=100 [status 12] next=938
+zap 54 BlueShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=964
+zap 54 PurpleShaman dy=3 ret=true HP=488 buffs= cooldown=100 [status 12] next=938
+zap 54 PurpleShaman dy=1 ret=true HP=493 buffs= cooldown=100 [status 7] next=964
+zap 55 RedShaman dy=3 ret=true HP=490 buffs= cooldown=100 [status 10] next=197
+zap 55 RedShaman dy=1 ret=true HP=494 buffs= cooldown=100 [status 6] next=667
+zap 55 BlueShaman dy=3 ret=true HP=490 buffs= cooldown=100 [status 10] next=197
+zap 55 BlueShaman dy=1 ret=true HP=494 buffs= cooldown=100 [status 6] next=667
+zap 55 PurpleShaman dy=3 ret=true HP=490 buffs= cooldown=100 [status 10] next=197
+zap 55 PurpleShaman dy=1 ret=true HP=494 buffs= cooldown=100 [status 6] next=667
+zap 56 RedShaman dy=3 ret=true HP=488 buffs= cooldown=100 [status 12] next=472
+zap 56 RedShaman dy=1 ret=true HP=494 buffs= cooldown=100 [status 6] next=119
+zap 56 BlueShaman dy=3 ret=true HP=488 buffs= cooldown=100 [status 12] next=472
+zap 56 BlueShaman dy=1 ret=true HP=494 buffs= cooldown=100 [status 6] next=119
+zap 56 PurpleShaman dy=3 ret=true HP=488 buffs= cooldown=100 [status 12] next=472
+zap 56 PurpleShaman dy=1 ret=true HP=494 buffs= cooldown=100 [status 6] next=119
+reach 2,2 walls=none canAttack=true
+reach 3,2 walls=none canAttack=true
+reach 4,2 walls=none canAttack=true
+reach 5,2 walls=none canAttack=true
+reach 6,2 walls=none canAttack=true
+reach 7,2 walls=none canAttack=true
+reach 8,2 walls=none canAttack=true
+reach 9,2 walls=none canAttack=true
+reach 2,3 walls=none canAttack=true
+reach 3,3 walls=none canAttack=true
+reach 4,3 walls=none canAttack=true
+reach 5,3 walls=none canAttack=true
+reach 6,3 walls=none canAttack=true
+reach 7,3 walls=none canAttack=true
+reach 8,3 walls=none canAttack=true
+reach 9,3 walls=none canAttack=true
+reach 2,4 walls=none canAttack=true
+reach 3,4 walls=none canAttack=true
+reach 4,4 walls=none canAttack=true
+reach 5,4 walls=none canAttack=true
+reach 6,4 walls=none canAttack=true
+reach 7,4 walls=none canAttack=true
+reach 8,4 walls=none canAttack=true
+reach 9,4 walls=none canAttack=true
+reach 2,5 walls=none canAttack=true
+reach 3,5 walls=none canAttack=true
+reach 4,5 walls=none canAttack=true
+reach 6,5 walls=none canAttack=true
+reach 7,5 walls=none canAttack=true
+reach 8,5 walls=none canAttack=true
+reach 9,5 walls=none canAttack=true
+reach 2,6 walls=none canAttack=true
+reach 3,6 walls=none canAttack=true
+reach 4,6 walls=none canAttack=true
+reach 5,6 walls=none canAttack=true
+reach 6,6 walls=none canAttack=true
+reach 7,6 walls=none canAttack=true
+reach 8,6 walls=none canAttack=true
+reach 9,6 walls=none canAttack=true
+reach 2,7 walls=none canAttack=true
+reach 3,7 walls=none canAttack=true
+reach 4,7 walls=none canAttack=true
+reach 5,7 walls=none canAttack=true
+reach 6,7 walls=none canAttack=true
+reach 7,7 walls=none canAttack=true
+reach 8,7 walls=none canAttack=true
+reach 9,7 walls=none canAttack=true
+reach 2,8 walls=none canAttack=true
+reach 3,8 walls=none canAttack=true
+reach 4,8 walls=none canAttack=true
+reach 5,8 walls=none canAttack=true
+reach 6,8 walls=none canAttack=true
+reach 7,8 walls=none canAttack=true
+reach 8,8 walls=none canAttack=true
+reach 9,8 walls=none canAttack=true
+reach 2,9 walls=none canAttack=true
+reach 3,9 walls=none canAttack=true
+reach 4,9 walls=none canAttack=true
+reach 5,9 walls=none canAttack=true
+reach 6,9 walls=none canAttack=true
+reach 7,9 walls=none canAttack=true
+reach 8,9 walls=none canAttack=true
+reach 9,9 walls=none canAttack=true
+reach 2,2 walls=6,5 canAttack=true
+reach 3,2 walls=6,5 canAttack=true
+reach 4,2 walls=6,5 canAttack=true
+reach 5,2 walls=6,5 canAttack=true
+reach 6,2 walls=6,5 canAttack=true
+reach 7,2 walls=6,5 canAttack=true
+reach 8,2 walls=6,5 canAttack=true
+reach 9,2 walls=6,5 canAttack=true
+reach 2,3 walls=6,5 canAttack=true
+reach 3,3 walls=6,5 canAttack=true
+reach 4,3 walls=6,5 canAttack=true
+reach 5,3 walls=6,5 canAttack=true
+reach 6,3 walls=6,5 canAttack=true
+reach 7,3 walls=6,5 canAttack=true
+reach 8,3 walls=6,5 canAttack=true
+reach 9,3 walls=6,5 canAttack=true
+reach 2,4 walls=6,5 canAttack=true
+reach 3,4 walls=6,5 canAttack=true
+reach 4,4 walls=6,5 canAttack=true
+reach 5,4 walls=6,5 canAttack=true
+reach 6,4 walls=6,5 canAttack=true
+reach 7,4 walls=6,5 canAttack=true
+reach 8,4 walls=6,5 canAttack=false
+reach 9,4 walls=6,5 canAttack=false
+reach 2,5 walls=6,5 canAttack=true
+reach 3,5 walls=6,5 canAttack=true
+reach 4,5 walls=6,5 canAttack=true
+reach 7,5 walls=6,5 canAttack=false
+reach 8,5 walls=6,5 canAttack=false
+reach 9,5 walls=6,5 canAttack=false
+reach 2,6 walls=6,5 canAttack=true
+reach 3,6 walls=6,5 canAttack=true
+reach 4,6 walls=6,5 canAttack=true
+reach 5,6 walls=6,5 canAttack=true
+reach 6,6 walls=6,5 canAttack=true
+reach 7,6 walls=6,5 canAttack=true
+reach 8,6 walls=6,5 canAttack=false
+reach 9,6 walls=6,5 canAttack=false
+reach 2,7 walls=6,5 canAttack=true
+reach 3,7 walls=6,5 canAttack=true
+reach 4,7 walls=6,5 canAttack=true
+reach 5,7 walls=6,5 canAttack=true
+reach 6,7 walls=6,5 canAttack=true
+reach 7,7 walls=6,5 canAttack=true
+reach 8,7 walls=6,5 canAttack=true
+reach 9,7 walls=6,5 canAttack=true
+reach 2,8 walls=6,5 canAttack=true
+reach 3,8 walls=6,5 canAttack=true
+reach 4,8 walls=6,5 canAttack=true
+reach 5,8 walls=6,5 canAttack=true
+reach 6,8 walls=6,5 canAttack=true
+reach 7,8 walls=6,5 canAttack=true
+reach 8,8 walls=6,5 canAttack=true
+reach 9,8 walls=6,5 canAttack=true
+reach 2,9 walls=6,5 canAttack=true
+reach 3,9 walls=6,5 canAttack=true
+reach 4,9 walls=6,5 canAttack=true
+reach 5,9 walls=6,5 canAttack=true
+reach 6,9 walls=6,5 canAttack=true
+reach 7,9 walls=6,5 canAttack=true
+reach 8,9 walls=6,5 canAttack=true
+reach 9,9 walls=6,5 canAttack=true
+reach 2,2 walls=5,7+6,6+4,6 canAttack=true
+reach 3,2 walls=5,7+6,6+4,6 canAttack=true
+reach 4,2 walls=5,7+6,6+4,6 canAttack=true
+reach 5,2 walls=5,7+6,6+4,6 canAttack=true
+reach 6,2 walls=5,7+6,6+4,6 canAttack=true
+reach 7,2 walls=5,7+6,6+4,6 canAttack=true
+reach 8,2 walls=5,7+6,6+4,6 canAttack=true
+reach 9,2 walls=5,7+6,6+4,6 canAttack=true
+reach 2,3 walls=5,7+6,6+4,6 canAttack=true
+reach 3,3 walls=5,7+6,6+4,6 canAttack=true
+reach 4,3 walls=5,7+6,6+4,6 canAttack=true
+reach 5,3 walls=5,7+6,6+4,6 canAttack=true
+reach 6,3 walls=5,7+6,6+4,6 canAttack=true
+reach 7,3 walls=5,7+6,6+4,6 canAttack=true
+reach 8,3 walls=5,7+6,6+4,6 canAttack=true
+reach 9,3 walls=5,7+6,6+4,6 canAttack=true
+reach 2,4 walls=5,7+6,6+4,6 canAttack=true
+reach 3,4 walls=5,7+6,6+4,6 canAttack=true
+reach 4,4 walls=5,7+6,6+4,6 canAttack=true
+reach 5,4 walls=5,7+6,6+4,6 canAttack=true
+reach 6,4 walls=5,7+6,6+4,6 canAttack=true
+reach 7,4 walls=5,7+6,6+4,6 canAttack=true
+reach 8,4 walls=5,7+6,6+4,6 canAttack=true
+reach 9,4 walls=5,7+6,6+4,6 canAttack=true
+reach 2,5 walls=5,7+6,6+4,6 canAttack=true
+reach 3,5 walls=5,7+6,6+4,6 canAttack=true
+reach 4,5 walls=5,7+6,6+4,6 canAttack=true
+reach 6,5 walls=5,7+6,6+4,6 canAttack=true
+reach 7,5 walls=5,7+6,6+4,6 canAttack=true
+reach 8,5 walls=5,7+6,6+4,6 canAttack=true
+reach 9,5 walls=5,7+6,6+4,6 canAttack=true
+reach 2,6 walls=5,7+6,6+4,6 canAttack=true
+reach 3,6 walls=5,7+6,6+4,6 canAttack=false
+reach 5,6 walls=5,7+6,6+4,6 canAttack=true
+reach 7,6 walls=5,7+6,6+4,6 canAttack=false
+reach 8,6 walls=5,7+6,6+4,6 canAttack=true
+reach 9,6 walls=5,7+6,6+4,6 canAttack=true
+reach 2,7 walls=5,7+6,6+4,6 canAttack=false
+reach 3,7 walls=5,7+6,6+4,6 canAttack=false
+reach 4,7 walls=5,7+6,6+4,6 canAttack=false
+reach 6,7 walls=5,7+6,6+4,6 canAttack=false
+reach 7,7 walls=5,7+6,6+4,6 canAttack=false
+reach 8,7 walls=5,7+6,6+4,6 canAttack=false
+reach 9,7 walls=5,7+6,6+4,6 canAttack=false
+reach 2,8 walls=5,7+6,6+4,6 canAttack=false
+reach 3,8 walls=5,7+6,6+4,6 canAttack=false
+reach 4,8 walls=5,7+6,6+4,6 canAttack=true
+reach 5,8 walls=5,7+6,6+4,6 canAttack=false
+reach 6,8 walls=5,7+6,6+4,6 canAttack=true
+reach 7,8 walls=5,7+6,6+4,6 canAttack=false
+reach 8,8 walls=5,7+6,6+4,6 canAttack=false
+reach 9,8 walls=5,7+6,6+4,6 canAttack=false
+reach 2,9 walls=5,7+6,6+4,6 canAttack=false
+reach 3,9 walls=5,7+6,6+4,6 canAttack=false
+reach 4,9 walls=5,7+6,6+4,6 canAttack=true
+reach 5,9 walls=5,7+6,6+4,6 canAttack=false
+reach 6,9 walls=5,7+6,6+4,6 canAttack=true
+reach 7,9 walls=5,7+6,6+4,6 canAttack=false
+reach 8,9 walls=5,7+6,6+4,6 canAttack=false
+reach 9,9 walls=5,7+6,6+4,6 canAttack=false
+spin 61 ret=10 buffs=Poison:0 state=FLEEING web=0 next=794
+spin 62 ret=10 buffs=Poison:0 state=FLEEING web=0 next=101
+spin 63 ret=10 buffs=Poison:0 state=FLEEING web=0 next=265
+spin 64 ret=10 buffs=Poison:0 state=FLEEING web=0 next=207
+spin 65 ret=10 buffs=Poison:0 state=FLEEING web=0 next=311
+spin 66 ret=10 buffs=Poison:0 state=FLEEING web=0 next=470
+spin 67 ret=10 buffs=Poison:0 state=FLEEING web=0 next=246
+spin 68 ret=10 buffs=Poison:0 state=FLEEING web=0 next=803
+webpos 10,13 0,0 state=HUNTING walls=none pos=250
+webpos 10,13 0,0 state=FLEEING walls=none pos=250
+webpos 10,13 1,0 state=HUNTING walls=none pos=269
+webpos 10,13 1,0 state=FLEEING walls=none pos=269
+webpos 10,13 0,-1 state=HUNTING walls=none pos=290
+webpos 10,13 0,-1 state=FLEEING walls=none pos=290
+webpos 10,13 -1,1 state=HUNTING walls=none pos=251
+webpos 10,13 -1,1 state=FLEEING walls=none pos=251
+webpos 10,13 2,2 state=HUNTING walls=none pos=249
+webpos 10,13 2,2 state=FLEEING walls=none pos=249
+webpos 12,12 0,0 state=HUNTING walls=none pos=231
+webpos 12,12 0,0 state=FLEEING walls=none pos=231
+webpos 12,12 1,0 state=HUNTING walls=none pos=251
+webpos 12,12 1,0 state=FLEEING walls=none pos=251
+webpos 12,12 0,-1 state=HUNTING walls=none pos=272
+webpos 12,12 0,-1 state=FLEEING walls=none pos=272
+webpos 12,12 -1,1 state=HUNTING walls=none pos=233
+webpos 12,12 -1,1 state=FLEEING walls=none pos=233
+webpos 12,12 2,2 state=HUNTING walls=none pos=231
+webpos 12,12 2,2 state=FLEEING walls=none pos=231
+webpos 10,11 0,0 state=HUNTING walls=none pos=-1
+webpos 10,11 0,0 state=FLEEING walls=none pos=210
+webpos 10,11 1,0 state=HUNTING walls=none pos=229
+webpos 10,11 1,0 state=FLEEING walls=none pos=229
+webpos 10,11 0,-1 state=HUNTING walls=none pos=250
+webpos 10,11 0,-1 state=FLEEING walls=none pos=250
+webpos 10,11 -1,1 state=HUNTING walls=none pos=211
+webpos 10,11 -1,1 state=FLEEING walls=none pos=211
+webpos 10,11 2,2 state=HUNTING walls=none pos=209
+webpos 10,11 2,2 state=FLEEING walls=none pos=209
+webpos 14,10 0,0 state=HUNTING walls=none pos=213
+webpos 14,10 0,0 state=FLEEING walls=none pos=213
+webpos 14,10 1,0 state=HUNTING walls=none pos=213
+webpos 14,10 1,0 state=FLEEING walls=none pos=213
+webpos 14,10 0,-1 state=HUNTING walls=none pos=234
+webpos 14,10 0,-1 state=FLEEING walls=none pos=234
+webpos 14,10 -1,1 state=HUNTING walls=none pos=195
+webpos 14,10 -1,1 state=FLEEING walls=none pos=195
+webpos 14,10 2,2 state=HUNTING walls=none pos=193
+webpos 14,10 2,2 state=FLEEING walls=none pos=193
+webpos 10,18 0,0 state=HUNTING walls=none pos=350
+webpos 10,18 0,0 state=FLEEING walls=none pos=350
+webpos 10,18 1,0 state=HUNTING walls=none pos=369
+webpos 10,18 1,0 state=FLEEING walls=none pos=369
+webpos 10,18 0,-1 state=HUNTING walls=none pos=-1
+webpos 10,18 0,-1 state=FLEEING walls=none pos=-1
+webpos 10,18 -1,1 state=HUNTING walls=none pos=-1
+webpos 10,18 -1,1 state=FLEEING walls=none pos=-1
+webpos 10,18 2,2 state=HUNTING walls=none pos=-1
+webpos 10,18 2,2 state=FLEEING walls=none pos=-1
+webpos 7,15 0,0 state=HUNTING walls=none pos=288
+webpos 7,15 0,0 state=FLEEING walls=none pos=288
+webpos 7,15 1,0 state=HUNTING walls=none pos=306
+webpos 7,15 1,0 state=FLEEING walls=none pos=306
+webpos 7,15 0,-1 state=HUNTING walls=none pos=327
+webpos 7,15 0,-1 state=FLEEING walls=none pos=327
+webpos 7,15 -1,1 state=HUNTING walls=none pos=288
+webpos 7,15 -1,1 state=FLEEING walls=none pos=288
+webpos 7,15 2,2 state=HUNTING walls=none pos=286
+webpos 7,15 2,2 state=FLEEING walls=none pos=286
+webpos 10,13 0,0 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,13 0,0 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,13 1,0 state=HUNTING walls=10,12+11,11 pos=269
+webpos 10,13 1,0 state=FLEEING walls=10,12+11,11 pos=269
+webpos 10,13 0,-1 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,13 0,-1 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,13 -1,1 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,13 -1,1 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,13 2,2 state=HUNTING walls=10,12+11,11 pos=249
+webpos 10,13 2,2 state=FLEEING walls=10,12+11,11 pos=249
+webpos 12,12 0,0 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 12,12 0,0 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 12,12 1,0 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 12,12 1,0 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 12,12 0,-1 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 12,12 0,-1 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 12,12 -1,1 state=HUNTING walls=10,12+11,11 pos=233
+webpos 12,12 -1,1 state=FLEEING walls=10,12+11,11 pos=233
+webpos 12,12 2,2 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 12,12 2,2 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,11 0,0 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,11 0,0 state=FLEEING walls=10,12+11,11 pos=210
+webpos 10,11 1,0 state=HUNTING walls=10,12+11,11 pos=229
+webpos 10,11 1,0 state=FLEEING walls=10,12+11,11 pos=229
+webpos 10,11 0,-1 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,11 0,-1 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,11 -1,1 state=HUNTING walls=10,12+11,11 pos=211
+webpos 10,11 -1,1 state=FLEEING walls=10,12+11,11 pos=211
+webpos 10,11 2,2 state=HUNTING walls=10,12+11,11 pos=209
+webpos 10,11 2,2 state=FLEEING walls=10,12+11,11 pos=209
+webpos 14,10 0,0 state=HUNTING walls=10,12+11,11 pos=213
+webpos 14,10 0,0 state=FLEEING walls=10,12+11,11 pos=213
+webpos 14,10 1,0 state=HUNTING walls=10,12+11,11 pos=213
+webpos 14,10 1,0 state=FLEEING walls=10,12+11,11 pos=213
+webpos 14,10 0,-1 state=HUNTING walls=10,12+11,11 pos=234
+webpos 14,10 0,-1 state=FLEEING walls=10,12+11,11 pos=234
+webpos 14,10 -1,1 state=HUNTING walls=10,12+11,11 pos=195
+webpos 14,10 -1,1 state=FLEEING walls=10,12+11,11 pos=195
+webpos 14,10 2,2 state=HUNTING walls=10,12+11,11 pos=193
+webpos 14,10 2,2 state=FLEEING walls=10,12+11,11 pos=193
+webpos 10,18 0,0 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,18 0,0 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,18 1,0 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,18 1,0 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,18 0,-1 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,18 0,-1 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,18 -1,1 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,18 -1,1 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 10,18 2,2 state=HUNTING walls=10,12+11,11 pos=-1
+webpos 10,18 2,2 state=FLEEING walls=10,12+11,11 pos=-1
+webpos 7,15 0,0 state=HUNTING walls=10,12+11,11 pos=288
+webpos 7,15 0,0 state=FLEEING walls=10,12+11,11 pos=288
+webpos 7,15 1,0 state=HUNTING walls=10,12+11,11 pos=306
+webpos 7,15 1,0 state=FLEEING walls=10,12+11,11 pos=306
+webpos 7,15 0,-1 state=HUNTING walls=10,12+11,11 pos=327
+webpos 7,15 0,-1 state=FLEEING walls=10,12+11,11 pos=327
+webpos 7,15 -1,1 state=HUNTING walls=10,12+11,11 pos=288
+webpos 7,15 -1,1 state=FLEEING walls=10,12+11,11 pos=288
+webpos 7,15 2,2 state=HUNTING walls=10,12+11,11 pos=286
+webpos 7,15 2,2 state=FLEEING walls=10,12+11,11 pos=286
+web 10,13 0,0 webs=249:20,250:20,251:20 cooldown=10
+web 10,13 1,0 webs=- cooldown=0
+web 10,13 0,-1 webs=289:20,290:20,291:20 cooldown=10
+web 10,13 -1,1 webs=250:20,251:20,271:20 cooldown=10
+web 10,13 2,2 webs=249:20,250:20 cooldown=10
+web 12,12 0,0 webs=231:20,232:20,251:20 cooldown=10
+web 12,12 1,0 webs=231:20,251:20,271:20 cooldown=10
+web 12,12 0,-1 webs=271:20,272:20,273:20 cooldown=10
+web 12,12 -1,1 webs=232:20,233:20,253:20 cooldown=10
+web 12,12 2,2 webs=231:20,232:20,251:20 cooldown=10
+web 10,11 0,0 webs=209:20,210:20,211:20 cooldown=10
+web 10,11 1,0 webs=209:20,229:20,249:20 cooldown=10
+web 10,11 0,-1 webs=249:20,250:20,251:20 cooldown=10
+web 10,11 -1,1 webs=210:20,211:20,231:20 cooldown=10
+web 10,11 2,2 webs=209:20,210:20,229:20 cooldown=10
+web 14,10 0,0 webs=193:20,213:20,233:20 cooldown=10
+web 14,10 1,0 webs=193:20,213:20,233:20 cooldown=10
+web 14,10 0,-1 webs=233:20,234:20,235:20 cooldown=10
+web 14,10 -1,1 webs=194:20,195:20,215:20 cooldown=10
+web 14,10 2,2 webs=193:20,194:20,213:20 cooldown=10
+web 10,18 0,0 webs=349:20,350:20,351:20 cooldown=10
+web 10,18 1,0 webs=349:20,369:20 cooldown=10
+web 10,18 0,-1 webs=- cooldown=0
+web 10,18 -1,1 webs=- cooldown=0
+web 10,18 2,2 webs=- cooldown=0
+web 7,15 0,0 webs=287:20,288:20,308:20 cooldown=10
+web 7,15 1,0 webs=286:20,306:20,326:20 cooldown=10
+web 7,15 0,-1 webs=326:20,327:20,328:20 cooldown=10
+web 7,15 -1,1 webs=287:20,288:20,308:20 cooldown=10
+web 7,15 2,2 webs=286:20,287:20,306:20 cooldown=10
+spinact 81 state=HUNTING 0,0 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=249:20,250:20,251:20 web=10 HP=500 [] next=299
+spinact 81 state=HUNTING 0,0 poison=0 cd=3 ret=true now=HUNTING pos=230 webs=- web=3 HP=500 [place 230] next=299
+spinact 81 state=HUNTING 1,0 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=249:20,269:20,289:20 web=10 HP=500 [] next=299
+spinact 81 state=HUNTING 1,0 poison=0 cd=3 ret=true now=HUNTING pos=230 webs=- web=3 HP=500 [place 230] next=299
+spinact 81 state=HUNTING 0,2 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=249:20,250:20,251:20 web=10 HP=500 [] next=299
+spinact 81 state=HUNTING 0,2 poison=0 cd=3 ret=true now=HUNTING pos=230 webs=- web=3 HP=500 [place 230] next=299
+spinact 81 state=FLEEING 0,0 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=- web=0 HP=500 [] next=299
+spinact 81 state=FLEEING 0,0 poison=0 cd=3 ret=true now=HUNTING pos=210 webs=- web=3 HP=500 [] next=299
+spinact 81 state=FLEEING 0,0 poison=1 cd=0 ret=true now=FLEEING pos=210 webs=249:20,250:20,251:20 web=10 HP=500 [] next=299
+spinact 81 state=FLEEING 0,0 poison=1 cd=3 ret=true now=FLEEING pos=190 webs=- web=3 HP=500 [place 190] next=299
+spinact 81 state=FLEEING 1,0 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=- web=0 HP=500 [] next=299
+spinact 81 state=FLEEING 1,0 poison=0 cd=3 ret=true now=HUNTING pos=210 webs=- web=3 HP=500 [] next=299
+spinact 81 state=FLEEING 1,0 poison=1 cd=0 ret=true now=FLEEING pos=210 webs=249:20,269:20,289:20 web=10 HP=500 [] next=299
+spinact 81 state=FLEEING 1,0 poison=1 cd=3 ret=true now=FLEEING pos=190 webs=- web=3 HP=500 [place 190] next=299
+spinact 81 state=FLEEING 0,2 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=- web=0 HP=500 [] next=299
+spinact 81 state=FLEEING 0,2 poison=0 cd=3 ret=true now=HUNTING pos=210 webs=- web=3 HP=500 [] next=299
+spinact 81 state=FLEEING 0,2 poison=1 cd=0 ret=true now=FLEEING pos=210 webs=249:20,250:20,251:20 web=10 HP=500 [] next=299
+spinact 81 state=FLEEING 0,2 poison=1 cd=3 ret=true now=FLEEING pos=190 webs=- web=3 HP=500 [place 190] next=299
+spinact 82 state=HUNTING 0,0 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=249:20,250:20,251:20 web=10 HP=500 [] next=927
+spinact 82 state=HUNTING 0,0 poison=0 cd=3 ret=true now=HUNTING pos=230 webs=- web=3 HP=500 [place 230] next=927
+spinact 82 state=HUNTING 1,0 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=249:20,269:20,289:20 web=10 HP=500 [] next=927
+spinact 82 state=HUNTING 1,0 poison=0 cd=3 ret=true now=HUNTING pos=230 webs=- web=3 HP=500 [place 230] next=927
+spinact 82 state=HUNTING 0,2 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=249:20,250:20,251:20 web=10 HP=500 [] next=927
+spinact 82 state=HUNTING 0,2 poison=0 cd=3 ret=true now=HUNTING pos=230 webs=- web=3 HP=500 [place 230] next=927
+spinact 82 state=FLEEING 0,0 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=- web=0 HP=500 [] next=927
+spinact 82 state=FLEEING 0,0 poison=0 cd=3 ret=true now=HUNTING pos=210 webs=- web=3 HP=500 [] next=927
+spinact 82 state=FLEEING 0,0 poison=1 cd=0 ret=true now=FLEEING pos=210 webs=249:20,250:20,251:20 web=10 HP=500 [] next=927
+spinact 82 state=FLEEING 0,0 poison=1 cd=3 ret=true now=FLEEING pos=190 webs=- web=3 HP=500 [place 190] next=927
+spinact 82 state=FLEEING 1,0 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=- web=0 HP=500 [] next=927
+spinact 82 state=FLEEING 1,0 poison=0 cd=3 ret=true now=HUNTING pos=210 webs=- web=3 HP=500 [] next=927
+spinact 82 state=FLEEING 1,0 poison=1 cd=0 ret=true now=FLEEING pos=210 webs=249:20,269:20,289:20 web=10 HP=500 [] next=927
+spinact 82 state=FLEEING 1,0 poison=1 cd=3 ret=true now=FLEEING pos=190 webs=- web=3 HP=500 [place 190] next=927
+spinact 82 state=FLEEING 0,2 poison=0 cd=0 ret=true now=HUNTING pos=210 webs=- web=0 HP=500 [] next=927
+spinact 82 state=FLEEING 0,2 poison=0 cd=3 ret=true now=HUNTING pos=210 webs=- web=3 HP=500 [] next=927
+spinact 82 state=FLEEING 0,2 poison=1 cd=0 ret=true now=FLEEING pos=210 webs=249:20,250:20,251:20 web=10 HP=500 [] next=927
+spinact 82 state=FLEEING 0,2 poison=1 cd=3 ret=true now=FLEEING pos=190 webs=- web=3 HP=500 [place 190] next=927
+vent 5,9 cd=0 walls=none can=true
+vent 5,9 cd=-2 walls=none can=true
+vent 5,9 cd=3 walls=none can=false
+vent 9,5 cd=0 walls=none can=true
+vent 9,5 cd=-2 walls=none can=true
+vent 9,5 cd=3 walls=none can=false
+vent 8,12 cd=0 walls=none can=true
+vent 8,12 cd=-2 walls=none can=true
+vent 8,12 cd=3 walls=none can=false
+vent 5,8 cd=0 walls=none can=true
+vent 5,8 cd=-2 walls=none can=true
+vent 5,8 cd=3 walls=none can=false
+vent 12,12 cd=0 walls=none can=true
+vent 12,12 cd=-2 walls=none can=true
+vent 12,12 cd=3 walls=none can=false
+vent 5,9 cd=0 walls=row7 can=false
+vent 5,9 cd=-2 walls=row7 can=false
+vent 5,9 cd=3 walls=row7 can=false
+vent 9,5 cd=0 walls=row7 can=true
+vent 9,5 cd=-2 walls=row7 can=true
+vent 9,5 cd=3 walls=row7 can=false
+vent 8,12 cd=0 walls=row7 can=true
+vent 8,12 cd=-2 walls=row7 can=true
+vent 8,12 cd=3 walls=row7 can=false
+vent 5,8 cd=0 walls=row7 can=false
+vent 5,8 cd=-2 walls=row7 can=false
+vent 5,8 cd=3 walls=row7 can=false
+vent 12,12 cd=0 walls=row7 can=true
+vent 12,12 cd=-2 walls=row7 can=true
+vent 12,12 cd=3 walls=row7 can=false
+vent 5,9 cd=0 walls=boxed can=false
+vent 5,9 cd=-2 walls=boxed can=false
+vent 5,9 cd=3 walls=boxed can=false
+vent 9,5 cd=0 walls=boxed can=false
+vent 9,5 cd=-2 walls=boxed can=false
+vent 9,5 cd=3 walls=boxed can=false
+vent 8,12 cd=0 walls=boxed can=false
+vent 8,12 cd=-2 walls=boxed can=false
+vent 8,12 cd=3 walls=boxed can=false
+vent 5,8 cd=0 walls=boxed can=false
+vent 5,8 cd=-2 walls=boxed can=false
+vent 5,8 cd=3 walls=boxed can=false
+vent 12,12 cd=0 walls=boxed can=false
+vent 12,12 cd=-2 walls=boxed can=false
+vent 12,12 cd=3 walls=boxed can=false
+dm200 71 dx=1 walls=none cd=0 ret=true pos=105 vent=0 gas=- HP=485 [status 15] next=562
+dm200 71 dx=1 walls=none cd=5 ret=true pos=105 vent=5 gas=- HP=485 [status 15] next=562
+dm200 71 dx=1 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=485 [status 15] next=562
+dm200 71 dx=1 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=485 [status 15] next=562
+dm200 71 dx=1 walls=chasm cd=0 ret=true pos=105 vent=0 gas=- HP=485 [status 15] next=562
+dm200 71 dx=1 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=485 [status 15] next=562
+dm200 71 dx=3 walls=none cd=0 ret=true pos=106 vent=0 gas=- HP=500 [place 106] next=576
+dm200 71 dx=3 walls=none cd=5 ret=true pos=106 vent=5 gas=- HP=500 [place 106] next=576
+dm200 71 dx=3 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=500 [] next=757
+dm200 71 dx=3 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=757
+dm200 71 dx=3 walls=chasm cd=0 ret=true pos=105 vent=30 gas=105:20,106:20,107:20,108:120 HP=500 [] next=576
+dm200 71 dx=3 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=576
+dm200 71 dx=6 walls=none cd=0 ret=true pos=106 vent=0 gas=- HP=500 [place 106] next=576
+dm200 71 dx=6 walls=none cd=5 ret=true pos=106 vent=5 gas=- HP=500 [place 106] next=576
+dm200 71 dx=6 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=500 [] next=757
+dm200 71 dx=6 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=757
+dm200 71 dx=6 walls=chasm cd=0 ret=true pos=105 vent=30 gas=105:20,106:20,107:20,108:20,109:20,110:20,111:120 HP=500 [] next=576
+dm200 71 dx=6 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=576
+dm200 72 dx=1 walls=none cd=0 ret=true pos=105 vent=0 gas=- HP=483 [status 17] next=10
+dm200 72 dx=1 walls=none cd=5 ret=true pos=105 vent=5 gas=- HP=483 [status 17] next=10
+dm200 72 dx=1 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=483 [status 17] next=10
+dm200 72 dx=1 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=483 [status 17] next=10
+dm200 72 dx=1 walls=chasm cd=0 ret=true pos=105 vent=0 gas=- HP=483 [status 17] next=10
+dm200 72 dx=1 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=483 [status 17] next=10
+dm200 72 dx=3 walls=none cd=0 ret=true pos=106 vent=0 gas=- HP=500 [place 106] next=695
+dm200 72 dx=3 walls=none cd=5 ret=true pos=106 vent=5 gas=- HP=500 [place 106] next=695
+dm200 72 dx=3 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=500 [] next=610
+dm200 72 dx=3 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=610
+dm200 72 dx=3 walls=chasm cd=0 ret=true pos=105 vent=30 gas=105:20,106:20,107:20,108:120 HP=500 [] next=695
+dm200 72 dx=3 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=695
+dm200 72 dx=6 walls=none cd=0 ret=true pos=106 vent=0 gas=- HP=500 [place 106] next=695
+dm200 72 dx=6 walls=none cd=5 ret=true pos=106 vent=5 gas=- HP=500 [place 106] next=695
+dm200 72 dx=6 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=500 [] next=610
+dm200 72 dx=6 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=610
+dm200 72 dx=6 walls=chasm cd=0 ret=true pos=105 vent=30 gas=105:20,106:20,107:20,108:20,109:20,110:20,111:120 HP=500 [] next=695
+dm200 72 dx=6 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=695
+dm200 73 dx=1 walls=none cd=0 ret=true pos=105 vent=0 gas=- HP=478 [status 22] next=312
+dm200 73 dx=1 walls=none cd=5 ret=true pos=105 vent=5 gas=- HP=478 [status 22] next=312
+dm200 73 dx=1 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=478 [status 22] next=312
+dm200 73 dx=1 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=478 [status 22] next=312
+dm200 73 dx=1 walls=chasm cd=0 ret=true pos=105 vent=0 gas=- HP=478 [status 22] next=312
+dm200 73 dx=1 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=478 [status 22] next=312
+dm200 73 dx=3 walls=none cd=0 ret=true pos=106 vent=0 gas=- HP=500 [place 106] next=179
+dm200 73 dx=3 walls=none cd=5 ret=true pos=106 vent=5 gas=- HP=500 [place 106] next=179
+dm200 73 dx=3 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=500 [] next=267
+dm200 73 dx=3 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=267
+dm200 73 dx=3 walls=chasm cd=0 ret=true pos=105 vent=30 gas=105:20,106:20,107:20,108:120 HP=500 [] next=179
+dm200 73 dx=3 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=179
+dm200 73 dx=6 walls=none cd=0 ret=true pos=106 vent=0 gas=- HP=500 [place 106] next=179
+dm200 73 dx=6 walls=none cd=5 ret=true pos=106 vent=5 gas=- HP=500 [place 106] next=179
+dm200 73 dx=6 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=500 [] next=267
+dm200 73 dx=6 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=267
+dm200 73 dx=6 walls=chasm cd=0 ret=true pos=105 vent=30 gas=105:20,106:20,107:20,108:20,109:20,110:20,111:120 HP=500 [] next=179
+dm200 73 dx=6 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=179
+dm200 74 dx=1 walls=none cd=0 ret=true pos=105 vent=0 gas=- HP=482 [status 18] next=480
+dm200 74 dx=1 walls=none cd=5 ret=true pos=105 vent=5 gas=- HP=482 [status 18] next=480
+dm200 74 dx=1 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=482 [status 18] next=480
+dm200 74 dx=1 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=482 [status 18] next=480
+dm200 74 dx=1 walls=chasm cd=0 ret=true pos=105 vent=0 gas=- HP=482 [status 18] next=480
+dm200 74 dx=1 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=482 [status 18] next=480
+dm200 74 dx=3 walls=none cd=0 ret=true pos=106 vent=0 gas=- HP=500 [place 106] next=216
+dm200 74 dx=3 walls=none cd=5 ret=true pos=106 vent=5 gas=- HP=500 [place 106] next=216
+dm200 74 dx=3 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=500 [] next=953
+dm200 74 dx=3 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=953
+dm200 74 dx=3 walls=chasm cd=0 ret=true pos=105 vent=30 gas=105:20,106:20,107:20,108:120 HP=500 [] next=216
+dm200 74 dx=3 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=216
+dm200 74 dx=6 walls=none cd=0 ret=true pos=106 vent=0 gas=- HP=500 [place 106] next=216
+dm200 74 dx=6 walls=none cd=5 ret=true pos=106 vent=5 gas=- HP=500 [place 106] next=216
+dm200 74 dx=6 walls=col7 cd=0 ret=true pos=105 vent=0 gas=- HP=500 [] next=953
+dm200 74 dx=6 walls=col7 cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=953
+dm200 74 dx=6 walls=chasm cd=0 ret=true pos=105 vent=30 gas=105:20,106:20,107:20,108:20,109:20,110:20,111:120 HP=500 [] next=216
+dm200 74 dx=6 walls=chasm cd=5 ret=true pos=105 vent=5 gas=- HP=500 [] next=216
+dm201dmg src=adjacent enemy=none threatened=true HP=110
+dm201dmg src=adjacent enemy=adjacent threatened=false HP=110
+dm201dmg src=adjacent enemy=far threatened=true HP=110
+dm201dmg src=far enemy=none threatened=true HP=110
+dm201dmg src=far enemy=adjacent threatened=true HP=110
+dm201dmg src=far enemy=far threatened=true HP=110
+dm201dmg src=corruption enemy=none threatened=false HP=110
+dm201dmg src=corruption enemy=adjacent threatened=false HP=110
+dm201dmg src=corruption enemy=far threatened=false HP=110
+dm201dmg src=other enemy=none threatened=true HP=110
+dm201dmg src=other enemy=adjacent threatened=false HP=110
+dm201dmg src=other enemy=far threatened=true HP=110
+dm201 91 threatened=0 ret=true now=false pos=105 gas=- strength=- [] next=208
+dm201 91 threatened=1 ret=true now=false pos=105 gas=87:5,88:5,89:5,107:5,108:15,127:5,128:5 strength=8 [] next=208
+dm201 92 threatened=0 ret=true now=false pos=105 gas=- strength=- [] next=196
+dm201 92 threatened=1 ret=true now=false pos=105 gas=87:5,88:5,89:5,107:5,108:15,127:5,128:5 strength=8 [] next=196

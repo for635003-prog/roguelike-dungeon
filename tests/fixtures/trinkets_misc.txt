@@ -1,0 +1,1068 @@
+HN nohero 0 1065353216 1065353216 0 0 1065353216 0 1065353216 1065353216 0 false 0 1065353216 1065353216 1065353216 0 1065353216 1065353216 1065353216 0 0 0 1065353216 20 false -1 0 0 -1 false 1065353216
+HN none 0 1065353216 1065353216 0 0 1065353216 0 1065353216 1065353216 0 false 0 1065353216 1065353216 1065353216 0 1065353216 1065353216 1065353216 0 0 0 1065353216 20 false -1 0 0 -1 false 1065353216
+HF 1065353216 1048576000
+HL -2 0 1065772646 1061158912 -1102263091 -1087722837 1065353216 0 1065353216 1056964608 0 -1098907648 1065353216 1065353216 1065353216 0 0 1068149419 1065353216 0 -1098907648 -1110651699 1063256064 7 0 0 -1 1065353216
+HL -1 0 1065353216 1065353216 0 0 1065353216 0 1065353216 1065353216 0 0 1065353216 1065353216 1065353216 0 1065353216 1065353216 1065353216 0 0 0 1065353216 20 0 0 -1 1065353216
+HL 0 1052770304 1064514355 1067450368 1045220557 0 1063256064 2 1066401792 1069547520 1040187392 1048576000 1073741824 1069547520 1065353216 1048576000 1073741824 1061997773 1062668861 1048576000 1048576000 1036831949 1066401792 7 1048576000 1040187392 300 1065353216
+HL 1 1061158912 1063675494 1069547520 1053609165 1051372203 1061158912 3 1067450368 1073741824 1048576000 1056964608 1082130432 1073741824 1066052267 1055622431 1077936128 1059760811 1060823368 1056964608 1056964608 1045220557 1067450368 5 1056964608 1048576000 150 1065353216
+HL 2 1066401792 1062836633 1071644672 1058642330 1059760811 1059061760 4 1068498944 1075838976 1052770304 1061158912 1088421888 1065353216 1066751317 1059481190 1082130432 1058162981 1059648963 1061158912 1061158912 1050253722 1068498944 3 1061158912 1052770304 100 1065353216
+HL 3 1069547520 1061997772 1073741824 1061997773 1065353216 1056964608 5 1069547520 1077936128 1056964608 1065353216 1092616192 0 1067450368 1061997773 1084227584 1056964608 1058642330 1065353216 1065353216 1053609165 1069547520 2 1065353216 1056964608 75 1065353216
+HL 4 1072693248 1061158912 1074790400 1065353216 1068149419 1052770304 6 1070596096 1080033280 1059061760 1067450368 1065353216 1065353216 1068149419 0 1086324736 1055100473 1065353216 1067450368 1067450368 1056964608 1070596096 7 1067450368 1059061760 60 1065353216
+HH 0 1052770304 1064514355 1067450368 1045220557 0 1063256064 2 1066401792 1069547520 1040187392 true 1048576000 1073741824 1069547520 1065353216 1048576000 1073741824 1061997773 1062668861 1048576000 1048576000 1036831949 1066401792 7 true 0 1048576000 1040187392 300 true 1065353216
+HH 1 1061158912 1063675494 1069547520 1053609165 1051372203 1061158912 3 1067450368 1073741824 1048576000 true 1056964608 1082130432 1073741824 1066052267 1055622431 1077936128 1059760811 1060823368 1056964608 1056964608 1045220557 1067450368 5 true 1 1056964608 1048576000 150 true 1065353216
+HH 2 1066401792 1062836633 1071644672 1058642330 1059760811 1059061760 4 1068498944 1075838976 1052770304 true 1061158912 1088421888 1065353216 1066751317 1059481190 1082130432 1058162981 1059648963 1061158912 1061158912 1050253722 1068498944 3 true 2 1061158912 1052770304 100 true 1065353216
+HH 3 1069547520 1061997772 1073741824 1061997773 1065353216 1056964608 5 1069547520 1077936128 1056964608 true 1065353216 1092616192 0 1067450368 1061997773 1084227584 1056964608 1058642330 1065353216 1065353216 1053609165 1069547520 2 true 3 1065353216 1056964608 75 true 1065353216
+HV 1 1 4 3 2 1 4
+HV 20 20 7 5 3 2 7
+HV 37 37 10 7 5 3 10
+HV 100 100 19 13 9 6 19
+HV 999 999 154 103 72 51 154
+TS items.trinkets.ChaoticCenser u 286 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.ChaoticCenser u chaotic censer
+TD items.trinkets.ChaoticCenser u After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.
+TI items.trinkets.ChaoticCenser u After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.\n\nAt its current level, this trinket will spawn a harmful gas near an enemy roughly every _300_ turns. Gasses will only appear when enemies are present. At higher levels these gases are more likely to be exotic and powerful.
+TB items.trinkets.ChaoticCenser u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser","kept_lost":false}}
+TS items.trinkets.ChaoticCenser k 286 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.ChaoticCenser k chaotic censer
+TD items.trinkets.ChaoticCenser k After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.
+TI items.trinkets.ChaoticCenser k After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.\n\nAt its current level, this trinket will spawn a harmful gas near an enemy roughly every _300_ turns. Gasses will only appear when enemies are present. At higher levels these gases are more likely to be exotic and powerful.
+TB items.trinkets.ChaoticCenser k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser","kept_lost":false}}
+TS items.trinkets.ChaoticCenser L1 286 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.ChaoticCenser L1 chaotic censer
+TD items.trinkets.ChaoticCenser L1 After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.
+TI items.trinkets.ChaoticCenser L1 After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.\n\nAt its current level, this trinket will spawn a harmful gas near an enemy roughly every _150_ turns. Gasses will only appear when enemies are present. At higher levels these gases are more likely to be exotic and powerful.
+TB items.trinkets.ChaoticCenser L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser","kept_lost":false}}
+TS items.trinkets.ChaoticCenser L2 286 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.ChaoticCenser L2 chaotic censer
+TD items.trinkets.ChaoticCenser L2 After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.
+TI items.trinkets.ChaoticCenser L2 After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.\n\nAt its current level, this trinket will spawn a harmful gas near an enemy roughly every _100_ turns. Gasses will only appear when enemies are present. At higher levels these gases are more likely to be exotic and powerful.
+TB items.trinkets.ChaoticCenser L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser","kept_lost":false}}
+TS items.trinkets.ChaoticCenser L3 286 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.ChaoticCenser L3 chaotic censer
+TD items.trinkets.ChaoticCenser L3 After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.
+TI items.trinkets.ChaoticCenser L3 After some time in the alchemy pot this incense-burning censer appears to be producing smoke all on its own! These gasses build up and will spew forth from the censer toward enemies at semi-random intervals. It seems capable of producing all sorts of gasses, but you'll get a moment of warning just before the censer activates.\n\nAt its current level, this trinket will spawn a harmful gas near an enemy roughly every _75_ turns. Gasses will only appear when enemies are present. At higher levels these gases are more likely to be exotic and powerful.
+TB items.trinkets.ChaoticCenser L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser","kept_lost":false}}
+TR items.trinkets.ChaoticCenser items.trinkets.ChaoticCenser true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser","kept_lost":false}}
+TS items.trinkets.CrackedSpyglass u 288 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.CrackedSpyglass u cracked spyglass
+TD items.trinkets.CrackedSpyglass u This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!
+TI items.trinkets.CrackedSpyglass u This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!\n\nTypically this trinket has a _37.5% chance_ to create an extra hidden item on each non-boss floor.
+TB items.trinkets.CrackedSpyglass u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.CrackedSpyglass","kept_lost":false}}
+TS items.trinkets.CrackedSpyglass k 288 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.CrackedSpyglass k cracked spyglass
+TD items.trinkets.CrackedSpyglass k This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!
+TI items.trinkets.CrackedSpyglass k This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!\n\nAt its current level, this trinket has a _37.5% chance_ to create an extra hidden item on each non-boss floor.
+TB items.trinkets.CrackedSpyglass k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.CrackedSpyglass","kept_lost":false}}
+TS items.trinkets.CrackedSpyglass L1 288 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.CrackedSpyglass L1 cracked spyglass
+TD items.trinkets.CrackedSpyglass L1 This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!
+TI items.trinkets.CrackedSpyglass L1 This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!\n\nAt its current level, this trinket has a _75% chance_ to create an extra hidden item on each non-boss floor.
+TB items.trinkets.CrackedSpyglass L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.CrackedSpyglass","kept_lost":false}}
+TS items.trinkets.CrackedSpyglass L2 288 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.CrackedSpyglass L2 cracked spyglass
+TD items.trinkets.CrackedSpyglass L2 This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!
+TI items.trinkets.CrackedSpyglass L2 This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!\n\nAt its current level, this trinket has a _100% chance_ to create an extra hidden item on each non-boss floor, and a _12.5% chance_ to create a second extra hidden item.
+TB items.trinkets.CrackedSpyglass L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.CrackedSpyglass","kept_lost":false}}
+TS items.trinkets.CrackedSpyglass L3 288 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.CrackedSpyglass L3 cracked spyglass
+TD items.trinkets.CrackedSpyglass L3 This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!
+TI items.trinkets.CrackedSpyglass L3 This handheld telescope would be a demonstration of great and precise workmanship, if it weren't for the crack along its front lens. The spyglass seems to be helping you by revealing new items in the dungeon, but due to its flaw the revealed items are quite hard to see!\n\nAt its current level, this trinket has a _100% chance_ to create an extra hidden item on each non-boss floor, and a _50% chance_ to create a second extra hidden item.
+TB items.trinkets.CrackedSpyglass L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.CrackedSpyglass","kept_lost":false}}
+TR items.trinkets.CrackedSpyglass items.trinkets.CrackedSpyglass true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.CrackedSpyglass","kept_lost":false}}
+TS items.trinkets.DimensionalSundial u 277 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.DimensionalSundial u dimensional sundial
+TD items.trinkets.DimensionalSundial u This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.
+TI items.trinkets.DimensionalSundial u This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.\n\nTypically this trinket will reduce the spawning rate of enemies by _5%_ during the daytime in real life (8am-8pm), and increase the spawning rate of enemies by _25%_ at nighttime (8pm-8am).
+TB items.trinkets.DimensionalSundial u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.DimensionalSundial","kept_lost":false}}
+TS items.trinkets.DimensionalSundial k 277 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.DimensionalSundial k dimensional sundial
+TD items.trinkets.DimensionalSundial k This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.
+TI items.trinkets.DimensionalSundial k This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.\n\nAt its current level, this trinket will reduce the spawning rate of enemies by _5%_ during the daytime in real life (8am-8pm), and increase the spawning rate of enemies by _25%_ at nighttime (8pm-8am).
+TB items.trinkets.DimensionalSundial k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.DimensionalSundial","kept_lost":false}}
+TS items.trinkets.DimensionalSundial L1 277 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.DimensionalSundial L1 dimensional sundial
+TD items.trinkets.DimensionalSundial L1 This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.
+TI items.trinkets.DimensionalSundial L1 This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.\n\nAt its current level, this trinket will reduce the spawning rate of enemies by _10%_ during the daytime in real life (8am-8pm), and increase the spawning rate of enemies by _50%_ at nighttime (8pm-8am).
+TB items.trinkets.DimensionalSundial L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.DimensionalSundial","kept_lost":false}}
+TS items.trinkets.DimensionalSundial L2 277 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.DimensionalSundial L2 dimensional sundial
+TD items.trinkets.DimensionalSundial L2 This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.
+TI items.trinkets.DimensionalSundial L2 This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.\n\nAt its current level, this trinket will reduce the spawning rate of enemies by _15%_ during the daytime in real life (8am-8pm), and increase the spawning rate of enemies by _75%_ at nighttime (8pm-8am).
+TB items.trinkets.DimensionalSundial L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.DimensionalSundial","kept_lost":false}}
+TS items.trinkets.DimensionalSundial L3 277 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.DimensionalSundial L3 dimensional sundial
+TD items.trinkets.DimensionalSundial L3 This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.
+TI items.trinkets.DimensionalSundial L3 This small handheld sundial is somehow able to cast a shadow in the depths of the dungeon, even if you aren't holding it upright. Even more strangely, the shadow's position seems to have no relation to the sun in this world. When no shadow is cast, the sundial seems to attract danger.\n\nAt its current level, this trinket will reduce the spawning rate of enemies by _20%_ during the daytime in real life (8am-8pm), and increase the spawning rate of enemies by _100%_ at nighttime (8pm-8am).
+TB items.trinkets.DimensionalSundial L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.DimensionalSundial","kept_lost":false}}
+TR items.trinkets.DimensionalSundial items.trinkets.DimensionalSundial true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.DimensionalSundial","kept_lost":false}}
+TS items.trinkets.ExoticCrystals u 275 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.ExoticCrystals u exotic crystals
+TD items.trinkets.ExoticCrystals u These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.
+TI items.trinkets.ExoticCrystals u These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.\n\nTypically this trinket will replace _20%_ of potion or scroll drops with their exotic equivalents, and gives a _0%_ chance for regular floors to contain an extra potion or scroll. This effect cannot replace potions of strength, scrolls of upgrade, or items that are generated to help solve hazard rooms.
+TB items.trinkets.ExoticCrystals u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ExoticCrystals","kept_lost":false}}
+TS items.trinkets.ExoticCrystals k 275 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.ExoticCrystals k exotic crystals
+TD items.trinkets.ExoticCrystals k These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.
+TI items.trinkets.ExoticCrystals k These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.\n\nAt its current level this trinket will replace _20%_ of potion or scroll drops with their exotic equivalents, and gives a _0%_ chance for regular floors to contain an extra potion or scroll. This effect cannot replace potions of strength, scrolls of upgrade, or items that are generated to help solve hazard rooms.
+TB items.trinkets.ExoticCrystals k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ExoticCrystals","kept_lost":false}}
+TS items.trinkets.ExoticCrystals L1 275 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.ExoticCrystals L1 exotic crystals
+TD items.trinkets.ExoticCrystals L1 These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.
+TI items.trinkets.ExoticCrystals L1 These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.\n\nAt its current level this trinket will replace _40%_ of potion or scroll drops with their exotic equivalents, and gives a _33.33%_ chance for regular floors to contain an extra potion or scroll. This effect cannot replace potions of strength, scrolls of upgrade, or items that are generated to help solve hazard rooms.
+TB items.trinkets.ExoticCrystals L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ExoticCrystals","kept_lost":false}}
+TS items.trinkets.ExoticCrystals L2 275 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.ExoticCrystals L2 exotic crystals
+TD items.trinkets.ExoticCrystals L2 These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.
+TI items.trinkets.ExoticCrystals L2 These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.\n\nAt its current level this trinket will replace _60%_ of potion or scroll drops with their exotic equivalents, and gives a _66.67%_ chance for regular floors to contain an extra potion or scroll. This effect cannot replace potions of strength, scrolls of upgrade, or items that are generated to help solve hazard rooms.
+TB items.trinkets.ExoticCrystals L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ExoticCrystals","kept_lost":false}}
+TS items.trinkets.ExoticCrystals L3 275 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.ExoticCrystals L3 exotic crystals
+TD items.trinkets.ExoticCrystals L3 These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.
+TI items.trinkets.ExoticCrystals L3 These small pink crystals have the same shape as crystals of alchemical energy. While they can't be used for energy directly, they seem to be somehow influencing the potions and scrolls you find.\n\nAt its current level this trinket will replace _80%_ of potion or scroll drops with their exotic equivalents, and gives a _100%_ chance for regular floors to contain an extra potion or scroll. This effect cannot replace potions of strength, scrolls of upgrade, or items that are generated to help solve hazard rooms.
+TB items.trinkets.ExoticCrystals L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ExoticCrystals","kept_lost":false}}
+TR items.trinkets.ExoticCrystals items.trinkets.ExoticCrystals true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ExoticCrystals","kept_lost":false}}
+TS items.trinkets.EyeOfNewt u 282 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.EyeOfNewt u eye of newt
+TD items.trinkets.EyeOfNewt u This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.
+TI items.trinkets.EyeOfNewt u This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.\n\nTypically this trinket will reduce your vision range by _12.5%_, but will also grant you mind vision on enemies within _2_ tiles.
+TB items.trinkets.EyeOfNewt u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.EyeOfNewt","kept_lost":false}}
+TS items.trinkets.EyeOfNewt k 282 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.EyeOfNewt k eye of newt
+TD items.trinkets.EyeOfNewt k This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.
+TI items.trinkets.EyeOfNewt k This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.\n\nAt its current level this trinket will reduce your vision range by _12.5%_, but will also grant you mind vision on enemies within _2_ tiles.
+TB items.trinkets.EyeOfNewt k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.EyeOfNewt","kept_lost":false}}
+TS items.trinkets.EyeOfNewt L1 282 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.EyeOfNewt L1 eye of newt
+TD items.trinkets.EyeOfNewt L1 This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.
+TI items.trinkets.EyeOfNewt L1 This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.\n\nAt its current level this trinket will reduce your vision range by _25%_, but will also grant you mind vision on enemies within _3_ tiles.
+TB items.trinkets.EyeOfNewt L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.EyeOfNewt","kept_lost":false}}
+TS items.trinkets.EyeOfNewt L2 282 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.EyeOfNewt L2 eye of newt
+TD items.trinkets.EyeOfNewt L2 This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.
+TI items.trinkets.EyeOfNewt L2 This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.\n\nAt its current level this trinket will reduce your vision range by _37.5%_, but will also grant you mind vision on enemies within _4_ tiles.
+TB items.trinkets.EyeOfNewt L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.EyeOfNewt","kept_lost":false}}
+TS items.trinkets.EyeOfNewt L3 282 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.EyeOfNewt L3 eye of newt
+TD items.trinkets.EyeOfNewt L3 This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.
+TI items.trinkets.EyeOfNewt L3 This golden and black newt's eye is a common ingredient, now enhanced into a trinket. The eye seems to be reducing your vision in exchange for letting you see things in other ways.\n\nAt its current level this trinket will reduce your vision range by _50%_, but will also grant you mind vision on enemies within _5_ tiles.
+TB items.trinkets.EyeOfNewt L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.EyeOfNewt","kept_lost":false}}
+TR items.trinkets.EyeOfNewt items.trinkets.EyeOfNewt true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.EyeOfNewt","kept_lost":false}}
+TS items.trinkets.FerretTuft u 287 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.FerretTuft u ferret tuft
+TD items.trinkets.FerretTuft u A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.
+TI items.trinkets.FerretTuft u A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.\n\nTypically this trinket will increase the evasion of all characters by _12.5%_.
+TB items.trinkets.FerretTuft u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.FerretTuft","kept_lost":false}}
+TS items.trinkets.FerretTuft k 287 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.FerretTuft k ferret tuft
+TD items.trinkets.FerretTuft k A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.
+TI items.trinkets.FerretTuft k A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.\n\nAt its current level this trinket will increase the evasion of all characters by _12.5%_.
+TB items.trinkets.FerretTuft k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.FerretTuft","kept_lost":false}}
+TS items.trinkets.FerretTuft L1 287 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.FerretTuft L1 ferret tuft
+TD items.trinkets.FerretTuft L1 A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.
+TI items.trinkets.FerretTuft L1 A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.\n\nAt its current level this trinket will increase the evasion of all characters by _25%_.
+TB items.trinkets.FerretTuft L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.FerretTuft","kept_lost":false}}
+TS items.trinkets.FerretTuft L2 287 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.FerretTuft L2 ferret tuft
+TD items.trinkets.FerretTuft L2 A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.
+TI items.trinkets.FerretTuft L2 A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.\n\nAt its current level this trinket will increase the evasion of all characters by _37.5%_.
+TB items.trinkets.FerretTuft L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.FerretTuft","kept_lost":false}}
+TS items.trinkets.FerretTuft L3 287 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.FerretTuft L3 ferret tuft
+TD items.trinkets.FerretTuft L3 A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.
+TI items.trinkets.FerretTuft L3 A tuft of silky white ferret fur, held together by a Lime green ribbon tied into a bow. Ferrets are known for their agility, mischievousness, and lack of integrity. Some of that power seems to radiate from the trinket, enhancing the evasion of anything nearby.\n\nAt its current level this trinket will increase the evasion of all characters by _50%_.
+TB items.trinkets.FerretTuft L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.FerretTuft","kept_lost":false}}
+TR items.trinkets.FerretTuft items.trinkets.FerretTuft true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.FerretTuft","kept_lost":false}}
+TS items.trinkets.MimicTooth u 280 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.MimicTooth u mimic tooth
+TD items.trinkets.MimicTooth u This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.
+TI items.trinkets.MimicTooth u This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.\n\nTypically this trinket will make all kinds of mimic _1.5x_ more common and much more difficult to detect, but will also increase the amount of loot they drop. Each dungeon floor will also have a _12.5%_ chance to contain an extra stealthy ebony mimic.
+TB items.trinkets.MimicTooth u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MimicTooth","kept_lost":false}}
+TS items.trinkets.MimicTooth k 280 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.MimicTooth k mimic tooth
+TD items.trinkets.MimicTooth k This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.
+TI items.trinkets.MimicTooth k This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.\n\nAt its current level this trinket will make all kinds of mimic _1.5x_ more common and much more difficult to detect, but will also increase the amount of loot they drop. Each dungeon floor will also have a _12.5%_ chance to contain an extra stealthy ebony mimic.
+TB items.trinkets.MimicTooth k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MimicTooth","kept_lost":false}}
+TS items.trinkets.MimicTooth L1 280 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.MimicTooth L1 mimic tooth
+TD items.trinkets.MimicTooth L1 This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.
+TI items.trinkets.MimicTooth L1 This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.\n\nAt its current level this trinket will make all kinds of mimic _2x_ more common and much more difficult to detect, but will also increase the amount of loot they drop. Each dungeon floor will also have a _25%_ chance to contain an extra stealthy ebony mimic.
+TB items.trinkets.MimicTooth L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MimicTooth","kept_lost":false}}
+TS items.trinkets.MimicTooth L2 280 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.MimicTooth L2 mimic tooth
+TD items.trinkets.MimicTooth L2 This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.
+TI items.trinkets.MimicTooth L2 This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.\n\nAt its current level this trinket will make all kinds of mimic _2.5x_ more common and much more difficult to detect, but will also increase the amount of loot they drop. Each dungeon floor will also have a _37.5%_ chance to contain an extra stealthy ebony mimic.
+TB items.trinkets.MimicTooth L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MimicTooth","kept_lost":false}}
+TS items.trinkets.MimicTooth L3 280 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.MimicTooth L3 mimic tooth
+TD items.trinkets.MimicTooth L3 This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.
+TI items.trinkets.MimicTooth L3 This large sharp tooth must have been pulled from a very unhappy mimic. It seems to be influencing the mimics of the dungeon, making them more frequent and dangerous.\n\nAt its current level this trinket will make all kinds of mimic _3x_ more common and much more difficult to detect, but will also increase the amount of loot they drop. Each dungeon floor will also have a _50%_ chance to contain an extra stealthy ebony mimic.
+TB items.trinkets.MimicTooth L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MimicTooth","kept_lost":false}}
+TR items.trinkets.MimicTooth items.trinkets.MimicTooth true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MimicTooth","kept_lost":false}}
+TS items.trinkets.MossyClump u 276 10 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.MossyClump u mossy clump
+TD items.trinkets.MossyClump u This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.
+TI items.trinkets.MossyClump u This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.\n\nTypically this trinket will make _25%_ of unthemed floors become filled with either water or grass instead.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.MossyClump u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+TS items.trinkets.MossyClump k 276 10 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.MossyClump k mossy clump
+TD items.trinkets.MossyClump k This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.
+TI items.trinkets.MossyClump k This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.\n\nAt its current level this trinket will make _25%_ of unthemed floors become filled with either water or grass instead.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.MossyClump k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+TS items.trinkets.MossyClump L1 276 15 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.MossyClump L1 mossy clump
+TD items.trinkets.MossyClump L1 This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.
+TI items.trinkets.MossyClump L1 This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.\n\nAt its current level this trinket will make _50%_ of unthemed floors become filled with either water or grass instead.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.MossyClump L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+TS items.trinkets.MossyClump L2 276 20 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.MossyClump L2 mossy clump
+TD items.trinkets.MossyClump L2 This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.
+TI items.trinkets.MossyClump L2 This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.\n\nAt its current level this trinket will make _75%_ of unthemed floors become filled with either water or grass instead.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.MossyClump L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+TS items.trinkets.MossyClump L3 276 25 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.MossyClump L3 mossy clump
+TD items.trinkets.MossyClump L3 This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.
+TI items.trinkets.MossyClump L3 This clump of wet moss seems to hold onto its moisture no matter how hard you squeeze it. It seems to be magically tied to the dungeon itself, making grass and water more likely to appear.\n\nAt its current level this trinket will make _100%_ of unthemed floors become filled with either water or grass instead.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.MossyClump L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+TR items.trinkets.MossyClump items.trinkets.MossyClump true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+TS items.trinkets.ParchmentScrap u 273 10 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.ParchmentScrap u parchment scrap
+TD items.trinkets.ParchmentScrap u This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.
+TI items.trinkets.ParchmentScrap u This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.\n\nTypically this trinket will make enchantments and glyphs _2x_ as common, and curses on weapons and armor _1.5x_ as common. Curses on wands, rings, or artifacts are not affected.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.ParchmentScrap u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ParchmentScrap","kept_lost":false}}
+TS items.trinkets.ParchmentScrap k 273 10 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.ParchmentScrap k parchment scrap
+TD items.trinkets.ParchmentScrap k This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.
+TI items.trinkets.ParchmentScrap k This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.\n\nAt its current level this trinket will make enchantments and glyphs _2x_ as common, and curses on weapons and armor _1.5x_ as common. Curses on wands, rings, or artifacts are not affected.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.ParchmentScrap k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ParchmentScrap","kept_lost":false}}
+TS items.trinkets.ParchmentScrap L1 273 15 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.ParchmentScrap L1 parchment scrap
+TD items.trinkets.ParchmentScrap L1 This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.
+TI items.trinkets.ParchmentScrap L1 This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.\n\nAt its current level this trinket will make enchantments and glyphs _4x_ as common, and curses on weapons and armor _2x_ as common. Curses on wands, rings, or artifacts are not affected.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.ParchmentScrap L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ParchmentScrap","kept_lost":false}}
+TS items.trinkets.ParchmentScrap L2 273 20 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.ParchmentScrap L2 parchment scrap
+TD items.trinkets.ParchmentScrap L2 This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.
+TI items.trinkets.ParchmentScrap L2 This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.\n\nAt its current level this trinket will make enchantments and glyphs _7x_ as common, and curses on weapons and armor _1x_ as common. Curses on wands, rings, or artifacts are not affected.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.ParchmentScrap L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ParchmentScrap","kept_lost":false}}
+TS items.trinkets.ParchmentScrap L3 273 25 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.ParchmentScrap L3 parchment scrap
+TD items.trinkets.ParchmentScrap L3 This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.
+TI items.trinkets.ParchmentScrap L3 This little scrap of parchment looks like it came from a scroll. It has retained some of its magic, and it seems to be influencing weapons and armor found in the dungeon.\n\nAt its current level this trinket will make enchantments and glyphs _10x_ as common, and curses on weapons and armor _0x_ as common. Curses on wands, rings, or artifacts are not affected.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.ParchmentScrap L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ParchmentScrap","kept_lost":false}}
+TR items.trinkets.ParchmentScrap items.trinkets.ParchmentScrap true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ParchmentScrap","kept_lost":false}}
+TS items.trinkets.PetrifiedSeed u 274 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.PetrifiedSeed u petrified seed
+TD items.trinkets.PetrifiedSeed u This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.
+TI items.trinkets.PetrifiedSeed u This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.\n\nTypically this trinket will cause trampled grass to drop runestones instead of seeds _25%_ of the time, and will also cause high grass to drop items _0%_ more often.
+TB items.trinkets.PetrifiedSeed u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.PetrifiedSeed","kept_lost":false}}
+TS items.trinkets.PetrifiedSeed k 274 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.PetrifiedSeed k petrified seed
+TD items.trinkets.PetrifiedSeed k This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.
+TI items.trinkets.PetrifiedSeed k This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.\n\nAt its current level this trinket will cause trampled grass to drop runestones instead of seeds _25%_ of the time, and will also cause high grass to drop items _0%_ more often.
+TB items.trinkets.PetrifiedSeed k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.PetrifiedSeed","kept_lost":false}}
+TS items.trinkets.PetrifiedSeed L1 274 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.PetrifiedSeed L1 petrified seed
+TD items.trinkets.PetrifiedSeed L1 This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.
+TI items.trinkets.PetrifiedSeed L1 This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.\n\nAt its current level this trinket will cause trampled grass to drop runestones instead of seeds _46%_ of the time, and will also cause high grass to drop items _8.33%_ more often.
+TB items.trinkets.PetrifiedSeed L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.PetrifiedSeed","kept_lost":false}}
+TS items.trinkets.PetrifiedSeed L2 274 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.PetrifiedSeed L2 petrified seed
+TD items.trinkets.PetrifiedSeed L2 This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.
+TI items.trinkets.PetrifiedSeed L2 This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.\n\nAt its current level this trinket will cause trampled grass to drop runestones instead of seeds _65%_ of the time, and will also cause high grass to drop items _16.67%_ more often.
+TB items.trinkets.PetrifiedSeed L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.PetrifiedSeed","kept_lost":false}}
+TS items.trinkets.PetrifiedSeed L3 274 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.PetrifiedSeed L3 petrified seed
+TD items.trinkets.PetrifiedSeed L3 This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.
+TI items.trinkets.PetrifiedSeed L3 This seed has been fossilised, either by slow geological processes or by magic. The seed seems to be magically influencing the flora of the dungeon, occasionally replacing plant seeds with runestones.\n\nAt its current level this trinket will cause trampled grass to drop runestones instead of seeds _80%_ of the time, and will also cause high grass to drop items _25%_ more often.
+TB items.trinkets.PetrifiedSeed L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.PetrifiedSeed","kept_lost":false}}
+TR items.trinkets.PetrifiedSeed items.trinkets.PetrifiedSeed true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.PetrifiedSeed","kept_lost":false}}
+TS items.trinkets.RatSkull u 272 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.RatSkull u rat skull
+TD items.trinkets.RatSkull u This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.
+TI items.trinkets.RatSkull u This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.\n\nTypically this trinket will make rare exotic enemies _2x_ as likely to appear. The skull is only half as effective at attracting crystal mimics and armored statues, however.
+TB items.trinkets.RatSkull u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.RatSkull","kept_lost":false}}
+TS items.trinkets.RatSkull k 272 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.RatSkull k rat skull
+TD items.trinkets.RatSkull k This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.
+TI items.trinkets.RatSkull k This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.\n\nAt its current level this trinket will make rare exotic enemies _2x_ as likely to appear. The skull is only half as effective at attracting crystal mimics and armored statues, however.
+TB items.trinkets.RatSkull k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.RatSkull","kept_lost":false}}
+TS items.trinkets.RatSkull L1 272 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.RatSkull L1 rat skull
+TD items.trinkets.RatSkull L1 This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.
+TI items.trinkets.RatSkull L1 This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.\n\nAt its current level this trinket will make rare exotic enemies _3x_ as likely to appear. The skull is only half as effective at attracting crystal mimics and armored statues, however.
+TB items.trinkets.RatSkull L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.RatSkull","kept_lost":false}}
+TS items.trinkets.RatSkull L2 272 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.RatSkull L2 rat skull
+TD items.trinkets.RatSkull L2 This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.
+TI items.trinkets.RatSkull L2 This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.\n\nAt its current level this trinket will make rare exotic enemies _4x_ as likely to appear. The skull is only half as effective at attracting crystal mimics and armored statues, however.
+TB items.trinkets.RatSkull L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.RatSkull","kept_lost":false}}
+TS items.trinkets.RatSkull L3 272 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.RatSkull L3 rat skull
+TD items.trinkets.RatSkull L3 This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.
+TI items.trinkets.RatSkull L3 This macabre trinket isn't much larger than the skull of a normal rat, which is somehow a rarity down in this dungeon. The skull's magical influence seems to attract the more rare denizens of the dungeon, making them appear far more often.\n\nAt its current level this trinket will make rare exotic enemies _5x_ as likely to appear. The skull is only half as effective at attracting crystal mimics and armored statues, however.
+TB items.trinkets.RatSkull L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.RatSkull","kept_lost":false}}
+TR items.trinkets.RatSkull items.trinkets.RatSkull true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.RatSkull","kept_lost":false}}
+TS items.trinkets.SaltCube u 283 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.SaltCube u salt cube
+TD items.trinkets.SaltCube u This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.
+TI items.trinkets.SaltCube u This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.\n\nTypically this trinket will increase the amount of time before you grow hungry by _25%_, but will also reduce your rate of health regeneration by _16%_ unless the floor is locked.
+TB items.trinkets.SaltCube u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.SaltCube","kept_lost":false}}
+TS items.trinkets.SaltCube k 283 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.SaltCube k salt cube
+TD items.trinkets.SaltCube k This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.
+TI items.trinkets.SaltCube k This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.\n\nAt its current level this trinket will increase the amount of time before you grow hungry by _25%_, but will also reduce your rate of health regeneration by _16%_ unless the floor is locked.
+TB items.trinkets.SaltCube k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.SaltCube","kept_lost":false}}
+TS items.trinkets.SaltCube L1 283 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.SaltCube L1 salt cube
+TD items.trinkets.SaltCube L1 This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.
+TI items.trinkets.SaltCube L1 This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.\n\nAt its current level this trinket will increase the amount of time before you grow hungry by _50%_, but will also reduce your rate of health regeneration by _27%_ unless the floor is locked.
+TB items.trinkets.SaltCube L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.SaltCube","kept_lost":false}}
+TS items.trinkets.SaltCube L2 283 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.SaltCube L2 salt cube
+TD items.trinkets.SaltCube L2 This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.
+TI items.trinkets.SaltCube L2 This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.\n\nAt its current level this trinket will increase the amount of time before you grow hungry by _75%_, but will also reduce your rate of health regeneration by _34%_ unless the floor is locked.
+TB items.trinkets.SaltCube L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.SaltCube","kept_lost":false}}
+TS items.trinkets.SaltCube L3 283 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.SaltCube L3 salt cube
+TD items.trinkets.SaltCube L3 This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.
+TI items.trinkets.SaltCube L3 This large salt crystal was cut into an almost perfect cube shape, and it somehow managed to drain half the water from the alchemy pot instead of dissolving. It seems to be magically dehydrating and preserving the food you eat, extending the satiety you get, but also lessening your health restoration when not starving.\n\nAt its current level this trinket will increase the amount of time before you grow hungry by _100%_, but will also reduce your rate of health regeneration by _40%_ unless the floor is locked.
+TB items.trinkets.SaltCube L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.SaltCube","kept_lost":false}}
+TR items.trinkets.SaltCube items.trinkets.SaltCube true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.SaltCube","kept_lost":false}}
+TS items.trinkets.ShardOfOblivion u 285 6 5 0 false true false true false false 0 0 null DROP,THROW,IDENTIFY
+TN items.trinkets.ShardOfOblivion u shard of oblivion
+TD items.trinkets.ShardOfOblivion u After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.
+TI items.trinkets.ShardOfOblivion u After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.\n\nAt its current level this trinket will increase the rate that enemies drop loot by 20% for each piece of unidentified equipment you have equipped or recently used, to a max of _1 item(s)_. The shard will also prevent you from identifying equipment, but can be used to manually identify items that are ready for it.
+TB items.trinkets.ShardOfOblivion u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ShardOfOblivion","kept_lost":false}}
+TS items.trinkets.ShardOfOblivion k 285 6 5 0 true true true true false false 0 0 null DROP,THROW,IDENTIFY
+TN items.trinkets.ShardOfOblivion k shard of oblivion
+TD items.trinkets.ShardOfOblivion k After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.
+TI items.trinkets.ShardOfOblivion k After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.\n\nAt its current level this trinket will increase the rate that enemies drop loot by 20% for each piece of unidentified equipment you have equipped or recently used, to a max of _1 item(s)_. The shard will also prevent you from identifying equipment, but can be used to manually identify items that are ready for it.
+TB items.trinkets.ShardOfOblivion k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ShardOfOblivion","kept_lost":false}}
+TS items.trinkets.ShardOfOblivion L1 285 8 5 0 true true true true false false 1 1 null DROP,THROW,IDENTIFY
+TN items.trinkets.ShardOfOblivion L1 shard of oblivion
+TD items.trinkets.ShardOfOblivion L1 After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.
+TI items.trinkets.ShardOfOblivion L1 After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.\n\nAt its current level this trinket will increase the rate that enemies drop loot by 20% for each piece of unidentified equipment you have equipped or recently used, to a max of _2 item(s)_. The shard will also prevent you from identifying equipment, but can be used to manually identify items that are ready for it.
+TB items.trinkets.ShardOfOblivion L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ShardOfOblivion","kept_lost":false}}
+TS items.trinkets.ShardOfOblivion L2 285 10 5 0 true true true true false false 2 2 null DROP,THROW,IDENTIFY
+TN items.trinkets.ShardOfOblivion L2 shard of oblivion
+TD items.trinkets.ShardOfOblivion L2 After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.
+TI items.trinkets.ShardOfOblivion L2 After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.\n\nAt its current level this trinket will increase the rate that enemies drop loot by 20% for each piece of unidentified equipment you have equipped or recently used, to a max of _3 item(s)_. The shard will also prevent you from identifying equipment, but can be used to manually identify items that are ready for it.
+TB items.trinkets.ShardOfOblivion L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ShardOfOblivion","kept_lost":false}}
+TS items.trinkets.ShardOfOblivion L3 285 12 5 0 true true true true false false 3 3 null DROP,THROW,IDENTIFY
+TN items.trinkets.ShardOfOblivion L3 shard of oblivion
+TD items.trinkets.ShardOfOblivion L3 After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.
+TI items.trinkets.ShardOfOblivion L3 After stewing in the alchemy pot, this small shard of cursed metal has changed to be made of... nothing? Light seems to bend around it, and it hovers in place when you aren't holding it. The shard seems to be magically drawing power from your ignorance, so it's probably best to not think about it too much.\n\nAt its current level this trinket will increase the rate that enemies drop loot by 20% for each piece of unidentified equipment you have equipped or recently used, to a max of _4 item(s)_. The shard will also prevent you from identifying equipment, but can be used to manually identify items that are ready for it.
+TB items.trinkets.ShardOfOblivion L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ShardOfOblivion","kept_lost":false}}
+TR items.trinkets.ShardOfOblivion items.trinkets.ShardOfOblivion true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ShardOfOblivion","kept_lost":false}}
+TS items.trinkets.ThirteenLeafClover u 278 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.ThirteenLeafClover u thirteen leaf clover
+TD items.trinkets.ThirteenLeafClover u Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?
+TI items.trinkets.ThirteenLeafClover u Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?\n\nTypically this trinket will cause you to deal maximum damage _15%_ of the time, and minimum damage _10%_ of the time.
+TB items.trinkets.ThirteenLeafClover u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ThirteenLeafClover","kept_lost":false}}
+TS items.trinkets.ThirteenLeafClover k 278 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.ThirteenLeafClover k thirteen leaf clover
+TD items.trinkets.ThirteenLeafClover k Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?
+TI items.trinkets.ThirteenLeafClover k Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?\n\nAt its current level this trinket will cause you to deal maximum damage _15%_ of the time, and minimum damage _10%_ of the time.
+TB items.trinkets.ThirteenLeafClover k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ThirteenLeafClover","kept_lost":false}}
+TS items.trinkets.ThirteenLeafClover L1 278 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.ThirteenLeafClover L1 thirteen leaf clover
+TD items.trinkets.ThirteenLeafClover L1 Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?
+TI items.trinkets.ThirteenLeafClover L1 Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?\n\nAt its current level this trinket will cause you to deal maximum damage _30%_ of the time, and minimum damage _20%_ of the time.
+TB items.trinkets.ThirteenLeafClover L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ThirteenLeafClover","kept_lost":false}}
+TS items.trinkets.ThirteenLeafClover L2 278 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.ThirteenLeafClover L2 thirteen leaf clover
+TD items.trinkets.ThirteenLeafClover L2 Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?
+TI items.trinkets.ThirteenLeafClover L2 Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?\n\nAt its current level this trinket will cause you to deal maximum damage _45%_ of the time, and minimum damage _30%_ of the time.
+TB items.trinkets.ThirteenLeafClover L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ThirteenLeafClover","kept_lost":false}}
+TS items.trinkets.ThirteenLeafClover L3 278 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.ThirteenLeafClover L3 thirteen leaf clover
+TD items.trinkets.ThirteenLeafClover L3 Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?
+TI items.trinkets.ThirteenLeafClover L3 Somehow stewing in the alchemy pot has caused this clover to grow a bunch of extra leaves! It's not really clear if this trinket is lucky or unlucky, perhaps this trinket will make your luck more chaotic?\n\nAt its current level this trinket will cause you to deal maximum damage _60%_ of the time, and minimum damage _40%_ of the time.
+TB items.trinkets.ThirteenLeafClover L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ThirteenLeafClover","kept_lost":false}}
+TR items.trinkets.ThirteenLeafClover items.trinkets.ThirteenLeafClover true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ThirteenLeafClover","kept_lost":false}}
+TS items.trinkets.TrapMechanism u 279 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.TrapMechanism u trap mechanism
+TD items.trinkets.TrapMechanism u The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.
+TI items.trinkets.TrapMechanism u The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.\n\nTypically this trinket will make _25%_ of unthemed floors become filled with either traps or chasms instead. Additionally, _10%_ of the dungeon's hidden traps will instead be visible.
+TB items.trinkets.TrapMechanism u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+TS items.trinkets.TrapMechanism k 279 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.TrapMechanism k trap mechanism
+TD items.trinkets.TrapMechanism k The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.
+TI items.trinkets.TrapMechanism k The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.\n\nAt its current level this trinket will make _25%_ of unthemed floors become filled with either traps or chasms instead. Additionally, _10%_ of the dungeon's hidden traps will instead be visible.
+TB items.trinkets.TrapMechanism k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+TS items.trinkets.TrapMechanism L1 279 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.TrapMechanism L1 trap mechanism
+TD items.trinkets.TrapMechanism L1 The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.
+TI items.trinkets.TrapMechanism L1 The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.\n\nAt its current level this trinket will make _50%_ of unthemed floors become filled with either traps or chasms instead. Additionally, _20%_ of the dungeon's hidden traps will instead be visible.
+TB items.trinkets.TrapMechanism L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+TS items.trinkets.TrapMechanism L2 279 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.TrapMechanism L2 trap mechanism
+TD items.trinkets.TrapMechanism L2 The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.
+TI items.trinkets.TrapMechanism L2 The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.\n\nAt its current level this trinket will make _75%_ of unthemed floors become filled with either traps or chasms instead. Additionally, _30%_ of the dungeon's hidden traps will instead be visible.
+TB items.trinkets.TrapMechanism L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+TS items.trinkets.TrapMechanism L3 279 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.TrapMechanism L3 trap mechanism
+TD items.trinkets.TrapMechanism L3 The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.
+TI items.trinkets.TrapMechanism L3 The core mechanism of one of the dungeon's pitfall traps, carefully carved out of the floor so it can be carried. It seems to be magically tied to the dungeon itself, making hazardous terrain more common but also increasing your affinity towards it.\n\nAt its current level this trinket will make _100%_ of unthemed floors become filled with either traps or chasms instead. Additionally, _40%_ of the dungeon's hidden traps will instead be visible.
+TB items.trinkets.TrapMechanism L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+TR items.trinkets.TrapMechanism items.trinkets.TrapMechanism true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"shuffles":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+TS items.trinkets.VialOfBlood u 284 6 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.VialOfBlood u vial of blood
+TD items.trinkets.VialOfBlood u This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.
+TI items.trinkets.VialOfBlood u This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.\n\nTypically this trinket will increase the overall health you gain from drinking potions of healing, waterskins, or wells of health by _12.5%_. However, these healing effects will also occur more slowly, regenerating a maximum of _7_ HP per turn (this scales with hero level).
+TB items.trinkets.VialOfBlood u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.VialOfBlood","kept_lost":false}}
+TS items.trinkets.VialOfBlood k 284 6 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.VialOfBlood k vial of blood
+TD items.trinkets.VialOfBlood k This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.
+TI items.trinkets.VialOfBlood k This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.\n\nAt its current level this trinket will increase the overall health you gain from drinking potions of healing, waterskins, or wells of health by _12.5%_. However, these healing effects will also occur more slowly, regenerating a maximum of _7_ HP per turn (this scales with hero level).
+TB items.trinkets.VialOfBlood k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.VialOfBlood","kept_lost":false}}
+TS items.trinkets.VialOfBlood L1 284 8 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.VialOfBlood L1 vial of blood
+TD items.trinkets.VialOfBlood L1 This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.
+TI items.trinkets.VialOfBlood L1 This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.\n\nAt its current level this trinket will increase the overall health you gain from drinking potions of healing, waterskins, or wells of health by _25%_. However, these healing effects will also occur more slowly, regenerating a maximum of _5_ HP per turn (this scales with hero level).
+TB items.trinkets.VialOfBlood L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.VialOfBlood","kept_lost":false}}
+TS items.trinkets.VialOfBlood L2 284 10 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.VialOfBlood L2 vial of blood
+TD items.trinkets.VialOfBlood L2 This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.
+TI items.trinkets.VialOfBlood L2 This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.\n\nAt its current level this trinket will increase the overall health you gain from drinking potions of healing, waterskins, or wells of health by _37.5%_. However, these healing effects will also occur more slowly, regenerating a maximum of _3_ HP per turn (this scales with hero level).
+TB items.trinkets.VialOfBlood L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.VialOfBlood","kept_lost":false}}
+TS items.trinkets.VialOfBlood L3 284 12 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.VialOfBlood L3 vial of blood
+TD items.trinkets.VialOfBlood L3 This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.
+TI items.trinkets.VialOfBlood L3 This thin vial contains the blood of some denizen of the dungeon, it moves slowly as you rotate the vial. It seems to be magically enhancing stronger healing effects, but also delaying them.\n\nAt its current level this trinket will increase the overall health you gain from drinking potions of healing, waterskins, or wells of health by _50%_. However, these healing effects will also occur more slowly, regenerating a maximum of _2_ HP per turn (this scales with hero level).
+TB items.trinkets.VialOfBlood L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.VialOfBlood","kept_lost":false}}
+TR items.trinkets.VialOfBlood items.trinkets.VialOfBlood true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.VialOfBlood","kept_lost":false}}
+TS items.trinkets.WondrousResin u 281 10 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.WondrousResin u wondrous resin
+TD items.trinkets.WondrousResin u This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.
+TI items.trinkets.WondrousResin u This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.\n\nTypically this trinket will force cursed wand effects to become neutral or positive _25%_ of the time, and will cause uncursed wands to fire an additional neutral or positive cursed zap _12.5%_ of the time.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.WondrousResin u {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.WondrousResin","kept_lost":false}}
+TS items.trinkets.WondrousResin k 281 10 5 0 true true true true false false 0 0 null DROP,THROW
+TN items.trinkets.WondrousResin k wondrous resin
+TD items.trinkets.WondrousResin k This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.
+TI items.trinkets.WondrousResin k This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.\n\nAt its current level this trinket will force cursed wand effects to become neutral or positive _25%_ of the time, and will cause uncursed wands to fire an additional neutral or positive cursed zap _12.5%_ of the time.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.WondrousResin k {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.WondrousResin","kept_lost":false}}
+TS items.trinkets.WondrousResin L1 281 15 5 0 true true true true false false 1 1 null DROP,THROW
+TN items.trinkets.WondrousResin L1 wondrous resin
+TD items.trinkets.WondrousResin L1 This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.
+TI items.trinkets.WondrousResin L1 This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.\n\nAt its current level this trinket will force cursed wand effects to become neutral or positive _50%_ of the time, and will cause uncursed wands to fire an additional neutral or positive cursed zap _25%_ of the time.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.WondrousResin L1 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":1,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.WondrousResin","kept_lost":false}}
+TS items.trinkets.WondrousResin L2 281 20 5 0 true true true true false false 2 2 null DROP,THROW
+TN items.trinkets.WondrousResin L2 wondrous resin
+TD items.trinkets.WondrousResin L2 This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.
+TI items.trinkets.WondrousResin L2 This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.\n\nAt its current level this trinket will force cursed wand effects to become neutral or positive _75%_ of the time, and will cause uncursed wands to fire an additional neutral or positive cursed zap _37.5%_ of the time.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.WondrousResin L2 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.WondrousResin","kept_lost":false}}
+TS items.trinkets.WondrousResin L3 281 25 5 0 true true true true false false 3 3 null DROP,THROW
+TN items.trinkets.WondrousResin L3 wondrous resin
+TD items.trinkets.WondrousResin L3 This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.
+TI items.trinkets.WondrousResin L3 This shimmering blue resin appears to have the distilled essence of a cursed wand's magic. The magic from the alchemy pot has seemed to stabilize it somewhat, and it's now affecting your wands.\n\nAt its current level this trinket will force cursed wand effects to become neutral or positive _100%_ of the time, and will cause uncursed wands to fire an additional neutral or positive cursed zap _50%_ of the time.\n\nThis trinket costs a larger amount of energy to upgrade.
+TB items.trinkets.WondrousResin L3 {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.WondrousResin","kept_lost":false}}
+TR items.trinkets.WondrousResin items.trinkets.WondrousResin true true {"item":{"cursedKnown":true,"quantity":1,"levelKnown":true,"cursed":false,"level":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.WondrousResin","kept_lost":false}}
+TS items.trinkets.Trinket$PlaceHolder p 7 0 5 0 false true false true false false 0 0 null DROP,THROW
+TN items.trinkets.Trinket$PlaceHolder p trinket
+TD items.trinkets.Trinket$PlaceHolder p !!!NO TEXT FOUND!!!
+TI items.trinkets.Trinket$PlaceHolder p 
+TB items.trinkets.Trinket$PlaceHolder p {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.Trinket$PlaceHolder","kept_lost":false}}
+TP true false
+FE 1 items.trinkets.MossyClump WATER,WATER,GRASS,GRASS,WATER,WATER,GRASS,WATER, {"item":{"cursedKnown":false,"feels":[false,true,false,false],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+FR 1 items.trinkets.MossyClump WATER,GRASS,WATER,WATER,WATER, {"item":{"cursedKnown":true,"feels":[false,false,true,false,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+FE 1 items.trinkets.TrapMechanism CHASM,CHASM,TRAPS,TRAPS,TRAPS,CHASM,TRAPS,TRAPS, {"item":{"cursedKnown":false,"feels":[false,true,false,false],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+FR 1 items.trinkets.TrapMechanism CHASM,TRAPS,CHASM,CHASM,CHASM, {"item":{"cursedKnown":true,"feels":[false,false,true,true,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+FE 2 items.trinkets.MossyClump GRASS,WATER,WATER,GRASS,WATER,WATER,WATER,GRASS, {"item":{"cursedKnown":false,"feels":[false,false,false,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+FR 2 items.trinkets.MossyClump WATER,WATER,WATER,GRASS,GRASS, {"item":{"cursedKnown":true,"feels":[false,false,false,true,false],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+FE 2 items.trinkets.TrapMechanism TRAPS,CHASM,CHASM,TRAPS,TRAPS,CHASM,TRAPS,TRAPS, {"item":{"cursedKnown":false,"feels":[false,false,false,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+FR 2 items.trinkets.TrapMechanism CHASM,CHASM,CHASM,TRAPS,TRAPS, {"item":{"cursedKnown":true,"feels":[true,false,false,true,false],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+FE 42 items.trinkets.MossyClump GRASS,WATER,GRASS,WATER,WATER,WATER,WATER,GRASS, {"item":{"cursedKnown":false,"feels":[false,true,false,false],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+FR 42 items.trinkets.MossyClump WATER,GRASS,WATER,WATER,WATER, {"item":{"cursedKnown":true,"feels":[true,false,false,true,false],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+FE 42 items.trinkets.TrapMechanism TRAPS,CHASM,TRAPS,CHASM,CHASM,TRAPS,CHASM,TRAPS, {"item":{"cursedKnown":false,"feels":[false,true,false,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+FR 42 items.trinkets.TrapMechanism CHASM,TRAPS,CHASM,TRAPS,CHASM, {"item":{"cursedKnown":true,"feels":[true,false,true,true,false],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+FE 5429503678975 items.trinkets.MossyClump GRASS,GRASS,WATER,WATER,WATER,WATER,WATER,WATER, {"item":{"cursedKnown":false,"feels":[false,false,true,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+FR 5429503678975 items.trinkets.MossyClump WATER,WATER,GRASS,GRASS,WATER, {"item":{"cursedKnown":true,"feels":[false,false,false,true,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.MossyClump","kept_lost":false}}
+FE 5429503678975 items.trinkets.TrapMechanism TRAPS,TRAPS,TRAPS,CHASM,CHASM,CHASM,CHASM,TRAPS, {"item":{"cursedKnown":false,"feels":[false,false,true,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":2,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+FR 5429503678975 items.trinkets.TrapMechanism CHASM,CHASM,TRAPS,TRAPS,CHASM, {"item":{"cursedKnown":true,"feels":[false,false,true,true,true],"quantity":1,"levelKnown":true,"cursed":false,"level":0,"shuffles":3,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrapMechanism","kept_lost":false}}
+FN NONE NONE
+CL 0 3,3,9,3,3,9,491
+CL 1 3,3,9,9,9,9,883
+CL 2 3,9,9,3,3,9,141
+CL 3 9,9,9,9,9,9,586
+CL 4 9,3,9,9,9,9,788
+CL 5 3,9,3,9,9,9,850
+CL 6 3,9,9,3,3,9,186
+CL 7 9,9,3,9,3,9,284
+CL 8 9,9,3,9,9,9,230
+CL 9 9,3,3,3,9,3,546
+CT -1 2147483647:1077936128,2147483647:1086324736,2147483647:1091567616,2147483647:1095761920,2147483647:1099431936,2147483647:1101004800,2147483647:1102053376,2147483647:1103626240,2147483647:1105723392,2147483647:1107820544,2147483647:1108606976,2147483647:1109131264,304 {"b":{"left":2147483647,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser$CenserGasTracker","time":39,"id":2}}
+CR -1 2147483647
+CT 0 341:1073741824,339:1082130432,337:1086324736,335:1090519040,333:1092616192,330:1095761920,329:1096810496,327:1098907648,326:1099431936,323:1101004800,322:1101529088,320:1102577664,364 {"b":{"left":320,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser$CenserGasTracker","time":23,"id":2}}
+CR 0 320
+CT 1 138:1065353216,136:1077936128,133:1086324736,132:1088421888,130:1091567616,127:1094713344,124:1097859072,122:1099431936,120:1100480512,119:1101004800,117:1102053376,115:1103101952,794 {"b":{"left":115,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser$CenserGasTracker","time":24,"id":2}}
+CR 1 115
+CT 2 95:1077936128,93:1084227584,91:1088421888,89:1091567616,87:1093664768,84:1096810496,81:1099431936,79:1100480512,77:1101529088,75:1102577664,73:1103626240,72:1104150528,376 {"b":{"left":72,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser$CenserGasTracker","time":26,"id":2}}
+CR 2 72
+CT 3 75:1073741824,72:1084227584,70:1088421888,68:1091567616,66:1093664768,63:1096810496,61:1098907648,59:1099956224,58:1100480512,56:1101529088,55:1102053376,54:1102577664,395 {"b":{"left":54,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ChaoticCenser$CenserGasTracker","time":23,"id":2}}
+CR 3 54
+CG 0 0 0 true 151:300:0:actors.blobs.ToxicGas 447
+CG 0 0 1 true 167:200:0:actors.blobs.StenchGas 325
+CG 0 0 2 true 151:300:0:actors.blobs.ToxicGas 52
+CG 0 0 3 true 183:300:0:actors.blobs.Blizzard 661
+CG 0 0 4 true 151:300:0:actors.blobs.ConfusionGas 730
+CG 0 1 0 true 122:300:0:actors.blobs.ToxicGas 447
+CG 0 1 1 true 124:200:0:actors.blobs.StenchGas 325
+CG 0 1 2 true 122:300:0:actors.blobs.ToxicGas 52
+CG 0 1 3 true 126:300:0:actors.blobs.Blizzard 661
+CG 0 1 4 true 141:300:0:actors.blobs.ConfusionGas 730
+CG 0 2 0 true 217:300:0:actors.blobs.ToxicGas 447
+CG 0 2 1 true 218:200:0:actors.blobs.StenchGas 325
+CG 0 2 2 true 203:300:0:actors.blobs.ToxicGas 52
+CG 0 2 3 true 234:300:0:actors.blobs.Blizzard 661
+CG 0 2 4 true 202:300:0:actors.blobs.ConfusionGas 730
+CG 0 3 0 true 119:300:0:actors.blobs.ToxicGas 447
+CG 0 3 1 true 119:200:0:actors.blobs.StenchGas 325
+CG 0 3 2 true 136:300:0:actors.blobs.ToxicGas 52
+CG 0 3 3 true 119:300:0:actors.blobs.Blizzard 661
+CG 0 3 4 true 135:300:0:actors.blobs.ConfusionGas 730
+CG 1 0 0 true 151:300:0:actors.blobs.ToxicGas 643
+CG 1 0 1 true 167:300:0:actors.blobs.ToxicGas 911
+CG 1 0 2 true 151:300:0:actors.blobs.ToxicGas 390
+CG 1 0 3 true 152:300:0:actors.blobs.ToxicGas 323
+CG 1 0 4 true 152:300:0:actors.blobs.StormCloud 782
+CG 1 1 0 true 122:300:0:actors.blobs.ToxicGas 643
+CG 1 1 1 true 123:300:0:actors.blobs.ToxicGas 911
+CG 1 1 2 true 141:300:0:actors.blobs.ToxicGas 390
+CG 1 1 3 true 123:300:0:actors.blobs.ToxicGas 323
+CG 1 1 4 true 123:300:0:actors.blobs.StormCloud 782
+CG 1 2 0 true 218:300:0:actors.blobs.ToxicGas 643
+CG 1 2 1 true 218:300:0:actors.blobs.ToxicGas 911
+CG 1 2 2 true 202:300:0:actors.blobs.ToxicGas 390
+CG 1 2 3 true 218:300:0:actors.blobs.ToxicGas 323
+CG 1 2 4 true 218:300:0:actors.blobs.StormCloud 782
+CG 1 3 0 true 119:300:0:actors.blobs.ToxicGas 643
+CG 1 3 1 true 119:300:0:actors.blobs.ToxicGas 911
+CG 1 3 2 true 136:300:0:actors.blobs.ToxicGas 390
+CG 1 3 3 true 119:300:0:actors.blobs.ToxicGas 323
+CG 1 3 4 true 119:300:0:actors.blobs.StormCloud 782
+CG 2 0 0 true 167:300:0:actors.blobs.Blizzard 918
+CG 2 0 1 true 167:200:0:actors.blobs.CorrosiveGas 946
+CG 2 0 2 true 151:200:0:actors.blobs.StenchGas 642
+CG 2 0 3 true 184:300:0:actors.blobs.ConfusionGas 620
+CG 2 0 4 true 151:200:0:actors.blobs.Regrowth 181
+CG 2 1 0 true 123:300:0:actors.blobs.Blizzard 918
+CG 2 1 1 true 124:200:0:actors.blobs.CorrosiveGas 946
+CG 2 1 2 true 141:200:0:actors.blobs.StenchGas 642
+CG 2 1 3 true 126:300:0:actors.blobs.ConfusionGas 620
+CG 2 1 4 true 122:200:0:actors.blobs.Regrowth 181
+CG 2 2 0 true 218:300:0:actors.blobs.Blizzard 918
+CG 2 2 1 true 218:200:0:actors.blobs.CorrosiveGas 946
+CG 2 2 2 true 202:200:0:actors.blobs.StenchGas 642
+CG 2 2 3 true 234:300:0:actors.blobs.ConfusionGas 620
+CG 2 2 4 true 217:200:0:actors.blobs.Regrowth 181
+CG 2 3 0 true 119:300:0:actors.blobs.Blizzard 918
+CG 2 3 1 true 119:200:0:actors.blobs.CorrosiveGas 946
+CG 2 3 2 true 136:200:0:actors.blobs.StenchGas 642
+CG 2 3 3 true 120:300:0:actors.blobs.ConfusionGas 620
+CG 2 3 4 true 119:200:0:actors.blobs.Regrowth 181
+CG 3 0 0 true 151:300:0:actors.blobs.ConfusionGas 78
+CG 3 0 1 true 167:200:0:actors.blobs.StenchGas 209
+CG 3 0 2 true 200:200:0:actors.blobs.StenchGas 782
+CG 3 0 3 true 167:300:0:actors.blobs.ToxicGas 809
+CG 3 0 4 true 183:300:0:actors.blobs.SmokeScreen 366
+CG 3 1 0 true 122:300:0:actors.blobs.ConfusionGas 78
+CG 3 1 1 true 124:200:0:actors.blobs.StenchGas 209
+CG 3 1 2 true 126:200:0:actors.blobs.StenchGas 782
+CG 3 1 3 true 124:300:0:actors.blobs.ToxicGas 809
+CG 3 1 4 true 125:300:0:actors.blobs.SmokeScreen 366
+CG 3 2 0 true 218:300:0:actors.blobs.ConfusionGas 78
+CG 3 2 1 true 218:200:0:actors.blobs.StenchGas 209
+CG 3 2 2 true 235:200:0:actors.blobs.StenchGas 782
+CG 3 2 3 true 218:300:0:actors.blobs.ToxicGas 809
+CG 3 2 4 true 219:300:0:actors.blobs.SmokeScreen 366
+CG 3 3 0 true 119:300:0:actors.blobs.ConfusionGas 78
+CG 3 3 1 true 119:200:0:actors.blobs.StenchGas 209
+CG 3 3 2 true 120:200:0:actors.blobs.StenchGas 782
+CG 3 3 3 true 119:300:0:actors.blobs.ToxicGas 809
+CG 3 3 4 true 119:300:0:actors.blobs.SmokeScreen 366
+SL -1 0 1065353216 false
+SL -1 1 1065353216 false
+SL -1 2 1065353216 false
+SL -1 3 1065353216 false
+SL -1 4 1065353216 false
+SL 0 0 1065353216 true
+SL 0 1 1067030938 true
+SL 0 2 1067030938 true
+SL 0 3 1067030938 true
+SL 0 4 1067030938 true
+SL 1 0 1065353216 true
+SL 1 1 1067030938 true
+SL 1 2 1068708659 true
+SL 1 3 1068708659 true
+SL 1 4 1068708659 true
+SL 2 0 1065353216 true
+SL 2 1 1067030938 true
+SL 2 2 1068708659 true
+SL 2 3 1070386381 true
+SL 2 4 1070386381 true
+SL 3 0 1065353216 true
+SL 3 1 1067030938 true
+SL 3 2 1068708659 true
+SL 3 3 1070386381 true
+SL 3 4 1072064102 true
+SB 0 1058306785 POSITIVE POSITIVE {"b":{"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.ShardOfOblivion$WandUseTracker","time":50,"id":2}}
+SS Identify an Item true false
+SI false false
+EL ss glog ** That item isn't ready to be identified yet.
+EL ss glog ** That item isn't ready to be identified yet.
+RF t0 items.trinkets.Trinket$UpgradeTrinket, true,
+RB t0 items.trinkets.Trinket$UpgradeTrinket 6 items.trinkets.CrackedSpyglass:1:1:true:false items.trinkets.CrackedSpyglass:1:1:true:false;items.trinkets.CrackedSpyglass:0:0:true:false
+RF t2 items.trinkets.Trinket$UpgradeTrinket, true,
+RB t2 items.trinkets.Trinket$UpgradeTrinket 20 items.trinkets.MossyClump:1:3:true:false items.trinkets.MossyClump:1:3:true:false;items.trinkets.MossyClump:0:2:true:false
+RF t3  true,
+RF cata items.trinkets.TrinketCatalyst$Recipe, true,
+RB cata items.trinkets.TrinketCatalyst$Recipe 6 items.trinkets.Trinket$PlaceHolder:1:0:true:false skip
+RF wu items.ArcaneResin$Recipe, true,
+RB wu items.ArcaneResin$Recipe 5 items.ArcaneResin:1:0:false:false items.ArcaneResin:2:0:false:false;items.wands.WandOfMagicMissile:0:0:false:false
+RF wk items.ArcaneResin$Recipe, true,
+RB wk items.ArcaneResin$Recipe 5 items.ArcaneResin:6:0:false:false items.ArcaneResin:6:0:false:false;items.wands.WandOfMagicMissile:0:3:true:false
+RF wc  false,
+RF ku1 items.LiquidMetal$Recipe, true,
+RB ku1 items.LiquidMetal$Recipe 3 items.LiquidMetal:1:0:false:false items.LiquidMetal:10:0:false:false;items.weapon.missiles.ThrowingKnife:0:0:false:false
+RF kk1 items.LiquidMetal$Recipe, true,
+RB kk1 items.LiquidMetal$Recipe 3 items.LiquidMetal:9:0:false:false items.LiquidMetal:9:0:false:false;items.weapon.missiles.ThrowingKnife:0:0:true:false
+RF ku2 items.LiquidMetal$Recipe, true,
+RB ku2 items.LiquidMetal$Recipe 3 items.LiquidMetal:1:0:false:false items.LiquidMetal:20:0:false:false;items.weapon.missiles.ThrowingKnife:0:0:false:false
+RF kk2 items.LiquidMetal$Recipe, true,
+RB kk2 items.LiquidMetal$Recipe 3 items.LiquidMetal:24:0:false:false items.LiquidMetal:24:0:false:false;items.weapon.missiles.ThrowingKnife:0:1:true:false
+RF ku3 items.LiquidMetal$Recipe, true,
+RB ku3 items.LiquidMetal$Recipe 3 items.LiquidMetal:1:0:false:false items.LiquidMetal:30:0:false:false;items.weapon.missiles.ThrowingKnife:0:0:false:false
+RF kk3 items.LiquidMetal$Recipe, true,
+RB kk3 items.LiquidMetal$Recipe 3 items.LiquidMetal:48:0:false:false items.LiquidMetal:48:0:false:false;items.weapon.missiles.ThrowingKnife:0:2:true:false
+RF dart items.LiquidMetal$Recipe, false,
+RB dart items.LiquidMetal$Recipe 3 items.LiquidMetal:8:0:false:false items.LiquidMetal:8:0:false:false;items.weapon.missiles.darts.Dart:0:0:true:false
+RF two  true,true,
+RF torch  true,
+IS items.Amulet n 61 0 0 true false true false false false false false 1 null DROP,THROW,END false
+IN items.Amulet n amulet of yendor
+ID items.Amulet n The Amulet of Yendor is the most powerful artifact known to human or dwarf kind. Its shimmering crystals contain incredible and wondrous power.\n\nThe origins of the amulet are unknown. History says that the King of Dwarves boasted that he had discovered the artifact shortly before the Dwarven civilization cut off all contact. How did he find it? How did Yog-Dzewa take it from him? Questions for another time perhaps, all that matters now is the amulet is yours!
+II items.Amulet n The Amulet of Yendor is the most powerful artifact known to human or dwarf kind. Its shimmering crystals contain incredible and wondrous power.\n\nThe origins of the amulet are unknown. History says that the King of Dwarves boasted that he had discovered the artifact shortly before the Dwarven civilization cut off all contact. How did he find it? How did Yog-Dzewa take it from him? Questions for another time perhaps, all that matters now is the amulet is yours!
+IB items.Amulet n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Amulet","kept_lost":false}}
+IS items.Amulet q3 61 0 0 true false true false false false false false 3 null DROP,THROW,END false
+IN items.Amulet q3 amulet of yendor
+ID items.Amulet q3 The Amulet of Yendor is the most powerful artifact known to human or dwarf kind. Its shimmering crystals contain incredible and wondrous power.\n\nThe origins of the amulet are unknown. History says that the King of Dwarves boasted that he had discovered the artifact shortly before the Dwarven civilization cut off all contact. How did he find it? How did Yog-Dzewa take it from him? Questions for another time perhaps, all that matters now is the amulet is yours!
+II items.Amulet q3 The Amulet of Yendor is the most powerful artifact known to human or dwarf kind. Its shimmering crystals contain incredible and wondrous power.\n\nThe origins of the amulet are unknown. History says that the King of Dwarves boasted that he had discovered the artifact shortly before the Dwarven civilization cut off all contact. How did he find it? How did Yog-Dzewa take it from him? Questions for another time perhaps, all that matters now is the amulet is yours!
+IB items.Amulet q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Amulet","kept_lost":false}}
+IS items.Ankh n 48 50 0 true false false false true false false false 1 null DROP,THROW false
+IN items.Ankh n ankh
+ID items.Ankh n This ancient symbol of immortality grants the ability to return to life after death. Most items will be dropped where you died, but can be reclaimed if you return to it. Using a full waterskin, the ankh can be blessed with extra strength.
+II items.Ankh n This ancient symbol of immortality grants the ability to return to life after death. Most items will be dropped where you died, but can be reclaimed if you return to it. Using a full waterskin, the ankh can be blessed with extra strength.
+IB items.Ankh n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"blessed":false,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Ankh","kept_lost":false}}
+IS items.Ankh q3 48 150 0 true false false false true false false false 3 null DROP,THROW false
+IN items.Ankh q3 ankh
+ID items.Ankh q3 This ancient symbol of immortality grants the ability to return to life after death. Most items will be dropped where you died, but can be reclaimed if you return to it. Using a full waterskin, the ankh can be blessed with extra strength.
+II items.Ankh q3 This ancient symbol of immortality grants the ability to return to life after death. Most items will be dropped where you died, but can be reclaimed if you return to it. Using a full waterskin, the ankh can be blessed with extra strength.
+IB items.Ankh q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"blessed":false,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Ankh","kept_lost":false}}
+IS items.ArcaneResin n 317 30 0 true false false true true false false false 1 APPLY DROP,THROW,APPLY false
+IN items.ArcaneResin n arcane resin
+ID items.ArcaneResin n This fine powder shimmers between shades of purple and white. It can act as an amplifier to magical energies, increasing the level of wands when it is applied to them!\n\nUpgrading a wand costs 1, 2, or 3 resin depending on the wand's initial level. Resin can upgrade wands to a maximum of +3.\n\nResin upgrades are _overridden by other upgrade sources_ however (such as scrolls of upgrade), and do not apply when imbuing a wand into the Mage's staff.
+II items.ArcaneResin n This fine powder shimmers between shades of purple and white. It can act as an amplifier to magical energies, increasing the level of wands when it is applied to them!\n\nUpgrading a wand costs 1, 2, or 3 resin depending on the wand's initial level. Resin can upgrade wands to a maximum of +3.\n\nResin upgrades are _overridden by other upgrade sources_ however (such as scrolls of upgrade), and do not apply when imbuing a wand into the Mage's staff.
+IB items.ArcaneResin n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.ArcaneResin","kept_lost":false}}
+IS items.ArcaneResin q3 317 90 0 true false false true true false false false 3 APPLY DROP,THROW,APPLY false
+IN items.ArcaneResin q3 arcane resin
+ID items.ArcaneResin q3 This fine powder shimmers between shades of purple and white. It can act as an amplifier to magical energies, increasing the level of wands when it is applied to them!\n\nUpgrading a wand costs 1, 2, or 3 resin depending on the wand's initial level. Resin can upgrade wands to a maximum of +3.\n\nResin upgrades are _overridden by other upgrade sources_ however (such as scrolls of upgrade), and do not apply when imbuing a wand into the Mage's staff.
+II items.ArcaneResin q3 This fine powder shimmers between shades of purple and white. It can act as an amplifier to magical energies, increasing the level of wands when it is applied to them!\n\nUpgrading a wand costs 1, 2, or 3 resin depending on the wand's initial level. Resin can upgrade wands to a maximum of +3.\n\nResin upgrades are _overridden by other upgrade sources_ however (such as scrolls of upgrade), and do not apply when imbuing a wand into the Mage's staff.
+IB items.ArcaneResin q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.ArcaneResin","kept_lost":false}}
+IS items.EnergyCrystal n 19 0 0 true false false true false false false false 1 null  false
+IN items.EnergyCrystal n energy crystal
+ID items.EnergyCrystal n A collection of small magical crystals, filled with alchemical energy.\n\nThese crystals are the most common ingredient in alchemy recipes and can be produced at an alchemy pot by scrapping consumable items.
+II items.EnergyCrystal n A collection of small magical crystals, filled with alchemical energy.\n\nThese crystals are the most common ingredient in alchemy recipes and can be produced at an alchemy pot by scrapping consumable items.
+IB items.EnergyCrystal n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.EnergyCrystal","kept_lost":false}}
+IS items.EnergyCrystal q3 19 0 0 true false false true false false false false 3 null  false
+IN items.EnergyCrystal q3 energy crystal
+ID items.EnergyCrystal q3 A collection of small magical crystals, filled with alchemical energy.\n\nThese crystals are the most common ingredient in alchemy recipes and can be produced at an alchemy pot by scrapping consumable items.
+II items.EnergyCrystal q3 A collection of small magical crystals, filled with alchemical energy.\n\nThese crystals are the most common ingredient in alchemy recipes and can be produced at an alchemy pot by scrapping consumable items.
+IB items.EnergyCrystal q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.EnergyCrystal","kept_lost":false}}
+IS items.Honeypot n 53 30 0 true false false true false false false false 1 THROW DROP,THROW,SHATTER true
+IN items.Honeypot n honeypot
+ID items.Honeypot n This large honeypot is only really lined with honey, instead it houses a giant bee! These sorts of massive bees usually stay in their hives, perhaps the pot is some sort of specialized trapper's cage? The bee seems pretty content inside the pot with its honey, and buzzes at you warily when you look at it.
+II items.Honeypot n This large honeypot is only really lined with honey, instead it houses a giant bee! These sorts of massive bees usually stay in their hives, perhaps the pot is some sort of specialized trapper's cage? The bee seems pretty content inside the pot with its honey, and buzzes at you warily when you look at it.
+IB items.Honeypot n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Honeypot","kept_lost":false}}
+IS items.Honeypot q3 53 90 0 true false false true false false false false 3 THROW DROP,THROW,SHATTER true
+IN items.Honeypot q3 honeypot
+ID items.Honeypot q3 This large honeypot is only really lined with honey, instead it houses a giant bee! These sorts of massive bees usually stay in their hives, perhaps the pot is some sort of specialized trapper's cage? The bee seems pretty content inside the pot with its honey, and buzzes at you warily when you look at it.
+II items.Honeypot q3 This large honeypot is only really lined with honey, instead it houses a giant bee! These sorts of massive bees usually stay in their hives, perhaps the pot is some sort of specialized trapper's cage? The bee seems pretty content inside the pot with its honey, and buzzes at you warily when you look at it.
+IB items.Honeypot q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Honeypot","kept_lost":false}}
+IS items.Honeypot$ShatteredPot n 54 5 0 true false false true false false false false 1 null DROP,THROW false
+IN items.Honeypot$ShatteredPot n shattered honeypot
+ID items.Honeypot$ShatteredPot n The pot has been shattered, only the sticky honey that lines its walls is holding it together, and it is slowly coming apart.\n\nDespite its broken state, the bee still seems to want to protect the pot.
+II items.Honeypot$ShatteredPot n The pot has been shattered, only the sticky honey that lines its walls is holding it together, and it is slowly coming apart.\n\nDespite its broken state, the bee still seems to want to protect the pot.
+IB items.Honeypot$ShatteredPot n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Honeypot$ShatteredPot","kept_lost":false}}
+IS items.Honeypot$ShatteredPot q3 54 15 0 true false false true false false false false 3 null DROP,THROW false
+IN items.Honeypot$ShatteredPot q3 shattered honeypot
+ID items.Honeypot$ShatteredPot q3 The pot has been shattered, only the sticky honey that lines its walls is holding it together, and it is slowly coming apart.\n\nDespite its broken state, the bee still seems to want to protect the pot.
+II items.Honeypot$ShatteredPot q3 The pot has been shattered, only the sticky honey that lines its walls is holding it together, and it is slowly coming apart.\n\nDespite its broken state, the bee still seems to want to protect the pot.
+IB items.Honeypot$ShatteredPot q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Honeypot$ShatteredPot","kept_lost":false}}
+IS items.KingsCrown n 60 0 0 true false true false false false false false 1 WEAR DROP,THROW,WEAR false
+IN items.KingsCrown n Dwarf King's crown
+ID items.KingsCrown n The crown of the last dwarven king, it glows with tremendous magical energy.\n\nWhen worn, the crown's magic will flow into the armor you're currently wearing, transforming it into a _unique epic armor with special abilities._ The new armor will keep all the properties of the original armor.
+II items.KingsCrown n The crown of the last dwarven king, it glows with tremendous magical energy.\n\nWhen worn, the crown's magic will flow into the armor you're currently wearing, transforming it into a _unique epic armor with special abilities._ The new armor will keep all the properties of the original armor.
+IB items.KingsCrown n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.KingsCrown","kept_lost":false}}
+IS items.KingsCrown q3 60 0 0 true false true false false false false false 3 WEAR DROP,THROW,WEAR false
+IN items.KingsCrown q3 Dwarf King's crown
+ID items.KingsCrown q3 The crown of the last dwarven king, it glows with tremendous magical energy.\n\nWhen worn, the crown's magic will flow into the armor you're currently wearing, transforming it into a _unique epic armor with special abilities._ The new armor will keep all the properties of the original armor.
+II items.KingsCrown q3 The crown of the last dwarven king, it glows with tremendous magical energy.\n\nWhen worn, the crown's magic will flow into the armor you're currently wearing, transforming it into a _unique epic armor with special abilities._ The new armor will keep all the properties of the original armor.
+IB items.KingsCrown q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.KingsCrown","kept_lost":false}}
+IS items.LiquidMetal n 365 1 0 true false false true true false false false 1 APPLY DROP,THROW,APPLY false
+IN items.LiquidMetal n liquid metal
+ID items.LiquidMetal n This magical liquid can fill into the cracks and tears on a thrown weapon, restoring it to perfect condition! If a set of weapons is missing a weapon but otherwise fully repaired, then liquid metal can even be used to replace a missing weapon from the set!\n\nA tier 1 weapon requires 10 liquid metal to be fully repaired, a tier 5 weapon requires 30. Each upgrade also increases the amount of metal needed by 35%.\n\nLiquid metal cannot be used to repair the tips on tipped darts.
+II items.LiquidMetal n This magical liquid can fill into the cracks and tears on a thrown weapon, restoring it to perfect condition! If a set of weapons is missing a weapon but otherwise fully repaired, then liquid metal can even be used to replace a missing weapon from the set!\n\nA tier 1 weapon requires 10 liquid metal to be fully repaired, a tier 5 weapon requires 30. Each upgrade also increases the amount of metal needed by 35%.\n\nLiquid metal cannot be used to repair the tips on tipped darts.
+IB items.LiquidMetal n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.LiquidMetal","kept_lost":false}}
+IS items.LiquidMetal q3 365 3 0 true false false true true false false false 3 APPLY DROP,THROW,APPLY false
+IN items.LiquidMetal q3 liquid metal
+ID items.LiquidMetal q3 This magical liquid can fill into the cracks and tears on a thrown weapon, restoring it to perfect condition! If a set of weapons is missing a weapon but otherwise fully repaired, then liquid metal can even be used to replace a missing weapon from the set!\n\nA tier 1 weapon requires 10 liquid metal to be fully repaired, a tier 5 weapon requires 30. Each upgrade also increases the amount of metal needed by 35%.\n\nLiquid metal cannot be used to repair the tips on tipped darts.
+II items.LiquidMetal q3 This magical liquid can fill into the cracks and tears on a thrown weapon, restoring it to perfect condition! If a set of weapons is missing a weapon but otherwise fully repaired, then liquid metal can even be used to replace a missing weapon from the set!\n\nA tier 1 weapon requires 10 liquid metal to be fully repaired, a tier 5 weapon requires 30. Each upgrade also increases the amount of metal needed by 35%.\n\nLiquid metal cannot be used to repair the tips on tipped darts.
+IB items.LiquidMetal q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.LiquidMetal","kept_lost":false}}
+IS items.LostBackpack n 481 0 0 false true true false false false false false 1 null DROP,THROW false
+IN items.LostBackpack n lost backpack
+ID items.LostBackpack n This is your lost inventory. Collect it to reclaim all the items you lost!
+II items.LostBackpack n This is your lost inventory. Collect it to reclaim all the items you lost!
+IB items.LostBackpack n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.LostBackpack","kept_lost":false}}
+IS items.LostBackpack q3 481 0 0 false true true false false false false false 3 null DROP,THROW false
+IN items.LostBackpack q3 lost backpack
+ID items.LostBackpack q3 This is your lost inventory. Collect it to reclaim all the items you lost!
+II items.LostBackpack q3 This is your lost inventory. Collect it to reclaim all the items you lost!
+IB items.LostBackpack q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.LostBackpack","kept_lost":false}}
+IS items.Stylus n 49 30 0 true false false true true false false false 1 INSCRIBE DROP,THROW,INSCRIBE false
+IN items.Stylus n arcane stylus
+ID items.Stylus n This arcane stylus is made of some dark, very hard stone. Using it you can inscribe a magical glyph on your armor, but you have no power over choosing what glyph it will be, the stylus will decide it for you.
+II items.Stylus n This arcane stylus is made of some dark, very hard stone. Using it you can inscribe a magical glyph on your armor, but you have no power over choosing what glyph it will be, the stylus will decide it for you.
+IB items.Stylus n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Stylus","kept_lost":false}}
+IS items.Stylus q3 49 90 0 true false false true true false false false 3 INSCRIBE DROP,THROW,INSCRIBE false
+IN items.Stylus q3 arcane stylus
+ID items.Stylus q3 This arcane stylus is made of some dark, very hard stone. Using it you can inscribe a magical glyph on your armor, but you have no power over choosing what glyph it will be, the stylus will decide it for you.
+II items.Stylus q3 This arcane stylus is made of some dark, very hard stone. Using it you can inscribe a magical glyph on your armor, but you have no power over choosing what glyph it will be, the stylus will decide it for you.
+IB items.Stylus q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Stylus","kept_lost":false}}
+IS items.TengusMask n 59 0 0 true false true false false false false false 1 WEAR DROP,THROW,WEAR false
+IN items.TengusMask n Tengu's mask
+ID items.TengusMask n This mask fell off Tengu's face as he died, you can feel great magical power emanating from it. Was the mask Tengu's source of strength?\n\nWhen worn, the tremendous power of the mask will be transferred into you, enabling you to _choose a subclass for your hero._\n\nWhich subclass will you choose?
+II items.TengusMask n This mask fell off Tengu's face as he died, you can feel great magical power emanating from it. Was the mask Tengu's source of strength?\n\nWhen worn, the tremendous power of the mask will be transferred into you, enabling you to _choose a subclass for your hero._\n\nWhich subclass will you choose?
+IB items.TengusMask n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.TengusMask","kept_lost":false}}
+IS items.TengusMask q3 59 0 0 true false true false false false false false 3 WEAR DROP,THROW,WEAR false
+IN items.TengusMask q3 Tengu's mask
+ID items.TengusMask q3 This mask fell off Tengu's face as he died, you can feel great magical power emanating from it. Was the mask Tengu's source of strength?\n\nWhen worn, the tremendous power of the mask will be transferred into you, enabling you to _choose a subclass for your hero._\n\nWhich subclass will you choose?
+II items.TengusMask q3 This mask fell off Tengu's face as he died, you can feel great magical power emanating from it. Was the mask Tengu's source of strength?\n\nWhen worn, the tremendous power of the mask will be transferred into you, enabling you to _choose a subclass for your hero._\n\nWhich subclass will you choose?
+IB items.TengusMask q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.TengusMask","kept_lost":false}}
+IS items.Torch n 51 8 0 true false false true false false false false 1 LIGHT DROP,THROW,LIGHT false
+IN items.Torch n torch
+ID items.Torch n An adventuring staple, when a dungeon goes dark, a torch can help lead the way.
+II items.Torch n An adventuring staple, when a dungeon goes dark, a torch can help lead the way.
+IB items.Torch n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Torch","kept_lost":false}}
+IS items.Torch q3 51 24 0 true false false true false false false false 3 LIGHT DROP,THROW,LIGHT false
+IN items.Torch q3 torch
+ID items.Torch q3 An adventuring staple, when a dungeon goes dark, a torch can help lead the way.
+II items.Torch q3 An adventuring staple, when a dungeon goes dark, a torch can help lead the way.
+IB items.Torch q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Torch","kept_lost":false}}
+IS items.quest.CeremonialCandle n 466 0 0 true false true true false false false false 1 THROW DROP,THROW false
+IN items.quest.CeremonialCandle n ceremonial candle
+ID items.quest.CeremonialCandle n A set of candles, melted down and fused together through use.\n\nAlone they are worthless, but used with other candles in a pattern, they can focus the energy for a summoning ritual.
+II items.quest.CeremonialCandle n A set of candles, melted down and fused together through use.\n\nAlone they are worthless, but used with other candles in a pattern, they can focus the energy for a summoning ritual.
+IB items.quest.CeremonialCandle n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"aflame":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.CeremonialCandle","kept_lost":false}}
+IS items.quest.CeremonialCandle q3 466 0 0 true false true true false false false false 3 THROW DROP,THROW false
+IN items.quest.CeremonialCandle q3 ceremonial candle
+ID items.quest.CeremonialCandle q3 A set of candles, melted down and fused together through use.\n\nAlone they are worthless, but used with other candles in a pattern, they can focus the energy for a summoning ritual.
+II items.quest.CeremonialCandle q3 A set of candles, melted down and fused together through use.\n\nAlone they are worthless, but used with other candles in a pattern, they can focus the energy for a summoning ritual.
+IB items.quest.CeremonialCandle q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"aflame":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.CeremonialCandle","kept_lost":false}}
+IS items.quest.CorpseDust n 465 0 0 true false true false false false true true 1 null  false
+IN items.quest.CorpseDust n corpse dust
+ID items.quest.CorpseDust n The ball of corpse dust doesn't differ outwardly from a regular dust ball. But you can feel a malevolent energy lurking within it.\n\nGetting rid of it as soon as possible would be a good idea.
+II items.quest.CorpseDust n The ball of corpse dust doesn't differ outwardly from a regular dust ball. But you can feel a malevolent energy lurking within it.\n\nGetting rid of it as soon as possible would be a good idea.
+IB items.quest.CorpseDust n {"item":{"cursedKnown":true,"quantity":1,"levelKnown":false,"cursed":true,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.CorpseDust","kept_lost":false}}
+IS items.quest.CorpseDust q3 465 0 0 true false true false false false true true 3 null  false
+IN items.quest.CorpseDust q3 corpse dust
+ID items.quest.CorpseDust q3 The ball of corpse dust doesn't differ outwardly from a regular dust ball. But you can feel a malevolent energy lurking within it.\n\nGetting rid of it as soon as possible would be a good idea.
+II items.quest.CorpseDust q3 The ball of corpse dust doesn't differ outwardly from a regular dust ball. But you can feel a malevolent energy lurking within it.\n\nGetting rid of it as soon as possible would be a good idea.
+IB items.quest.CorpseDust q3 {"item":{"cursedKnown":true,"quantity":3,"levelKnown":false,"cursed":true,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.CorpseDust","kept_lost":false}}
+IS items.quest.DarkGold n 469 0 0 true false true true false false false false 1 null DROP,THROW false
+IN items.quest.DarkGold n dark gold ore
+ID items.quest.DarkGold n This metal is called dark not because of its color (it doesn't differ from the normal gold), but because it melts under the daylight, making it useless on the surface.
+II items.quest.DarkGold n This metal is called dark not because of its color (it doesn't differ from the normal gold), but because it melts under the daylight, making it useless on the surface.
+IB items.quest.DarkGold n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.DarkGold","kept_lost":false}}
+IS items.quest.DarkGold q3 469 0 0 true false true true false false false false 3 null DROP,THROW false
+IN items.quest.DarkGold q3 dark gold ore
+ID items.quest.DarkGold q3 This metal is called dark not because of its color (it doesn't differ from the normal gold), but because it melts under the daylight, making it useless on the surface.
+II items.quest.DarkGold q3 This metal is called dark not because of its color (it doesn't differ from the normal gold), but because it melts under the daylight, making it useless on the surface.
+IB items.quest.DarkGold q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.DarkGold","kept_lost":false}}
+IS items.quest.DwarfToken n 470 0 0 true false true true false false false false 1 null DROP,THROW false
+IN items.quest.DwarfToken n dwarf token
+ID items.quest.DwarfToken n A strange shaped piece of metal that was being held by a denizen of the dwarven vault. Perhaps it is part of the magic that was binding it to the vault? Best to hold onto it, it might have some use.
+II items.quest.DwarfToken n A strange shaped piece of metal that was being held by a denizen of the dwarven vault. Perhaps it is part of the magic that was binding it to the vault? Best to hold onto it, it might have some use.
+IB items.quest.DwarfToken n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.DwarfToken","kept_lost":false}}
+IS items.quest.DwarfToken q3 470 0 0 true false true true false false false false 3 null DROP,THROW false
+IN items.quest.DwarfToken q3 dwarf token
+ID items.quest.DwarfToken q3 A strange shaped piece of metal that was being held by a denizen of the dwarven vault. Perhaps it is part of the magic that was binding it to the vault? Best to hold onto it, it might have some use.
+II items.quest.DwarfToken q3 A strange shaped piece of metal that was being held by a denizen of the dwarven vault. Perhaps it is part of the magic that was binding it to the vault? Best to hold onto it, it might have some use.
+IB items.quest.DwarfToken q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.DwarfToken","kept_lost":false}}
+IS items.quest.Embers n 467 0 0 true false true false false false false false 1 null DROP,THROW false
+IN items.quest.Embers n elemental embers
+ID items.quest.Embers n Special embers which can only be harvested from young fire elementals. They radiate thermal energy.
+II items.quest.Embers n Special embers which can only be harvested from young fire elementals. They radiate thermal energy.
+IB items.quest.Embers n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.Embers","kept_lost":false}}
+IS items.quest.Embers q3 467 0 0 true false true false false false false false 3 null DROP,THROW false
+IN items.quest.Embers q3 elemental embers
+ID items.quest.Embers q3 Special embers which can only be harvested from young fire elementals. They radiate thermal energy.
+II items.quest.Embers q3 Special embers which can only be harvested from young fire elementals. They radiate thermal energy.
+IB items.quest.Embers q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.Embers","kept_lost":false}}
+IS items.quest.EscapeCrystal n 473 0 0 true false true false false false false false 1 USE USE false
+IN items.quest.EscapeCrystal n escape crystal
+ID items.quest.EscapeCrystal n A thin magical spell crystal that seems to contain teleportation magic. You can use the crystal at any time to leave the dwarven vault, but if you leave early you won't get the full reward!
+II items.quest.EscapeCrystal n A thin magical spell crystal that seems to contain teleportation magic. You can use the crystal at any time to leave the dwarven vault, but if you leave early you won't get the full reward!
+IB items.quest.EscapeCrystal n EX
+IS items.quest.EscapeCrystal q3 473 0 0 true false true false false false false false 3 USE USE false
+IN items.quest.EscapeCrystal q3 escape crystal
+ID items.quest.EscapeCrystal q3 A thin magical spell crystal that seems to contain teleportation magic. You can use the crystal at any time to leave the dwarven vault, but if you leave early you won't get the full reward!
+II items.quest.EscapeCrystal q3 A thin magical spell crystal that seems to contain teleportation magic. You can use the crystal at any time to leave the dwarven vault, but if you leave early you won't get the full reward!
+IB items.quest.EscapeCrystal q3 EX
+IS items.quest.GooBlob n 471 30 3 true false false true false false false false 1 null DROP,THROW false
+IN items.quest.GooBlob n blob of goo
+ID items.quest.GooBlob n A jiggly blob of goop, split off from Goo as it died. It's almost like a big ball of jelly, though you wouldn't dare eat it.\n\nIt does nothing on its own, but it might be useful when combined with certain potions, or a bomb. At the very least it should convert into a decent amount of energy.
+II items.quest.GooBlob n A jiggly blob of goop, split off from Goo as it died. It's almost like a big ball of jelly, though you wouldn't dare eat it.\n\nIt does nothing on its own, but it might be useful when combined with certain potions, or a bomb. At the very least it should convert into a decent amount of energy.
+IB items.quest.GooBlob n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.GooBlob","kept_lost":false}}
+IS items.quest.GooBlob q3 471 90 9 true false false true false false false false 3 null DROP,THROW false
+IN items.quest.GooBlob q3 blob of goo
+ID items.quest.GooBlob q3 A jiggly blob of goop, split off from Goo as it died. It's almost like a big ball of jelly, though you wouldn't dare eat it.\n\nIt does nothing on its own, but it might be useful when combined with certain potions, or a bomb. At the very least it should convert into a decent amount of energy.
+II items.quest.GooBlob q3 A jiggly blob of goop, split off from Goo as it died. It's almost like a big ball of jelly, though you wouldn't dare eat it.\n\nIt does nothing on its own, but it might be useful when combined with certain potions, or a bomb. At the very least it should convert into a decent amount of energy.
+IB items.quest.GooBlob q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.GooBlob","kept_lost":false}}
+IS items.quest.ImpStatue n 474 0 0 true false true true false false false false 1 null DROP,THROW false
+IN items.quest.ImpStatue n obsidian statuette
+ID items.quest.ImpStatue n A small jet-black statue carved out of obsidian. It resembles the Imp who sent you down here, it even has their glowing green eyes. There is an inscription on the base of the statue in a language you've never seen before.
+II items.quest.ImpStatue n A small jet-black statue carved out of obsidian. It resembles the Imp who sent you down here, it even has their glowing green eyes. There is an inscription on the base of the statue in a language you've never seen before.
+IB items.quest.ImpStatue n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.ImpStatue","kept_lost":false}}
+IS items.quest.ImpStatue q3 474 0 0 true false true true false false false false 3 null DROP,THROW false
+IN items.quest.ImpStatue q3 obsidian statuette
+ID items.quest.ImpStatue q3 A small jet-black statue carved out of obsidian. It resembles the Imp who sent you down here, it even has their glowing green eyes. There is an inscription on the base of the statue in a language you've never seen before.
+II items.quest.ImpStatue q3 A small jet-black statue carved out of obsidian. It resembles the Imp who sent you down here, it even has their glowing green eyes. There is an inscription on the base of the statue in a language you've never seen before.
+IB items.quest.ImpStatue q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.ImpStatue","kept_lost":false}}
+IS items.quest.MetalShard n 472 50 3 true false false true false false false false 1 null DROP,THROW false
+IN items.quest.MetalShard n cursed metal shard
+ID items.quest.MetalShard n A shard of rusted cursed metal, which broke off DM-300 as it was destroyed. You can feel an inactive malevolent magic within it.\n\nIt does nothing on its own, but it might be useful when combined with certain scrolls, or a bomb. At the very least it should convert into a decent amount of energy.
+II items.quest.MetalShard n A shard of rusted cursed metal, which broke off DM-300 as it was destroyed. You can feel an inactive malevolent magic within it.\n\nIt does nothing on its own, but it might be useful when combined with certain scrolls, or a bomb. At the very least it should convert into a decent amount of energy.
+IB items.quest.MetalShard n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.MetalShard","kept_lost":false}}
+IS items.quest.MetalShard q3 472 150 9 true false false true false false false false 3 null DROP,THROW false
+IN items.quest.MetalShard q3 cursed metal shard
+ID items.quest.MetalShard q3 A shard of rusted cursed metal, which broke off DM-300 as it was destroyed. You can feel an inactive malevolent magic within it.\n\nIt does nothing on its own, but it might be useful when combined with certain scrolls, or a bomb. At the very least it should convert into a decent amount of energy.
+II items.quest.MetalShard q3 A shard of rusted cursed metal, which broke off DM-300 as it was destroyed. You can feel an inactive malevolent magic within it.\n\nIt does nothing on its own, but it might be useful when combined with certain scrolls, or a bomb. At the very least it should convert into a decent amount of energy.
+IB items.quest.MetalShard q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.MetalShard","kept_lost":false}}
+IS items.quest.Pickaxe n 468 40 0 false true true false false true false false 1 null DROP,THROW,EQUIP false
+IN items.quest.Pickaxe n pickaxe
+ID items.quest.Pickaxe n This is a sturdy and heavy tool for breaking rocks. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.
+II items.quest.Pickaxe n This is a sturdy and heavy tool for breaking rocks. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.\n\nThis _tier-2_ melee weapon deals _2-15 damage_ and requires _14 strength_ to use properly. Because of your inadequate strength this weapon will hinder your attack speed, accuracy, and ability to surprise attack.
+IB items.quest.Pickaxe n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":true,"cursed":false,"level":0,"uses_left_to_id":20,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.Pickaxe","kept_lost":false,"curse_infusion_bonus":false,"augment":"NONE","mastery_potion_bonus":false,"available_uses":10,"enchant_hardened":false}}
+IS items.quest.Pickaxe q3 468 40 0 false true true false false true false false 3 null DROP,THROW,EQUIP false
+IN items.quest.Pickaxe q3 pickaxe
+ID items.quest.Pickaxe q3 This is a sturdy and heavy tool for breaking rocks. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.
+II items.quest.Pickaxe q3 This is a sturdy and heavy tool for breaking rocks. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.\n\nThis _tier-2_ melee weapon deals _2-15 damage_ and requires _14 strength_ to use properly. Because of your inadequate strength this weapon will hinder your attack speed, accuracy, and ability to surprise attack.
+IB items.quest.Pickaxe q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"uses_left_to_id":20,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.Pickaxe","kept_lost":false,"curse_infusion_bonus":false,"augment":"NONE","mastery_potion_bonus":false,"available_uses":10,"enchant_hardened":false}}
+IS items.quest.VaultBeacon n 425 0 0 true false true true false false false false 1 CAST DROP,THROW,CAST false
+IN items.quest.VaultBeacon n vault beacon
+ID items.quest.VaultBeacon n This beacon of returning spell seems to already have a location set, probably to the entry room you found it in.\n\nYou could use it to save time while exploring, or as a way to escape if you're in danger.
+II items.quest.VaultBeacon n This beacon of returning spell seems to already have a location set, probably to the entry room you found it in.\n\nYou could use it to save time while exploring, or as a way to escape if you're in danger.
+IB items.quest.VaultBeacon n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.VaultBeacon","kept_lost":false}}
+IS items.quest.VaultBeacon q3 425 0 0 true false true true false false false false 3 CAST DROP,THROW,CAST false
+IN items.quest.VaultBeacon q3 vault beacon
+ID items.quest.VaultBeacon q3 This beacon of returning spell seems to already have a location set, probably to the entry room you found it in.\n\nYou could use it to save time while exploring, or as a way to escape if you're in danger.
+II items.quest.VaultBeacon q3 This beacon of returning spell seems to already have a location set, probably to the entry room you found it in.\n\nYou could use it to save time while exploring, or as a way to escape if you're in danger.
+IB items.quest.VaultBeacon q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.VaultBeacon","kept_lost":false}}
+IS items.trinkets.TrinketCatalyst n 70 0 0 true false true false false false false false 1 null DROP,THROW false
+IN items.trinkets.TrinketCatalyst n magical catalyst
+ID items.trinkets.TrinketCatalyst n This ball of magical golden dust glimmers in the darkness of the dungeon. This catalyst can be used at an alchemy pot with a little alchemical energy to produce a unique trinket item.\n\nTrinkets provide various different effects that slightly alter the dungeon or its inhabitants. Trinkets can be upgraded with more energy to make their effect more powerful, or dropped to forego the effect entirely.
+II items.trinkets.TrinketCatalyst n This ball of magical golden dust glimmers in the darkness of the dungeon. This catalyst can be used at an alchemy pot with a little alchemical energy to produce a unique trinket item.\n\nTrinkets provide various different effects that slightly alter the dungeon or its inhabitants. Trinkets can be upgraded with more energy to make their effect more powerful, or dropped to forego the effect entirely.
+IB items.trinkets.TrinketCatalyst n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrinketCatalyst","kept_lost":false}}
+IS items.trinkets.TrinketCatalyst q3 70 0 0 true false true false false false false false 3 null DROP,THROW false
+IN items.trinkets.TrinketCatalyst q3 magical catalyst
+ID items.trinkets.TrinketCatalyst q3 This ball of magical golden dust glimmers in the darkness of the dungeon. This catalyst can be used at an alchemy pot with a little alchemical energy to produce a unique trinket item.\n\nTrinkets provide various different effects that slightly alter the dungeon or its inhabitants. Trinkets can be upgraded with more energy to make their effect more powerful, or dropped to forego the effect entirely.
+II items.trinkets.TrinketCatalyst q3 This ball of magical golden dust glimmers in the darkness of the dungeon. This catalyst can be used at an alchemy pot with a little alchemical energy to produce a unique trinket item.\n\nTrinkets provide various different effects that slightly alter the dungeon or its inhabitants. Trinkets can be upgraded with more energy to make their effect more powerful, or dropped to forego the effect entirely.
+IB items.trinkets.TrinketCatalyst q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrinketCatalyst","kept_lost":false}}
+IS items.trinkets.TrinketCatalyst$RandomTrinket n 0 0 0 false true false false false false false false 1 null DROP,THROW false
+IN items.trinkets.TrinketCatalyst$RandomTrinket n random trinket
+ID items.trinkets.TrinketCatalyst$RandomTrinket n One nearby item is stuck inside a pouch that you can't get open.\n\nThe alchemy process will dissolve the pouch away, but you won't know what trinket you'll get until you do it!
+II items.trinkets.TrinketCatalyst$RandomTrinket n One nearby item is stuck inside a pouch that you can't get open.\n\nThe alchemy process will dissolve the pouch away, but you won't know what trinket you'll get until you do it!
+IB items.trinkets.TrinketCatalyst$RandomTrinket n {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrinketCatalyst$RandomTrinket","kept_lost":false}}
+IS items.trinkets.TrinketCatalyst$RandomTrinket q3 0 0 0 false true false false false false false false 3 null DROP,THROW false
+IN items.trinkets.TrinketCatalyst$RandomTrinket q3 random trinket
+ID items.trinkets.TrinketCatalyst$RandomTrinket q3 One nearby item is stuck inside a pouch that you can't get open.\n\nThe alchemy process will dissolve the pouch away, but you won't know what trinket you'll get until you do it!
+II items.trinkets.TrinketCatalyst$RandomTrinket q3 One nearby item is stuck inside a pouch that you can't get open.\n\nThe alchemy process will dissolve the pouch away, but you won't know what trinket you'll get until you do it!
+IB items.trinkets.TrinketCatalyst$RandomTrinket q3 {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.trinkets.TrinketCatalyst$RandomTrinket","kept_lost":false}}
+IS items.Ankh blessed 48 50 0 true false false false true false false false 1 null DROP,THROW false
+IN items.Ankh blessed ankh
+ID items.Ankh blessed This ancient symbol of immortality grants the ability to return to life after death. The ankh has been blessed and is now much stronger. The Ankh will sacrifice itself to save you in a moment of deadly peril.
+II items.Ankh blessed This ancient symbol of immortality grants the ability to return to life after death. The ankh has been blessed and is now much stronger. The Ankh will sacrifice itself to save you in a moment of deadly peril.
+IB items.Ankh blessed {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"blessed":true,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Ankh","kept_lost":false}}
+IR true
+IS items.quest.CeremonialCandle aflame 466 0 0 true false true true false false false false 1 THROW DROP,THROW false
+IN items.quest.CeremonialCandle aflame ceremonial candle
+ID items.quest.CeremonialCandle aflame A set of candles, melted down and fused together through use.\n\nAlone they are worthless, but used with other candles in a pattern, they can focus the energy for a summoning ritual.
+II items.quest.CeremonialCandle aflame A set of candles, melted down and fused together through use.\n\nAlone they are worthless, but used with other candles in a pattern, they can focus the energy for a summoning ritual.
+IB items.quest.CeremonialCandle aflame {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"aflame":true,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.CeremonialCandle","kept_lost":false}}
+IS items.EnergyCrystal e9 19 0 0 true false false true false false false false 9 null  false
+IN items.EnergyCrystal e9 energy crystal
+ID items.EnergyCrystal e9 A collection of small magical crystals, filled with alchemical energy.\n\nThese crystals are the most common ingredient in alchemy recipes and can be produced at an alchemy pot by scrapping consumable items.
+II items.EnergyCrystal e9 A collection of small magical crystals, filled with alchemical energy.\n\nThese crystals are the most common ingredient in alchemy recipes and can be produced at an alchemy pot by scrapping consumable items.
+IB items.EnergyCrystal e9 {"item":{"cursedKnown":false,"quantity":9,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.EnergyCrystal","kept_lost":false}}
+PK 0 14 14 2 15 The Duelist can _pierce_ an enemy with a pickaxe. This is guaranteed to hit, applies vulnerable for 3 turns, and deals _10-23 damage_ to enemies with rigid skin. 10-23 This is a sturdy and heavy tool for breaking rocks. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.\n\nThis _tier-2_ melee weapon deals _2-15 damage_ and requires _14 strength_ to use properly. Because of your inadequate strength this weapon will hinder your attack speed, accuracy, and ability to surprise attack.
+PK 1 13 13 3 18 The Duelist can _pierce_ an enemy with a pickaxe. This is guaranteed to hit, applies vulnerable for 3 turns, and deals _13-28 damage_ to enemies with rigid skin. 13-28 This is a sturdy and heavy tool for breaking rocks. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.\n\nThis _tier-2_ melee weapon deals _3-18 damage_ and requires _13 strength_ to use properly. Because of your inadequate strength this weapon will hinder your attack speed, accuracy, and ability to surprise attack.
+PK 2 13 13 4 21 The Duelist can _pierce_ an enemy with a pickaxe. This is guaranteed to hit, applies vulnerable for 3 turns, and deals _16-33 damage_ to enemies with rigid skin. 16-33 This is a sturdy and heavy tool for breaking rocks. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.\n\nThis _tier-2_ melee weapon deals _4-21 damage_ and requires _13 strength_ to use properly. Because of your inadequate strength this weapon will hinder your attack speed, accuracy, and ability to surprise attack.
+PK 3 12 12 5 24 The Duelist can _pierce_ an enemy with a pickaxe. This is guaranteed to hit, applies vulnerable for 3 turns, and deals _19-38 damage_ to enemies with rigid skin. 19-38 This is a sturdy and heavy tool for breaking rocks. You don't need to equip the pickaxe to mine with it, but it can probably be equipped as a weapon in a pinch.\n\nThis _tier-2_ melee weapon deals _5-24 damage_ and requires _12 strength_ to use properly. Because of your inadequate strength this weapon will hinder your attack speed, accuracy, and ability to surprise attack.
+XE 20/20:1065353216:7:0:0:8
+EL xe status 7
+XT 20/20:1065353216:0:0:1:8 1 1132068864 772
+EL xt operate 221
+XA DROP,THROW,BLESS
+XA true 0 20/20:1065353216:0:0:2:8 DROP,THROW 447
+EL xa glog ++ You bless the ankh with magical water.
+EL xa operate 221
+XR 1 5 3 true 1 4 2 20/20:1065353216:0:0:2:8 814
+EL xr1_5 operate 221
+EL xr1_5 glog ++ You coat your wand with resin, increasing its power!
+XR 1 1 1 true 0 3 1 20/20:0:0:0:2:8 196
+EL xr1_1 glog ** You don't have enough resin for that!
+XR 3 9 9 true 0 3 3 20/20:0:0:0:2:8 196
+EL xr3_9 glog ** That wand is too powerful for resin to improve.
+XR 0 1 1 false 1 4 1 20/20:1065353216:0:0:1:8 814
+EL xr0_1 operate 221
+EL xr0_1 glog ++ You coat your wand with resin, increasing its power!
+XR 2 3 3 false 1 4 3 20/20:1065353216:0:0:1:8 814
+EL xr2_3 operate 221
+EL xr2_3 glog ++ You coat your wand with resin, increasing its power!
+XM 3 50 20 0 3:1112014848 3:1120403456 15 true 916
+EL xm3_50_20_0 glog You use 5 liquid metal to repair your thrown weapon.
+EL xm3_50_20_0 operate 221
+XM 3 50 2 0 3:1112014848 3:1116471296 2 false 916
+EL xm3_50_2_0 glog You use 2 liquid metal to repair your thrown weapon.
+EL xm3_50_2_0 operate 221
+XM 2 0 20 0 2:1120403456 3:1120403456 10 true 916
+EL xm2_0_20_0 glog You use 10 liquid metal to repair your thrown weapon.
+EL xm2_0_20_0 operate 221
+XM 2 0 1 0 2:1120403456 2:1120403456 1 true 398
+EL xm2_0_1_0 glog ** That thrown weapon is already in perfect condition!
+XM 3 0 20 0 3:1120403456 3:1120403456 20 true 398
+EL xm3_0_20_0 glog ** That thrown weapon is already in perfect condition!
+XM 3 99 40 1 3:1065353216 3:1120403456 26 true 916
+EL xm3_99_40_1 glog You use 14 liquid metal to repair your thrown weapon.
+EL xm3_99_40_1 operate 221
+XM 1 30 100 2 1:1116471296 1:1120403456 94 true 916
+EL xm1_30_100_2 glog You use 6 liquid metal to repair your thrown weapon.
+EL xm1_30_100_2 operate 221
+XS 0 1 items.armor.glyphs.Camouflage 20/20:1073741824:0:0:1:8 447
+EL xs0 glog ** You must identify whether that armor is cursed first.
+EL xs0 glog ** You inscribed your armor with the stylus.
+EL xs0 operate 221
+XS 1 2 - 20/20:0:0:0:1:8 860
+EL xs1 glog ** You must identify whether that armor is cursed first.
+EL xs1 glog ** The stylus's magic will not work on cursed armor.
+XS 2 1 items.armor.glyphs.Brimstone 20/20:1073741824:0:0:1:8 918
+EL xs2 glog ** You must identify whether that armor is cursed first.
+EL xs2 glog ** You inscribed your armor with the stylus.
+EL xs2 operate 221
+XS 3 1 items.armor.glyphs.Obfuscation 20/20:1073741824:0:0:1:8 78
+EL xs3 glog ** You must identify whether that armor is cursed first.
+EL xs3 glog ** You inscribed your armor with the stylus.
+EL xs3 operate 221
+XS 4 1 items.armor.glyphs.Viscosity 20/20:1073741824:0:0:1:8 680
+EL xs4 glog ** You must identify whether that armor is cursed first.
+EL xs4 glog ** You inscribed your armor with the stylus.
+EL xs4 operate 221
+XS 5 1 items.armor.glyphs.Camouflage 20/20:1073741824:0:0:1:8 784
+EL xs5 glog ** You must identify whether that armor is cursed first.
+EL xs5 glog ** You inscribed your armor with the stylus.
+EL xs5 operate 221
+XH 0 0 EX 119:119:1:12:12:ENEMY, 360
+XH 0 1 EX 119:119:1:12:12:ENEMY, 860
+XH 0 2 EX 119:119:1:12:12:ENEMY, 366
+XH 1 0 EX 120:119:1:12:12:ENEMY, 948
+XH 1 1 EX 120:119:1:12:12:ENEMY, 391
+XH 1 2 EX 135:119:1:12:12:ENEMY, 522
+XP 1 pickup true -1:H,221:-1,221:-1
+XP 1 drop 153:-1,221:-1,221:-1
+XP 1 move 154:-1,221:-1,221:-1
+XP 1 destroy -1:-1,221:-1,221:-1
+XP 2 pickup true -1:H,-1:H,221:-1
+XP 2 drop 153:-1,153:-1,221:-1
+XP 2 move 154:-1,154:-1,221:-1
+XP 2 destroy -1:-1,-1:-1,221:-1
+XP 3 pickup true -1:H,-1:H,-1:H
+XP 3 drop 153:-1,153:-1,153:-1
+XP 3 move 154:-1,154:-1,154:-1
+XP 3 destroy -1:-1,-1:-1,-1:-1
+XP 4 pickup true 221:-1
+XP 4 drop 221:-1
+XP 4 move 221:-1
+XP 4 destroy 221:-1
+XD 1, EX items.quest.CorpseDust$DustWraith:166,
+EL xd glog -- A chill runs down your spine.
+XDB {"spawnpower":3,"time":0,"id":0} 3 true
+XK GLADIATOR 4 3 20/20:1065353216:0:0:0:8 312
+EL xk operate 221
+EL xk glog ++ The mask disintegrates as its power flows into you!
+XY true 20/20:0:0:0:1:8
+XW 20/20:1065353216:0:0:1:8
+XC stored 20/20:0:0:0:0:8 {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.quest.EscapeCrystal","stored_items":{"gold":123,"belongings":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"inventory":[{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"uses_left_to_id":20,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.weapon.melee.WornShortsword","kept_lost":false,"curse_infusion_bonus":false,"augment":"NONE","mastery_potion_bonus":false,"available_uses":10,"enchant_hardened":false},{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.Torch","kept_lost":false}],"kept_lost":false},"quickslots":{"placeholders":[],"placements":[false,false,false,false,false,false]},"energy":45},"kept_lost":false}}
+XC restored 20/20:0:45:123:3:8 items.weapon.melee.WornShortsword:1:0:false:false,items.Torch:1:0:false:false,items.quest.DarkGold:1:0:false:false, true
+AF m1 items.food.StewedMeat$oneMeat,
+AB m1 items.food.StewedMeat$oneMeat true 1 items.food.StewedMeat:1:stewed meat:true items.food.StewedMeat:1:stewed meat:true items.food.MysteryMeat:0:mystery meat:true, 0 860
+AF m1q3 items.food.StewedMeat$oneMeat,
+AB m1q3 items.food.StewedMeat$oneMeat true 1 items.food.StewedMeat:1:stewed meat:true items.food.StewedMeat:1:stewed meat:true items.food.MysteryMeat:2:mystery meat:true, 0 366
+AF m2 items.food.StewedMeat$twoMeat,
+AB m2 items.food.StewedMeat$twoMeat true 2 items.food.StewedMeat:2:stewed meat:true items.food.StewedMeat:2:stewed meat:true items.food.MysteryMeat:0:mystery meat:true,items.food.MysteryMeat:0:mystery meat:true, 0 560
+AF m2q items.food.StewedMeat$twoMeat,
+AB m2q items.food.StewedMeat$twoMeat true 2 items.food.StewedMeat:2:stewed meat:true items.food.StewedMeat:2:stewed meat:true items.food.MysteryMeat:0:mystery meat:true,items.food.StewedMeat:1:stewed meat:true, 0 251
+AF m3 items.food.StewedMeat$threeMeat,
+AB m3 items.food.StewedMeat$threeMeat true 2 items.food.StewedMeat:3:stewed meat:true items.food.StewedMeat:3:stewed meat:true items.food.MysteryMeat:0:mystery meat:true,items.food.MysteryMeat:0:mystery meat:true,items.food.MysteryMeat:0:mystery meat:true, 0 559
+AF pie items.food.MeatPie$Recipe,
+AB pie items.food.MeatPie$Recipe true 6 items.food.MeatPie:1:meat pie:true items.food.MeatPie:1:meat pie:true items.food.Pasty:0:pasty:true,items.food.Food:0:ration of food:true,items.food.MysteryMeat:0:mystery meat:true, 0 451
+AF pie2 items.food.MeatPie$Recipe,
+AB pie2 items.food.MeatPie$Recipe true 6 items.food.MeatPie:1:meat pie:true items.food.MeatPie:1:meat pie:true items.food.Food:0:ration of food:true,items.food.StewedMeat:0:stewed meat:true,items.food.PhantomMeat:0:phantom meat:true, 0 196
+AF pie3 items.food.MeatPie$Recipe,
+AB pie3 items.food.MeatPie$Recipe true 6 items.food.MeatPie:1:meat pie:true items.food.MeatPie:1:meat pie:true items.food.Pasty:0:pasty:true,items.food.FrozenCarpaccio:0:frozen carpaccio:true,items.food.Food:0:ration of food:true, 0 398
+AF nopie 
+AF fruit items.food.Blandfruit$CookFruit,
+AB fruit items.food.Blandfruit$CookFruit true 2 items.food.Blandfruit/items.potions.PotionOfHealing:1:sunfruit:true items.food.Blandfruit/items.potions.PotionOfHealing:1:sunfruit:true items.food.Blandfruit/-:0:blandfruit:true,plants.Sungrass$Seed:0:seed of sungrass:true, 0 872
+AF fruitr items.food.Blandfruit$CookFruit,
+AB fruitr items.food.Blandfruit$CookFruit true 2 items.food.Blandfruit/items.potions.PotionOfStrength:1:rotfruit:true items.food.Blandfruit/items.potions.PotionOfStrength:1:rotfruit:true items.food.Blandfruit/-:0:blandfruit:true,plants.Rotberry$Seed:0:seed of rotberry:true, 0 317
+AF fruitc 
+AF bombg items.bombs.Bomb$EnhanceBomb,
+AB bombg items.bombs.Bomb$EnhanceBomb true 6 items.bombs.ArcaneBomb:1:arcane bomb:true items.bombs.ArcaneBomb:1:arcane bomb:true items.bombs.Bomb:0:bomb:true,items.quest.GooBlob:0:blob of goo:true, 0 53
+AF bombm items.bombs.Bomb$EnhanceBomb,
+AB bombm items.bombs.Bomb$EnhanceBomb true 6 items.bombs.ShrapnelBomb:1:shrapnel bomb:true items.bombs.ShrapnelBomb:1:shrapnel bomb:true items.quest.MetalShard:0:cursed metal shard:true,items.bombs.Bomb:0:bomb:true, 0 897
+AF bombx 
+AF bombp items.bombs.Bomb$EnhanceBomb,
+AB bombp items.bombs.Bomb$EnhanceBomb true 0 items.bombs.FrostBomb:1:frost bomb:true items.bombs.FrostBomb:1:frost bomb:true items.bombs.Bomb:0:bomb:true,items.potions.PotionOfFrost:0:potion of frost:true, 0 624
+AF seeds items.potions.Potion$SeedToPotion,
+AB seeds items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfHealing:1:potion of healing:true plants.Sungrass$Seed:0:seed of sungrass:true,plants.Sungrass$Seed:0:seed of sungrass:true,plants.Sungrass$Seed:0:seed of sungrass:true, 1 251
+AF seeds2-0 items.potions.Potion$SeedToPotion,
+AB seeds2-0 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfToxicGas:1:golden potion:false plants.Sungrass$Seed:0:seed of sungrass:true,plants.Rotberry$Seed:0:seed of rotberry:true,plants.Sungrass$Seed:0:seed of sungrass:true, 1 294
+AF seeds3-0 items.potions.Potion$SeedToPotion,
+AB seeds3-0 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfStrength:1:ivory potion:false plants.Rotberry$Seed:0:seed of rotberry:true,plants.Icecap$Seed:0:seed of icecap:true,plants.Fadeleaf$Seed:0:seed of fadeleaf:true, 1 692
+AF seeds2-1 items.potions.Potion$SeedToPotion,
+AB seeds2-1 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfInvisibility:1:indigo potion:false plants.Sungrass$Seed:0:seed of sungrass:true,plants.Rotberry$Seed:0:seed of rotberry:true,plants.Sungrass$Seed:0:seed of sungrass:true, 1 5
+AF seeds3-1 items.potions.Potion$SeedToPotion,
+AB seeds3-1 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfFrost:1:potion of frost:true plants.Rotberry$Seed:0:seed of rotberry:true,plants.Icecap$Seed:0:seed of icecap:true,plants.Fadeleaf$Seed:0:seed of fadeleaf:true, 1 992
+AF seeds2-2 items.potions.Potion$SeedToPotion,
+AB seeds2-2 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfHealing:1:potion of healing:true plants.Sungrass$Seed:0:seed of sungrass:true,plants.Rotberry$Seed:0:seed of rotberry:true,plants.Sungrass$Seed:0:seed of sungrass:true, 2 642
+AF seeds3-2 items.potions.Potion$SeedToPotion,
+AB seeds3-2 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfMindVision:1:turquoise potion:false plants.Rotberry$Seed:0:seed of rotberry:true,plants.Icecap$Seed:0:seed of icecap:true,plants.Fadeleaf$Seed:0:seed of fadeleaf:true, 2 87
+AF seeds2-3 items.potions.Potion$SeedToPotion,
+AB seeds2-3 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfInvisibility:1:indigo potion:false plants.Sungrass$Seed:0:seed of sungrass:true,plants.Rotberry$Seed:0:seed of rotberry:true,plants.Sungrass$Seed:0:seed of sungrass:true, 2 257
+AF seeds3-3 items.potions.Potion$SeedToPotion,
+AB seeds3-3 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfFrost:1:potion of frost:true plants.Rotberry$Seed:0:seed of rotberry:true,plants.Icecap$Seed:0:seed of icecap:true,plants.Fadeleaf$Seed:0:seed of fadeleaf:true, 2 170
+AF seedshp-0 items.potions.Potion$SeedToPotion,
+AB seedshp-0 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfHealing:1:potion of healing:true plants.Sungrass$Seed:0:seed of sungrass:true,plants.Sungrass$Seed:0:seed of sungrass:true,plants.Sungrass$Seed:0:seed of sungrass:true, 4 257
+AF seedshp-1 items.potions.Potion$SeedToPotion,
+AB seedshp-1 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfHealing:1:potion of healing:true plants.Sungrass$Seed:0:seed of sungrass:true,plants.Sungrass$Seed:0:seed of sungrass:true,plants.Sungrass$Seed:0:seed of sungrass:true, 5 307
+AF seedshp-2 items.potions.Potion$SeedToPotion,
+AB seedshp-2 items.potions.Potion$SeedToPotion true 0 placeholder:1:Random Potion:true items.potions.PotionOfHealing:1:potion of healing:true plants.Sungrass$Seed:0:seed of sungrass:true,plants.Sungrass$Seed:0:seed of sungrass:true,plants.Sungrass$Seed:0:seed of sungrass:true, 6 410
+AB stone-u items.scrolls.Scroll$ScrollToStone true 0 items.stones.Runestone$PlaceHolder:2:runestone:true items.stones.StoneOfEnchantment:2:stone of enchantment:true items.scrolls.ScrollOfUpgrade:0:scroll of upgrade:true, 6 676
+AB stone-k items.scrolls.Scroll$ScrollToStone true 0 items.stones.StoneOfIntuition:2:stone of intuition:true items.stones.StoneOfIntuition:2:stone of intuition:true items.scrolls.ScrollOfIdentify:0:scroll of identify:true, 6 851
+AB stone-2 items.scrolls.Scroll$ScrollToStone true 0 items.stones.Runestone$PlaceHolder:2:runestone:true items.stones.StoneOfFear:2:stone of fear:true items.scrolls.ScrollOfTerror:1:scroll of terror:true, 6 464
+AB stone-n items.scrolls.Scroll$ScrollToStone false 0 - - items.food.MysteryMeat:1:mystery meat:true, 6 497
+AB stone-two items.scrolls.Scroll$ScrollToStone false 0 - - items.scrolls.ScrollOfRage:1:scroll of ISAZ:false,items.scrolls.ScrollOfRage:1:scroll of ISAZ:false, 6 868
+AB seed-two items.potions.Potion$SeedToPotion false 0 placeholder:1:Random Potion:true - plants.Sungrass$Seed:1:seed of sungrass:true,plants.Sungrass$Seed:1:seed of sungrass:true, 6 933
+AB fruit-0 items.food.Blandfruit$CookFruit false 2 - - items.food.Blandfruit/-:0:blandfruit:true,plants.Sungrass$Seed:1:seed of sungrass:true, 6 747
+AB bomb-u items.bombs.Bomb$EnhanceBomb true 0 items.bombs.FrostBomb:1:frost bomb:true items.bombs.FrostBomb:1:frost bomb:true items.bombs.Bomb:0:bomb:true,items.potions.PotionOfFrost:0:potion of frost:true, 6 0

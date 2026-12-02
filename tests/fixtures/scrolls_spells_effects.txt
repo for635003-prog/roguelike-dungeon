@@ -1,0 +1,243 @@
+R	ScrollOfForesight	0	1	-	Hero@50:20/20:true:ALLY:Foresight:400.0:1.0	-	true	-1437310513	read
+R	ScrollOfForesight	0	2	-	Hero@50:20/20:true:ALLY:Foresight:400.0:1.0	-	true	522367045	read
+R	ScrollOfForesight	1	1	-	Hero@50:20/20:true:ALLY:Foresight:400.0:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfForesight	1	2	-	Hero@50:20/20:true:ALLY:Foresight:400.0:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfForesight	2	1	-	Hero@50:20/20:true:ALLY:Foresight:400.0:1.0 PrismaticImage@64:10/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfForesight	2	2	-	Hero@50:20/20:true:ALLY:Foresight:400.0:1.0 PrismaticImage@64:10/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfForesight	3	1	-	Hero@50:20/20:true:ALLY:Foresight:400.0:1.0 Rat@52:21/10:true:ENEMY:-:Mob$Sleeping:-1 Rat@53:13/12:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:53/100:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfForesight	3	2	-	Hero@50:20/20:true:ALLY:Foresight:400.0:1.0 Rat@52:21/10:true:ENEMY:-:Mob$Sleeping:-1 Rat@53:13/12:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:53/100:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfAntiMagic	0	1	-	Hero@50:20/20:true:ALLY:MagicImmune:20.0:1.0	-	true	-1437310513	read
+R	ScrollOfAntiMagic	0	2	-	Hero@50:20/20:true:ALLY:MagicImmune:20.0:1.0	-	true	522367045	read
+R	ScrollOfAntiMagic	1	1	-	Hero@50:20/20:true:ALLY:MagicImmune:20.0:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfAntiMagic	1	2	-	Hero@50:20/20:true:ALLY:MagicImmune:20.0:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfAntiMagic	2	1	-	Hero@50:20/20:true:ALLY:MagicImmune:20.0:1.0 PrismaticImage@64:10/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfAntiMagic	2	2	-	Hero@50:20/20:true:ALLY:MagicImmune:20.0:1.0 PrismaticImage@64:10/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfAntiMagic	3	1	-	Hero@50:20/20:true:ALLY:MagicImmune:20.0:1.0 Rat@52:21/10:true:ENEMY:-:Mob$Sleeping:-1 Rat@53:13/12:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:53/100:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfAntiMagic	3	2	-	Hero@50:20/20:true:ALLY:MagicImmune:20.0:1.0 Rat@52:21/10:true:ENEMY:-:Mob$Sleeping:-1 Rat@53:13/12:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:53/100:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfMysticalEnergy	0	1	-	Hero@50:20/20:true:ALLY:ArtifactRecharge:0.0:left30.0:1.0	-	true	-1437310513	read
+R	ScrollOfMysticalEnergy	0	2	-	Hero@50:20/20:true:ALLY:ArtifactRecharge:0.0:left30.0:1.0	-	true	522367045	read
+R	ScrollOfMysticalEnergy	1	1	-	Hero@50:20/20:true:ALLY:ArtifactRecharge:0.0:left30.0:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfMysticalEnergy	1	2	-	Hero@50:20/20:true:ALLY:ArtifactRecharge:0.0:left30.0:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfMysticalEnergy	2	1	-	Hero@50:20/20:true:ALLY:ArtifactRecharge:0.0:left30.0:1.0 PrismaticImage@64:10/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfMysticalEnergy	2	2	-	Hero@50:20/20:true:ALLY:ArtifactRecharge:0.0:left30.0:1.0 PrismaticImage@64:10/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfMysticalEnergy	3	1	-	Hero@50:20/20:true:ALLY:ArtifactRecharge:0.0:left30.0:1.0 Rat@52:21/10:true:ENEMY:-:Mob$Sleeping:-1 Rat@53:13/12:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:53/100:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfMysticalEnergy	3	2	-	Hero@50:20/20:true:ALLY:ArtifactRecharge:0.0:left30.0:1.0 Rat@52:21/10:true:ENEMY:-:Mob$Sleeping:-1 Rat@53:13/12:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:53/100:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfDread	0	1	-	Hero@50:20/20:true:ALLY:-:1.0	-	true	-1437310513	read
+R	ScrollOfDread	0	2	-	Hero@50:20/20:true:ALLY:-:1.0	-	true	522367045	read
+R	ScrollOfDread	1	1	-	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Dread:0.0:objecthero:left20:Mob$Fleeing:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:Terror:20.0:objecthero:Mob$Fleeing:-1	-	true	-1437310513	read
+R	ScrollOfDread	1	2	-	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Dread:0.0:objecthero:left20:Mob$Fleeing:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:Terror:20.0:objecthero:Mob$Fleeing:-1	-	true	522367045	read
+R	ScrollOfDread	2	1	-	Hero@50:20/20:true:ALLY:-:1.0 PrismaticImage@64:10/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:Dread:0.0:objecthero:left20:Mob$Fleeing:-1	-	true	-1437310513	read
+R	ScrollOfDread	2	2	-	Hero@50:20/20:true:ALLY:-:1.0 PrismaticImage@64:10/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:Dread:0.0:objecthero:left20:Mob$Fleeing:-1	-	true	522367045	read
+R	ScrollOfDread	3	1	-	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:21/10:true:ENEMY:Dread:0.0:objecthero:left20:Mob$Fleeing:-1 Rat@53:13/12:true:ENEMY:Dread:0.0:objecthero:left20:Mob$Fleeing:-1 Rat@75:53/100:true:ENEMY:Terror:20.0:objecthero:Mob$Fleeing:-1	-	true	-1437310513	read
+R	ScrollOfDread	3	2	-	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:21/10:true:ENEMY:Dread:0.0:objecthero:left20:Mob$Fleeing:-1 Rat@53:13/12:true:ENEMY:Dread:0.0:objecthero:left20:Mob$Fleeing:-1 Rat@75:53/100:true:ENEMY:Terror:20.0:objecthero:Mob$Fleeing:-1	-	true	522367045	read
+R	ScrollOfPsionicBlast	0	1	-	Hero@50:10/20:true:ALLY:Blindness:10.0;Weakness:100.0:1.0	-	true	-1437310513	glog Powerful magical energy erupts from the scroll!|glog ** You are blinded!|glog ** You feel weakened!|read
+R	ScrollOfPsionicBlast	0	2	-	Hero@50:10/20:true:ALLY:Blindness:10.0;Weakness:100.0:1.0	-	true	522367045	glog Powerful magical energy erupts from the scroll!|glog ** You are blinded!|glog ** You feel weakened!|read
+R	ScrollOfPsionicBlast	1	1	-	Hero@50:13/20:true:ALLY:Blindness:10.0;Weakness:100.0:1.0 Rat@52:0/8:false:ENEMY:-:Mob$Wandering:-1 Rat@29:0/8:false:ALLY:-:Mob$Wandering:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:0/20:false:ENEMY:-:Mob$Wandering:-1	-	true	216451286	glog Powerful magical energy erupts from the scroll!|glog ** You are blinded!|glog ** You feel weakened!|read
+R	ScrollOfPsionicBlast	1	2	-	Hero@50:13/20:true:ALLY:Blindness:10.0;Weakness:100.0:1.0 Rat@52:0/8:false:ENEMY:-:Mob$Wandering:-1 Rat@29:0/8:false:ALLY:-:Mob$Wandering:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:0/20:false:ENEMY:-:Mob$Wandering:-1	-	true	-1172151460	glog Powerful magical energy erupts from the scroll!|glog ** You are blinded!|glog ** You feel weakened!|read
+R	ScrollOfPsionicBlast	2	1	-	Hero@50:12/20:true:ALLY:Blindness:10.0;Weakness:100.0:1.0 PrismaticImage@64:0/30:false:ALLY:-:Mob$Hunting:-1 Rat@78:0/8:false:ENEMY:-:Mob$Wandering:-1	-	true	1214152548	glog Powerful magical energy erupts from the scroll!|glog ** You are blinded!|glog ** You feel weakened!|read
+R	ScrollOfPsionicBlast	2	2	-	Hero@50:12/20:true:ALLY:Blindness:10.0;Weakness:100.0:1.0 PrismaticImage@64:0/30:false:ALLY:-:Mob$Hunting:-1 Rat@78:0/8:false:ENEMY:-:Mob$Wandering:-1	-	true	1635316446	glog Powerful magical energy erupts from the scroll!|glog ** You are blinded!|glog ** You feel weakened!|read
+R	ScrollOfPsionicBlast	3	1	-	Hero@50:13/20:true:ALLY:Blindness:10.0;Weakness:100.0:1.0 Rat@52:5/10:true:ENEMY:Blindness:10.0:Mob$Wandering:-1 Rat@53:0/12:false:ENEMY:-:Mob$Wandering:-1 Rat@75:14/100:true:ENEMY:Blindness:10.0:Mob$Wandering:-1	-	true	1214152548	glog Powerful magical energy erupts from the scroll!|glog ** You are blinded!|glog ** You feel weakened!|read
+R	ScrollOfPsionicBlast	3	2	-	Hero@50:13/20:true:ALLY:Blindness:10.0;Weakness:100.0:1.0 Rat@52:5/10:true:ENEMY:Blindness:10.0:Mob$Wandering:-1 Rat@53:0/12:false:ENEMY:-:Mob$Wandering:-1 Rat@75:14/100:true:ENEMY:Blindness:10.0:Mob$Wandering:-1	-	true	1635316446	glog Powerful magical energy erupts from the scroll!|glog ** You are blinded!|glog ** You feel weakened!|read
+R	ScrollOfPrismaticImage	0	1	-	Hero@50:20/20:true:ALLY:PrismaticGuard:0.0:HP12.0:hp12:1.0	-	true	-1437310513	read
+R	ScrollOfPrismaticImage	0	2	-	Hero@50:20/20:true:ALLY:PrismaticGuard:0.0:HP12.0:hp12:1.0	-	true	522367045	read
+R	ScrollOfPrismaticImage	1	1	-	Hero@50:20/20:true:ALLY:PrismaticGuard:0.0:HP12.0:hp12:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfPrismaticImage	1	2	-	Hero@50:20/20:true:ALLY:PrismaticGuard:0.0:HP12.0:hp12:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:20/20:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfPrismaticImage	2	1	-	Hero@50:20/20:true:ALLY:-:1.0 PrismaticImage@64:30/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfPrismaticImage	2	2	-	Hero@50:20/20:true:ALLY:-:1.0 PrismaticImage@64:30/30:true:ALLY:-:Mob$Hunting:-1 Rat@78:5/8:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+R	ScrollOfPrismaticImage	3	1	-	Hero@50:20/20:true:ALLY:PrismaticGuard:0.0:HP12.0:hp12:1.0 Rat@52:21/10:true:ENEMY:-:Mob$Sleeping:-1 Rat@53:13/12:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:53/100:true:ENEMY:-:Mob$Sleeping:-1	-	true	-1437310513	read
+R	ScrollOfPrismaticImage	3	2	-	Hero@50:20/20:true:ALLY:PrismaticGuard:0.0:HP12.0:hp12:1.0 Rat@52:21/10:true:ENEMY:-:Mob$Sleeping:-1 Rat@53:13/12:true:ENEMY:-:Mob$Sleeping:-1 Rat@75:53/100:true:ENEMY:-:Mob$Sleeping:-1	-	true	522367045	read
+CR	3	Hero@50:20/20:true:ALLY:ScrollOfChallenge$ChallengeArena:0.0:left100:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Wandering:50 Rat@29:8/8:true:ALLY:-:Mob$Wandering:50 Rat@58:8/8:true:ENEMY:-:Mob$Wandering:50 Rat@75:20/20:true:ENEMY:-:Mob$Wandering:50	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:100	-	248199665	read
+CT	3	0.0	100	A magical arena has appeared around you, denoted by a billowing red fog.\n\nWhile standing in the fog, your hunger will not increase and you will take 33% less damage from all sources. If you have any other sources of damage reduction (such as armor), they will apply after the 33% reduction.\n\nTurns remaining: 100.
+CA	3	0	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:99	true	1.0
+CA	3	1	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:98	true	2.0
+CA	3	2	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:97	true	3.0
+CE	3	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:101
+CB	3	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:101
+CO	3	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:100	false
+CR	5	Hero@50:20/20:true:ALLY:ScrollOfChallenge$ChallengeArena:0.0:left100:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Wandering:50 Rat@29:8/8:true:ALLY:-:Mob$Wandering:50 Rat@58:8/8:true:ENEMY:-:Mob$Wandering:50 Rat@75:20/20:true:ENEMY:-:Mob$Wandering:50	37,38,39,49,50,51,61,62,63:100	-	-1830615752	read
+CT	5	0.0	100	A magical arena has appeared around you, denoted by a billowing red fog.\n\nWhile standing in the fog, your hunger will not increase and you will take 33% less damage from all sources. If you have any other sources of damage reduction (such as armor), they will apply after the 33% reduction.\n\nTurns remaining: 100.
+CA	5	0	37,38,39,49,50,51,61,62,63:99	true	1.0
+CA	5	1	37,38,39,49,50,51,61,62,63:98	true	2.0
+CA	5	2	37,38,39,49,50,51,61,62,63:97	true	3.0
+CE	5	37,38,39,49,50,51,61,62,63:101
+CB	5	37,38,39,49,50,51,61,62,63:101
+CO	5	37,38,39,49,50,51,61,62,63:100	false
+CR	12	Hero@50:20/20:true:ALLY:ScrollOfChallenge$ChallengeArena:0.0:left100:1.0 Rat@52:8/8:true:ENEMY:-:Mob$Wandering:50 Rat@29:8/8:true:ALLY:-:Mob$Wandering:50 Rat@58:8/8:true:ENEMY:-:Mob$Wandering:50 Rat@75:20/20:true:ENEMY:-:Mob$Wandering:50	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:100	-	-721034909	read
+CT	12	0.0	100	A magical arena has appeared around you, denoted by a billowing red fog.\n\nWhile standing in the fog, your hunger will not increase and you will take 33% less damage from all sources. If you have any other sources of damage reduction (such as armor), they will apply after the 33% reduction.\n\nTurns remaining: 100.
+CA	12	0	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:99	true	1.0
+CA	12	1	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:98	true	2.0
+CA	12	2	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:97	true	3.0
+CE	12	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:101
+CB	12	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:101
+CO	12	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:100	false
+CS	50	25,26,27,28,37,38,39,40,49,50,51,52,61,62,63,64,73,74,75,76:100
+CS	13	13,14,15,25,26,27,37,38,39:100
+CS	58	33,34,45,46,56,57,58,69,70,81,82:100
+CS	56	30,31,33,34,42,43,45,46,54,55,56,57,58,66,67,69,70,78,79,81,82:100
+D	0	1	wnd	[12, 12, 12]	[9, 12, 11]	-	false	0.0	-1744548573	-
+D	0	2	wnd	[12, 12, 12]	[10, 10, 12]	-	false	0.0	-1779043966	-
+D	0	3	wnd	[12, 12, 12]	[10, 10, 12]	-	false	0.0	929154408	-
+D	0	4	wnd	[12, 12, 12]	[10, 11, 11]	-	false	0.0	1510378816	-
+D	1	1	wnd	[0, 12, 12]	[0, 11, 9]	-	false	0.0	-708608757	-
+D	1	2	wnd	[0, 12, 12]	[0, 10, 10]	-	false	0.0	1168683826	-
+D	1	3	wnd	[0, 12, 12]	[0, 11, 9]	-	false	0.0	511287707	-
+D	1	4	wnd	[0, 12, 12]	[0, 10, 10]	-	false	0.0	-1149184134	-
+D	2	1	wnd	[0, 1, 12]	[0, 0, 9]	-	true	0.0	-708608757	-
+D	2	2	wnd	[0, 1, 12]	[0, 0, 9]	-	true	0.0	2069758877	-
+D	2	3	wnd	[0, 1, 12]	[0, 0, 9]	-	true	0.0	511287707	-
+D	2	4	wnd	[0, 1, 12]	[0, 0, 9]	-	true	0.0	-1731258992	-
+D	3	1	-	[0, 0, 0]	[0, 0, 0]	-	true	1.0	-959140592	glog -- There is nothing left to identify!|read
+D	3	2	-	[0, 0, 0]	[0, 0, 0]	-	true	1.0	-958214076	glog -- There is nothing left to identify!|read
+D	3	3	-	[0, 0, 0]	[0, 0, 0]	-	true	1.0	-1641697111	glog -- There is nothing left to identify!|read
+D	3	4	-	[0, 0, 0]	[0, 0, 0]	-	true	1.0	1114812200	glog -- There is nothing left to identify!|read
+S	0	0	1	-:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ALLY:ScrollOfSirensSong$Enthralled:0.0:Mob$Hunting:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	1214152548	read
+S	0	0	2	-:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ALLY:ScrollOfSirensSong$Enthralled:0.0:Mob$Hunting:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	1635316446	read
+S	0	1	1	-:true	Hero@50:20/20:true:ALLY:-:0.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	-1603069575	-
+S	0	1	2	-:true	Hero@50:20/20:true:ALLY:-:0.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	-902048564	-
+S	0	2	1	-:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	-1437310513	glog ** The scroll activates without a target.|read
+S	0	2	2	-:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	522367045	glog ** The scroll activates without a target.|read
+S	0	3	1	-:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	-1437310513	glog ** The scroll activates without a target.|read
+S	0	3	2	-:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	522367045	glog ** The scroll activates without a target.|read
+S	0	4	1	-:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	-1437310513	read
+S	0	4	2	-:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	522367045	read
+S	1	0	1	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ALLY:ScrollOfSirensSong$Enthralled:0.0:Mob$Hunting:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	1214152548	read
+S	1	0	2	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ALLY:ScrollOfSirensSong$Enthralled:0.0:Mob$Hunting:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	1635316446	read
+S	1	1	1	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:0.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	ScrollOfSirensSongx1	-1603069575	-
+S	1	1	2	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:0.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	ScrollOfSirensSongx1	-902048564	-
+S	1	2	1	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:0.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	ScrollOfSirensSongx1	-1603069575	glog ** You must choose a target.
+S	1	2	2	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:0.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	ScrollOfSirensSongx1	-902048564	glog ** You must choose a target.
+S	1	3	1	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:0.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	ScrollOfSirensSongx1	-1603069575	glog ** You must choose a target.
+S	1	3	2	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:0.0 Rat@52:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:-:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:-:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	ScrollOfSirensSongx1	-902048564	glog ** You must choose a target.
+S	1	4	1	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	-1437310513	read
+S	1	4	2	ScrollOfSirensSongx1:true	Hero@50:20/20:true:ALLY:-:1.0 Rat@52:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@29:8/8:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@39:8/8:true:ALLY:-:Mob$Sleeping:-1 Rat@78:20/20:true:ENEMY:Charm:10.0:objecthero:Mob$Sleeping:-1 Rat@58:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	522367045	read
+P	2	RETURN:1:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	3	RETURN:1:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	5	RETURN:1:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	6	RETURN:1:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	7	RETURN:6:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	11	RETURN:6:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	14	RETURN:11:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	21	RETURN:16:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	26	RETURN:21:0:-1:true:InterlevelScene	-	1.0	-1437310513	read
+P	-1	NONE:-9:-9:-9:false:null	-	1.0	-1437310513	read|glog ** The teleportation magic fails.
+TP	0	1	Hero@50:20/20:true:ALLY:-:1.0 Rat@81:8/8:true:ENEMY:Paralysis:10.0:Mob$Wandering:37	-	-1552555327	-
+TP	0	2	Hero@50:20/20:true:ALLY:-:1.0 Rat@22:8/8:true:ENEMY:Paralysis:10.0:Mob$Wandering:57	-	1045266266	-
+TP	0	3	Hero@50:20/20:true:ALLY:-:1.0 Rat@33:8/8:true:ENEMY:Paralysis:10.0:Mob$Wandering:86	-	-946382956	-
+TP	0	4	Hero@50:20/20:true:ALLY:-:1.0 Rat@57:8/8:true:ENEMY:Paralysis:10.0:Mob$Wandering:34	-	679925927	-
+TP	1	1	Hero@50:20/20:true:ALLY:-:1.0 Rat@81:20/20:true:ENEMY:-:Mob$Wandering:37	-	-1552555327	-
+TP	1	2	Hero@50:20/20:true:ALLY:-:1.0 Rat@22:20/20:true:ENEMY:-:Mob$Wandering:57	-	1045266266	-
+TP	1	3	Hero@50:20/20:true:ALLY:-:1.0 Rat@33:20/20:true:ENEMY:-:Mob$Wandering:86	-	-946382956	-
+TP	1	4	Hero@50:20/20:true:ALLY:-:1.0 Rat@57:20/20:true:ENEMY:-:Mob$Wandering:34	-	679925927	-
+TP	2	1	Hero@50:20/20:true:ALLY:-:1.0	-	-1437310513	glog ** There is nothing to teleport there.
+TP	2	2	Hero@50:20/20:true:ALLY:-:1.0	-	522367045	glog ** There is nothing to teleport there.
+TP	2	3	Hero@50:20/20:true:ALLY:-:1.0	-	248199665	glog ** There is nothing to teleport there.
+TP	2	4	Hero@50:20/20:true:ALLY:-:1.0	-	-1513385693	glog ** There is nothing to teleport there.
+TP	3	1	Hero@50:20/20:true:ALLY:-:1.0 Rat@81:8/8:true:ENEMY:Paralysis:10.0:Mob$Wandering:37	-	-1552555327	-
+TP	3	2	Hero@50:20/20:true:ALLY:-:1.0 Rat@22:8/8:true:ENEMY:Paralysis:10.0:Mob$Wandering:57	-	1045266266	-
+TP	3	3	Hero@50:20/20:true:ALLY:-:1.0 Rat@33:8/8:true:ENEMY:Paralysis:10.0:Mob$Wandering:86	-	-946382956	-
+TP	3	4	Hero@50:20/20:true:ALLY:-:1.0 Rat@57:8/8:true:ENEMY:Paralysis:10.0:Mob$Wandering:34	-	679925927	-
+TG	0	Hero@50:20/20:true:ALLY:-:1.0	-	Dartx3,PotionOfHealingx1	-1437310513	glog You picked up: silver potion.|glog You picked up: dart.
+TG	1	Hero@50:20/20:true:ALLY:-:1.0	CHEST,PotionOfHealingx1	-	-1437310513	glog ** You can't grab that.|sprite drop
+TG	2	Hero@50:20/20:true:ALLY:-:1.0 Rat@53:8/8:true:ENEMY:-:Mob$Sleeping:-1	-	Dartx2	-1437310513	glog You picked up: dart.
+TG	3	Hero@50:20/20:true:ALLY:-:1.0	-	-	-1437310513	glog ** There's nothing to grab there.
+TR	0	Hero@50:20/20:true:ALLY:ReclaimTrap$ReclaimedTrap:0.0:trapToxicTrap:1.0	19	false	ReclaimTrapx2	true	This spell contains remnants of the mechanical energy of DM-300. When cast on an active trap, the power of the trap will become attached to you, allowing you to use the spell again to expel this power and trigger the trap's effect at any location you like.\n\nHowever, some traps may not function in all places, and only one trap can be stored at a time.\n\nThe spell is currently ready to trigger a _toxic gas trap._	-1603069575	-
+TR	1	Hero@50:20/20:true:ALLY:-:2.0	360:360	ReclaimTrapx1	1214152548	-
+TR	2	Hero@50:20/20:true:ALLY:-:3.0	ReclaimTrapx1	216451286	glog ** There is no trap there.
+B	0	Hero@50:20/20:true:ALLY:-:2.0	NONE:-9:-9:-9:false:null	-	-	-723955400	-
+B	1	Hero@50:20/20:true:ALLY:-:2.0 Rat@62:8/8:true:ENEMY:-:Mob$Sleeping:-1	NONE:-9:-9:-9:false:null	-	Pushing;	2049706016	-
+B	2	Hero@50:20/20:true:ALLY:-:2.0 Rat@39:8/8:true:ENEMY:-:Mob$Sleeping:-1	NONE:-9:-9:-9:false:null	-	Pushing;	341618910	-
+B	3	Hero@50:20/20:true:ALLY:-:2.0 Rat@63:8/8:true:ENEMY:-:Mob$Sleeping:-1	NONE:-9:-9:-9:false:null	-	Pushing;	-72914195	-
+B	4	Hero@78:20/20:true:ALLY:-:1.0	RETURN:3:0:50:true:InterlevelScene	-	-	-1513385693	-
+B	5	Hero@50:20/20:true:ALLY:BeaconOfReturning$BeaconTracker:0.0:2.0	NONE:-9:-9:-9:false:null	BeaconOfReturningx1	BeaconOfReturning$BeaconTracker;	-1830615752	-
+B	6	Hero@78:20/20:true:ALLY:-:1.0	RETURN:14:0:50:true:InterlevelScene	-	-	1401408895	-
+B	7	Hero@78:20/20:true:ALLY:BeaconOfReturning$BeaconTracker:0.0:1.0	NONE:-9:-9:-9:false:null	BeaconOfReturningx1	BeaconOfReturning$BeaconTracker;	-1962654903	glog ** The teleportation magic fails.
+B	8	Hero@78:20/20:true:ALLY:-:1.0	RETURN:20:1:50:true:InterlevelScene	-	-	1939837833	-
+B	9	Hero@78:20/20:true:ALLY:BeaconOfReturning$BeaconTracker:0.0:1.0	NONE:-9:-9:-9:false:null	BeaconOfReturningx1	BeaconOfReturning$BeaconTracker;	1148757479	glog ** The teleportation magic fails.
+B	10	Hero@78:20/20:true:ALLY:BeaconOfReturning$BeaconTracker:0.0:1.0	NONE:-9:-9:-9:false:null	BeaconOfReturningx1	BeaconOfReturning$BeaconTracker;	-1342443551	glog ** The strong magic aura of this place prevents you from using the spell!
+I	sword	1	WornShortsword:true:1:Annoying:true	-1437310513	-
+I	sword	2	WornShortsword:true:1:Pressurized:true	522367045	-
+I	sword	3	WornShortsword:true:1:Annoying:true	248199665	-
+I	blazing	1	WornShortsword:true:1:Annoying:true	-1437310513	-
+I	blazing	2	WornShortsword:true:1:Pressurized:true	522367045	-
+I	blazing	3	WornShortsword:true:1:Annoying:true	248199665	-
+I	annoying	1	WornShortsword:true:1:Annoying:true	-1603069575	-
+I	annoying	2	WornShortsword:true:1:Annoying:true	-902048564	-
+I	annoying	3	WornShortsword:true:1:Annoying:true	830369121	-
+I	armor	1	ClothArmor:true:1:Stench:true	-1437310513	-
+I	armor	2	ClothArmor:true:1:Overgrowth:true	522367045	-
+I	armor	3	ClothArmor:true:1:Corrosion:true	248199665	-
+I	obfuscation	1	ClothArmor:true:1:Stench:true	-1437310513	-
+I	obfuscation	2	ClothArmor:true:1:Overgrowth:true	522367045	-
+I	obfuscation	3	ClothArmor:true:1:Corrosion:true	248199665	-
+I	wand	1	WandOfMagicMissile:true:1:true:4:3	-1603069575	-
+I	wand	2	WandOfMagicMissile:true:1:true:4:3	-902048564	-
+I	wand	3	WandOfMagicMissile:true:1:true:4:3	830369121	-
+I	infused	1	WornShortsword:true:1:Friendly:true	-1437310513	-
+I	infused	2	WornShortsword:true:1:Dazzling:true	522367045	-
+I	infused	3	WornShortsword:true:1:Wayward:true	248199665	-
+I	infusedarmor	1	ClothArmor:true:1:Multiplicity:true	-1437310513	-
+I	infusedarmor	2	ClothArmor:true:1:AntiEntropy:true	522367045	-
+I	infusedarmor	3	ClothArmor:true:1:AntiEntropy:true	248199665	-
+M	0	1	wnd	VETERANS_INTUITION:1:LINGERING_MAGIC=0,SUCKER_PUNCH=0,SURVIVALISTS_INTUITION=0,STRENGTHENING_MEAL=0,SEARING_LIGHT=0	-	false	375063918	-
+M	0	2	wnd	VETERANS_INTUITION:1:BACKUP_BARRIER=0,CACHED_RATIONS=0,SURVIVALISTS_INTUITION=0,PATIENT_STRIKE=0,SHIELD_OF_LIGHT=0	-	false	1051900261	-
+M	0	3	wnd	VETERANS_INTUITION:1:EMPOWERING_MEAL=0,CACHED_RATIONS=0,SURVIVALISTS_INTUITION=0,STRENGTHENING_MEAL=0,SEARING_LIGHT=0	-	false	1582948267	-
+M	1	1	wnd	VETERANS_INTUITION:1:SCHOLARS_INTUITION=0,SUCKER_PUNCH=0,SURVIVALISTS_INTUITION=0,STRENGTHENING_MEAL=0,SEARING_LIGHT=0	-	false	375063918	-
+M	1	2	wnd	VETERANS_INTUITION:1:LINGERING_MAGIC=0,CACHED_RATIONS=0,SURVIVALISTS_INTUITION=0,PATIENT_STRIKE=0,SHIELD_OF_LIGHT=0	-	false	1051900261	-
+M	1	3	wnd	VETERANS_INTUITION:1:LINGERING_MAGIC=0,CACHED_RATIONS=0,SURVIVALISTS_INTUITION=0,STRENGTHENING_MEAL=0,SEARING_LIGHT=0	-	false	1582948267	-
+M	2	1	wnd	EMPOWERING_MEAL:1:HEARTY_MEAL=2,SUCKER_PUNCH=2,SURVIVALISTS_INTUITION=2,STRENGTHENING_MEAL=2,SEARING_LIGHT=2	-	false	375063918	-
+M	2	2	wnd	EMPOWERING_MEAL:1:HEARTY_MEAL=2,CACHED_RATIONS=2,SURVIVALISTS_INTUITION=2,PATIENT_STRIKE=2,SHIELD_OF_LIGHT=2	-	false	1051900261	-
+M	2	3	wnd	EMPOWERING_MEAL:1:HEARTY_MEAL=2,CACHED_RATIONS=2,SURVIVALISTS_INTUITION=2,STRENGTHENING_MEAL=2,SEARING_LIGHT=2	-	false	1582948267	-
+M	3	1	wnd	LIQUID_WILLPOWER:2:ENERGIZING_MEAL=1,INSCRIBED_STEALTH=1,DURABLE_PROJECTILES=1,LETHAL_HASTE=1,RECALL_INSCRIPTION=1	-	false	375063918	-
+M	3	2	wnd	LIQUID_WILLPOWER:2:INSCRIBED_POWER=1,WIDE_SEARCH=1,HEIGHTENED_SENSES=1,LETHAL_HASTE=1,BLESS=1	-	false	1051900261	-
+M	3	3	wnd	LIQUID_WILLPOWER:2:ENERGIZING_MEAL=1,WIDE_SEARCH=1,HEIGHTENED_SENSES=1,LETHAL_HASTE=1,BLESS=1	-	false	1582948267	-
+M	4	1	wnd	STRONGMAN:3:ALLY_WARP=0,LIGHT_CLOAK=0,POINT_BLANK=0,PRECISE_ASSAULT=0,LIGHT_READING=0	-	false	375063918	-
+M	4	2	wnd	STRONGMAN:3:ALLY_WARP=0,ENHANCED_RINGS=0,POINT_BLANK=0,DEADLY_FOLLOWUP=0,LIGHT_READING=0	-	false	1051900261	-
+M	4	3	wnd	STRONGMAN:3:DESPERATE_POWER=0,ENHANCED_RINGS=0,POINT_BLANK=0,PRECISE_ASSAULT=0,LIGHT_READING=0	-	false	1582948267	-
+M	5	1	wnd	VETERANS_INTUITION:1:SCHOLARS_INTUITION=0,SUCKER_PUNCH=0,SURVIVALISTS_INTUITION=0,STRENGTHENING_MEAL=0,SEARING_LIGHT=0	ScrollOfMetamorphosisx1	false	375063918	-
+M	5	2	wnd	VETERANS_INTUITION:1:LINGERING_MAGIC=0,CACHED_RATIONS=0,SURVIVALISTS_INTUITION=0,PATIENT_STRIKE=0,SHIELD_OF_LIGHT=0	ScrollOfMetamorphosisx1	false	1051900261	-
+M	5	3	wnd	VETERANS_INTUITION:1:LINGERING_MAGIC=0,CACHED_RATIONS=0,SURVIVALISTS_INTUITION=0,STRENGTHENING_MEAL=0,SEARING_LIGHT=0	ScrollOfMetamorphosisx1	false	1582948267	-
+E	sword	0	1	enchant	WornShortsword,Blazing,Projecting,Chilling	-	-	false	-2099062493	-
+E	sword	0	2	enchant	WornShortsword,Chilling,Blocking,Shocking	-	-	false	-257928288	-
+E	sword	0	3	enchant	WornShortsword,Blazing,Blocking,Chilling	-	-	false	-1896990108	-
+E	sword	1	1	enchant	WornShortsword,Blazing,Projecting,Chilling	-	ScrollOfEnchantmentx1	false	-2099062493	-
+E	sword	1	2	enchant	WornShortsword,Chilling,Blocking,Shocking	-	ScrollOfEnchantmentx1	false	-257928288	-
+E	sword	1	3	enchant	WornShortsword,Blazing,Blocking,Chilling	-	ScrollOfEnchantmentx1	false	-1896990108	-
+E	blazing	0	1	enchant	WornShortsword,Shocking,Projecting,Kinetic	-	-	false	-2099062493	-
+E	blazing	0	2	enchant	WornShortsword,Venomous,Blocking,Chilling	-	-	false	-257928288	-
+E	blazing	0	3	enchant	WornShortsword,Chilling,Blocking,Venomous	-	-	false	-1896990108	-
+E	blazing	1	1	enchant	WornShortsword,Shocking,Projecting,Kinetic	-	ScrollOfEnchantmentx1	false	-2099062493	-
+E	blazing	1	2	enchant	WornShortsword,Venomous,Blocking,Chilling	-	ScrollOfEnchantmentx1	false	-257928288	-
+E	blazing	1	3	enchant	WornShortsword,Chilling,Blocking,Venomous	-	ScrollOfEnchantmentx1	false	-1896990108	-
+E	armor	0	1	glyph	-	ClothArmor,Viscosity,Stone,Swiftness	-	false	-2099062493	-
+E	armor	0	2	glyph	-	ClothArmor,Potential,Brimstone,Obfuscation	-	false	-257928288	-
+E	armor	0	3	glyph	-	ClothArmor,Obfuscation,Entanglement,Potential	-	false	-1896990108	-
+E	armor	1	1	glyph	-	ClothArmor,Viscosity,Stone,Swiftness	ScrollOfEnchantmentx1	false	-2099062493	-
+E	armor	1	2	glyph	-	ClothArmor,Potential,Brimstone,Obfuscation	ScrollOfEnchantmentx1	false	-257928288	-
+E	armor	1	3	glyph	-	ClothArmor,Obfuscation,Entanglement,Potential	ScrollOfEnchantmentx1	false	-1896990108	-
+E	obfuscation	0	1	glyph	-	ClothArmor,Swiftness,Stone,Viscosity	-	false	-2099062493	-
+E	obfuscation	0	2	glyph	-	ClothArmor,Viscosity,Brimstone,Potential	-	false	-257928288	-
+E	obfuscation	0	3	glyph	-	ClothArmor,Viscosity,Entanglement,Swiftness	-	false	-1896990108	-
+E	obfuscation	1	1	glyph	-	ClothArmor,Swiftness,Stone,Viscosity	ScrollOfEnchantmentx1	false	-2099062493	-
+E	obfuscation	1	2	glyph	-	ClothArmor,Viscosity,Brimstone,Potential	ScrollOfEnchantmentx1	false	-257928288	-
+E	obfuscation	1	3	glyph	-	ClothArmor,Viscosity,Entanglement,Swiftness	ScrollOfEnchantmentx1	false	-1896990108	-
+E	wand	0	1	-	-	-	ScrollOfEnchantmentx1	false	-1603069575	-
+E	wand	0	2	-	-	-	ScrollOfEnchantmentx1	false	-902048564	-
+E	wand	0	3	-	-	-	ScrollOfEnchantmentx1	false	830369121	-
+E	wand	1	1	cancel	-	-	ScrollOfEnchantmentx1	true	-1603069575	-
+E	wand	1	2	cancel	-	-	ScrollOfEnchantmentx1	true	-902048564	-
+E	wand	1	3	cancel	-	-	ScrollOfEnchantmentx1	true	830369121	-
+V	0	1	-	Hero@50:20/20:true:ALLY:-:1.0	false	PotionOfToxicGasx1,Recyclex2	PotionOfHealing:false:0	1	Recycle	1214152548	glog ++ Your item was recycled into: golden potion.|glog ** You must choose a target.|glog ** You must choose a target.
+V	0	2	-	Hero@50:20/20:true:ALLY:-:1.0	false	PotionOfLevitationx1,Recyclex2	PotionOfHealing:false:0	1	Recycle	1635316446	glog ++ Your item was recycled into: turquoise potion.
+V	0	3	-	Hero@50:20/20:true:ALLY:-:1.0	false	PotionOfMindVisionx1,Recyclex2	PotionOfHealing:false:0	1	Recycle	-1896990108	glog ++ Your item was recycled into: ivory potion.
+V	1	1	-	Hero@50:20/20:true:ALLY:-:1.0	false	CurseInfusionx2,WornShortswordx1	WornShortsword:true:1:Annoying:true	1	CurseInfusion	1214152548	-
+V	1	2	-	Hero@50:20/20:true:ALLY:-:1.0	false	CurseInfusionx2,WornShortswordx1	WornShortsword:true:1:Pressurized:true	1	CurseInfusion	1635316446	-
+V	1	3	-	Hero@50:20/20:true:ALLY:-:1.0	false	CurseInfusionx2,WornShortswordx1	WornShortsword:true:1:Annoying:true	1	CurseInfusion	1084505107	-
+V	2	1	wnd	Hero@50:20/20:true:ALLY:-:0.0	false	MagicalInfusionx1,WornShortswordx1	WornShortsword:false:0:null:false	0	MagicalInfusion	-1603069575	-
+V	2	2	wnd	Hero@50:20/20:true:ALLY:-:0.0	false	MagicalInfusionx1,WornShortswordx1	WornShortsword:false:0:null:false	0	MagicalInfusion	-902048564	-
+V	2	3	wnd	Hero@50:20/20:true:ALLY:-:0.0	false	MagicalInfusionx1,WornShortswordx1	WornShortsword:false:0:null:false	0	MagicalInfusion	830369121	-
+V	3	1	-	Hero@50:20/20:true:ALLY:-:0.0	false	CurseInfusionx3,WornShortswordx1	WornShortsword:false:0:null:false	0	WornShortsword	-1603069575	-
+V	3	2	-	Hero@50:20/20:true:ALLY:-:0.0	false	CurseInfusionx3,WornShortswordx1	WornShortsword:false:0:null:false	0	WornShortsword	-902048564	-
+V	3	3	-	Hero@50:20/20:true:ALLY:-:0.0	false	CurseInfusionx3,WornShortswordx1	WornShortsword:false:0:null:false	0	WornShortsword	830369121	-
+V	4	1	-	Hero@50:20/20:true:ALLY:-:0.0	false	CurseInfusionx3,WornShortswordx1	WornShortsword:false:0:null:false	0	CurseInfusion	-1603069575	-
+V	4	2	-	Hero@50:20/20:true:ALLY:-:0.0	false	CurseInfusionx3,WornShortswordx1	WornShortsword:false:0:null:false	0	CurseInfusion	-902048564	-
+V	4	3	-	Hero@50:20/20:true:ALLY:-:0.0	false	CurseInfusionx3,WornShortswordx1	WornShortsword:false:0:null:false	0	CurseInfusion	830369121	-

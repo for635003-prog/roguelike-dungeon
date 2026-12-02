@@ -1,0 +1,492 @@
+{
+ "music/caves_1.ogg": {
+  "file": "music_8",
+  "start": 0,
+  "length": 43.5
+ },
+ "music/caves_2.ogg": {
+  "file": "music_5",
+  "start": 0,
+  "length": 76.5002
+ },
+ "music/caves_3.ogg": {
+  "file": "music_7",
+  "start": 0,
+  "length": 60.5831
+ },
+ "music/caves_boss.ogg": {
+  "file": "music_4",
+  "start": 0,
+  "length": 99.2392
+ },
+ "music/caves_boss_finale.ogg": {
+  "file": "music_5",
+  "start": 77.0002,
+  "length": 92.9746
+ },
+ "music/caves_tense.ogg": {
+  "file": "music_3",
+  "start": 0,
+  "length": 114.8571
+ },
+ "music/city_1.ogg": {
+  "file": "music_6",
+  "start": 0,
+  "length": 30.8
+ },
+ "music/city_2.ogg": {
+  "file": "music_7",
+  "start": 61.0831,
+  "length": 59.95
+ },
+ "music/city_3.ogg": {
+  "file": "music_6",
+  "start": 31.3,
+  "length": 61.25
+ },
+ "music/city_boss.ogg": {
+  "file": "music_4",
+  "start": 99.7392,
+  "length": 102.0343
+ },
+ "music/city_boss_finale.ogg": {
+  "file": "music_4",
+  "start": 202.2735,
+  "length": 97.8731
+ },
+ "music/city_tense.ogg": {
+  "file": "music_2",
+  "start": 0,
+  "length": 121.8461
+ },
+ "music/halls_1.ogg": {
+  "file": "music_6",
+  "start": 93.05,
+  "length": 61
+ },
+ "music/halls_2.ogg": {
+  "file": "music_5",
+  "start": 170.4748,
+  "length": 90.25
+ },
+ "music/halls_3.ogg": {
+  "file": "music_1",
+  "start": 0,
+  "length": 76.75
+ },
+ "music/halls_boss.ogg": {
+  "file": "music_1",
+  "start": 77.25,
+  "length": 139.8335
+ },
+ "music/halls_boss_finale.ogg": {
+  "file": "music_3",
+  "start": 115.3571,
+  "length": 118.6279
+ },
+ "music/halls_tense.ogg": {
+  "file": "music_1",
+  "start": 217.5835,
+  "length": 138.4615
+ },
+ "music/prison_1.ogg": {
+  "file": "music_7",
+  "start": 121.5331,
+  "length": 51
+ },
+ "music/prison_2.ogg": {
+  "file": "music_6",
+  "start": 154.55,
+  "length": 68
+ },
+ "music/prison_3.ogg": {
+  "file": "music_6",
+  "start": 223.05,
+  "length": 70
+ },
+ "music/prison_boss.ogg": {
+  "file": "music_7",
+  "start": 173.0331,
+  "length": 48.5
+ },
+ "music/prison_tense.ogg": {
+  "file": "music_3",
+  "start": 234.485,
+  "length": 121.8461
+ },
+ "music/sewers_1.ogg": {
+  "file": "music_8",
+  "start": 44,
+  "length": 26.5
+ },
+ "music/sewers_2.ogg": {
+  "file": "music_6",
+  "start": 293.55,
+  "length": 61
+ },
+ "music/sewers_3.ogg": {
+  "file": "music_7",
+  "start": 222.0331,
+  "length": 60.7996
+ },
+ "music/sewers_boss.ogg": {
+  "file": "music_5",
+  "start": 261.2248,
+  "length": 84.898
+ },
+ "music/sewers_tense.ogg": {
+  "file": "music_2",
+  "start": 122.3461,
+  "length": 125.7391
+ },
+ "music/theme_1.ogg": {
+  "file": "music_4",
+  "start": 300.6466,
+  "length": 57.5672
+ },
+ "music/theme_2.ogg": {
+  "file": "music_7",
+  "start": 283.3327,
+  "length": 56.0204
+ },
+ "music/theme_finale.ogg": {
+  "file": "music_2",
+  "start": 248.5853,
+  "length": 109.0909
+ },
+ "sounds/alert.mp3": {
+  "file": "sfx",
+  "start": 0,
+  "length": 2.4816
+ },
+ "sounds/atk_crossbow.mp3": {
+  "file": "sfx",
+  "start": 2.7316,
+  "length": 0.4059
+ },
+ "sounds/atk_spiritbow.mp3": {
+  "file": "sfx",
+  "start": 3.3876,
+  "length": 0.4137
+ },
+ "sounds/badge.mp3": {
+  "file": "sfx",
+  "start": 4.0513,
+  "length": 0.9927
+ },
+ "sounds/beacon.mp3": {
+  "file": "sfx",
+  "start": 5.2939,
+  "length": 0.8882
+ },
+ "sounds/bee.mp3": {
+  "file": "sfx",
+  "start": 6.4321,
+  "length": 1.0971
+ },
+ "sounds/blast.mp3": {
+  "file": "sfx",
+  "start": 7.7793,
+  "length": 1.0449
+ },
+ "sounds/bones.mp3": {
+  "file": "sfx",
+  "start": 9.0741,
+  "length": 0.862
+ },
+ "sounds/boss.mp3": {
+  "file": "sfx",
+  "start": 10.1862,
+  "length": 3.3437
+ },
+ "sounds/burning.mp3": {
+  "file": "sfx",
+  "start": 13.7799,
+  "length": 0.7837
+ },
+ "sounds/chains.mp3": {
+  "file": "sfx",
+  "start": 14.8135,
+  "length": 0.675
+ },
+ "sounds/challenge.mp3": {
+  "file": "sfx",
+  "start": 15.7385,
+  "length": 3.6
+ },
+ "sounds/chargeup.mp3": {
+  "file": "sfx",
+  "start": 19.5885,
+  "length": 1.1926
+ },
+ "sounds/charms.mp3": {
+  "file": "sfx",
+  "start": 21.0311,
+  "length": 0.7053
+ },
+ "sounds/click.mp3": {
+  "file": "sfx",
+  "start": 21.9864,
+  "length": 0.1045
+ },
+ "sounds/cursed.mp3": {
+  "file": "sfx",
+  "start": 22.3409,
+  "length": 0.552
+ },
+ "sounds/death.mp3": {
+  "file": "sfx",
+  "start": 23.1429,
+  "length": 2.088
+ },
+ "sounds/debuff.mp3": {
+  "file": "sfx",
+  "start": 25.4809,
+  "length": 1.1764
+ },
+ "sounds/degrade.mp3": {
+  "file": "sfx",
+  "start": 26.9073,
+  "length": 2.0898
+ },
+ "sounds/descend.mp3": {
+  "file": "sfx",
+  "start": 29.2471,
+  "length": 4.824
+ },
+ "sounds/dewdrop.mp3": {
+  "file": "sfx",
+  "start": 34.3211,
+  "length": 0.4808
+ },
+ "sounds/door_open.mp3": {
+  "file": "sfx",
+  "start": 35.052,
+  "length": 0.3918
+ },
+ "sounds/drink.mp3": {
+  "file": "sfx",
+  "start": 35.6938,
+  "length": 0.6008
+ },
+ "sounds/eat.mp3": {
+  "file": "sfx",
+  "start": 36.5446,
+  "length": 0.8882
+ },
+ "sounds/evoke.mp3": {
+  "file": "sfx",
+  "start": 37.6828,
+  "length": 0.912
+ },
+ "sounds/falling.mp3": {
+  "file": "sfx",
+  "start": 38.8448,
+  "length": 1.4106
+ },
+ "sounds/gas.mp3": {
+  "file": "sfx",
+  "start": 40.5054,
+  "length": 1.5896
+ },
+ "sounds/ghost.mp3": {
+  "file": "sfx",
+  "start": 42.345,
+  "length": 2.064
+ },
+ "sounds/gold.mp3": {
+  "file": "sfx",
+  "start": 44.659,
+  "length": 0.2873
+ },
+ "sounds/grass.mp3": {
+  "file": "sfx",
+  "start": 45.1964,
+  "length": 0.1773
+ },
+ "sounds/health_critical.mp3": {
+  "file": "sfx",
+  "start": 45.6237,
+  "length": 1.0185
+ },
+ "sounds/health_warn.mp3": {
+  "file": "sfx",
+  "start": 46.8922,
+  "length": 0.8746
+ },
+ "sounds/hit.mp3": {
+  "file": "sfx",
+  "start": 48.0168,
+  "length": 0.2992
+ },
+ "sounds/hit_arrow.mp3": {
+  "file": "sfx",
+  "start": 48.566,
+  "length": 0.3649
+ },
+ "sounds/hit_crush.mp3": {
+  "file": "sfx",
+  "start": 49.1808,
+  "length": 0.3346
+ },
+ "sounds/hit_magic.mp3": {
+  "file": "sfx",
+  "start": 49.7654,
+  "length": 0.5388
+ },
+ "sounds/hit_parry.mp3": {
+  "file": "sfx",
+  "start": 50.5542,
+  "length": 0.4406
+ },
+ "sounds/hit_slash.mp3": {
+  "file": "sfx",
+  "start": 51.2449,
+  "length": 0.3061
+ },
+ "sounds/hit_stab.mp3": {
+  "file": "sfx",
+  "start": 51.8009,
+  "length": 0.2484
+ },
+ "sounds/hit_strong.mp3": {
+  "file": "sfx",
+  "start": 52.2993,
+  "length": 0.6709
+ },
+ "sounds/item.mp3": {
+  "file": "sfx",
+  "start": 53.2202,
+  "length": 0.4621
+ },
+ "sounds/levelup.mp3": {
+  "file": "sfx",
+  "start": 53.9323,
+  "length": 1.512
+ },
+ "sounds/lightning.mp3": {
+  "file": "sfx",
+  "start": 55.6943,
+  "length": 0.418
+ },
+ "sounds/lullaby.mp3": {
+  "file": "sfx",
+  "start": 56.3622,
+  "length": 1.92
+ },
+ "sounds/mastery.mp3": {
+  "file": "sfx",
+  "start": 58.5322,
+  "length": 0.7053
+ },
+ "sounds/meld.mp3": {
+  "file": "sfx",
+  "start": 59.4876,
+  "length": 0.5224
+ },
+ "sounds/mimic.mp3": {
+  "file": "sfx",
+  "start": 60.26,
+  "length": 0.888
+ },
+ "sounds/mine.mp3": {
+  "file": "sfx",
+  "start": 61.398,
+  "length": 0.816
+ },
+ "sounds/miss.mp3": {
+  "file": "sfx",
+  "start": 62.464,
+  "length": 0.418
+ },
+ "sounds/plant.mp3": {
+  "file": "sfx",
+  "start": 63.132,
+  "length": 0.2612
+ },
+ "sounds/puff.mp3": {
+  "file": "sfx",
+  "start": 63.6432,
+  "length": 0.4441
+ },
+ "sounds/ray.mp3": {
+  "file": "sfx",
+  "start": 64.3373,
+  "length": 1.0971
+ },
+ "sounds/read.mp3": {
+  "file": "sfx",
+  "start": 65.6844,
+  "length": 0.418
+ },
+ "sounds/rocks.mp3": {
+  "file": "sfx",
+  "start": 66.3524,
+  "length": 1.296
+ },
+ "sounds/scan.mp3": {
+  "file": "sfx",
+  "start": 67.8983,
+  "length": 1.9092
+ },
+ "sounds/secret.mp3": {
+  "file": "sfx",
+  "start": 70.0575,
+  "length": 1.776
+ },
+ "sounds/shatter.mp3": {
+  "file": "sfx",
+  "start": 72.0835,
+  "length": 0.5486
+ },
+ "sounds/sheep.mp3": {
+  "file": "sfx",
+  "start": 72.8821,
+  "length": 0.5288
+ },
+ "sounds/step.mp3": {
+  "file": "sfx",
+  "start": 73.6609,
+  "length": 0.1829
+ },
+ "sounds/sturdy.mp3": {
+  "file": "sfx",
+  "start": 74.0937,
+  "length": 0.1543
+ },
+ "sounds/teleport.mp3": {
+  "file": "sfx",
+  "start": 74.498,
+  "length": 1.3061
+ },
+ "sounds/tomb.mp3": {
+  "file": "sfx",
+  "start": 76.0542,
+  "length": 0.2873
+ },
+ "sounds/trample.mp3": {
+  "file": "sfx",
+  "start": 76.5915,
+  "length": 0.2116
+ },
+ "sounds/trap.mp3": {
+  "file": "sfx",
+  "start": 77.0531,
+  "length": 0.1306
+ },
+ "sounds/unlock.mp3": {
+  "file": "sfx",
+  "start": 77.4337,
+  "length": 0.5486
+ },
+ "sounds/water.mp3": {
+  "file": "sfx",
+  "start": 78.2323,
+  "length": 0.209
+ },
+ "sounds/zap.mp3": {
+  "file": "sfx",
+  "start": 78.6913,
+  "length": 0.7053
+ }
+}

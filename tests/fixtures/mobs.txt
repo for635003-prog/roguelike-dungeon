@@ -1,0 +1,1345 @@
+rot 1 1 Snake,Rat,Rat,Rat next=833
+rot 1 2 Rat,Gnoll,Rat,Snake,Gnoll next=417
+rot 1 3 Snake,Rat,Gnoll,Swarm,Gnoll,Gnoll,Crab next=984
+rot 1 4 Crab,Gnoll,Swarm,Slime,Slime,Crab next=660
+rot 1 5 Crab,Slime,Gnoll,Swarm,Slime,Crab next=62
+rot 1 6 Skeleton,Thief,Skeleton,Skeleton,Swarm next=417
+rot 1 7 Skeleton,DM100,Skeleton,Skeleton,Guard,Thief next=62
+rot 1 8 Skeleton,Guard,Necromancer,Skeleton,Thief,DM100,Guard,DM100 next=373
+rot 1 9 Necromancer,Thief,Guard,Guard,Skeleton,DM100,DM100,Necromancer next=666
+rot 1 10 Skeleton,Necromancer,Necromancer,Thief,DM100,Guard,Guard,DM100 next=373
+rot 1 11 BlueShaman,Bat,Bat,Bat,Brute next=624
+rot 1 12 Brute,Bat,Bat,BlueShaman,Spinner,Brute next=660
+rot 1 13 Spinner,Brute,Spinner,BlueShaman,DM200,Bat,Brute,BlueShaman next=150
+rot 1 14 Bat,Spinner,Brute,BlueShaman,DM200,Spinner,DM200,BlueShaman next=273
+rot 1 15 DM200,Brute,Spinner,BlueShaman,DM200,Bat,BlueShaman,Spinner next=150
+rot 1 16 Ghoul,Warlock,Ghoul,Ghoul,FrostElemental next=62
+rot 1 17 FrostElemental,Ghoul,Warlock,Monk,FireElemental next=984
+rot 1 18 Ghoul,Golem,Warlock,FrostElemental,Warlock,Monk,Monk next=373
+rot 1 19 FrostElemental,Golem,Warlock,Warlock,Golem,Monk,Golem,Monk next=273
+rot 1 20 Golem,Warlock,Golem,Monk,Golem,FrostElemental,Warlock,Monk next=150
+rot 1 21 Succubus,Eye,Succubus next=959
+rot 1 22 Eye,Succubus next=643
+rot 1 23 Scorpio,Eye,Succubus,Eye next=833
+rot 1 24 Eye,Scorpio,Succubus,Eye,Scorpio,Scorpio next=62
+rot 1 25 Eye,Scorpio,Succubus,Eye,Scorpio,Scorpio next=62
+rot 1 26 Eye,Scorpio,Succubus,Eye,Scorpio,Scorpio next=62
+rot 2 1 Rat,Rat,Rat,Snake next=813
+rot 2 2 Rat,Gnoll,Snake,Gnoll,Rat next=282
+rot 2 3 Gnoll,Rat,Snake,Crab,Gnoll,Gnoll,Swarm next=199
+rot 2 4 Swarm,Crab,Slime,Crab,Gnoll,Slime next=211
+rot 2 5 Slime,Slime,Crab,Gnoll,Crab,Swarm next=231
+rot 2 6 Skeleton,Swarm,Skeleton,Thief,Skeleton next=282
+rot 2 7 DM100,Guard,Skeleton,Skeleton,Thief,Skeleton next=231
+rot 2 8 Thief,DM100,Guard,Guard,Skeleton,DM100,Necromancer,Skeleton next=133
+rot 2 9 Necromancer,DM100,DM100,Skeleton,Guard,Thief,Necromancer,Guard next=540
+rot 2 10 DM100,Guard,Guard,Necromancer,Thief,DM100,Necromancer,Skeleton next=133
+rot 2 11 Brute,BlueShaman,Bat,Bat,Bat next=709
+rot 2 12 Bat,Brute,BlueShaman,Brute,Bat,Spinner next=211
+rot 2 13 DM200,Spinner,Brute,Brute,RedShaman,BlueShaman,Bat,Spinner next=434
+rot 2 14 DM200,Spinner,BlueShaman,Spinner,DM200,RedShaman,Brute,Bat next=477
+rot 2 15 DM200,Spinner,Brute,BlueShaman,Spinner,RedShaman,Bat,DM200 next=434
+rot 2 16 Warlock,Ghoul,Ghoul,Ghoul,FireElemental next=231
+rot 2 17 Monk,Ghoul,FireElemental,Warlock,FrostElemental next=199
+rot 2 18 Warlock,Monk,Monk,Golem,FireElemental,Warlock,Ghoul next=133
+rot 2 19 Golem,Golem,Warlock,Monk,Golem,Monk,Warlock,FireElemental next=477
+rot 2 20 Golem,Golem,Warlock,Warlock,Monk,Monk,FireElemental,Golem next=434
+rot 2 21 Eye,Succubus,Succubus next=130
+rot 2 22 Eye,Succubus next=918
+rot 2 23 Eye,Eye,Succubus,Scorpio next=813
+rot 2 24 Scorpio,Scorpio,Eye,Succubus,Scorpio,Eye next=231
+rot 2 25 Scorpio,Scorpio,Eye,Succubus,Scorpio,Eye next=231
+rot 2 26 Scorpio,Scorpio,Eye,Succubus,Scorpio,Eye next=231
+rot 3 1 Rat,Snake,Rat,Rat next=646
+rot 3 2 Rat,Gnoll,Snake,Rat,GnollExile next=106
+rot 3 3 GnollExile,Gnoll,Swarm,Crab,Snake,Gnoll,Rat next=815
+rot 3 4 Slime,Crab,Slime,Swarm,Gnoll,HermitCrab next=781
+rot 3 5 Slime,Gnoll,Crab,HermitCrab,Swarm,Slime next=818
+rot 3 6 Skeleton,Swarm,Skeleton,Skeleton,Bandit next=106
+rot 3 7 Guard,Skeleton,Skeleton,Bandit,Skeleton,DM100 next=818
+rot 3 8 Skeleton,Skeleton,Thief,DM100,Guard,DM100,Guard,Necromancer next=724
+rot 3 9 Guard,Guard,Necromancer,Skeleton,Thief,DM100,Necromancer,DM100 next=570
+rot 3 10 Thief,Skeleton,DM100,Guard,Guard,DM100,Necromancer,Necromancer next=724
+rot 3 11 RedShaman,Bat,Bat,Brute,Bat next=465
+rot 3 12 Spinner,Brute,RedShaman,Bat,Bat,ArmoredBrute next=781
+rot 3 13 Brute,RedShaman,Spinner,ArmoredBrute,Spinner,RedShaman,DM200,Bat next=913
+rot 3 14 DM200,Spinner,Bat,RedShaman,RedShaman,Spinner,Brute,DM200 next=451
+rot 3 15 RedShaman,Spinner,Spinner,ArmoredBrute,DM200,RedShaman,DM200,Bat next=913
+rot 3 16 Warlock,Ghoul,Ghoul,FireElemental,Ghoul next=818
+rot 3 17 Warlock,Monk,FireElemental,Ghoul,FireElemental next=815
+rot 3 18 FireElemental,Ghoul,Warlock,Monk,Monk,Warlock,Golem next=724
+rot 3 19 Golem,Monk,FireElemental,Warlock,Monk,Golem,Warlock,Golem next=451
+rot 3 20 Warlock,Monk,Golem,Warlock,Golem,Monk,Golem,FireElemental next=913
+rot 3 21 Succubus,Succubus,Eye next=133
+rot 3 22 Eye,Succubus next=78
+rot 3 23 Eye,Acidic,Succubus,Eye next=646
+rot 3 24 Scorpio,Succubus,Eye,Acidic,Eye,Scorpio next=818
+rot 3 25 Scorpio,Succubus,Eye,Acidic,Eye,Scorpio next=818
+rot 3 26 Scorpio,Succubus,Eye,Acidic,Eye,Scorpio next=818
+rot 42 1 Snake,Rat,Rat,Rat next=309
+rot 42 2 Snake,Gnoll,Rat,Gnoll,Rat next=281
+rot 42 3 Gnoll,Gnoll,Crab,Swarm,Snake,Rat,Gnoll next=867
+rot 42 4 Gnoll,Slime,Slime,Swarm,Crab,Crab next=245
+rot 42 5 Crab,Gnoll,Swarm,Crab,Slime,Slime next=675
+rot 42 6 Skeleton,Swarm,Skeleton,Thief,Skeleton next=281
+rot 42 7 Skeleton,Skeleton,Skeleton,Thief,Guard,DM100 next=675
+rot 42 8 Thief,Skeleton,Guard,DM100,Skeleton,Guard,DM100,Necromancer next=420
+rot 42 9 Guard,Necromancer,Guard,DM100,Skeleton,Necromancer,Thief,DM100 next=627
+rot 42 10 DM100,Thief,Necromancer,DM100,Skeleton,Guard,Guard,Necromancer next=420
+rot 42 11 Bat,Brute,BlueShaman,Bat,Bat next=77
+rot 42 12 Bat,Spinner,BlueShaman,Bat,Brute,Brute next=245
+rot 42 13 Spinner,BlueShaman,DM200,Spinner,Brute,Brute,BlueShaman,Bat next=116
+rot 42 14 Spinner,Spinner,Brute,Bat,DM200,BlueShaman,BlueShaman,DM200 next=871
+rot 42 15 Spinner,BlueShaman,DM200,DM200,BlueShaman,Brute,Spinner,Bat next=116
+rot 42 16 Ghoul,Ghoul,Ghoul,FrostElemental,Warlock next=675
+rot 42 17 Warlock,FireElemental,Monk,Ghoul,FrostElemental next=867
+rot 42 18 Warlock,FrostElemental,Golem,Warlock,Ghoul,Monk,Monk next=420
+rot 42 19 Monk,Golem,Warlock,FrostElemental,Golem,Monk,Warlock,Golem next=871
+rot 42 20 Golem,Monk,Golem,Golem,Warlock,Warlock,Monk,FrostElemental next=116
+rot 42 21 Succubus,Succubus,Eye next=516
+rot 42 22 Eye,Succubus next=181
+rot 42 23 Scorpio,Eye,Eye,Succubus next=309
+rot 42 24 Eye,Succubus,Eye,Scorpio,Scorpio,Scorpio next=675
+rot 42 25 Eye,Succubus,Eye,Scorpio,Scorpio,Scorpio next=675
+rot 42 26 Eye,Succubus,Eye,Scorpio,Scorpio,Scorpio next=675
+rot 1234 1 Snake,Rat,Rat,Rat next=419
+rot 1234 2 Rat,Rat,Gnoll,Snake,Gnoll next=301
+rot 1234 3 Gnoll,Gnoll,Crab,Gnoll,Swarm,Snake,Rat next=805
+rot 1234 4 Swarm,Slime,Crab,Gnoll,Crab,Slime next=290
+rot 1234 5 Gnoll,Swarm,Crab,Slime,Slime,Crab next=344
+rot 1234 6 Skeleton,Skeleton,Thief,Skeleton,Swarm next=301
+rot 1234 7 Skeleton,Skeleton,Skeleton,Guard,DM100,Thief next=344
+rot 1234 8 Guard,DM100,Skeleton,Skeleton,DM100,Necromancer,Thief,Guard next=418
+rot 1234 9 Necromancer,DM100,Guard,Necromancer,Guard,Skeleton,DM100,Thief next=347
+rot 1234 10 Guard,DM100,Thief,Skeleton,Guard,Necromancer,DM100,Necromancer next=418
+rot 1234 11 Brute,Bat,Bat,PurpleShaman,Bat next=932
+rot 1234 12 Bat,PurpleShaman,Brute,Bat,Brute,Spinner next=290
+rot 1234 13 PurpleShaman,Brute,Brute,DM200,Spinner,Bat,Spinner,RedShaman next=240
+rot 1234 14 Spinner,Spinner,PurpleShaman,DM200,RedShaman,DM200,Bat,Brute next=784
+rot 1234 15 RedShaman,Brute,PurpleShaman,DM200,DM200,Bat,Spinner,Spinner next=240
+rot 1234 16 Ghoul,Ghoul,Ghoul,FireElemental,Warlock next=344
+rot 1234 17 Monk,Warlock,Ghoul,FireElemental,FireElemental next=805
+rot 1234 18 Monk,Warlock,FireElemental,Ghoul,Monk,Golem,Warlock next=418
+rot 1234 19 Monk,Golem,Warlock,Golem,Monk,Golem,FireElemental,Warlock next=784
+rot 1234 20 Monk,Warlock,Warlock,Golem,Golem,FireElemental,Golem,Monk next=240
+rot 1234 21 Eye,Succubus,Succubus next=459
+rot 1234 22 Succubus,Eye next=956
+rot 1234 23 Scorpio,Eye,Succubus,Eye next=419
+rot 1234 24 Succubus,Eye,Eye,Scorpio,Scorpio,Scorpio next=344
+rot 1234 25 Succubus,Eye,Eye,Scorpio,Scorpio,Scorpio next=344
+rot 1234 26 Succubus,Eye,Eye,Scorpio,Scorpio,Scorpio next=344
+rot 99991 1 Rat,Snake,Albino,Rat next=222
+rot 99991 2 Gnoll,Gnoll,Snake,Rat,Albino next=566
+rot 99991 3 Gnoll,Rat,Gnoll,Gnoll,Crab,Snake,Swarm next=934
+rot 99991 4 Swarm,GnollExile,Slime,Crab,Slime,Crab next=798
+rot 99991 5 Swarm,Slime,Slime,Gnoll,Crab,Crab next=209
+rot 99991 6 Swarm,Thief,Skeleton,Skeleton,Skeleton next=566
+rot 99991 7 Skeleton,DM100,Guard,Skeleton,Skeleton,Thief next=209
+rot 99991 8 Guard,DM100,Guard,Skeleton,DM100,Thief,Necromancer,Skeleton next=508
+rot 99991 9 Guard,DM100,Skeleton,Guard,DM100,Thief,Necromancer,Necromancer next=793
+rot 99991 10 Guard,DM100,Necromancer,Bandit,Guard,DM100,Necromancer,Skeleton next=508
+rot 99991 11 Bat,PurpleShaman,Bat,Brute,Bat next=610
+rot 99991 12 Bat,Bat,PurpleShaman,Brute,Spinner,Brute next=798
+rot 99991 13 Spinner,Brute,DM200,PurpleShaman,Spinner,RedShaman,Bat,Brute next=771
+rot 99991 14 Brute,DM200,Spinner,Spinner,PurpleShaman,Bat,DM200,RedShaman next=215
+rot 99991 15 DM200,Brute,DM200,RedShaman,Spinner,Spinner,Bat,PurpleShaman next=771
+rot 99991 16 Ghoul,Warlock,FireElemental,Ghoul,Ghoul next=209
+rot 99991 17 ShockElemental,Ghoul,Warlock,Monk,FireElemental next=934
+rot 99991 18 Monk,Warlock,Golem,FireElemental,Monk,Warlock,Ghoul next=508
+rot 99991 19 Warlock,Golem,Monk,Golem,Warlock,FireElemental,Golem,Monk next=215
+rot 99991 20 Golem,Warlock,Golem,Monk,Golem,Monk,FireElemental,Warlock next=771
+rot 99991 21 Succubus,Eye,Succubus next=356
+rot 99991 22 Succubus,Eye next=891
+rot 99991 23 Eye,Scorpio,Eye,Succubus next=222
+rot 99991 24 Eye,Scorpio,Scorpio,Succubus,Eye,Scorpio next=209
+rot 99991 25 Eye,Scorpio,Scorpio,Succubus,Eye,Scorpio next=209
+rot 99991 26 Eye,Scorpio,Scorpio,Succubus,Eye,Scorpio next=209
+mob Rat HP=8 HT=8 def=2 EXP=1 maxLvl=5 lootChance=0.0 loot=null props= flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":8,"HT":8,"seen":false,"target":-1,"max_lvl":5,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Albino HP=12 HT=12 def=2 EXP=2 maxLvl=5 lootChance=1.0 loot=cls:MysteryMeat props= flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":12,"HT":12,"seen":false,"target":-1,"max_lvl":5,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Snake HP=4 HT=4 def=25 EXP=2 maxLvl=7 lootChance=0.25 loot=cat:SEED props= flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":4,"HT":4,"seen":false,"target":-1,"max_lvl":7,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Gnoll HP=12 HT=12 def=4 EXP=2 maxLvl=8 lootChance=0.5 loot=cls:Gold props= flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":12,"HT":12,"seen":false,"target":-1,"max_lvl":8,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Crab HP=15 HT=15 def=5 EXP=4 maxLvl=9 lootChance=0.16699999570846558 loot=cls:MysteryMeat props= flying=false baseSpeed=2.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":15,"HT":15,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Slime HP=20 HT=20 def=5 EXP=4 maxLvl=9 lootChance=0.20000000298023224 loot=null props= flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob CausticSlime HP=20 HT=20 def=5 EXP=4 maxLvl=9 lootChance=0.20000000298023224 loot=null props=ACIDIC flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Swarm HP=50 HT=50 def=5 EXP=3 maxLvl=9 lootChance=0.16670000553131104 loot=cls:PotionOfHealing props= flying=true baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"generation":0,"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":50,"HT":50,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Goo HP=100 HT=100 def=8 EXP=10 maxLvl=29 lootChance=0.0 loot=null props=ACIDIC,BOSS,DEMONIC flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":29,"pumpedup":0,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","healinc":1}
+mob Piranha HP=25 HT=25 def=16 EXP=0 maxLvl=29 lootChance=1.0 loot=cls:MysteryMeat props= flying=false baseSpeed=2.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob PhantomPiranha HP=25 HT=25 def=16 EXP=0 maxLvl=29 lootChance=1.0 loot=cls:PhantomMeat props= flying=false baseSpeed=2.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Mimic HP=24 HT=24 def=3 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=DEMONIC flying=false baseSpeed=1.0 viewDistance=8 alignment=NEUTRAL bundle={"swarm_time":3.4028234663852886E38,"level":3,"prev_pos":-1,"HP":24,"stealthy":false,"HT":24,"seen":true,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob GoldenMimic HP=30 HT=30 def=4 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=DEMONIC flying=false baseSpeed=1.0 viewDistance=8 alignment=NEUTRAL bundle={"swarm_time":3.4028234663852886E38,"level":4,"prev_pos":-1,"HP":30,"stealthy":false,"HT":30,"seen":true,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob CrystalMimic HP=24 HT=24 def=3 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=DEMONIC flying=false baseSpeed=1.0 viewDistance=8 alignment=NEUTRAL bundle={"swarm_time":3.4028234663852886E38,"level":3,"prev_pos":-1,"HP":24,"stealthy":false,"HT":24,"seen":true,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob EbonyMimic HP=24 HT=24 def=3 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=DEMONIC flying=false baseSpeed=1.0 viewDistance=8 alignment=NEUTRAL bundle={"swarm_time":3.4028234663852886E38,"level":3,"prev_pos":-1,"HP":24,"stealthy":false,"HT":24,"seen":true,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob Statue HP=30 HT=30 def=7 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=INORGANIC flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":30,"HT":30,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob ArmoredStatue HP=60 HT=60 def=7 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=INORGANIC flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":60,"HT":60,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob Bee HP=0 HT=20 def=12 EXP=0 maxLvl=29 lootChance=0.0 loot=null props= flying=true baseSpeed=1.0 viewDistance=4 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"level":3,"prev_pos":-1,"HP":0,"HT":20,"potholder":0,"seen":false,"potpos":0,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING","alignment":"ENEMY"}
+mob Wraith HP=1 HT=1 def=65 EXP=0 maxLvl=-2 lootChance=0.0 loot=null props=INORGANIC,UNDEAD flying=true baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"level":3,"prev_pos":-1,"HP":1,"HT":1,"seen":true,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob FetidRat HP=20 HT=20 def=5 EXP=4 maxLvl=5 lootChance=0.0 loot=null props=DEMONIC,MINIBOSS flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":5,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob GnollTrickster HP=20 HT=20 def=5 EXP=5 maxLvl=8 lootChance=1.0 loot=cat:MISSILE props=MINIBOSS flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"combo":0,"HT":20,"seen":false,"target":-1,"max_lvl":8,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob GreatCrab HP=25 HT=25 def=0 EXP=6 maxLvl=9 lootChance=1.0 loot=item:MysteryMeatx2 props=MINIBOSS flying=false baseSpeed=1.0 viewDistance=8 alignment=ENEMY bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":25,"HT":25,"seen":false,"target":-1,"max_lvl":9,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob RatKing HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props= flying=false baseSpeed=1.0 viewDistance=8 alignment=NEUTRAL bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob Ghost HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props=LARGE flying=true baseSpeed=1.0 viewDistance=8 alignment=NEUTRAL bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"WANDERING"}
+mob Sheep HP=1 HT=1 def=0 EXP=0 maxLvl=29 lootChance=0.0 loot=null props= flying=false baseSpeed=1.0 viewDistance=8 alignment=NEUTRAL bundle={"swarm_time":3.4028234663852886E38,"lifespan":0,"prev_pos":-1,"HP":1,"HT":1,"seen":false,"target":-1,"max_lvl":29,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+roll 7 Rat dmg=3,3,3,1,1 acc=8 dr=0,0,0,0,1 next=123
+roll 7 Albino dmg=3,3,3,1,1 acc=8 dr=0,0,0,0,1 next=123
+roll 7 Snake dmg=3,3,3,1,1 acc=10 dr=0,0,0,0,0 next=967
+roll 7 Gnoll dmg=4,4,4,2,2 acc=10 dr=1,1,1,1,1 next=123
+roll 7 Crab dmg=4,4,4,2,2 acc=12 dr=1,2,1,2,3 next=123
+roll 7 Slime dmg=4,4,4,2,2 acc=12 dr=0,0,0,0,0 next=967
+roll 7 CausticSlime dmg=4,4,4,2,2 acc=12 dr=0,0,0,0,0 next=967
+roll 7 Swarm dmg=3,3,3,1,1 acc=10 dr=0,0,0,0,0 next=967
+roll 7 Goo dmg=5,5,5,2,2 acc=10 dr=1,1,1,1,1 next=123
+roll 7 Piranha dmg=7,7,7,4,4 acc=26 dr=1,1,1,1,2 next=123
+roll 7 PhantomPiranha dmg=7,7,7,4,4 acc=26 dr=1,1,1,1,2 next=123
+roll 7 Mimic dmg=8,8,8,8,8 acc=9 dr=1,1,1,1,1 next=123
+roll 7 GoldenMimic dmg=10,10,10,10,10 acc=10 dr=1,1,1,1,2 next=123
+roll 7 CrystalMimic dmg=6,6,6,4,4 acc=9 dr=1,1,1,1,1 next=123
+roll 7 EbonyMimic dmg=16,16,16,16,16 acc=9 dr=1,1,1,1,1 next=123
+roll 7 Bee dmg=4,4,4,2,2 acc=12 dr=0,0,0,0,0 next=967
+roll 7 Wraith dmg=4,4,4,2,2 acc=13 dr=0,0,0,0,0 next=967
+roll 7 FetidRat dmg=3,3,3,1,1 acc=12 dr=2,1,1,1,1 next=646
+roll 7 GnollTrickster dmg=4,4,4,2,2 acc=16 dr=1,1,1,1,1 next=123
+roll 7 GreatCrab dmg=4,4,4,2,2 acc=12 dr=1,2,1,2,3 next=123
+roll 7 RatKing dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=949
+roll 7 Ghost dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=949
+roll 7 Sheep dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=949
+roll 8 Rat dmg=2,4,2,2,3 acc=8 dr=0,1,0,1,0 next=463
+roll 8 Albino dmg=2,4,2,2,3 acc=8 dr=0,1,0,1,0 next=463
+roll 8 Snake dmg=2,4,2,2,3 acc=10 dr=0,0,0,0,0 next=562
+roll 8 Gnoll dmg=3,5,2,3,4 acc=10 dr=1,1,0,2,0 next=463
+roll 8 Crab dmg=3,6,2,4,4 acc=12 dr=1,2,1,3,0 next=463
+roll 8 Slime dmg=3,5,3,3,4 acc=12 dr=0,0,0,0,0 next=562
+roll 8 CausticSlime dmg=3,5,3,3,4 acc=12 dr=0,0,0,0,0 next=562
+roll 8 Swarm dmg=2,4,2,2,3 acc=10 dr=0,0,0,0,0 next=562
+roll 8 Goo dmg=3,7,3,4,5 acc=10 dr=1,1,0,2,0 next=463
+roll 8 Piranha dmg=5,9,5,6,7 acc=26 dr=1,2,1,3,0 next=463
+roll 8 PhantomPiranha dmg=5,9,5,6,7 acc=26 dr=1,2,1,3,0 next=463
+roll 8 Mimic dmg=8,8,8,8,8 acc=9 dr=1,1,0,2,0 next=463
+roll 8 GoldenMimic dmg=10,10,10,10,10 acc=10 dr=1,2,1,3,0 next=463
+roll 8 CrystalMimic dmg=5,7,5,6,6 acc=9 dr=1,1,0,2,0 next=463
+roll 8 EbonyMimic dmg=16,16,16,16,16 acc=9 dr=1,1,0,2,0 next=463
+roll 8 Bee dmg=3,5,3,3,4 acc=12 dr=0,0,0,0,0 next=562
+roll 8 Wraith dmg=3,5,3,3,4 acc=13 dr=0,0,0,0,0 next=562
+roll 8 FetidRat dmg=2,4,2,2,3 acc=12 dr=1,0,2,2,2 next=982
+roll 8 GnollTrickster dmg=3,5,2,3,4 acc=16 dr=1,1,0,2,0 next=463
+roll 8 GreatCrab dmg=3,6,2,4,4 acc=12 dr=1,2,1,3,0 next=463
+roll 8 RatKing dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=888
+roll 8 Ghost dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=888
+roll 8 Sheep dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=888
+roll 9 Rat dmg=2,3,2,4,3 acc=8 dr=1,0,0,1,1 next=2
+roll 9 Albino dmg=2,3,2,4,3 acc=8 dr=1,0,0,1,1 next=2
+roll 9 Snake dmg=2,3,2,4,3 acc=10 dr=0,0,0,0,0 next=676
+roll 9 Gnoll dmg=3,5,3,5,4 acc=10 dr=1,0,1,1,2 next=2
+roll 9 Crab dmg=4,6,4,6,4 acc=12 dr=3,1,1,2,4 next=2
+roll 9 Slime dmg=3,4,3,5,4 acc=12 dr=0,0,0,0,0 next=676
+roll 9 CausticSlime dmg=3,4,3,5,4 acc=12 dr=0,0,0,0,0 next=676
+roll 9 Swarm dmg=2,3,2,4,3 acc=10 dr=0,0,0,0,0 next=676
+roll 9 Goo dmg=4,6,4,7,5 acc=10 dr=1,0,1,1,2 next=2
+roll 9 Piranha dmg=6,8,6,9,7 acc=26 dr=2,1,1,2,3 next=2
+roll 9 PhantomPiranha dmg=6,8,6,9,7 acc=26 dr=2,1,1,2,3 next=2
+roll 9 Mimic dmg=8,8,8,8,8 acc=9 dr=1,0,1,1,2 next=2
+roll 9 GoldenMimic dmg=10,10,10,10,10 acc=10 dr=2,1,1,2,3 next=2
+roll 9 CrystalMimic dmg=6,7,6,7,6 acc=9 dr=1,0,1,1,2 next=2
+roll 9 EbonyMimic dmg=16,16,16,16,16 acc=9 dr=1,0,1,1,2 next=2
+roll 9 Bee dmg=3,4,3,5,4 acc=12 dr=0,0,0,0,0 next=676
+roll 9 Wraith dmg=3,4,3,5,4 acc=13 dr=0,0,0,0,0 next=676
+roll 9 FetidRat dmg=2,3,2,4,3 acc=12 dr=1,2,1,1,1 next=151
+roll 9 GnollTrickster dmg=3,5,3,5,4 acc=16 dr=1,0,1,1,2 next=2
+roll 9 GreatCrab dmg=4,6,4,6,4 acc=12 dr=3,1,1,2,4 next=2
+roll 9 RatKing dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=181
+roll 9 Ghost dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=181
+roll 9 Sheep dmg=1,1,1,1,1 acc=0 dr=0,0,0,0,0 next=181
+chance Rat gen=0 count=0 lootChance=0.0
+chance Albino gen=0 count=0 lootChance=1.0
+chance Snake gen=0 count=0 lootChance=0.25
+chance Gnoll gen=0 count=0 lootChance=0.5
+chance Crab gen=0 count=0 lootChance=0.16699999570846558
+chance Slime gen=0 count=0 lootChance=0.20000000298023224
+chance CausticSlime gen=0 count=0 lootChance=0.20000000298023224
+chance Swarm gen=0 count=0 lootChance=0.1666666716337204
+chance Goo gen=0 count=0 lootChance=0.0
+chance Piranha gen=0 count=0 lootChance=1.0
+chance PhantomPiranha gen=0 count=0 lootChance=1.0
+chance Mimic gen=0 count=0 lootChance=0.0
+chance GoldenMimic gen=0 count=0 lootChance=0.0
+chance CrystalMimic gen=0 count=0 lootChance=0.0
+chance EbonyMimic gen=0 count=0 lootChance=0.0
+chance Statue gen=0 count=0 lootChance=0.0
+chance ArmoredStatue gen=0 count=0 lootChance=0.0
+chance Bee gen=0 count=0 lootChance=0.0
+chance Wraith gen=0 count=0 lootChance=0.0
+chance FetidRat gen=0 count=0 lootChance=0.0
+chance GnollTrickster gen=0 count=0 lootChance=1.0
+chance GreatCrab gen=0 count=0 lootChance=1.0
+chance RatKing gen=0 count=0 lootChance=0.0
+chance Ghost gen=0 count=0 lootChance=0.0
+chance Sheep gen=0 count=0 lootChance=0.0
+chance Slime gen=0 count=0 lootChance=0.20000000298023224
+chance Swarm gen=0 count=0 lootChance=0.1666666716337204
+chance Swarm gen=1 count=0 lootChance=0.0833333358168602
+chance Swarm gen=2 count=0 lootChance=0.055555559694767
+chance Slime gen=0 count=1 lootChance=0.05000000074505806
+chance Swarm gen=0 count=1 lootChance=0.13333334028720856
+chance Swarm gen=1 count=1 lootChance=0.06666667014360428
+chance Swarm gen=2 count=1 lootChance=0.04444444552063942
+chance Slime gen=0 count=2 lootChance=0.012500000186264515
+chance Swarm gen=0 count=2 lootChance=0.10000000149011612
+chance Swarm gen=1 count=2 lootChance=0.05000000074505806
+chance Swarm gen=2 count=2 lootChance=0.03333333507180214
+chance Slime gen=0 count=3 lootChance=0.0031250000465661287
+chance Swarm gen=0 count=3 lootChance=0.06666667014360428
+chance Swarm gen=1 count=3 lootChance=0.03333333507180214
+chance Swarm gen=2 count=3 lootChance=0.02222222276031971
+loot 11 Snake item=Seed qty=1 level=0 swarmHp=0 next=546
+loot 11 Gnoll item=Gold qty=84 level=0 swarmHp=0 next=546
+loot 11 Swarm item=PotionOfHealing qty=1 level=0 swarmHp=1 next=546
+loot 12 Snake item=Seed qty=1 level=0 swarmHp=0 next=775
+loot 12 Gnoll item=Gold qty=60 level=0 swarmHp=0 next=775
+loot 12 Swarm item=PotionOfHealing qty=1 level=0 swarmHp=1 next=775
+loot 13 Snake item=Seed qty=1 level=0 swarmHp=0 next=797
+loot 13 Gnoll item=Gold qty=105 level=0 swarmHp=0 next=797
+loot 13 Swarm item=PotionOfHealing qty=1 level=0 swarmHp=1 next=797
+loot 14 Snake item=Seed qty=1 level=0 swarmHp=0 next=462
+loot 14 Gnoll item=Gold qty=76 level=0 swarmHp=0 next=462
+loot 14 Swarm item=PotionOfHealing qty=1 level=0 swarmHp=1 next=462
+stat Goo hp=100 pumped=0 acc=10 def=8 dmg=6 pumpedAfter=0 next=720
+stat Goo hp=100 pumped=1 acc=20 def=8 dmg=17 pumpedAfter=0 next=720
+stat Goo hp=50 pumped=0 acc=15 def=12 dmg=8 pumpedAfter=0 next=720
+stat Goo hp=50 pumped=1 acc=30 def=12 dmg=25 pumpedAfter=0 next=720
+stat Mimic lvl=0 level=0 HP=6 def=2 NEUTRAL=2,2,1,871,6 ENEMY=1,1,1,871,6
+stat Mimic lvl=1 level=1 HP=12 def=2 NEUTRAL=4,4,1,387,7 ENEMY=4,2,1,387,7
+stat Mimic lvl=2 level=2 HP=18 def=3 NEUTRAL=6,6,2,682,8 ENEMY=3,4,2,682,8
+stat Mimic lvl=3 level=3 HP=24 def=3 NEUTRAL=8,8,0,231,9 ENEMY=7,7,0,231,9
+stat Mimic lvl=4 level=4 HP=30 def=4 NEUTRAL=10,10,2,892,10 ENEMY=7,8,2,892,10
+stat Mimic lvl=5 level=5 HP=36 def=4 NEUTRAL=12,12,2,251,11 ENEMY=8,9,2,251,11
+stat Mimic lvl=6 level=6 HP=42 def=5 NEUTRAL=14,14,2,55,12 ENEMY=9,10,2,55,12
+stat Mimic lvl=7 level=7 HP=48 def=5 NEUTRAL=16,16,2,86,13 ENEMY=13,10,2,86,13
+stat Mimic lvl=8 level=8 HP=54 def=6 NEUTRAL=18,18,3,456,14 ENEMY=13,13,3,456,14
+stat GoldenMimic lvl=0 level=0 HP=6 def=2 NEUTRAL=2,2,1,871,6 ENEMY=1,1,1,871,6
+stat GoldenMimic lvl=1 level=1 HP=12 def=2 NEUTRAL=4,4,1,387,7 ENEMY=4,2,1,387,7
+stat GoldenMimic lvl=2 level=3 HP=24 def=3 NEUTRAL=8,8,2,682,9 ENEMY=4,5,2,682,9
+stat GoldenMimic lvl=3 level=4 HP=30 def=4 NEUTRAL=10,10,1,231,10 ENEMY=9,9,1,231,10
+stat GoldenMimic lvl=4 level=5 HP=36 def=4 NEUTRAL=12,12,2,892,11 ENEMY=8,9,2,892,11
+stat GoldenMimic lvl=5 level=7 HP=48 def=5 NEUTRAL=16,16,3,251,13 ENEMY=11,12,3,251,13
+stat GoldenMimic lvl=6 level=8 HP=54 def=6 NEUTRAL=18,18,2,55,14 ENEMY=12,13,2,55,14
+stat GoldenMimic lvl=7 level=9 HP=60 def=6 NEUTRAL=20,20,3,86,15 ENEMY=16,12,3,86,15
+stat GoldenMimic lvl=8 level=11 HP=72 def=7 NEUTRAL=24,24,4,456,17 ENEMY=17,17,4,456,17
+stat CrystalMimic lvl=0 level=0 HP=6 def=2 NEUTRAL=1,1,1,871,6 ENEMY=1,1,1,871,6
+stat CrystalMimic lvl=1 level=1 HP=12 def=2 NEUTRAL=4,2,1,387,7 ENEMY=4,2,1,387,7
+stat CrystalMimic lvl=2 level=2 HP=18 def=3 NEUTRAL=3,4,2,682,8 ENEMY=3,4,2,682,8
+stat CrystalMimic lvl=3 level=3 HP=24 def=3 NEUTRAL=7,7,0,231,9 ENEMY=7,7,0,231,9
+stat CrystalMimic lvl=4 level=4 HP=30 def=4 NEUTRAL=7,8,2,892,10 ENEMY=7,8,2,892,10
+stat CrystalMimic lvl=5 level=5 HP=36 def=4 NEUTRAL=8,9,2,251,11 ENEMY=8,9,2,251,11
+stat CrystalMimic lvl=6 level=6 HP=42 def=5 NEUTRAL=9,10,2,55,12 ENEMY=9,10,2,55,12
+stat CrystalMimic lvl=7 level=7 HP=48 def=5 NEUTRAL=13,10,2,86,13 ENEMY=13,10,2,86,13
+stat CrystalMimic lvl=8 level=8 HP=54 def=6 NEUTRAL=13,13,3,456,14 ENEMY=13,13,3,456,14
+stat EbonyMimic lvl=0 level=0 HP=6 def=2 NEUTRAL=4,4,1,871,6 ENEMY=1,1,1,871,6
+stat EbonyMimic lvl=1 level=1 HP=12 def=2 NEUTRAL=8,8,1,387,7 ENEMY=4,2,1,387,7
+stat EbonyMimic lvl=2 level=2 HP=18 def=3 NEUTRAL=12,12,2,682,8 ENEMY=3,4,2,682,8
+stat EbonyMimic lvl=3 level=3 HP=24 def=3 NEUTRAL=16,16,0,231,9 ENEMY=7,7,0,231,9
+stat EbonyMimic lvl=4 level=4 HP=30 def=4 NEUTRAL=20,20,2,892,10 ENEMY=7,8,2,892,10
+stat EbonyMimic lvl=5 level=5 HP=36 def=4 NEUTRAL=24,24,2,251,11 ENEMY=8,9,2,251,11
+stat EbonyMimic lvl=6 level=6 HP=42 def=5 NEUTRAL=28,28,2,55,12 ENEMY=9,10,2,55,12
+stat EbonyMimic lvl=7 level=7 HP=48 def=5 NEUTRAL=32,32,2,86,13 ENEMY=13,10,2,86,13
+stat EbonyMimic lvl=8 level=8 HP=54 def=6 NEUTRAL=36,36,3,456,14 ENEMY=13,13,3,456,14
+stat Wraith lvl=0 def=50 acc=10 | Bee HT=8 def=9 acc=9
+stat Wraith lvl=1 def=55 acc=11 | Bee HT=12 def=10 acc=10
+stat Wraith lvl=2 def=60 acc=12 | Bee HT=16 def=11 acc=11
+stat Wraith lvl=3 def=65 acc=13 | Bee HT=20 def=12 acc=12
+stat Wraith lvl=4 def=70 acc=14 | Bee HT=24 def=13 acc=13
+stat Wraith lvl=5 def=75 acc=15 | Bee HT=28 def=14 acc=14
+stat Wraith lvl=6 def=80 acc=16 | Bee HT=32 def=15 acc=15
+stat Wraith lvl=7 def=85 acc=17 | Bee HT=36 def=16 acc=16
+stat Wraith lvl=8 def=90 acc=18 | Bee HT=40 def=17 acc=17
+stat depth=1 Piranha HP=15 def=12 acc=22 Statue HP=20 def=5 ArmoredStatue HP=40 def=5
+stat depth=2 Piranha HP=20 def=14 acc=24 Statue HP=25 def=6 ArmoredStatue HP=50 def=6
+stat depth=3 Piranha HP=25 def=16 acc=26 Statue HP=30 def=7 ArmoredStatue HP=60 def=7
+stat depth=4 Piranha HP=30 def=18 acc=28 Statue HP=35 def=8 ArmoredStatue HP=70 def=8
+stat depth=5 Piranha HP=35 def=20 acc=30 Statue HP=40 def=9 ArmoredStatue HP=80 def=9
+stat depth=6 Piranha HP=40 def=22 acc=32 Statue HP=45 def=10 ArmoredStatue HP=90 def=10
+stat Slime taken=1,2,3,4,5,5,6,6,6,7,7,7,7,8,8,8,8,8,9,9,9,9,9,9,10,10,10,10,10,10
+drop 31 Rat lvl=6 [] next=117
+drop 31 Rat lvl=7 [] next=117
+drop 31 Rat lvl=8 [] next=723
+drop 31 Rat lvl=9 [] next=723
+drop 31 Snake lvl=8 [drop Seedx1 105;sprite drop] next=802
+drop 31 Snake lvl=9 [drop Seedx1 105;sprite drop] next=802
+drop 31 Snake lvl=10 [] next=723
+drop 31 Snake lvl=11 [] next=723
+drop 31 Gnoll lvl=9 [drop Goldx81 105;sprite drop] next=802
+drop 31 Gnoll lvl=10 [drop Goldx81 105;sprite drop] next=802
+drop 31 Gnoll lvl=11 [] next=723
+drop 31 Gnoll lvl=12 [] next=723
+drop 31 CausticSlime lvl=10 [drop GooBlobx1 42;sprite drop 21] next=802
+drop 31 CausticSlime lvl=11 [drop GooBlobx1 42;sprite drop 21] next=802
+drop 31 CausticSlime lvl=12 [] next=723
+drop 31 CausticSlime lvl=13 [] next=723
+drop 32 Rat lvl=6 [] next=301
+drop 32 Rat lvl=7 [] next=301
+drop 32 Rat lvl=8 [] next=670
+drop 32 Rat lvl=9 [] next=670
+drop 32 Snake lvl=8 [drop Seedx1 105;sprite drop] next=166
+drop 32 Snake lvl=9 [drop Seedx1 105;sprite drop] next=166
+drop 32 Snake lvl=10 [] next=670
+drop 32 Snake lvl=11 [] next=670
+drop 32 Gnoll lvl=9 [drop Goldx110 105;sprite drop] next=166
+drop 32 Gnoll lvl=10 [drop Goldx110 105;sprite drop] next=166
+drop 32 Gnoll lvl=11 [] next=670
+drop 32 Gnoll lvl=12 [] next=670
+drop 32 CausticSlime lvl=10 [drop GooBlobx1 41;sprite drop 21] next=291
+drop 32 CausticSlime lvl=11 [drop GooBlobx1 41;sprite drop 21] next=291
+drop 32 CausticSlime lvl=12 [] next=670
+drop 32 CausticSlime lvl=13 [] next=670
+drop 33 Rat lvl=6 [] next=137
+drop 33 Rat lvl=7 [] next=137
+drop 33 Rat lvl=8 [] next=706
+drop 33 Rat lvl=9 [] next=706
+drop 33 Snake lvl=8 [] next=137
+drop 33 Snake lvl=9 [] next=137
+drop 33 Snake lvl=10 [] next=706
+drop 33 Snake lvl=11 [] next=706
+drop 33 Gnoll lvl=9 [drop Goldx118 105;sprite drop] next=77
+drop 33 Gnoll lvl=10 [drop Goldx118 105;sprite drop] next=77
+drop 33 Gnoll lvl=11 [] next=706
+drop 33 Gnoll lvl=12 [] next=706
+drop 33 CausticSlime lvl=10 [drop GooBlobx1 41;sprite drop 21] next=451
+drop 33 CausticSlime lvl=11 [drop GooBlobx1 41;sprite drop 21] next=451
+drop 33 CausticSlime lvl=12 [] next=706
+drop 33 CausticSlime lvl=13 [] next=706
+drop 34 Rat lvl=6 [] next=855
+drop 34 Rat lvl=7 [] next=855
+drop 34 Rat lvl=8 [] next=607
+drop 34 Rat lvl=9 [] next=607
+drop 34 Snake lvl=8 [] next=855
+drop 34 Snake lvl=9 [] next=855
+drop 34 Snake lvl=10 [] next=607
+drop 34 Snake lvl=11 [] next=607
+drop 34 Gnoll lvl=9 [] next=855
+drop 34 Gnoll lvl=10 [] next=855
+drop 34 Gnoll lvl=11 [] next=607
+drop 34 Gnoll lvl=12 [] next=607
+drop 34 CausticSlime lvl=10 [drop GooBlobx1 42;sprite drop 21] next=149
+drop 34 CausticSlime lvl=11 [drop GooBlobx1 42;sprite drop 21] next=149
+drop 34 CausticSlime lvl=12 [] next=607
+drop 34 CausticSlime lvl=13 [] next=607
+drop 35 Rat lvl=6 [] next=359
+drop 35 Rat lvl=7 [] next=359
+drop 35 Rat lvl=8 [] next=218
+drop 35 Rat lvl=9 [] next=218
+drop 35 Snake lvl=8 [drop Seedx1 105;sprite drop] next=516
+drop 35 Snake lvl=9 [drop Seedx1 105;sprite drop] next=516
+drop 35 Snake lvl=10 [] next=218
+drop 35 Snake lvl=11 [] next=218
+drop 35 Gnoll lvl=9 [drop Goldx105 105;sprite drop] next=516
+drop 35 Gnoll lvl=10 [drop Goldx105 105;sprite drop] next=516
+drop 35 Gnoll lvl=11 [] next=218
+drop 35 Gnoll lvl=12 [] next=218
+drop 35 CausticSlime lvl=10 [drop GooBlobx1 22;sprite drop 21] next=516
+drop 35 CausticSlime lvl=11 [drop GooBlobx1 22;sprite drop 21] next=516
+drop 35 CausticSlime lvl=12 [] next=218
+drop 35 CausticSlime lvl=13 [] next=218
+drop 36 Rat lvl=6 [] next=455
+drop 36 Rat lvl=7 [] next=455
+drop 36 Rat lvl=8 [] next=786
+drop 36 Rat lvl=9 [] next=786
+drop 36 Snake lvl=8 [] next=455
+drop 36 Snake lvl=9 [] next=455
+drop 36 Snake lvl=10 [] next=786
+drop 36 Snake lvl=11 [] next=786
+drop 36 Gnoll lvl=9 [drop Goldx102 105;sprite drop] next=925
+drop 36 Gnoll lvl=10 [drop Goldx102 105;sprite drop] next=925
+drop 36 Gnoll lvl=11 [] next=786
+drop 36 Gnoll lvl=12 [] next=786
+drop 36 CausticSlime lvl=10 [drop GooBlobx1 41;sprite drop 21] next=739
+drop 36 CausticSlime lvl=11 [drop GooBlobx1 41;sprite drop 21] next=739
+drop 36 CausticSlime lvl=12 [] next=786
+drop 36 CausticSlime lvl=13 [] next=786
+prize 41 Mimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:0 next=861
+prize 41 Mimic depth=2 level=2 HP=18 pos=84 items=Shuriken:3:0 next=861
+prize 41 Mimic depth=3 level=3 HP=24 pos=84 items=Shuriken:3:0 next=861
+prize 41 Mimic depth=4 level=4 HP=30 pos=84 items=Shuriken:3:0 next=861
+prize 41 Mimic depth=6 level=6 HP=42 pos=84 items=Shuriken:3:0 next=861
+prize 41 Mimic depth=7 level=7 HP=48 pos=84 items=Shuriken:3:0 next=861
+prize 41 Mimic depth=11 level=11 HP=72 pos=84 items=Bolas:3:0 next=861
+prize 41 Mimic depth=13 level=13 HP=84 pos=84 items=Bolas:3:0 next=861
+prize 41 Mimic depth=19 level=19 HP=120 pos=84 items=Bolas:3:0 next=861
+prize 41 Mimic depth=23 level=23 HP=144 pos=84 items=Tomahawk:3:0 next=861
+prize 41 GoldenMimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:0 next=775
+prize 41 GoldenMimic depth=2 level=3 HP=24 pos=84 items=Shuriken:3:0 next=775
+prize 41 GoldenMimic depth=3 level=4 HP=30 pos=84 items=Shuriken:3:0 next=775
+prize 41 GoldenMimic depth=4 level=5 HP=36 pos=84 items=Shuriken:3:0 next=775
+prize 41 GoldenMimic depth=6 level=8 HP=54 pos=84 items=Shuriken:3:0 next=775
+prize 41 GoldenMimic depth=7 level=9 HP=60 pos=84 items=Shuriken:3:0 next=775
+prize 41 GoldenMimic depth=11 level=15 HP=96 pos=84 items=Bolas:3:0 next=775
+prize 41 GoldenMimic depth=13 level=17 HP=108 pos=84 items=Bolas:3:0 next=775
+prize 41 GoldenMimic depth=19 level=25 HP=156 pos=84 items=Bolas:3:0 next=775
+prize 41 GoldenMimic depth=23 level=31 HP=192 pos=84 items=Tomahawk:3:0 next=775
+prize 41 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=286
+prize 41 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=286
+prize 41 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=286
+prize 41 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=286
+prize 41 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=286
+prize 41 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=286
+prize 41 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=286
+prize 41 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=286
+prize 41 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=286
+prize 41 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=286
+prize 41 EbonyMimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:1,Gold:61:0 next=335
+prize 41 EbonyMimic depth=2 level=2 HP=18 pos=84 items=Shuriken:3:1,Gold:74:0 next=335
+prize 41 EbonyMimic depth=3 level=3 HP=24 pos=84 items=Shuriken:3:1,Gold:84:0 next=335
+prize 41 EbonyMimic depth=4 level=4 HP=30 pos=84 items=Shuriken:3:1,Gold:93:0 next=335
+prize 41 EbonyMimic depth=6 level=6 HP=42 pos=84 items=Shuriken:3:1,Gold:100:0 next=335
+prize 41 EbonyMimic depth=7 level=7 HP=48 pos=84 items=Shuriken:3:1,Gold:199:0 next=335
+prize 41 EbonyMimic depth=11 level=11 HP=72 pos=84 items=Bolas:3:1,Gold:188:0 next=335
+prize 41 EbonyMimic depth=13 level=13 HP=84 pos=84 items=Bolas:3:1,Gold:289:0 next=335
+prize 41 EbonyMimic depth=19 level=19 HP=120 pos=84 items=Bolas:3:1,Gold:295:0 next=335
+prize 41 EbonyMimic depth=23 level=23 HP=144 pos=84 items=Tomahawk:3:1,Gold:419:0 next=335
+prize 42 Mimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:0 next=542
+prize 42 Mimic depth=2 level=2 HP=18 pos=84 items=LeatherArmor:1:0 next=542
+prize 42 Mimic depth=3 level=3 HP=24 pos=84 items=LeatherArmor:1:0 next=542
+prize 42 Mimic depth=4 level=4 HP=30 pos=84 items=LeatherArmor:1:0 next=542
+prize 42 Mimic depth=6 level=6 HP=42 pos=84 items=LeatherArmor:1:0 next=542
+prize 42 Mimic depth=7 level=7 HP=48 pos=84 items=LeatherArmor:1:0 next=542
+prize 42 Mimic depth=11 level=11 HP=72 pos=84 items=MailArmor:1:0 next=542
+prize 42 Mimic depth=13 level=13 HP=84 pos=84 items=MailArmor:1:0 next=542
+prize 42 Mimic depth=19 level=19 HP=120 pos=84 items=MailArmor:1:0 next=542
+prize 42 Mimic depth=23 level=23 HP=144 pos=84 items=ScaleArmor:1:0 next=542
+prize 42 GoldenMimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:0 next=587
+prize 42 GoldenMimic depth=2 level=3 HP=24 pos=84 items=LeatherArmor:1:0 next=587
+prize 42 GoldenMimic depth=3 level=4 HP=30 pos=84 items=LeatherArmor:1:0 next=587
+prize 42 GoldenMimic depth=4 level=5 HP=36 pos=84 items=LeatherArmor:1:0 next=587
+prize 42 GoldenMimic depth=6 level=8 HP=54 pos=84 items=LeatherArmor:1:0 next=587
+prize 42 GoldenMimic depth=7 level=9 HP=60 pos=84 items=LeatherArmor:1:0 next=587
+prize 42 GoldenMimic depth=11 level=15 HP=96 pos=84 items=MailArmor:1:0 next=587
+prize 42 GoldenMimic depth=13 level=17 HP=108 pos=84 items=MailArmor:1:0 next=587
+prize 42 GoldenMimic depth=19 level=25 HP=156 pos=84 items=MailArmor:1:0 next=587
+prize 42 GoldenMimic depth=23 level=31 HP=192 pos=84 items=ScaleArmor:1:0 next=587
+prize 42 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=777
+prize 42 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=777
+prize 42 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=777
+prize 42 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=777
+prize 42 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=777
+prize 42 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=777
+prize 42 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=777
+prize 42 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=777
+prize 42 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=777
+prize 42 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=777
+prize 42 EbonyMimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1,Gold:73:0 next=955
+prize 42 EbonyMimic depth=2 level=2 HP=18 pos=84 items=LeatherArmor:1:1,Gold:84:0 next=955
+prize 42 EbonyMimic depth=3 level=3 HP=24 pos=84 items=LeatherArmor:1:1,Gold:100:0 next=955
+prize 42 EbonyMimic depth=4 level=4 HP=30 pos=84 items=LeatherArmor:1:1,Gold:134:0 next=955
+prize 42 EbonyMimic depth=6 level=6 HP=42 pos=84 items=LeatherArmor:1:1,Gold:151:0 next=955
+prize 42 EbonyMimic depth=7 level=7 HP=48 pos=84 items=LeatherArmor:1:1,Gold:120:0 next=955
+prize 42 EbonyMimic depth=11 level=11 HP=72 pos=84 items=MailArmor:1:1,Gold:273:0 next=955
+prize 42 EbonyMimic depth=13 level=13 HP=84 pos=84 items=MailArmor:1:1,Gold:277:0 next=955
+prize 42 EbonyMimic depth=19 level=19 HP=120 pos=84 items=MailArmor:1:1,Gold:424:0 next=955
+prize 42 EbonyMimic depth=23 level=23 HP=144 pos=84 items=ScaleArmor:1:1,Gold:453:0 next=955
+prize 43 Mimic depth=1 level=1 HP=12 pos=84 items=MailArmor:1:0 next=872
+prize 43 Mimic depth=2 level=2 HP=18 pos=84 items=MailArmor:1:0 next=872
+prize 43 Mimic depth=3 level=3 HP=24 pos=84 items=MailArmor:1:0 next=872
+prize 43 Mimic depth=4 level=4 HP=30 pos=84 items=MailArmor:1:0 next=872
+prize 43 Mimic depth=6 level=6 HP=42 pos=84 items=ScaleArmor:1:0 next=872
+prize 43 Mimic depth=7 level=7 HP=48 pos=84 items=ScaleArmor:1:0 next=872
+prize 43 Mimic depth=11 level=11 HP=72 pos=84 items=ScaleArmor:1:0 next=872
+prize 43 Mimic depth=13 level=13 HP=84 pos=84 items=ScaleArmor:1:0 next=872
+prize 43 Mimic depth=19 level=19 HP=120 pos=84 items=PlateArmor:1:0 next=872
+prize 43 Mimic depth=23 level=23 HP=144 pos=84 items=PlateArmor:1:0 next=872
+prize 43 GoldenMimic depth=1 level=1 HP=12 pos=84 items=MailArmor:1:0 next=52
+prize 43 GoldenMimic depth=2 level=3 HP=24 pos=84 items=MailArmor:1:0 next=52
+prize 43 GoldenMimic depth=3 level=4 HP=30 pos=84 items=MailArmor:1:0 next=52
+prize 43 GoldenMimic depth=4 level=5 HP=36 pos=84 items=MailArmor:1:0 next=52
+prize 43 GoldenMimic depth=6 level=8 HP=54 pos=84 items=ScaleArmor:1:0 next=52
+prize 43 GoldenMimic depth=7 level=9 HP=60 pos=84 items=ScaleArmor:1:0 next=52
+prize 43 GoldenMimic depth=11 level=15 HP=96 pos=84 items=ScaleArmor:1:0 next=52
+prize 43 GoldenMimic depth=13 level=17 HP=108 pos=84 items=ScaleArmor:1:0 next=52
+prize 43 GoldenMimic depth=19 level=25 HP=156 pos=84 items=PlateArmor:1:0 next=52
+prize 43 GoldenMimic depth=23 level=31 HP=192 pos=84 items=PlateArmor:1:0 next=52
+prize 43 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=787
+prize 43 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=787
+prize 43 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=787
+prize 43 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=787
+prize 43 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=787
+prize 43 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=787
+prize 43 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=787
+prize 43 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=787
+prize 43 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=787
+prize 43 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=787
+prize 43 EbonyMimic depth=1 level=1 HP=12 pos=84 items=MailArmor:1:1,Gold:80:0 next=58
+prize 43 EbonyMimic depth=2 level=2 HP=18 pos=84 items=MailArmor:1:1,Gold:55:0 next=58
+prize 43 EbonyMimic depth=3 level=3 HP=24 pos=84 items=MailArmor:1:1,Gold:65:0 next=58
+prize 43 EbonyMimic depth=4 level=4 HP=30 pos=84 items=MailArmor:1:1,Gold:138:0 next=58
+prize 43 EbonyMimic depth=6 level=6 HP=42 pos=84 items=ScaleArmor:1:1,Gold:175:0 next=58
+prize 43 EbonyMimic depth=7 level=7 HP=48 pos=84 items=ScaleArmor:1:1,Gold:107:0 next=58
+prize 43 EbonyMimic depth=11 level=11 HP=72 pos=84 items=ScaleArmor:1:1,Gold:184:0 next=58
+prize 43 EbonyMimic depth=13 level=13 HP=84 pos=84 items=ScaleArmor:1:1,Gold:210:0 next=58
+prize 43 EbonyMimic depth=19 level=19 HP=120 pos=84 items=PlateArmor:1:1,Gold:344:0 next=58
+prize 43 EbonyMimic depth=23 level=23 HP=144 pos=84 items=PlateArmor:1:1,Gold:385:0 next=58
+prize 44 Mimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 Mimic depth=2 level=2 HP=18 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 Mimic depth=3 level=3 HP=24 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 Mimic depth=4 level=4 HP=30 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 Mimic depth=6 level=6 HP=42 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 Mimic depth=7 level=7 HP=48 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 Mimic depth=11 level=11 HP=72 pos=84 items=MailArmor:1:1 next=531
+prize 44 Mimic depth=13 level=13 HP=84 pos=84 items=MailArmor:1:1 next=531
+prize 44 Mimic depth=19 level=19 HP=120 pos=84 items=ScaleArmor:1:1 next=531
+prize 44 Mimic depth=23 level=23 HP=144 pos=84 items=PlateArmor:1:1 next=531
+prize 44 GoldenMimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 GoldenMimic depth=2 level=3 HP=24 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 GoldenMimic depth=3 level=4 HP=30 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 GoldenMimic depth=4 level=5 HP=36 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 GoldenMimic depth=6 level=8 HP=54 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 GoldenMimic depth=7 level=9 HP=60 pos=84 items=LeatherArmor:1:1 next=531
+prize 44 GoldenMimic depth=11 level=15 HP=96 pos=84 items=MailArmor:1:1 next=531
+prize 44 GoldenMimic depth=13 level=17 HP=108 pos=84 items=MailArmor:1:1 next=531
+prize 44 GoldenMimic depth=19 level=25 HP=156 pos=84 items=ScaleArmor:1:1 next=531
+prize 44 GoldenMimic depth=23 level=31 HP=192 pos=84 items=PlateArmor:1:1 next=531
+prize 44 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=252
+prize 44 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=252
+prize 44 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=252
+prize 44 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=252
+prize 44 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=252
+prize 44 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=252
+prize 44 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=252
+prize 44 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=252
+prize 44 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=252
+prize 44 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=252
+prize 44 EbonyMimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1,Gold:74:0 next=556
+prize 44 EbonyMimic depth=2 level=2 HP=18 pos=84 items=LeatherArmor:1:1,Gold:87:0 next=556
+prize 44 EbonyMimic depth=3 level=3 HP=24 pos=84 items=LeatherArmor:1:1,Gold:62:0 next=556
+prize 44 EbonyMimic depth=4 level=4 HP=30 pos=84 items=LeatherArmor:1:1,Gold:119:0 next=556
+prize 44 EbonyMimic depth=6 level=6 HP=42 pos=84 items=LeatherArmor:1:1,Gold:120:0 next=556
+prize 44 EbonyMimic depth=7 level=7 HP=48 pos=84 items=LeatherArmor:1:1,Gold:165:0 next=556
+prize 44 EbonyMimic depth=11 level=11 HP=72 pos=84 items=MailArmor:1:1,Gold:279:0 next=556
+prize 44 EbonyMimic depth=13 level=13 HP=84 pos=84 items=MailArmor:1:1,Gold:316:0 next=556
+prize 44 EbonyMimic depth=19 level=19 HP=120 pos=84 items=ScaleArmor:1:1,Gold:393:0 next=556
+prize 44 EbonyMimic depth=23 level=23 HP=144 pos=84 items=PlateArmor:1:1,Gold:351:0 next=556
+prize 45 Mimic depth=1 level=1 HP=12 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=2 level=2 HP=18 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=3 level=3 HP=24 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=4 level=4 HP=30 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=6 level=6 HP=42 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=7 level=7 HP=48 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=11 level=11 HP=72 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=13 level=13 HP=84 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=19 level=19 HP=120 pos=84 items=RingOfForce:1:0 next=20
+prize 45 Mimic depth=23 level=23 HP=144 pos=84 items=RingOfForce:1:0 next=20
+prize 45 GoldenMimic depth=1 level=1 HP=12 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=2 level=3 HP=24 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=3 level=4 HP=30 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=4 level=5 HP=36 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=6 level=8 HP=54 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=7 level=9 HP=60 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=11 level=15 HP=96 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=13 level=17 HP=108 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=19 level=25 HP=156 pos=84 items=RingOfForce:1:1 next=800
+prize 45 GoldenMimic depth=23 level=31 HP=192 pos=84 items=RingOfForce:1:1 next=800
+prize 45 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=394
+prize 45 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=394
+prize 45 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=394
+prize 45 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=394
+prize 45 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=394
+prize 45 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=394
+prize 45 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=394
+prize 45 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=394
+prize 45 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=394
+prize 45 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=394
+prize 45 EbonyMimic depth=1 level=1 HP=12 pos=84 items=RingOfForce:1:1,LeatherArmor:1:1 next=248
+prize 45 EbonyMimic depth=2 level=2 HP=18 pos=84 items=RingOfForce:1:1,LeatherArmor:1:1 next=248
+prize 45 EbonyMimic depth=3 level=3 HP=24 pos=84 items=RingOfForce:1:1,LeatherArmor:1:1 next=248
+prize 45 EbonyMimic depth=4 level=4 HP=30 pos=84 items=RingOfForce:1:1,LeatherArmor:1:1 next=248
+prize 45 EbonyMimic depth=6 level=6 HP=42 pos=84 items=RingOfForce:1:1,MailArmor:1:1 next=248
+prize 45 EbonyMimic depth=7 level=7 HP=48 pos=84 items=RingOfForce:1:1,MailArmor:1:1 next=248
+prize 45 EbonyMimic depth=11 level=11 HP=72 pos=84 items=RingOfForce:1:1,ScaleArmor:1:1 next=248
+prize 45 EbonyMimic depth=13 level=13 HP=84 pos=84 items=RingOfForce:1:1,ScaleArmor:1:1 next=248
+prize 45 EbonyMimic depth=19 level=19 HP=120 pos=84 items=RingOfForce:1:1,PlateArmor:1:1 next=248
+prize 45 EbonyMimic depth=23 level=23 HP=144 pos=84 items=RingOfForce:1:1,PlateArmor:1:1 next=248
+prize 46 Mimic depth=1 level=1 HP=12 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=2 level=2 HP=18 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=3 level=3 HP=24 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=4 level=4 HP=30 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=6 level=6 HP=42 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=7 level=7 HP=48 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=11 level=11 HP=72 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=13 level=13 HP=84 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=19 level=19 HP=120 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 Mimic depth=23 level=23 HP=144 pos=84 items=RingOfTenacity:1:0 next=22
+prize 46 GoldenMimic depth=1 level=1 HP=12 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=2 level=3 HP=24 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=3 level=4 HP=30 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=4 level=5 HP=36 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=6 level=8 HP=54 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=7 level=9 HP=60 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=11 level=15 HP=96 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=13 level=17 HP=108 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=19 level=25 HP=156 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 GoldenMimic depth=23 level=31 HP=192 pos=84 items=RingOfTenacity:1:0 next=986
+prize 46 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=819
+prize 46 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=819
+prize 46 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=819
+prize 46 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=819
+prize 46 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=819
+prize 46 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=819
+prize 46 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=819
+prize 46 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=819
+prize 46 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=819
+prize 46 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=819
+prize 46 EbonyMimic depth=1 level=1 HP=12 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=2 level=2 HP=18 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=3 level=3 HP=24 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=4 level=4 HP=30 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=6 level=6 HP=42 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=7 level=7 HP=48 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=11 level=11 HP=72 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=13 level=13 HP=84 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=19 level=19 HP=120 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 46 EbonyMimic depth=23 level=23 HP=144 pos=84 items=RingOfTenacity:1:1,ScrollOfLullaby:1:0 next=79
+prize 47 Mimic depth=1 level=1 HP=12 pos=84 items=Gold:60:0 next=322
+prize 47 Mimic depth=2 level=2 HP=18 pos=84 items=Gold:66:0 next=322
+prize 47 Mimic depth=3 level=3 HP=24 pos=84 items=Gold:93:0 next=322
+prize 47 Mimic depth=4 level=4 HP=30 pos=84 items=Gold:139:0 next=322
+prize 47 Mimic depth=6 level=6 HP=42 pos=84 items=Gold:148:0 next=322
+prize 47 Mimic depth=7 level=7 HP=48 pos=84 items=Gold:153:0 next=322
+prize 47 Mimic depth=11 level=11 HP=72 pos=84 items=Gold:270:0 next=322
+prize 47 Mimic depth=13 level=13 HP=84 pos=84 items=Gold:218:0 next=322
+prize 47 Mimic depth=19 level=19 HP=120 pos=84 items=Gold:304:0 next=322
+prize 47 Mimic depth=23 level=23 HP=144 pos=84 items=Gold:444:0 next=322
+prize 47 GoldenMimic depth=1 level=1 HP=12 pos=84 items=Gold:60:0 next=322
+prize 47 GoldenMimic depth=2 level=3 HP=24 pos=84 items=Gold:66:0 next=322
+prize 47 GoldenMimic depth=3 level=4 HP=30 pos=84 items=Gold:93:0 next=322
+prize 47 GoldenMimic depth=4 level=5 HP=36 pos=84 items=Gold:139:0 next=322
+prize 47 GoldenMimic depth=6 level=8 HP=54 pos=84 items=Gold:148:0 next=322
+prize 47 GoldenMimic depth=7 level=9 HP=60 pos=84 items=Gold:153:0 next=322
+prize 47 GoldenMimic depth=11 level=15 HP=96 pos=84 items=Gold:270:0 next=322
+prize 47 GoldenMimic depth=13 level=17 HP=108 pos=84 items=Gold:218:0 next=322
+prize 47 GoldenMimic depth=19 level=25 HP=156 pos=84 items=Gold:304:0 next=322
+prize 47 GoldenMimic depth=23 level=31 HP=192 pos=84 items=Gold:444:0 next=322
+prize 47 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=550
+prize 47 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=550
+prize 47 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=550
+prize 47 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=550
+prize 47 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=550
+prize 47 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=550
+prize 47 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=550
+prize 47 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=550
+prize 47 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=550
+prize 47 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=550
+prize 47 EbonyMimic depth=1 level=1 HP=12 pos=84 items=Gold:60:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=2 level=2 HP=18 pos=84 items=Gold:66:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=3 level=3 HP=24 pos=84 items=Gold:93:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=4 level=4 HP=30 pos=84 items=Gold:139:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=6 level=6 HP=42 pos=84 items=Gold:148:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=7 level=7 HP=48 pos=84 items=Gold:153:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=11 level=11 HP=72 pos=84 items=Gold:270:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=13 level=13 HP=84 pos=84 items=Gold:218:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=19 level=19 HP=120 pos=84 items=Gold:304:0,PotionOfHealing:1:0 next=953
+prize 47 EbonyMimic depth=23 level=23 HP=144 pos=84 items=Gold:444:0,PotionOfHealing:1:0 next=953
+prize 48 Mimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 Mimic depth=2 level=2 HP=18 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 Mimic depth=3 level=3 HP=24 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 Mimic depth=4 level=4 HP=30 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 Mimic depth=6 level=6 HP=42 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 Mimic depth=7 level=7 HP=48 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 Mimic depth=11 level=11 HP=72 pos=84 items=MailArmor:1:1 next=799
+prize 48 Mimic depth=13 level=13 HP=84 pos=84 items=MailArmor:1:1 next=799
+prize 48 Mimic depth=19 level=19 HP=120 pos=84 items=MailArmor:1:1 next=799
+prize 48 Mimic depth=23 level=23 HP=144 pos=84 items=ScaleArmor:1:1 next=799
+prize 48 GoldenMimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 GoldenMimic depth=2 level=3 HP=24 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 GoldenMimic depth=3 level=4 HP=30 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 GoldenMimic depth=4 level=5 HP=36 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 GoldenMimic depth=6 level=8 HP=54 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 GoldenMimic depth=7 level=9 HP=60 pos=84 items=LeatherArmor:1:1 next=799
+prize 48 GoldenMimic depth=11 level=15 HP=96 pos=84 items=MailArmor:1:1 next=799
+prize 48 GoldenMimic depth=13 level=17 HP=108 pos=84 items=MailArmor:1:1 next=799
+prize 48 GoldenMimic depth=19 level=25 HP=156 pos=84 items=MailArmor:1:1 next=799
+prize 48 GoldenMimic depth=23 level=31 HP=192 pos=84 items=ScaleArmor:1:1 next=799
+prize 48 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=987
+prize 48 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=987
+prize 48 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=987
+prize 48 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=987
+prize 48 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=987
+prize 48 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=987
+prize 48 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=987
+prize 48 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=987
+prize 48 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=987
+prize 48 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=987
+prize 48 EbonyMimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1,Gold:55:0 next=31
+prize 48 EbonyMimic depth=2 level=2 HP=18 pos=84 items=LeatherArmor:1:1,Gold:87:0 next=31
+prize 48 EbonyMimic depth=3 level=3 HP=24 pos=84 items=LeatherArmor:1:1,Gold:94:0 next=31
+prize 48 EbonyMimic depth=4 level=4 HP=30 pos=84 items=LeatherArmor:1:1,Gold:77:0 next=31
+prize 48 EbonyMimic depth=6 level=6 HP=42 pos=84 items=LeatherArmor:1:1,Gold:123:0 next=31
+prize 48 EbonyMimic depth=7 level=7 HP=48 pos=84 items=LeatherArmor:1:1,Gold:119:0 next=31
+prize 48 EbonyMimic depth=11 level=11 HP=72 pos=84 items=MailArmor:1:1,Gold:270:0 next=31
+prize 48 EbonyMimic depth=13 level=13 HP=84 pos=84 items=MailArmor:1:1,Gold:207:0 next=31
+prize 48 EbonyMimic depth=19 level=19 HP=120 pos=84 items=MailArmor:1:1,Gold:240:0 next=31
+prize 48 EbonyMimic depth=23 level=23 HP=144 pos=84 items=ScaleArmor:1:1,Gold:417:0 next=31
+prize 49 Mimic depth=1 level=1 HP=12 pos=84 items=Gold:40:0 next=995
+prize 49 Mimic depth=2 level=2 HP=18 pos=84 items=Gold:98:0 next=995
+prize 49 Mimic depth=3 level=3 HP=24 pos=84 items=Gold:104:0 next=995
+prize 49 Mimic depth=4 level=4 HP=30 pos=84 items=Gold:104:0 next=995
+prize 49 Mimic depth=6 level=6 HP=42 pos=84 items=Gold:167:0 next=995
+prize 49 Mimic depth=7 level=7 HP=48 pos=84 items=Gold:178:0 next=995
+prize 49 Mimic depth=11 level=11 HP=72 pos=84 items=Gold:242:0 next=995
+prize 49 Mimic depth=13 level=13 HP=84 pos=84 items=Gold:188:0 next=995
+prize 49 Mimic depth=19 level=19 HP=120 pos=84 items=Gold:336:0 next=995
+prize 49 Mimic depth=23 level=23 HP=144 pos=84 items=Gold:446:0 next=995
+prize 49 GoldenMimic depth=1 level=1 HP=12 pos=84 items=Gold:40:0 next=995
+prize 49 GoldenMimic depth=2 level=3 HP=24 pos=84 items=Gold:98:0 next=995
+prize 49 GoldenMimic depth=3 level=4 HP=30 pos=84 items=Gold:104:0 next=995
+prize 49 GoldenMimic depth=4 level=5 HP=36 pos=84 items=Gold:104:0 next=995
+prize 49 GoldenMimic depth=6 level=8 HP=54 pos=84 items=Gold:167:0 next=995
+prize 49 GoldenMimic depth=7 level=9 HP=60 pos=84 items=Gold:178:0 next=995
+prize 49 GoldenMimic depth=11 level=15 HP=96 pos=84 items=Gold:242:0 next=995
+prize 49 GoldenMimic depth=13 level=17 HP=108 pos=84 items=Gold:188:0 next=995
+prize 49 GoldenMimic depth=19 level=25 HP=156 pos=84 items=Gold:336:0 next=995
+prize 49 GoldenMimic depth=23 level=31 HP=192 pos=84 items=Gold:446:0 next=995
+prize 49 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=85
+prize 49 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=85
+prize 49 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=85
+prize 49 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=85
+prize 49 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=85
+prize 49 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=85
+prize 49 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=85
+prize 49 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=85
+prize 49 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=85
+prize 49 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=85
+prize 49 EbonyMimic depth=1 level=1 HP=12 pos=84 items=Gold:40:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=2 level=2 HP=18 pos=84 items=Gold:98:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=3 level=3 HP=24 pos=84 items=Gold:104:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=4 level=4 HP=30 pos=84 items=Gold:104:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=6 level=6 HP=42 pos=84 items=Gold:167:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=7 level=7 HP=48 pos=84 items=Gold:178:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=11 level=11 HP=72 pos=84 items=Gold:242:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=13 level=13 HP=84 pos=84 items=Gold:188:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=19 level=19 HP=120 pos=84 items=Gold:336:0,PotionOfToxicGas:1:0 next=460
+prize 49 EbonyMimic depth=23 level=23 HP=144 pos=84 items=Gold:446:0,PotionOfToxicGas:1:0 next=460
+prize 50 Mimic depth=1 level=1 HP=12 pos=84 items=ThrowingClub:3:0 next=893
+prize 50 Mimic depth=2 level=2 HP=18 pos=84 items=ThrowingClub:3:0 next=893
+prize 50 Mimic depth=3 level=3 HP=24 pos=84 items=ThrowingClub:3:0 next=893
+prize 50 Mimic depth=4 level=4 HP=30 pos=84 items=ThrowingClub:3:0 next=893
+prize 50 Mimic depth=6 level=6 HP=42 pos=84 items=ThrowingSpear:3:0 next=893
+prize 50 Mimic depth=7 level=7 HP=48 pos=84 items=ThrowingSpear:3:0 next=893
+prize 50 Mimic depth=11 level=11 HP=72 pos=84 items=ThrowingSpear:3:0 next=893
+prize 50 Mimic depth=13 level=13 HP=84 pos=84 items=ThrowingSpear:3:0 next=893
+prize 50 Mimic depth=19 level=19 HP=120 pos=84 items=Tomahawk:3:0 next=893
+prize 50 Mimic depth=23 level=23 HP=144 pos=84 items=Trident:3:0 next=893
+prize 50 GoldenMimic depth=1 level=1 HP=12 pos=84 items=ThrowingClub:3:1 next=30
+prize 50 GoldenMimic depth=2 level=3 HP=24 pos=84 items=ThrowingClub:3:1 next=30
+prize 50 GoldenMimic depth=3 level=4 HP=30 pos=84 items=ThrowingClub:3:1 next=30
+prize 50 GoldenMimic depth=4 level=5 HP=36 pos=84 items=ThrowingClub:3:1 next=30
+prize 50 GoldenMimic depth=6 level=8 HP=54 pos=84 items=ThrowingSpear:3:1 next=30
+prize 50 GoldenMimic depth=7 level=9 HP=60 pos=84 items=ThrowingSpear:3:1 next=30
+prize 50 GoldenMimic depth=11 level=15 HP=96 pos=84 items=ThrowingSpear:3:1 next=30
+prize 50 GoldenMimic depth=13 level=17 HP=108 pos=84 items=ThrowingSpear:3:1 next=30
+prize 50 GoldenMimic depth=19 level=25 HP=156 pos=84 items=Tomahawk:3:1 next=30
+prize 50 GoldenMimic depth=23 level=31 HP=192 pos=84 items=Trident:3:1 next=30
+prize 50 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=856
+prize 50 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=856
+prize 50 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=856
+prize 50 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=856
+prize 50 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=856
+prize 50 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=856
+prize 50 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=856
+prize 50 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=856
+prize 50 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=856
+prize 50 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=856
+prize 50 EbonyMimic depth=1 level=1 HP=12 pos=84 items=ThrowingClub:3:1,LeatherArmor:1:1 next=218
+prize 50 EbonyMimic depth=2 level=2 HP=18 pos=84 items=ThrowingClub:3:1,LeatherArmor:1:1 next=218
+prize 50 EbonyMimic depth=3 level=3 HP=24 pos=84 items=ThrowingClub:3:1,LeatherArmor:1:1 next=218
+prize 50 EbonyMimic depth=4 level=4 HP=30 pos=84 items=ThrowingClub:3:1,LeatherArmor:1:1 next=218
+prize 50 EbonyMimic depth=6 level=6 HP=42 pos=84 items=ThrowingSpear:3:1,MailArmor:1:1 next=218
+prize 50 EbonyMimic depth=7 level=7 HP=48 pos=84 items=ThrowingSpear:3:1,MailArmor:1:1 next=218
+prize 50 EbonyMimic depth=11 level=11 HP=72 pos=84 items=ThrowingSpear:3:1,ScaleArmor:1:1 next=218
+prize 50 EbonyMimic depth=13 level=13 HP=84 pos=84 items=ThrowingSpear:3:1,ScaleArmor:1:1 next=218
+prize 50 EbonyMimic depth=19 level=19 HP=120 pos=84 items=Tomahawk:3:1,PlateArmor:1:1 next=218
+prize 50 EbonyMimic depth=23 level=23 HP=144 pos=84 items=Trident:3:1,PlateArmor:1:1 next=218
+prize 51 Mimic depth=1 level=1 HP=12 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=2 level=2 HP=18 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=3 level=3 HP=24 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=4 level=4 HP=30 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=6 level=6 HP=42 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=7 level=7 HP=48 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=11 level=11 HP=72 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=13 level=13 HP=84 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=19 level=19 HP=120 pos=84 items=RingOfElements:1:1 next=252
+prize 51 Mimic depth=23 level=23 HP=144 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=1 level=1 HP=12 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=2 level=3 HP=24 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=3 level=4 HP=30 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=4 level=5 HP=36 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=6 level=8 HP=54 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=7 level=9 HP=60 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=11 level=15 HP=96 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=13 level=17 HP=108 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=19 level=25 HP=156 pos=84 items=RingOfElements:1:1 next=252
+prize 51 GoldenMimic depth=23 level=31 HP=192 pos=84 items=RingOfElements:1:1 next=252
+prize 51 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=354
+prize 51 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=354
+prize 51 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=354
+prize 51 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=354
+prize 51 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=354
+prize 51 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=354
+prize 51 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=354
+prize 51 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=354
+prize 51 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=354
+prize 51 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=354
+prize 51 EbonyMimic depth=1 level=1 HP=12 pos=84 items=RingOfElements:1:1,ScaleArmor:1:1 next=132
+prize 51 EbonyMimic depth=2 level=2 HP=18 pos=84 items=RingOfElements:1:1,ScaleArmor:1:1 next=132
+prize 51 EbonyMimic depth=3 level=3 HP=24 pos=84 items=RingOfElements:1:1,ScaleArmor:1:1 next=132
+prize 51 EbonyMimic depth=4 level=4 HP=30 pos=84 items=RingOfElements:1:1,ScaleArmor:1:1 next=132
+prize 51 EbonyMimic depth=6 level=6 HP=42 pos=84 items=RingOfElements:1:1,PlateArmor:1:1 next=132
+prize 51 EbonyMimic depth=7 level=7 HP=48 pos=84 items=RingOfElements:1:1,PlateArmor:1:1 next=132
+prize 51 EbonyMimic depth=11 level=11 HP=72 pos=84 items=RingOfElements:1:1,PlateArmor:1:1 next=132
+prize 51 EbonyMimic depth=13 level=13 HP=84 pos=84 items=RingOfElements:1:1,PlateArmor:1:1 next=132
+prize 51 EbonyMimic depth=19 level=19 HP=120 pos=84 items=RingOfElements:1:1,PlateArmor:1:1 next=132
+prize 51 EbonyMimic depth=23 level=23 HP=144 pos=84 items=RingOfElements:1:1,PlateArmor:1:1 next=132
+prize 52 Mimic depth=1 level=1 HP=12 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=2 level=2 HP=18 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=3 level=3 HP=24 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=4 level=4 HP=30 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=6 level=6 HP=42 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=7 level=7 HP=48 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=11 level=11 HP=72 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=13 level=13 HP=84 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=19 level=19 HP=120 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 Mimic depth=23 level=23 HP=144 pos=84 items=RingOfWealth:1:0 next=615
+prize 52 GoldenMimic depth=1 level=1 HP=12 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=2 level=3 HP=24 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=3 level=4 HP=30 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=4 level=5 HP=36 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=6 level=8 HP=54 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=7 level=9 HP=60 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=11 level=15 HP=96 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=13 level=17 HP=108 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=19 level=25 HP=156 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 GoldenMimic depth=23 level=31 HP=192 pos=84 items=RingOfWealth:1:0 next=284
+prize 52 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=599
+prize 52 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=599
+prize 52 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=599
+prize 52 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=599
+prize 52 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=599
+prize 52 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=599
+prize 52 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=599
+prize 52 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=599
+prize 52 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=599
+prize 52 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=599
+prize 52 EbonyMimic depth=1 level=1 HP=12 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=2 level=2 HP=18 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=3 level=3 HP=24 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=4 level=4 HP=30 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=6 level=6 HP=42 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=7 level=7 HP=48 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=11 level=11 HP=72 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=13 level=13 HP=84 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=19 level=19 HP=120 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 52 EbonyMimic depth=23 level=23 HP=144 pos=84 items=RingOfWealth:1:1,ScrollOfLullaby:1:0 next=172
+prize 53 Mimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:0 next=655
+prize 53 Mimic depth=2 level=2 HP=18 pos=84 items=Shuriken:3:0 next=655
+prize 53 Mimic depth=3 level=3 HP=24 pos=84 items=Shuriken:3:0 next=655
+prize 53 Mimic depth=4 level=4 HP=30 pos=84 items=Shuriken:3:0 next=655
+prize 53 Mimic depth=6 level=6 HP=42 pos=84 items=ThrowingSpear:3:0 next=655
+prize 53 Mimic depth=7 level=7 HP=48 pos=84 items=ThrowingSpear:3:0 next=655
+prize 53 Mimic depth=11 level=11 HP=72 pos=84 items=ThrowingSpear:3:0 next=655
+prize 53 Mimic depth=13 level=13 HP=84 pos=84 items=ThrowingSpear:3:0 next=655
+prize 53 Mimic depth=19 level=19 HP=120 pos=84 items=Tomahawk:3:0 next=655
+prize 53 Mimic depth=23 level=23 HP=144 pos=84 items=ForceCube:3:0 next=655
+prize 53 GoldenMimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:0 next=377
+prize 53 GoldenMimic depth=2 level=3 HP=24 pos=84 items=Shuriken:3:0 next=377
+prize 53 GoldenMimic depth=3 level=4 HP=30 pos=84 items=Shuriken:3:0 next=377
+prize 53 GoldenMimic depth=4 level=5 HP=36 pos=84 items=Shuriken:3:0 next=377
+prize 53 GoldenMimic depth=6 level=8 HP=54 pos=84 items=ThrowingSpear:3:0 next=377
+prize 53 GoldenMimic depth=7 level=9 HP=60 pos=84 items=ThrowingSpear:3:0 next=377
+prize 53 GoldenMimic depth=11 level=15 HP=96 pos=84 items=ThrowingSpear:3:0 next=377
+prize 53 GoldenMimic depth=13 level=17 HP=108 pos=84 items=ThrowingSpear:3:0 next=377
+prize 53 GoldenMimic depth=19 level=25 HP=156 pos=84 items=Tomahawk:3:0 next=377
+prize 53 GoldenMimic depth=23 level=31 HP=192 pos=84 items=ForceCube:3:0 next=377
+prize 53 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=616
+prize 53 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=616
+prize 53 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=616
+prize 53 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=616
+prize 53 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=616
+prize 53 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=616
+prize 53 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=616
+prize 53 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=616
+prize 53 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=616
+prize 53 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=616
+prize 53 EbonyMimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:1,Gold:51:0 next=220
+prize 53 EbonyMimic depth=2 level=2 HP=18 pos=84 items=Shuriken:3:1,Gold:66:0 next=220
+prize 53 EbonyMimic depth=3 level=3 HP=24 pos=84 items=Shuriken:3:1,Gold:61:0 next=220
+prize 53 EbonyMimic depth=4 level=4 HP=30 pos=84 items=Shuriken:3:1,Gold:100:0 next=220
+prize 53 EbonyMimic depth=6 level=6 HP=42 pos=84 items=ThrowingSpear:3:1,Gold:157:0 next=220
+prize 53 EbonyMimic depth=7 level=7 HP=48 pos=84 items=ThrowingSpear:3:1,Gold:144:0 next=220
+prize 53 EbonyMimic depth=11 level=11 HP=72 pos=84 items=ThrowingSpear:3:1,Gold:249:0 next=220
+prize 53 EbonyMimic depth=13 level=13 HP=84 pos=84 items=ThrowingSpear:3:1,Gold:304:0 next=220
+prize 53 EbonyMimic depth=19 level=19 HP=120 pos=84 items=Tomahawk:3:1,Gold:287:0 next=220
+prize 53 EbonyMimic depth=23 level=23 HP=144 pos=84 items=ForceCube:3:1,Gold:360:0 next=220
+prize 54 Mimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:0 next=149
+prize 54 Mimic depth=2 level=2 HP=18 pos=84 items=Shuriken:3:0 next=149
+prize 54 Mimic depth=3 level=3 HP=24 pos=84 items=Shuriken:3:0 next=149
+prize 54 Mimic depth=4 level=4 HP=30 pos=84 items=Shuriken:3:0 next=149
+prize 54 Mimic depth=6 level=6 HP=42 pos=84 items=ThrowingSpear:3:0 next=149
+prize 54 Mimic depth=7 level=7 HP=48 pos=84 items=ThrowingSpear:3:0 next=149
+prize 54 Mimic depth=11 level=11 HP=72 pos=84 items=Javelin:3:0 next=149
+prize 54 Mimic depth=13 level=13 HP=84 pos=84 items=Javelin:3:0 next=149
+prize 54 Mimic depth=19 level=19 HP=120 pos=84 items=Trident:3:0 next=149
+prize 54 Mimic depth=23 level=23 HP=144 pos=84 items=Trident:3:0 next=149
+prize 54 GoldenMimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:0 next=409
+prize 54 GoldenMimic depth=2 level=3 HP=24 pos=84 items=Shuriken:3:0 next=409
+prize 54 GoldenMimic depth=3 level=4 HP=30 pos=84 items=Shuriken:3:0 next=409
+prize 54 GoldenMimic depth=4 level=5 HP=36 pos=84 items=Shuriken:3:0 next=409
+prize 54 GoldenMimic depth=6 level=8 HP=54 pos=84 items=ThrowingSpear:3:0 next=409
+prize 54 GoldenMimic depth=7 level=9 HP=60 pos=84 items=ThrowingSpear:3:0 next=409
+prize 54 GoldenMimic depth=11 level=15 HP=96 pos=84 items=Javelin:3:0 next=409
+prize 54 GoldenMimic depth=13 level=17 HP=108 pos=84 items=Javelin:3:0 next=409
+prize 54 GoldenMimic depth=19 level=25 HP=156 pos=84 items=Trident:3:0 next=409
+prize 54 GoldenMimic depth=23 level=31 HP=192 pos=84 items=Trident:3:0 next=409
+prize 54 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=776
+prize 54 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=776
+prize 54 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=776
+prize 54 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=776
+prize 54 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=776
+prize 54 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=776
+prize 54 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=776
+prize 54 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=776
+prize 54 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=776
+prize 54 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=776
+prize 54 EbonyMimic depth=1 level=1 HP=12 pos=84 items=Shuriken:3:1,Gold:47:0 next=790
+prize 54 EbonyMimic depth=2 level=2 HP=18 pos=84 items=Shuriken:3:1,Gold:82:0 next=790
+prize 54 EbonyMimic depth=3 level=3 HP=24 pos=84 items=Shuriken:3:1,Gold:98:0 next=790
+prize 54 EbonyMimic depth=4 level=4 HP=30 pos=84 items=Shuriken:3:1,Gold:136:0 next=790
+prize 54 EbonyMimic depth=6 level=6 HP=42 pos=84 items=ThrowingSpear:3:1,Gold:101:0 next=790
+prize 54 EbonyMimic depth=7 level=7 HP=48 pos=84 items=ThrowingSpear:3:1,Gold:184:0 next=790
+prize 54 EbonyMimic depth=11 level=11 HP=72 pos=84 items=Javelin:3:1,Gold:235:0 next=790
+prize 54 EbonyMimic depth=13 level=13 HP=84 pos=84 items=Javelin:3:1,Gold:304:0 next=790
+prize 54 EbonyMimic depth=19 level=19 HP=120 pos=84 items=Trident:3:1,Gold:439:0 next=790
+prize 54 EbonyMimic depth=23 level=23 HP=144 pos=84 items=Trident:3:1,Gold:274:0 next=790
+prize 55 Mimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:0 next=560
+prize 55 Mimic depth=2 level=2 HP=18 pos=84 items=LeatherArmor:1:0 next=560
+prize 55 Mimic depth=3 level=3 HP=24 pos=84 items=LeatherArmor:1:0 next=560
+prize 55 Mimic depth=4 level=4 HP=30 pos=84 items=LeatherArmor:1:0 next=560
+prize 55 Mimic depth=6 level=6 HP=42 pos=84 items=MailArmor:1:0 next=560
+prize 55 Mimic depth=7 level=7 HP=48 pos=84 items=MailArmor:1:0 next=560
+prize 55 Mimic depth=11 level=11 HP=72 pos=84 items=MailArmor:1:0 next=560
+prize 55 Mimic depth=13 level=13 HP=84 pos=84 items=MailArmor:1:0 next=560
+prize 55 Mimic depth=19 level=19 HP=120 pos=84 items=ScaleArmor:1:0 next=560
+prize 55 Mimic depth=23 level=23 HP=144 pos=84 items=PlateArmor:1:0 next=560
+prize 55 GoldenMimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1 next=901
+prize 55 GoldenMimic depth=2 level=3 HP=24 pos=84 items=LeatherArmor:1:1 next=901
+prize 55 GoldenMimic depth=3 level=4 HP=30 pos=84 items=LeatherArmor:1:1 next=901
+prize 55 GoldenMimic depth=4 level=5 HP=36 pos=84 items=LeatherArmor:1:1 next=901
+prize 55 GoldenMimic depth=6 level=8 HP=54 pos=84 items=MailArmor:1:1 next=901
+prize 55 GoldenMimic depth=7 level=9 HP=60 pos=84 items=MailArmor:1:1 next=901
+prize 55 GoldenMimic depth=11 level=15 HP=96 pos=84 items=MailArmor:1:1 next=901
+prize 55 GoldenMimic depth=13 level=17 HP=108 pos=84 items=MailArmor:1:1 next=901
+prize 55 GoldenMimic depth=19 level=25 HP=156 pos=84 items=ScaleArmor:1:1 next=901
+prize 55 GoldenMimic depth=23 level=31 HP=192 pos=84 items=PlateArmor:1:1 next=901
+prize 55 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=537
+prize 55 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=537
+prize 55 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=537
+prize 55 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=537
+prize 55 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=537
+prize 55 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=537
+prize 55 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=537
+prize 55 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=537
+prize 55 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=537
+prize 55 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=537
+prize 55 EbonyMimic depth=1 level=1 HP=12 pos=84 items=LeatherArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=2 level=2 HP=18 pos=84 items=LeatherArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=3 level=3 HP=24 pos=84 items=LeatherArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=4 level=4 HP=30 pos=84 items=LeatherArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=6 level=6 HP=42 pos=84 items=MailArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=7 level=7 HP=48 pos=84 items=MailArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=11 level=11 HP=72 pos=84 items=MailArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=13 level=13 HP=84 pos=84 items=MailArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=19 level=19 HP=120 pos=84 items=ScaleArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 55 EbonyMimic depth=23 level=23 HP=144 pos=84 items=PlateArmor:1:1,PotionOfParalyticGas:1:0 next=798
+prize 56 Mimic depth=1 level=1 HP=12 pos=84 items=ThrowingSpear:3:1 next=319
+prize 56 Mimic depth=2 level=2 HP=18 pos=84 items=ThrowingSpear:3:1 next=319
+prize 56 Mimic depth=3 level=3 HP=24 pos=84 items=ThrowingSpear:3:1 next=319
+prize 56 Mimic depth=4 level=4 HP=30 pos=84 items=ThrowingSpear:3:1 next=319
+prize 56 Mimic depth=6 level=6 HP=42 pos=84 items=HeavyBoomerang:3:1 next=319
+prize 56 Mimic depth=7 level=7 HP=48 pos=84 items=HeavyBoomerang:3:1 next=319
+prize 56 Mimic depth=11 level=11 HP=72 pos=84 items=HeavyBoomerang:3:1 next=319
+prize 56 Mimic depth=13 level=13 HP=84 pos=84 items=HeavyBoomerang:3:1 next=319
+prize 56 Mimic depth=19 level=19 HP=120 pos=84 items=ThrowingHammer:3:1 next=319
+prize 56 Mimic depth=23 level=23 HP=144 pos=84 items=ThrowingHammer:3:1 next=319
+prize 56 GoldenMimic depth=1 level=1 HP=12 pos=84 items=ThrowingSpear:3:1 next=319
+prize 56 GoldenMimic depth=2 level=3 HP=24 pos=84 items=ThrowingSpear:3:1 next=319
+prize 56 GoldenMimic depth=3 level=4 HP=30 pos=84 items=ThrowingSpear:3:1 next=319
+prize 56 GoldenMimic depth=4 level=5 HP=36 pos=84 items=ThrowingSpear:3:1 next=319
+prize 56 GoldenMimic depth=6 level=8 HP=54 pos=84 items=HeavyBoomerang:3:1 next=319
+prize 56 GoldenMimic depth=7 level=9 HP=60 pos=84 items=HeavyBoomerang:3:1 next=319
+prize 56 GoldenMimic depth=11 level=15 HP=96 pos=84 items=HeavyBoomerang:3:1 next=319
+prize 56 GoldenMimic depth=13 level=17 HP=108 pos=84 items=HeavyBoomerang:3:1 next=319
+prize 56 GoldenMimic depth=19 level=25 HP=156 pos=84 items=ThrowingHammer:3:1 next=319
+prize 56 GoldenMimic depth=23 level=31 HP=192 pos=84 items=ThrowingHammer:3:1 next=319
+prize 56 CrystalMimic depth=1 level=1 HP=12 pos=84 items= next=601
+prize 56 CrystalMimic depth=2 level=2 HP=18 pos=84 items= next=601
+prize 56 CrystalMimic depth=3 level=3 HP=24 pos=84 items= next=601
+prize 56 CrystalMimic depth=4 level=4 HP=30 pos=84 items= next=601
+prize 56 CrystalMimic depth=6 level=6 HP=42 pos=84 items= next=601
+prize 56 CrystalMimic depth=7 level=7 HP=48 pos=84 items= next=601
+prize 56 CrystalMimic depth=11 level=11 HP=72 pos=84 items= next=601
+prize 56 CrystalMimic depth=13 level=13 HP=84 pos=84 items= next=601
+prize 56 CrystalMimic depth=19 level=19 HP=120 pos=84 items= next=601
+prize 56 CrystalMimic depth=23 level=23 HP=144 pos=84 items= next=601
+prize 56 EbonyMimic depth=1 level=1 HP=12 pos=84 items=ThrowingSpear:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=2 level=2 HP=18 pos=84 items=ThrowingSpear:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=3 level=3 HP=24 pos=84 items=ThrowingSpear:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=4 level=4 HP=30 pos=84 items=ThrowingSpear:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=6 level=6 HP=42 pos=84 items=HeavyBoomerang:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=7 level=7 HP=48 pos=84 items=HeavyBoomerang:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=11 level=11 HP=72 pos=84 items=HeavyBoomerang:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=13 level=13 HP=84 pos=84 items=HeavyBoomerang:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=19 level=19 HP=120 pos=84 items=ThrowingHammer:3:1,ScrollOfIdentify:1:0 next=382
+prize 56 EbonyMimic depth=23 level=23 HP=144 pos=84 items=ThrowingHammer:3:1,ScrollOfIdentify:1:0 next=382
+statue 51 true Statue weapon=Sai next=624
+statue 51 false Statue weapon=Mace next=624
+statue 52 true Statue weapon=Mace next=615
+statue 52 false Statue weapon=Whip next=615
+statue 53 true Statue weapon=Scimitar next=658
+statue 53 false Statue weapon=Mace next=658
+statue 54 true Statue weapon=HandAxe next=17
+statue 54 false Statue weapon=Quarterstaff next=17
+statue 55 true Statue weapon=HandAxe next=766
+statue 55 false Statue weapon=Sickle next=766
+statue 56 true Statue weapon=Shortsword next=719
+statue 56 false Statue weapon=Sickle next=719
+statue 57 true Statue weapon=Scimitar next=393
+statue 57 false Statue weapon=Sword next=393
+statue 58 true Statue weapon=Spear next=278
+statue 58 false Statue weapon=HandAxe next=278
+statue 59 true Statue weapon=Sword next=539
+statue 59 false Statue weapon=Sword next=539
+statue 60 true Statue weapon=Mace next=891
+statue 60 false Statue weapon=Sai next=891
+statue 61 true Statue weapon=Spear next=627
+statue 61 false Statue weapon=Spear next=627
+statue 62 true Statue weapon=Spear next=926
+statue 62 false Statue weapon=HandAxe next=926
+statue 63 true Statue weapon=Quarterstaff next=497
+statue 63 false Statue weapon=Spear next=497
+statue 64 true Statue weapon=Spear next=678
+statue 64 false Statue weapon=Spear next=678
+statue 65 true Statue weapon=HandAxe next=840
+statue 65 false Statue weapon=Shortsword next=840
+statue 66 true Statue weapon=Quarterstaff next=576
+statue 66 false Statue weapon=Sickle next=576
+statue 67 true Statue weapon=Quarterstaff next=354
+statue 67 false Statue weapon=Shortsword next=354
+statue 68 true ArmoredStatue weapon=Shortsword next=187
+statue 68 false ArmoredStatue weapon=Dirk next=187
+statue 69 true Statue weapon=Dirk next=599
+statue 69 false Statue weapon=Quarterstaff next=599
+statue 70 true ArmoredStatue weapon=Quarterstaff next=314
+statue 70 false ArmoredStatue weapon=HandAxe next=314
+statue 71 true Statue weapon=Mace next=599
+statue 71 false Statue weapon=Mace next=599
+statue 72 true Statue weapon=Quarterstaff next=661
+statue 72 false Statue weapon=Sickle next=661
+statue 73 true Statue weapon=Sickle next=689
+statue 73 false Statue weapon=Dirk next=689
+statue 74 true Statue weapon=Quarterstaff next=549
+statue 74 false Statue weapon=Shortsword next=549
+statue 75 true Statue weapon=Sai next=797
+statue 75 false Statue weapon=Whip next=797
+statue 76 true Statue weapon=Sickle next=726
+statue 76 false Statue weapon=Sickle next=726
+statue 77 true Statue weapon=Mace next=312
+statue 77 false Statue weapon=Mace next=312
+statue 78 true Statue weapon=HandAxe next=974
+statue 78 false Statue weapon=Spear next=974
+statue 79 true ArmoredStatue weapon=Sword next=780
+statue 79 false ArmoredStatue weapon=Sai next=780
+statue 80 true Statue weapon=HandAxe next=114
+statue 80 false Statue weapon=Sickle next=114
+ghost 61 depth=1 spawned=false next=863
+ghost 61 depth=2 spawned=true pos=135 type=1 armor=MailArmor weapon=Sword next=664
+ghost 61 depth=3 spawned=false next=976
+ghost 61 depth=4 spawned=true pos=135 type=3 armor=MailArmor weapon=Sword next=664
+ghost 62 depth=1 spawned=false next=596
+ghost 62 depth=2 spawned=false next=272
+ghost 62 depth=3 spawned=false next=272
+ghost 62 depth=4 spawned=true pos=333 type=3 armor=MailArmor weapon=Katana next=143
+ghost 63 depth=1 spawned=false next=514
+ghost 63 depth=2 spawned=true pos=101 type=1 armor=LeatherArmor weapon=Quarterstaff next=432
+ghost 63 depth=3 spawned=true pos=101 type=2 armor=LeatherArmor weapon=Quarterstaff next=432
+ghost 63 depth=4 spawned=true pos=101 type=3 armor=LeatherArmor weapon=Quarterstaff next=432
+ghost 64 depth=1 spawned=false next=212
+ghost 64 depth=2 spawned=false next=106
+ghost 64 depth=3 spawned=true pos=235 type=2 armor=LeatherArmor weapon=WarHammer next=62
+ghost 64 depth=4 spawned=true pos=235 type=3 armor=LeatherArmor weapon=WarHammer next=62
+ghost 65 depth=1 spawned=false next=317
+ghost 65 depth=2 spawned=true pos=248 type=1 armor=PlateArmor weapon=HandAxe next=997
+ghost 65 depth=3 spawned=true pos=248 type=2 armor=PlateArmor weapon=HandAxe next=997
+ghost 65 depth=4 spawned=true pos=248 type=3 armor=PlateArmor weapon=HandAxe next=997
+ghost 66 depth=1 spawned=false next=829
+ghost 66 depth=2 spawned=false next=574
+ghost 66 depth=3 spawned=false next=574
+ghost 66 depth=4 spawned=true pos=169 type=3 armor=ScaleArmor weapon=BattleAxe next=797
+ghost 67 depth=1 spawned=false next=597
+ghost 67 depth=2 spawned=true pos=152 type=1 armor=LeatherArmor weapon=Longsword next=770
+ghost 67 depth=3 spawned=true pos=152 type=2 armor=LeatherArmor weapon=Longsword next=770
+ghost 67 depth=4 spawned=true pos=152 type=3 armor=LeatherArmor weapon=Longsword next=770
+ghost 68 depth=1 spawned=false next=314
+ghost 68 depth=2 spawned=true pos=297 type=1 armor=LeatherArmor weapon=Shortsword next=604
+ghost 68 depth=3 spawned=true pos=297 type=2 armor=LeatherArmor weapon=Shortsword next=604
+ghost 68 depth=4 spawned=true pos=297 type=3 armor=LeatherArmor weapon=Shortsword next=604
+ghost 69 depth=1 spawned=false next=573
+ghost 69 depth=2 spawned=false next=964
+ghost 69 depth=3 spawned=false next=964
+ghost 69 depth=4 spawned=true pos=81 type=3 armor=MailArmor weapon=Sword next=633
+ghost 70 depth=1 spawned=false next=327
+ghost 70 depth=2 spawned=false next=856
+ghost 70 depth=3 spawned=true pos=145 type=2 armor=MailArmor weapon=Quarterstaff next=84
+ghost 70 depth=4 spawned=true pos=145 type=3 armor=MailArmor weapon=Quarterstaff next=84
+ghost 71 depth=1 spawned=false next=601
+ghost 71 depth=2 spawned=true pos=303 type=1 armor=LeatherArmor weapon=Mace next=302
+ghost 71 depth=3 spawned=true pos=303 type=2 armor=LeatherArmor weapon=Mace next=302
+ghost 71 depth=4 spawned=true pos=303 type=3 armor=LeatherArmor weapon=Mace next=302
+ghost 72 depth=1 spawned=false next=321
+ghost 72 depth=2 spawned=true pos=274 type=1 armor=LeatherArmor weapon=RoundShield next=144
+ghost 72 depth=3 spawned=true pos=274 type=2 armor=LeatherArmor weapon=RoundShield next=144
+ghost 72 depth=4 spawned=true pos=274 type=3 armor=LeatherArmor weapon=RoundShield next=144
+ghost 73 depth=1 spawned=false next=20
+ghost 73 depth=2 spawned=false next=647
+ghost 73 depth=3 spawned=false next=647
+ghost 73 depth=4 spawned=true pos=348 type=3 armor=LeatherArmor weapon=Sickle next=72
+ghost 74 depth=1 spawned=false next=96
+ghost 74 depth=2 spawned=true pos=190 type=1 armor=LeatherArmor weapon=Quarterstaff next=232
+ghost 74 depth=3 spawned=false next=527
+ghost 74 depth=4 spawned=true pos=190 type=3 armor=LeatherArmor weapon=Quarterstaff next=232
+ghost 75 depth=1 spawned=false next=648
+ghost 75 depth=2 spawned=false next=983
+ghost 75 depth=3 spawned=false next=983
+ghost 75 depth=4 spawned=true pos=136 type=3 armor=MailArmor weapon=Sai next=897
+ghost 76 depth=1 spawned=false next=166
+ghost 76 depth=2 spawned=false next=918
+ghost 76 depth=3 spawned=true pos=177 type=2 armor=MailArmor weapon=Sickle next=133
+ghost 76 depth=4 spawned=true pos=177 type=3 armor=MailArmor weapon=Sickle next=133
+spawner 81 depth=2 mobs=Rat@136:WANDERING cooldown=50.0 champion=2.0 limit=6,7 next=869
+spawner 81 depth=3 mobs=Swarm@136:WANDERING cooldown=50.0 champion=2.0 limit=7,8 next=869
+spawner 81 depth=4 mobs=Gnoll@325:WANDERING cooldown=50.0 champion=2.0 limit=8,10 next=719
+spawner 82 depth=2 mobs=Gnoll@308:WANDERING cooldown=50.0 champion=2.0 limit=7,8 next=925
+spawner 82 depth=3 mobs=Snake@308:WANDERING cooldown=50.0 champion=2.0 limit=8,10 next=925
+spawner 82 depth=4 mobs=Swarm@295:WANDERING cooldown=50.0 champion=2.0 limit=9,11 next=504
+spawner 83 depth=2 mobs=Gnoll@368:WANDERING cooldown=50.0 champion=2.0 limit=5,10 next=739
+spawner 83 depth=3 mobs=Gnoll@374:WANDERING cooldown=50.0 champion=2.0 limit=6,11 next=155
+spawner 83 depth=4 mobs=Crab@298:WANDERING cooldown=50.0 champion=2.0 limit=7,12 next=481
+spawner 84 depth=2 mobs=Rat@282:WANDERING cooldown=50.0 champion=2.0 limit=6,10 next=755
+spawner 84 depth=3 mobs=Rat@215:WANDERING cooldown=50.0 champion=2.0 limit=7,11 next=339
+spawner 84 depth=4 mobs=Crab@311:WANDERING cooldown=50.0 champion=2.0 limit=8,12 next=675
+spawner 85 depth=2 mobs=Gnoll@338:WANDERING cooldown=50.0 champion=2.0 limit=5,7 next=762
+spawner 85 depth=3 mobs=Swarm@370:WANDERING cooldown=50.0 champion=2.0 limit=6,8 next=839
+spawner 85 depth=4 mobs=Swarm@95:WANDERING cooldown=50.0 champion=2.0 limit=7,10 next=140
+spawner 86 depth=2 mobs=Snake@293:WANDERING cooldown=50.0 champion=2.0 limit=7,8 next=140
+spawner 86 depth=3 mobs=Swarm@332:WANDERING cooldown=50.0 champion=2.0 limit=8,10 next=920
+spawner 86 depth=4 mobs=Crab@257:WANDERING cooldown=50.0 champion=2.0 limit=9,11 next=145
+spawner 87 depth=2 mobs=Albino@324:WANDERING cooldown=50.0 champion=2.0 limit=7,7 next=789
+spawner 87 depth=3 mobs=Swarm@324:WANDERING cooldown=50.0 champion=2.0 limit=8,8 next=789
+spawner 87 depth=4 mobs=Slime@296:WANDERING cooldown=50.0 champion=2.0 limit=9,10 next=949
+spawner 88 depth=2 mobs=Rat@311:WANDERING cooldown=50.0 champion=2.0 limit=5,8 next=996
+spawner 88 depth=3 mobs=Snake@156:WANDERING cooldown=50.0 champion=2.0 limit=6,10 next=720
+spawner 88 depth=4 mobs=Crab@35:WANDERING cooldown=50.0 champion=2.0 limit=7,11 next=266
+spawner 89 depth=2 mobs=Gnoll@331:WANDERING cooldown=50.0 champion=2.0 limit=7,10 next=221
+spawner 89 depth=3 mobs=Swarm@331:WANDERING cooldown=50.0 champion=2.0 limit=8,11 next=221
+spawner 89 depth=4 mobs=Crab@376:WANDERING cooldown=50.0 champion=2.0 limit=9,12 next=79
+spawner 90 depth=2 mobs=Gnoll@158:WANDERING cooldown=50.0 champion=2.0 limit=6,10 next=915
+spawner 90 depth=3 mobs=Rat@158:WANDERING cooldown=50.0 champion=2.0 limit=7,11 next=915
+spawner 90 depth=4 mobs=Crab@365:WANDERING cooldown=50.0 champion=2.0 limit=8,12 next=770
+spawner 91 depth=2 mobs=Snake@292:WANDERING cooldown=50.0 champion=2.0 limit=5,7 next=24
+spawner 91 depth=3 mobs=Swarm@365:WANDERING cooldown=50.0 champion=2.0 limit=6,8 next=855
+spawner 91 depth=4 mobs=Gnoll@58:WANDERING cooldown=50.0 champion=2.0 limit=7,10 next=557
+spawner 92 depth=2 mobs=Rat@174:WANDERING cooldown=50.0 champion=2.0 limit=5,10 next=97
+spawner 92 depth=3 mobs=Snake@174:WANDERING cooldown=50.0 champion=2.0 limit=6,11 next=97
+spawner 92 depth=4 mobs=Swarm@293:WANDERING cooldown=50.0 champion=2.0 limit=7,12 next=291
+ai sleep-2 101 0:SLEEPING,206,-1,false,100,[] 1:SLEEPING,206,-1,false,200,[] 2:HUNTING,206,204,true,300,[alert] 3:HUNTING,205,204,true,400,[turn 206 205;place 205] next=453
+ai sleep-2 102 0:HUNTING,206,204,true,100,[alert] 1:HUNTING,205,204,true,200,[turn 206 205;place 205] next=30
+ai sleep-2 103 0:SLEEPING,206,-1,false,100,[] 1:SLEEPING,206,-1,false,200,[] 2:SLEEPING,206,-1,false,300,[] 3:SLEEPING,206,-1,false,400,[] 4:SLEEPING,206,-1,false,500,[] 5:HUNTING,206,204,true,600,[alert] 6:HUNTING,205,204,true,700,[turn 206 205;place 205] next=36
+ai sleep-2 104 0:SLEEPING,206,-1,false,100,[] 1:HUNTING,206,204,true,200,[alert] 2:HUNTING,205,204,true,300,[turn 206 205;place 205] next=662
+ai sleep-2 105 0:SLEEPING,206,-1,false,100,[] 1:HUNTING,206,204,true,200,[alert] 2:HUNTING,205,204,true,300,[turn 206 205;place 205] next=754
+ai sleep-2 106 0:HUNTING,206,204,true,100,[alert] 1:HUNTING,205,204,true,200,[turn 206 205;place 205] next=596
+ai sleep-4 101 0:SLEEPING,208,-1,false,100,[] 1:SLEEPING,208,-1,false,200,[] 2:HUNTING,208,204,true,300,[alert] 3:HUNTING,207,204,true,400,[turn 208 207;place 207] 4:HUNTING,206,204,true,500,[turn 207 206;place 206] 5:HUNTING,205,204,true,600,[turn 206 205;place 205] next=453
+ai sleep-4 102 0:HUNTING,208,204,true,100,[alert] 1:HUNTING,207,204,true,200,[turn 208 207;place 207] 2:HUNTING,206,204,true,300,[turn 207 206;place 206] 3:HUNTING,205,204,true,400,[turn 206 205;place 205] next=30
+ai sleep-4 103 0:SLEEPING,208,-1,false,100,[] 1:SLEEPING,208,-1,false,200,[] 2:SLEEPING,208,-1,false,300,[] 3:SLEEPING,208,-1,false,400,[] 4:SLEEPING,208,-1,false,500,[] 5:HUNTING,208,204,true,600,[alert] 6:HUNTING,207,204,true,700,[turn 208 207;place 207] 7:HUNTING,206,204,true,800,[turn 207 206;place 206] 8:HUNTING,205,204,true,900,[turn 206 205;place 205] next=36
+ai sleep-4 104 0:SLEEPING,208,-1,false,100,[] 1:HUNTING,208,204,true,200,[alert] 2:HUNTING,207,204,true,300,[turn 208 207;place 207] 3:HUNTING,206,204,true,400,[turn 207 206;place 206] 4:HUNTING,205,204,true,500,[turn 206 205;place 205] next=662
+ai sleep-4 105 0:SLEEPING,208,-1,false,100,[] 1:HUNTING,208,204,true,200,[alert] 2:HUNTING,207,204,true,300,[turn 208 207;place 207] 3:HUNTING,206,204,true,400,[turn 207 206;place 206] 4:HUNTING,205,204,true,500,[turn 206 205;place 205] next=754
+ai sleep-4 106 0:HUNTING,208,204,true,100,[alert] 1:HUNTING,207,204,true,200,[turn 208 207;place 207] 2:HUNTING,206,204,true,300,[turn 207 206;place 206] 3:HUNTING,205,204,true,400,[turn 206 205;place 205] next=596
+ai sleep-7 101 0:SLEEPING,211,-1,false,100,[] 1:SLEEPING,211,-1,false,200,[] 2:HUNTING,211,204,true,300,[alert] 3:HUNTING,210,204,true,400,[turn 211 210;place 210] 4:HUNTING,209,204,true,500,[turn 210 209;place 209] 5:HUNTING,208,204,true,600,[turn 209 208;place 208] 6:HUNTING,207,204,true,700,[turn 208 207;place 207] 7:HUNTING,206,204,true,800,[turn 207 206;place 206] 8:HUNTING,205,204,true,900,[turn 206 205;place 205] next=453
+ai sleep-7 102 0:HUNTING,211,204,true,100,[alert] 1:HUNTING,210,204,true,200,[turn 211 210;place 210] 2:HUNTING,209,204,true,300,[turn 210 209;place 209] 3:HUNTING,208,204,true,400,[turn 209 208;place 208] 4:HUNTING,207,204,true,500,[turn 208 207;place 207] 5:HUNTING,206,204,true,600,[turn 207 206;place 206] 6:HUNTING,205,204,true,700,[turn 206 205;place 205] next=30
+ai sleep-7 103 0:SLEEPING,211,-1,false,100,[] 1:SLEEPING,211,-1,false,200,[] 2:SLEEPING,211,-1,false,300,[] 3:SLEEPING,211,-1,false,400,[] 4:SLEEPING,211,-1,false,500,[] 5:HUNTING,211,204,true,600,[alert] 6:HUNTING,210,204,true,700,[turn 211 210;place 210] 7:HUNTING,209,204,true,800,[turn 210 209;place 209] 8:HUNTING,208,204,true,900,[turn 209 208;place 208] 9:HUNTING,207,204,true,1000,[turn 208 207;place 207] 10:HUNTING,206,204,true,1100,[turn 207 206;place 206] 11:HUNTING,205,204,true,1200,[turn 206 205;place 205] next=36
+ai sleep-7 104 0:SLEEPING,211,-1,false,100,[] 1:SLEEPING,211,-1,false,200,[] 2:SLEEPING,211,-1,false,300,[] 3:SLEEPING,211,-1,false,400,[] 4:SLEEPING,211,-1,false,500,[] 5:SLEEPING,211,-1,false,600,[] 6:SLEEPING,211,-1,false,700,[] 7:SLEEPING,211,-1,false,800,[] 8:HUNTING,211,204,true,900,[alert] 9:HUNTING,210,204,true,1000,[turn 211 210;place 210] 10:HUNTING,209,204,true,1100,[turn 210 209;place 209] 11:HUNTING,208,204,true,1200,[turn 209 208;place 208] 12:HUNTING,207,204,true,1300,[turn 208 207;place 207] 13:HUNTING,206,204,true,1400,[turn 207 206;place 206] next=218
+ai sleep-7 105 0:SLEEPING,211,-1,false,100,[] 1:HUNTING,211,204,true,200,[alert] 2:HUNTING,210,204,true,300,[turn 211 210;place 210] 3:HUNTING,209,204,true,400,[turn 210 209;place 209] 4:HUNTING,208,204,true,500,[turn 209 208;place 208] 5:HUNTING,207,204,true,600,[turn 208 207;place 207] 6:HUNTING,206,204,true,700,[turn 207 206;place 206] 7:HUNTING,205,204,true,800,[turn 206 205;place 205] next=754
+ai sleep-7 106 0:SLEEPING,211,-1,false,100,[] 1:SLEEPING,211,-1,false,200,[] 2:SLEEPING,211,-1,false,300,[] 3:SLEEPING,211,-1,false,400,[] 4:SLEEPING,211,-1,false,500,[] 5:HUNTING,211,204,true,600,[alert] 6:HUNTING,210,204,true,700,[turn 211 210;place 210] 7:HUNTING,209,204,true,800,[turn 210 209;place 209] 8:HUNTING,208,204,true,900,[turn 209 208;place 208] 9:HUNTING,207,204,true,1000,[turn 208 207;place 207] 10:HUNTING,206,204,true,1100,[turn 207 206;place 206] 11:HUNTING,205,204,true,1200,[turn 206 205;place 205] next=599
+ai wander-3 101 0:HUNTING,207,204,true,0,[alert] 1:HUNTING,206,204,true,100,[alert;turn 207 206;place 206] 2:HUNTING,205,204,true,200,[turn 206 205;place 205] next=185
+ai wander-3 102 0:HUNTING,207,204,true,0,[alert] 1:HUNTING,206,204,true,100,[alert;turn 207 206;place 206] 2:HUNTING,205,204,true,200,[turn 206 205;place 205] next=30
+ai wander-3 103 0:WANDERING,207,21,false,100,[] 1:HUNTING,207,204,true,100,[alert] 2:HUNTING,206,204,true,200,[alert;turn 207 206;place 206] 3:HUNTING,205,204,true,300,[turn 206 205;place 205] next=279
+ai wander-3 104 0:HUNTING,207,204,true,0,[alert] 1:HUNTING,206,204,true,100,[alert;turn 207 206;place 206] 2:HUNTING,205,204,true,200,[turn 206 205;place 205] next=810
+ai wander-3 105 0:WANDERING,207,118,false,100,[] 1:WANDERING,208,118,false,200,[turn 207 208;place 208] 2:HUNTING,208,204,true,200,[alert] 3:HUNTING,207,204,true,300,[alert;turn 208 207;place 207] 4:HUNTING,206,204,true,400,[turn 207 206;place 206] 5:HUNTING,205,204,true,500,[turn 206 205;place 205] next=732
+ai wander-3 106 0:HUNTING,207,204,true,0,[alert] 1:HUNTING,206,204,true,100,[alert;turn 207 206;place 206] 2:HUNTING,205,204,true,200,[turn 206 205;place 205] next=596
+ai wander-5 101 0:WANDERING,209,182,false,100,[] 1:HUNTING,209,204,true,100,[alert] 2:HUNTING,208,204,true,200,[alert;turn 209 208;place 208] 3:HUNTING,207,204,true,300,[turn 208 207;place 207] 4:HUNTING,206,204,true,400,[turn 207 206;place 206] 5:HUNTING,205,204,true,500,[turn 206 205;place 205] next=4
+ai wander-5 102 0:HUNTING,209,204,true,0,[alert] 1:HUNTING,208,204,true,100,[alert;turn 209 208;place 208] 2:HUNTING,207,204,true,200,[turn 208 207;place 207] 3:HUNTING,206,204,true,300,[turn 207 206;place 206] 4:HUNTING,205,204,true,400,[turn 206 205;place 205] next=30
+ai wander-5 103 0:WANDERING,209,21,false,100,[] 1:WANDERING,189,21,false,200,[turn 209 189;place 189] 2:WANDERING,168,21,false,300,[turn 189 168;place 168] 3:HUNTING,168,204,true,300,[alert] 4:HUNTING,167,204,true,400,[alert;turn 168 167;place 167] 5:HUNTING,166,204,true,500,[turn 167 166;place 166] 6:HUNTING,185,204,true,600,[turn 166 185;place 185] next=36
+ai wander-5 104 0:WANDERING,209,301,false,100,[] 1:HUNTING,209,204,true,100,[alert] 2:HUNTING,208,204,true,200,[alert;turn 209 208;place 208] 3:HUNTING,207,204,true,300,[turn 208 207;place 207] 4:HUNTING,206,204,true,400,[turn 207 206;place 206] 5:HUNTING,205,204,true,500,[turn 206 205;place 205] next=48
+ai wander-5 105 0:WANDERING,209,118,false,100,[] 1:WANDERING,210,118,false,200,[turn 209 210;place 210] 2:HUNTING,210,204,true,200,[alert] 3:HUNTING,209,204,true,300,[alert;turn 210 209;place 209] 4:HUNTING,208,204,true,400,[turn 209 208;place 208] 5:HUNTING,207,204,true,500,[turn 208 207;place 207] 6:HUNTING,206,204,true,600,[turn 207 206;place 206] 7:HUNTING,205,204,true,700,[turn 206 205;place 205] next=732
+ai wander-5 106 0:HUNTING,209,204,true,0,[alert] 1:HUNTING,208,204,true,100,[alert;turn 209 208;place 208] 2:HUNTING,207,204,true,200,[turn 208 207;place 207] 3:HUNTING,206,204,true,300,[turn 207 206;place 206] 4:HUNTING,205,204,true,400,[turn 206 205;place 205] next=596
+ai wander-8 101 0:WANDERING,212,182,false,100,[] 1:WANDERING,211,182,false,200,[turn 212 211;place 211] 2:HUNTING,211,204,true,200,[alert] 3:HUNTING,210,204,true,300,[alert;turn 211 210;place 210] 4:HUNTING,209,204,true,400,[turn 210 209;place 209] 5:HUNTING,208,204,true,500,[turn 209 208;place 208] 6:HUNTING,207,204,true,600,[turn 208 207;place 207] 7:HUNTING,206,204,true,700,[turn 207 206;place 206] 8:HUNTING,205,204,true,800,[turn 206 205;place 205] next=75
+ai wander-8 102 0:HUNTING,212,204,true,0,[alert] 1:HUNTING,211,204,true,100,[alert;turn 212 211;place 211] 2:HUNTING,210,204,true,200,[turn 211 210;place 210] 3:HUNTING,209,204,true,300,[turn 210 209;place 209] 4:HUNTING,208,204,true,400,[turn 209 208;place 208] 5:HUNTING,207,204,true,500,[turn 208 207;place 207] 6:HUNTING,206,204,true,600,[turn 207 206;place 206] 7:HUNTING,205,204,true,700,[turn 206 205;place 205] next=30
+ai wander-8 103 0:WANDERING,212,21,false,100,[] 1:WANDERING,211,21,false,200,[turn 212 211;place 211] 2:WANDERING,210,21,false,300,[turn 211 210;place 210] 3:HUNTING,210,204,true,300,[alert] 4:HUNTING,209,204,true,400,[alert;turn 210 209;place 209] 5:HUNTING,208,204,true,500,[turn 209 208;place 208] 6:HUNTING,207,204,true,600,[turn 208 207;place 207] 7:HUNTING,206,204,true,700,[turn 207 206;place 206] 8:HUNTING,205,204,true,800,[turn 206 205;place 205] next=36
+ai wander-8 104 0:WANDERING,212,301,false,100,[] 1:WANDERING,211,301,false,200,[turn 212 211;place 211] 2:WANDERING,210,301,false,300,[turn 211 210;place 210] 3:WANDERING,209,301,false,400,[turn 210 209;place 209] 4:WANDERING,208,301,false,500,[turn 209 208;place 208] 5:HUNTING,208,204,true,500,[alert] 6:HUNTING,207,204,true,600,[alert;turn 208 207;place 207] 7:HUNTING,206,204,true,700,[turn 207 206;place 206] 8:HUNTING,205,204,true,800,[turn 206 205;place 205] next=892
+ai wander-8 105 0:WANDERING,212,118,false,100,[] 1:WANDERING,213,118,false,200,[turn 212 213;place 213] 2:WANDERING,194,118,false,300,[turn 213 194;place 194] 3:WANDERING,175,118,false,400,[turn 194 175;place 175] 4:WANDERING,156,118,false,500,[turn 175 156;place 156] 5:WANDERING,137,118,false,600,[turn 156 137;place 137] 6:WANDERING,118,118,false,700,[turn 137 118;place 118] 7:WANDERING,118,64,false,800,[] 8:WANDERING,117,64,false,900,[turn 118 117;place 117] 9:WANDERING,116,64,false,1000,[turn 117 116;place 116] 10:WANDERING,115,64,false,1100,[turn 116 115;place 115] 11:WANDERING,114,64,false,1200,[turn 115 114;place 114] 12:WANDERING,113,64,false,1300,[turn 114 113;place 113] 13:WANDERING,112,64,false,1400,[turn 113 112;place 112] next=191
+ai wander-8 106 0:HUNTING,212,204,true,0,[alert] 1:HUNTING,211,204,true,100,[alert;turn 212 211;place 211] 2:HUNTING,210,204,true,200,[turn 211 210;place 210] 3:HUNTING,209,204,true,300,[turn 210 209;place 209] 4:HUNTING,208,204,true,400,[turn 209 208;place 208] 5:HUNTING,207,204,true,500,[turn 208 207;place 207] 6:HUNTING,206,204,true,600,[turn 207 206;place 206] 7:HUNTING,205,204,true,700,[turn 206 205;place 205] next=596
+ai flee-3 101 0:FLEEING,208,204,true,100,[turn 207 208;place 208] 1:FLEEING,209,204,true,200,[turn 208 209;place 209] 2:FLEEING,210,204,true,300,[turn 209 210;place 210] 3:FLEEING,211,204,true,400,[turn 210 211;place 211] 4:FLEEING,212,204,true,500,[turn 211 212;place 212] 5:FLEEING,213,204,true,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=389
+ai flee-3 102 0:FLEEING,208,204,true,100,[turn 207 208;place 208] 1:FLEEING,209,204,true,200,[turn 208 209;place 209] 2:FLEEING,210,204,true,300,[turn 209 210;place 210] 3:FLEEING,211,204,true,400,[turn 210 211;place 211] 4:FLEEING,212,204,true,500,[turn 211 212;place 212] 5:FLEEING,213,204,true,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=977
+ai flee-3 103 0:FLEEING,208,204,true,100,[turn 207 208;place 208] 1:FLEEING,209,204,true,200,[turn 208 209;place 209] 2:FLEEING,210,204,true,300,[turn 209 210;place 210] 3:FLEEING,211,204,true,400,[turn 210 211;place 211] 4:FLEEING,212,204,true,500,[turn 211 212;place 212] 5:FLEEING,213,204,true,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=36
+ai flee-3 104 0:FLEEING,208,204,true,100,[turn 207 208;place 208] 1:FLEEING,209,204,true,200,[turn 208 209;place 209] 2:FLEEING,210,204,true,300,[turn 209 210;place 210] 3:FLEEING,211,204,true,400,[turn 210 211;place 211] 4:FLEEING,212,204,true,500,[turn 211 212;place 212] 5:FLEEING,213,204,true,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=348
+ai flee-3 105 0:FLEEING,208,204,true,100,[turn 207 208;place 208] 1:FLEEING,209,204,true,200,[turn 208 209;place 209] 2:FLEEING,210,204,true,300,[turn 209 210;place 210] 3:FLEEING,211,204,true,400,[turn 210 211;place 211] 4:FLEEING,212,204,true,500,[turn 211 212;place 212] 5:FLEEING,213,204,true,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=191
+ai flee-3 106 0:FLEEING,208,204,true,100,[turn 207 208;place 208] 1:FLEEING,209,204,true,200,[turn 208 209;place 209] 2:FLEEING,210,204,true,300,[turn 209 210;place 210] 3:FLEEING,211,204,true,400,[turn 210 211;place 211] 4:FLEEING,212,204,true,500,[turn 211 212;place 212] 5:FLEEING,213,204,true,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=599
+ai fleeHidden-3 101 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:FLEEING,213,204,false,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=127
+ai fleeHidden-3 102 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:FLEEING,213,204,false,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=397
+ai fleeHidden-3 103 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:FLEEING,213,204,false,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=220
+ai fleeHidden-3 104 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:FLEEING,213,204,false,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=535
+ai fleeHidden-3 105 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:FLEEING,213,204,false,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=277
+ai fleeHidden-3 106 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:FLEEING,213,204,false,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:FLEEING,216,204,false,900,[turn 215 216;place 216] 9:FLEEING,217,204,false,1000,[turn 216 217;place 217] 10:FLEEING,218,204,false,1100,[turn 217 218;place 218] 11:WANDERING,218,204,false,1200,[] 12:WANDERING,217,204,false,1300,[turn 218 217;place 217] 13:WANDERING,216,204,false,1400,[turn 217 216;place 216] next=608
+ai lost-4 101 0:WANDERING,208,98,false,100,[lost] 1:WANDERING,209,98,false,200,[turn 208 209;place 209] 2:WANDERING,210,98,false,300,[turn 209 210;place 210] 3:WANDERING,211,98,false,400,[turn 210 211;place 211] 4:WANDERING,212,98,false,500,[turn 211 212;place 212] 5:WANDERING,193,98,false,600,[turn 212 193;place 193] 6:WANDERING,174,98,false,700,[turn 193 174;place 174] 7:WANDERING,155,98,false,800,[turn 174 155;place 155] 8:WANDERING,136,98,false,900,[turn 155 136;place 136] 9:WANDERING,117,98,false,1000,[turn 136 117;place 117] 10:WANDERING,98,98,false,1100,[turn 117 98;place 98] 11:WANDERING,98,328,false,1200,[] 12:WANDERING,118,328,false,1300,[turn 98 118;place 118] 13:WANDERING,138,328,false,1400,[turn 118 138;place 138] next=4
+ai lost-4 102 0:WANDERING,208,143,false,100,[lost] 1:WANDERING,207,143,false,200,[turn 208 207;place 207] 2:WANDERING,206,143,false,300,[turn 207 206;place 206] 3:WANDERING,185,143,false,400,[turn 206 185;place 185] next=712
+ai lost-4 103 0:WANDERING,208,377,false,100,[lost] 1:WANDERING,209,377,false,200,[turn 208 209;place 209] 2:WANDERING,230,377,false,300,[turn 209 230;place 230] 3:WANDERING,251,377,false,400,[turn 230 251;place 251] 4:WANDERING,272,377,false,500,[turn 251 272;place 272] 5:WANDERING,293,377,false,600,[turn 272 293;place 293] 6:WANDERING,314,377,false,700,[turn 293 314;place 314] 7:WANDERING,335,377,false,800,[turn 314 335;place 335] 8:WANDERING,356,377,false,900,[turn 335 356;place 356] 9:WANDERING,377,377,false,1000,[turn 356 377;place 377] 10:WANDERING,377,214,false,1100,[] 11:WANDERING,357,214,false,1200,[turn 377 357;place 357] 12:WANDERING,337,214,false,1300,[turn 357 337;place 337] 13:WANDERING,317,214,false,1400,[turn 337 317;place 317] next=279
+ai lost-4 104 0:WANDERING,208,342,false,100,[lost] 1:WANDERING,228,342,false,200,[turn 208 228;place 228] 2:WANDERING,247,342,false,300,[turn 228 247;place 247] 3:WANDERING,266,342,false,400,[turn 247 266;place 266] 4:WANDERING,285,342,false,500,[turn 266 285;place 285] 5:WANDERING,304,342,false,600,[turn 285 304;place 304] 6:WANDERING,323,342,false,700,[turn 304 323;place 323] 7:WANDERING,342,342,false,800,[turn 323 342;place 342] 8:WANDERING,342,286,false,900,[] 9:WANDERING,343,286,false,1000,[turn 342 343;place 343] 10:WANDERING,324,286,false,1100,[turn 343 324;place 324] 11:WANDERING,305,286,false,1200,[turn 324 305;place 305] 12:WANDERING,286,286,false,1300,[turn 305 286;place 286] 13:WANDERING,286,190,false,1400,[] next=348
+ai lost-4 105 0:WANDERING,208,295,false,100,[lost] 1:WANDERING,209,295,false,200,[turn 208 209;place 209] 2:WANDERING,210,295,false,300,[turn 209 210;place 210] 3:WANDERING,211,295,false,400,[turn 210 211;place 211] 4:WANDERING,232,295,false,500,[turn 211 232;place 232] 5:WANDERING,253,295,false,600,[turn 232 253;place 253] 6:WANDERING,274,295,false,700,[turn 253 274;place 274] 7:WANDERING,295,295,false,800,[turn 274 295;place 295] 8:WANDERING,295,364,false,900,[] 9:WANDERING,294,364,false,1000,[turn 295 294;place 294] 10:WANDERING,293,364,false,1100,[turn 294 293;place 293] 11:WANDERING,292,364,false,1200,[turn 293 292;place 292] 12:WANDERING,291,364,false,1300,[turn 292 291;place 291] 13:WANDERING,290,364,false,1400,[turn 291 290;place 290] next=744
+ai lost-4 106 0:WANDERING,208,146,false,100,[lost] 1:WANDERING,188,146,false,200,[turn 208 188;place 188] 2:WANDERING,167,146,false,300,[turn 188 167;place 167] 3:WANDERING,146,146,false,400,[turn 167 146;place 146] 4:WANDERING,146,377,false,500,[] 5:WANDERING,167,377,false,600,[turn 146 167;place 167] 6:WANDERING,188,377,false,700,[turn 167 188;place 188] 7:WANDERING,209,377,false,800,[turn 188 209;place 209] 8:WANDERING,230,377,false,900,[turn 209 230;place 230] 9:WANDERING,251,377,false,1000,[turn 230 251;place 251] 10:WANDERING,272,377,false,1100,[turn 251 272;place 272] 11:WANDERING,293,377,false,1200,[turn 272 293;place 293] 12:WANDERING,314,377,false,1300,[turn 293 314;place 314] 13:WANDERING,335,377,false,1400,[turn 314 335;place 335] next=253
+ai passive-3 101 0:PASSIVE,207,-1,true,100,[] 1:PASSIVE,207,-1,true,200,[] 2:PASSIVE,207,-1,true,300,[] 3:PASSIVE,207,-1,true,400,[] 4:PASSIVE,207,-1,true,500,[] 5:PASSIVE,207,-1,true,600,[] 6:PASSIVE,207,-1,true,700,[] 7:PASSIVE,207,-1,true,800,[] 8:PASSIVE,207,-1,true,900,[] 9:PASSIVE,207,-1,true,1000,[] 10:PASSIVE,207,-1,true,1100,[] 11:PASSIVE,207,-1,true,1200,[] 12:PASSIVE,207,-1,true,1300,[] 13:PASSIVE,207,-1,true,1400,[] next=606
+ai passive-3 102 0:PASSIVE,207,-1,true,100,[] 1:PASSIVE,207,-1,true,200,[] 2:PASSIVE,207,-1,true,300,[] 3:PASSIVE,207,-1,true,400,[] 4:PASSIVE,207,-1,true,500,[] 5:PASSIVE,207,-1,true,600,[] 6:PASSIVE,207,-1,true,700,[] 7:PASSIVE,207,-1,true,800,[] 8:PASSIVE,207,-1,true,900,[] 9:PASSIVE,207,-1,true,1000,[] 10:PASSIVE,207,-1,true,1100,[] 11:PASSIVE,207,-1,true,1200,[] 12:PASSIVE,207,-1,true,1300,[] 13:PASSIVE,207,-1,true,1400,[] next=825
+ai passive-3 103 0:PASSIVE,207,-1,true,100,[] 1:PASSIVE,207,-1,true,200,[] 2:PASSIVE,207,-1,true,300,[] 3:PASSIVE,207,-1,true,400,[] 4:PASSIVE,207,-1,true,500,[] 5:PASSIVE,207,-1,true,600,[] 6:PASSIVE,207,-1,true,700,[] 7:PASSIVE,207,-1,true,800,[] 8:PASSIVE,207,-1,true,900,[] 9:PASSIVE,207,-1,true,1000,[] 10:PASSIVE,207,-1,true,1100,[] 11:PASSIVE,207,-1,true,1200,[] 12:PASSIVE,207,-1,true,1300,[] 13:PASSIVE,207,-1,true,1400,[] next=717
+ai passive-3 104 0:PASSIVE,207,-1,true,100,[] 1:PASSIVE,207,-1,true,200,[] 2:PASSIVE,207,-1,true,300,[] 3:PASSIVE,207,-1,true,400,[] 4:PASSIVE,207,-1,true,500,[] 5:PASSIVE,207,-1,true,600,[] 6:PASSIVE,207,-1,true,700,[] 7:PASSIVE,207,-1,true,800,[] 8:PASSIVE,207,-1,true,900,[] 9:PASSIVE,207,-1,true,1000,[] 10:PASSIVE,207,-1,true,1100,[] 11:PASSIVE,207,-1,true,1200,[] 12:PASSIVE,207,-1,true,1300,[] 13:PASSIVE,207,-1,true,1400,[] next=134
+ai passive-3 105 0:PASSIVE,207,-1,true,100,[] 1:PASSIVE,207,-1,true,200,[] 2:PASSIVE,207,-1,true,300,[] 3:PASSIVE,207,-1,true,400,[] 4:PASSIVE,207,-1,true,500,[] 5:PASSIVE,207,-1,true,600,[] 6:PASSIVE,207,-1,true,700,[] 7:PASSIVE,207,-1,true,800,[] 8:PASSIVE,207,-1,true,900,[] 9:PASSIVE,207,-1,true,1000,[] 10:PASSIVE,207,-1,true,1100,[] 11:PASSIVE,207,-1,true,1200,[] 12:PASSIVE,207,-1,true,1300,[] 13:PASSIVE,207,-1,true,1400,[] next=89
+ai passive-3 106 0:PASSIVE,207,-1,true,100,[] 1:PASSIVE,207,-1,true,200,[] 2:PASSIVE,207,-1,true,300,[] 3:PASSIVE,207,-1,true,400,[] 4:PASSIVE,207,-1,true,500,[] 5:PASSIVE,207,-1,true,600,[] 6:PASSIVE,207,-1,true,700,[] 7:PASSIVE,207,-1,true,800,[] 8:PASSIVE,207,-1,true,900,[] 9:PASSIVE,207,-1,true,1000,[] 10:PASSIVE,207,-1,true,1100,[] 11:PASSIVE,207,-1,true,1200,[] 12:PASSIVE,207,-1,true,1300,[] 13:PASSIVE,207,-1,true,1400,[] next=642
+ai stealth-4 101 0:WANDERING,208,74,false,100,[] 1:WANDERING,188,74,false,200,[turn 208 188;place 188] 2:WANDERING,169,74,false,300,[turn 188 169;place 169] 3:WANDERING,150,74,false,400,[turn 169 150;place 150] 4:WANDERING,131,74,false,500,[turn 150 131;place 131] 5:WANDERING,112,74,false,600,[turn 131 112;place 112] 6:WANDERING,93,74,false,700,[turn 112 93;place 93] 7:WANDERING,74,74,false,800,[turn 93 74;place 74] 8:WANDERING,74,334,false,900,[] 9:WANDERING,94,334,false,1000,[turn 74 94;place 94] 10:WANDERING,114,334,false,1100,[turn 94 114;place 114] 11:WANDERING,134,334,false,1200,[turn 114 134;place 134] 12:WANDERING,154,334,false,1300,[turn 134 154;place 154] 13:WANDERING,174,334,false,1400,[turn 154 174;place 174] next=4
+ai stealth-4 102 0:INVESTIGATING,208,204,true,100,[alert;investigate] 1:HUNTING,208,204,true,100,[alert] 2:HUNTING,207,204,true,200,[alert;turn 208 207;place 207] 3:HUNTING,206,204,true,300,[turn 207 206;place 206] 4:HUNTING,205,204,true,400,[turn 206 205;place 205] next=712
+ai stealth-4 103 0:WANDERING,208,74,false,100,[] 1:WANDERING,188,74,false,200,[turn 208 188;place 188] 2:WANDERING,169,74,false,300,[turn 188 169;place 169] 3:WANDERING,150,74,false,400,[turn 169 150;place 150] 4:WANDERING,131,74,false,500,[turn 150 131;place 131] 5:WANDERING,112,74,false,600,[turn 131 112;place 112] 6:WANDERING,93,74,false,700,[turn 112 93;place 93] 7:WANDERING,74,74,false,800,[turn 93 74;place 74] 8:WANDERING,74,334,false,900,[] 9:WANDERING,94,334,false,1000,[turn 74 94;place 94] 10:WANDERING,114,334,false,1100,[turn 94 114;place 114] 11:WANDERING,134,334,false,1200,[turn 114 134;place 134] 12:WANDERING,154,334,false,1300,[turn 134 154;place 154] 13:WANDERING,174,334,false,1400,[turn 154 174;place 174] next=279
+ai stealth-4 104 0:WANDERING,208,74,false,100,[] 1:INVESTIGATING,208,204,true,200,[alert;investigate] 2:INVESTIGATING,207,204,false,300,[turn 208 207;place 207] 3:HUNTING,207,204,true,300,[alert] 4:HUNTING,206,204,true,400,[alert;turn 207 206;place 206] 5:HUNTING,205,204,true,500,[turn 206 205;place 205] next=48
+ai stealth-4 105 0:WANDERING,208,74,false,100,[] 1:INVESTIGATING,208,204,true,200,[alert;investigate] 2:INVESTIGATING,207,204,false,300,[turn 208 207;place 207] 3:INVESTIGATING,206,204,false,400,[turn 207 206;place 206] 4:HUNTING,206,204,true,400,[alert] 5:HUNTING,205,204,true,500,[alert;turn 206 205;place 205] next=732
+ai stealth-4 106 0:INVESTIGATING,208,204,true,100,[alert;investigate] 1:INVESTIGATING,207,204,false,200,[turn 208 207;place 207] 2:INVESTIGATING,206,204,false,300,[turn 207 206;place 206] 3:HUNTING,206,204,true,300,[alert] 4:HUNTING,205,204,true,400,[alert;turn 206 205;place 205] next=253
+ai stealth-6 101 0:WANDERING,210,74,false,100,[] 1:WANDERING,190,74,false,200,[turn 210 190;place 190] 2:WANDERING,170,74,false,300,[turn 190 170;place 170] 3:WANDERING,150,74,false,400,[turn 170 150;place 150] 4:WANDERING,131,74,false,500,[turn 150 131;place 131] 5:WANDERING,112,74,false,600,[turn 131 112;place 112] 6:WANDERING,93,74,false,700,[turn 112 93;place 93] 7:WANDERING,74,74,false,800,[turn 93 74;place 74] 8:WANDERING,74,334,false,900,[] 9:WANDERING,94,334,false,1000,[turn 74 94;place 94] 10:WANDERING,114,334,false,1100,[turn 94 114;place 114] 11:WANDERING,134,334,false,1200,[turn 114 134;place 134] 12:WANDERING,154,334,false,1300,[turn 134 154;place 154] 13:WANDERING,174,334,false,1400,[turn 154 174;place 174] next=4
+ai stealth-6 102 0:INVESTIGATING,210,204,true,100,[alert;investigate] 1:INVESTIGATING,209,204,false,200,[turn 210 209;place 209] 2:INVESTIGATING,208,204,false,300,[turn 209 208;place 208] 3:HUNTING,208,204,true,300,[alert] 4:HUNTING,207,204,true,400,[alert;turn 208 207;place 207] 5:HUNTING,206,204,true,500,[turn 207 206;place 206] 6:HUNTING,205,204,true,600,[turn 206 205;place 205] next=648
+ai stealth-6 103 0:WANDERING,210,74,false,100,[] 1:WANDERING,190,74,false,200,[turn 210 190;place 190] 2:WANDERING,170,74,false,300,[turn 190 170;place 170] 3:WANDERING,150,74,false,400,[turn 170 150;place 150] 4:WANDERING,131,74,false,500,[turn 150 131;place 131] 5:WANDERING,112,74,false,600,[turn 131 112;place 112] 6:WANDERING,93,74,false,700,[turn 112 93;place 93] 7:WANDERING,74,74,false,800,[turn 93 74;place 74] 8:WANDERING,74,334,false,900,[] 9:WANDERING,94,334,false,1000,[turn 74 94;place 94] 10:WANDERING,114,334,false,1100,[turn 94 114;place 114] 11:WANDERING,134,334,false,1200,[turn 114 134;place 134] 12:WANDERING,154,334,false,1300,[turn 134 154;place 154] 13:WANDERING,174,334,false,1400,[turn 154 174;place 174] next=279
+ai stealth-6 104 0:WANDERING,210,74,false,100,[] 1:WANDERING,190,74,false,200,[turn 210 190;place 190] 2:WANDERING,170,74,false,300,[turn 190 170;place 170] 3:WANDERING,150,74,false,400,[turn 170 150;place 150] 4:WANDERING,131,74,false,500,[turn 150 131;place 131] 5:WANDERING,112,74,false,600,[turn 131 112;place 112] 6:WANDERING,93,74,false,700,[turn 112 93;place 93] 7:WANDERING,74,74,false,800,[turn 93 74;place 74] 8:WANDERING,74,334,false,900,[] 9:WANDERING,94,334,false,1000,[turn 74 94;place 94] 10:WANDERING,114,334,false,1100,[turn 94 114;place 114] 11:WANDERING,134,334,false,1200,[turn 114 134;place 134] 12:WANDERING,154,334,false,1300,[turn 134 154;place 154] 13:WANDERING,174,334,false,1400,[turn 154 174;place 174] next=48
+ai stealth-6 105 0:WANDERING,210,74,false,100,[] 1:INVESTIGATING,210,204,true,200,[alert;investigate] 2:INVESTIGATING,209,204,false,300,[turn 210 209;place 209] 3:INVESTIGATING,208,204,false,400,[turn 209 208;place 208] 4:HUNTING,208,204,true,400,[alert] 5:HUNTING,207,204,true,500,[alert;turn 208 207;place 207] 6:HUNTING,206,204,true,600,[turn 207 206;place 206] 7:HUNTING,205,204,true,700,[turn 206 205;place 205] next=732
+ai stealth-6 106 0:WANDERING,210,74,false,100,[] 1:WANDERING,190,74,false,200,[turn 210 190;place 190] 2:WANDERING,170,74,false,300,[turn 190 170;place 170] 3:WANDERING,150,74,false,400,[turn 170 150;place 150] 4:WANDERING,131,74,false,500,[turn 150 131;place 131] 5:WANDERING,112,74,false,600,[turn 131 112;place 112] 6:WANDERING,93,74,false,700,[turn 112 93;place 93] 7:WANDERING,74,74,false,800,[turn 93 74;place 74] 8:WANDERING,74,334,false,900,[] 9:WANDERING,94,334,false,1000,[turn 74 94;place 94] 10:WANDERING,114,334,false,1100,[turn 94 114;place 114] 11:WANDERING,134,334,false,1200,[turn 114 134;place 134] 12:WANDERING,154,334,false,1300,[turn 134 154;place 154] 13:WANDERING,174,334,false,1400,[turn 154 174;place 174] next=253
+ai towards-5 101 0:WANDERING,209,261,false,100,[] 1:WANDERING,208,261,false,200,[turn 209 208;place 208] 2:INVESTIGATING,208,204,true,300,[alert;investigate] 3:INVESTIGATING,207,204,false,400,[turn 208 207;place 207] 4:HUNTING,207,204,true,400,[alert] 5:HUNTING,206,204,true,500,[alert;turn 207 206;place 206] 6:HUNTING,205,204,true,600,[turn 206 205;place 205] next=75
+ai towards-5 102 0:INVESTIGATING,209,204,true,100,[alert;investigate] 1:HUNTING,209,204,true,100,[alert] 2:HUNTING,208,204,true,200,[alert;turn 209 208;place 208] 3:HUNTING,207,204,true,300,[turn 208 207;place 207] 4:HUNTING,206,204,true,400,[turn 207 206;place 206] 5:HUNTING,205,204,true,500,[turn 206 205;place 205] next=712
+ai towards-5 103 0:WANDERING,209,261,false,100,[] 1:WANDERING,208,261,false,200,[turn 209 208;place 208] 2:WANDERING,207,261,false,300,[turn 208 207;place 207] 3:INVESTIGATING,207,204,true,400,[alert;investigate] 4:INVESTIGATING,206,204,false,500,[turn 207 206;place 206] 5:HUNTING,206,204,true,500,[alert] 6:HUNTING,205,204,true,600,[alert;turn 206 205;place 205] next=36
+ai towards-5 104 0:WANDERING,209,261,false,100,[] 1:WANDERING,208,261,false,200,[turn 209 208;place 208] 2:WANDERING,207,261,false,300,[turn 208 207;place 207] 3:INVESTIGATING,207,204,true,400,[alert;investigate] 4:INVESTIGATING,206,204,false,500,[turn 207 206;place 206] 5:HUNTING,206,204,true,500,[alert] 6:HUNTING,205,204,true,600,[alert;turn 206 205;place 205] next=348
+ai towards-5 105 0:WANDERING,209,261,false,100,[] 1:INVESTIGATING,209,204,true,200,[alert;investigate] 2:INVESTIGATING,208,204,false,300,[turn 209 208;place 208] 3:INVESTIGATING,207,204,false,400,[turn 208 207;place 207] 4:HUNTING,207,204,true,400,[alert] 5:HUNTING,206,204,true,500,[alert;turn 207 206;place 206] 6:HUNTING,205,204,true,600,[turn 206 205;place 205] next=732
+ai towards-5 106 0:INVESTIGATING,209,204,true,100,[alert;investigate] 1:INVESTIGATING,208,204,false,200,[turn 209 208;place 208] 2:INVESTIGATING,207,204,false,300,[turn 208 207;place 207] 3:HUNTING,207,204,true,300,[alert] 4:HUNTING,206,204,true,400,[alert;turn 207 206;place 206] 5:HUNTING,205,204,true,500,[turn 206 205;place 205] next=253
+ai towards-7 101 0:WANDERING,211,261,false,100,[] 1:WANDERING,210,261,false,200,[turn 211 210;place 210] 2:INVESTIGATING,210,204,true,300,[alert;investigate] 3:INVESTIGATING,209,204,false,400,[turn 210 209;place 209] 4:HUNTING,209,204,true,400,[alert] 5:HUNTING,208,204,true,500,[alert;turn 209 208;place 208] 6:HUNTING,207,204,true,600,[turn 208 207;place 207] 7:HUNTING,206,204,true,700,[turn 207 206;place 206] 8:HUNTING,205,204,true,800,[turn 206 205;place 205] next=75
+ai towards-7 102 0:INVESTIGATING,211,204,true,100,[alert;investigate] 1:INVESTIGATING,210,204,false,200,[turn 211 210;place 210] 2:INVESTIGATING,209,204,false,300,[turn 210 209;place 209] 3:HUNTING,209,204,true,300,[alert] 4:HUNTING,208,204,true,400,[alert;turn 209 208;place 208] 5:HUNTING,207,204,true,500,[turn 208 207;place 207] 6:HUNTING,206,204,true,600,[turn 207 206;place 206] 7:HUNTING,205,204,true,700,[turn 206 205;place 205] next=648
+ai towards-7 103 0:WANDERING,211,261,false,100,[] 1:WANDERING,210,261,false,200,[turn 211 210;place 210] 2:WANDERING,209,261,false,300,[turn 210 209;place 209] 3:WANDERING,208,261,false,400,[turn 209 208;place 208] 4:WANDERING,207,261,false,500,[turn 208 207;place 207] 5:INVESTIGATING,207,204,true,600,[alert;investigate] 6:HUNTING,207,204,true,600,[alert] 7:HUNTING,206,204,true,700,[alert;turn 207 206;place 206] 8:HUNTING,205,204,true,800,[turn 206 205;place 205] next=572
+ai towards-7 104 0:WANDERING,211,261,false,100,[] 1:WANDERING,210,261,false,200,[turn 211 210;place 210] 2:WANDERING,209,261,false,300,[turn 210 209;place 209] 3:INVESTIGATING,209,204,true,400,[alert;investigate] 4:INVESTIGATING,208,204,false,500,[turn 209 208;place 208] 5:INVESTIGATING,207,204,false,600,[turn 208 207;place 207] 6:INVESTIGATING,206,204,false,700,[turn 207 206;place 206] 7:HUNTING,206,204,true,700,[alert] 8:HUNTING,205,204,true,800,[alert;turn 206 205;place 205] next=892
+ai towards-7 105 0:WANDERING,211,261,false,100,[] 1:INVESTIGATING,211,204,true,200,[alert;investigate] 2:INVESTIGATING,210,204,false,300,[turn 211 210;place 210] 3:INVESTIGATING,209,204,false,400,[turn 210 209;place 209] 4:HUNTING,209,204,true,400,[alert] 5:HUNTING,208,204,true,500,[alert;turn 209 208;place 208] 6:HUNTING,207,204,true,600,[turn 208 207;place 207] 7:HUNTING,206,204,true,700,[turn 207 206;place 206] 8:HUNTING,205,204,true,800,[turn 206 205;place 205] next=732
+ai towards-7 106 0:WANDERING,211,261,false,100,[] 1:WANDERING,210,261,false,200,[turn 211 210;place 210] 2:WANDERING,209,261,false,300,[turn 210 209;place 209] 3:INVESTIGATING,209,204,true,400,[alert;investigate] 4:INVESTIGATING,208,204,false,500,[turn 209 208;place 208] 5:HUNTING,208,204,true,500,[alert] 6:HUNTING,207,204,true,600,[alert;turn 208 207;place 207] 7:HUNTING,206,204,true,700,[turn 207 206;place 206] 8:HUNTING,205,204,true,800,[turn 206 205;place 205] next=599
+ai crystalHidden-3 101 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:WANDERING,211,204,false,500,[] 5:WANDERING,210,204,false,600,[turn 211 210;place 210] 6:WANDERING,209,204,false,700,[turn 210 209;place 209] 7:WANDERING,208,204,false,800,[turn 209 208;place 208] 8:WANDERING,207,204,false,900,[turn 208 207;place 207] 9:WANDERING,206,204,false,1000,[turn 207 206;place 206] 10:WANDERING,205,204,false,1100,[turn 206 205;place 205] next=75
+ai crystalHidden-3 102 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:FLEEING,213,204,false,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:WANDERING,214,204,false,800,[] 8:WANDERING,213,204,false,900,[turn 214 213;place 213] 9:WANDERING,212,204,false,1000,[turn 213 212;place 212] 10:WANDERING,211,204,false,1100,[turn 212 211;place 211] 11:WANDERING,210,204,false,1200,[turn 211 210;place 210] 12:WANDERING,209,204,false,1300,[turn 210 209;place 209] 13:WANDERING,208,204,false,1400,[turn 209 208;place 208] next=682
+ai crystalHidden-3 103 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:FLEEING,213,204,false,600,[turn 212 213;place 213] 6:FLEEING,214,204,false,700,[turn 213 214;place 214] 7:FLEEING,215,204,false,800,[turn 214 215;place 215] 8:WANDERING,215,204,false,900,[] 9:WANDERING,214,204,false,1000,[turn 215 214;place 214] 10:WANDERING,213,204,false,1100,[turn 214 213;place 213] 11:WANDERING,212,204,false,1200,[turn 213 212;place 212] 12:WANDERING,211,204,false,1300,[turn 212 211;place 211] 13:WANDERING,210,204,false,1400,[turn 211 210;place 210] next=763
+ai crystalHidden-3 104 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:FLEEING,211,204,false,400,[turn 210 211;place 211] 4:FLEEING,212,204,false,500,[turn 211 212;place 212] 5:WANDERING,212,204,false,600,[] 6:WANDERING,211,204,false,700,[turn 212 211;place 211] 7:WANDERING,210,204,false,800,[turn 211 210;place 210] 8:WANDERING,209,204,false,900,[turn 210 209;place 209] 9:WANDERING,208,204,false,1000,[turn 209 208;place 208] 10:WANDERING,207,204,false,1100,[turn 208 207;place 207] 11:WANDERING,206,204,false,1200,[turn 207 206;place 206] 12:WANDERING,205,204,false,1300,[turn 206 205;place 205] next=348
+ai crystalHidden-3 105 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:WANDERING,210,204,false,400,[] 4:WANDERING,209,204,false,500,[turn 210 209;place 209] 5:WANDERING,208,204,false,600,[turn 209 208;place 208] 6:WANDERING,207,204,false,700,[turn 208 207;place 207] 7:WANDERING,206,204,false,800,[turn 207 206;place 206] 8:WANDERING,205,204,false,900,[turn 206 205;place 205] next=744
+ai crystalHidden-3 106 0:FLEEING,208,204,false,100,[turn 207 208;place 208] 1:FLEEING,209,204,false,200,[turn 208 209;place 209] 2:FLEEING,210,204,false,300,[turn 209 210;place 210] 3:WANDERING,210,204,false,400,[] 4:WANDERING,209,204,false,500,[turn 210 209;place 209] 5:WANDERING,208,204,false,600,[turn 209 208;place 208] 6:WANDERING,207,204,false,700,[turn 208 207;place 207] 7:WANDERING,206,204,false,800,[turn 207 206;place 206] 8:WANDERING,205,204,false,900,[turn 206 205;place 205] next=253

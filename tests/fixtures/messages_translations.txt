@@ -1,0 +1,1272 @@
+U	ENGLISH	en
+N	ENGLISH	44	46	45	48
+B	ENGLISH	1	0
+B	ENGLISH	2	0
+B	ENGLISH	3	0
+B	ENGLISH	4	0
+B	ENGLISH	5	0
+B	ENGLISH	6	0
+B	ENGLISH	7	0
+B	ENGLISH	8	0
+B	ENGLISH	9	0
+H	ENGLISH	1	-29216020	1609
+H	ENGLISH	2	-1972159071	2075
+H	ENGLISH	3	1109096882	178
+H	ENGLISH	4	881544181	243
+H	ENGLISH	5	1306555971	235
+H	ENGLISH	6	-1516009518	67
+H	ENGLISH	7	1381193020	148
+H	ENGLISH	8	1491924687	49
+H	ENGLISH	9	1408587863	392
+E	ENGLISH	actors.mobs.rat.name	marsupial rat
+E	ENGLISH	scenes.titlescene.play	Play
+E	ENGLISH	windows.wndsettings$langstab.title	Language Settings
+E	ENGLISH	items.weapon.melee.wornshortsword.name	worn shortsword
+E	ENGLISH	ui.toolbar.examine_prompt	Press again to search\nPress a tile to examine
+E	ENGLISH	journal.document.adventurers_guide.title	Tome of Dungeon Mastery
+Q	ENGLISH	%,d	i:1234567	1,234,567
+Q	ENGLISH	%,d	i:-1234567	-1,234,567
+Q	ENGLISH	%.2f	f:1150963712	1234.50
+Q	ENGLISH	%.1f	f:-1090519040	-0.5
+Q	ENGLISH	%d	i:-42	-42
+Q	ENGLISH	%5.1f%%	f:1094975488	 12.3%
+Q	ENGLISH	%,.2f	f:1234613311	1,234,567.88
+Q	ENGLISH	%s: %,d	s:a|i:98765	a: 98,765
+Y	ENGLISH	3fe0000000000000	0.5
+Y	ENGLISH	c0934a456d5cfaad	-1234.57
+Y	ENGLISH	4028b0a3d70a3d71	12.35
+Y	ENGLISH	4059000000000000	100
+Y	ENGLISH	bf70624dd2f1a9fc	-0
+Y	ENGLISH	4132d687e4189375	1234567.89
+Y	ENGLISH	3fc0000000000000	0.12
+C	ENGLISH	-1219492762	501164294	482268198	-1392477018	3149
+X	ENGLISH	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul Ilık
+X	ENGLISH	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	ENGLISH	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	ENGLISH	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός Σοφός
+X	ENGLISH	straße	STRASSE	straße	Straße	Straße
+X	ENGLISH	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	ENGLISH	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte À L'école
+X	ENGLISH	ﬁn	FIN	ﬁn	FIn	FIn
+X	ENGLISH	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	ENGLISH	ŉ	ʼN	ŉ	ʼN	ʼN
+X	ENGLISH	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	CHI_SMPL	zh
+N	CHI_SMPL	44	46	45	48
+B	CHI_SMPL	1	1609
+B	CHI_SMPL	2	2075
+B	CHI_SMPL	3	178
+B	CHI_SMPL	4	243
+B	CHI_SMPL	5	235
+B	CHI_SMPL	6	67
+B	CHI_SMPL	7	148
+B	CHI_SMPL	8	49
+B	CHI_SMPL	9	392
+H	CHI_SMPL	1	1673421051	10
+H	CHI_SMPL	2	371487186	2
+H	CHI_SMPL	3	-612880563	0
+H	CHI_SMPL	4	-1131612256	1
+H	CHI_SMPL	5	-669235086	0
+H	CHI_SMPL	6	1343944580	0
+H	CHI_SMPL	7	-1151491093	0
+H	CHI_SMPL	8	57584005	0
+H	CHI_SMPL	9	-1576715720	0
+E	CHI_SMPL	actors.mobs.rat.name	啮齿小鼠
+E	CHI_SMPL	scenes.titlescene.play	开始
+E	CHI_SMPL	windows.wndsettings$langstab.title	语言设置
+E	CHI_SMPL	items.weapon.melee.wornshortsword.name	破旧的短剑
+E	CHI_SMPL	ui.toolbar.examine_prompt	再按一遍此按钮以搜索周边；\n点选一个地格以获得其信息。
+E	CHI_SMPL	journal.document.adventurers_guide.title	地牢探索指南
+Q	CHI_SMPL	%,d	i:1234567	1,234,567
+Q	CHI_SMPL	%,d	i:-1234567	-1,234,567
+Q	CHI_SMPL	%.2f	f:1150963712	1234.50
+Q	CHI_SMPL	%.1f	f:-1090519040	-0.5
+Q	CHI_SMPL	%d	i:-42	-42
+Q	CHI_SMPL	%5.1f%%	f:1094975488	 12.3%
+Q	CHI_SMPL	%,.2f	f:1234613311	1,234,567.88
+Q	CHI_SMPL	%s: %,d	s:a|i:98765	a: 98,765
+Y	CHI_SMPL	3fe0000000000000	0.5
+Y	CHI_SMPL	c0934a456d5cfaad	-1234.57
+Y	CHI_SMPL	4028b0a3d70a3d71	12.35
+Y	CHI_SMPL	4059000000000000	100
+Y	CHI_SMPL	bf70624dd2f1a9fc	-0
+Y	CHI_SMPL	4132d687e4189375	1234567.89
+Y	CHI_SMPL	3fc0000000000000	0.12
+C	CHI_SMPL	1929407851	-1503043541	-543048181	-543048181	4084
+X	CHI_SMPL	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	CHI_SMPL	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	CHI_SMPL	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	CHI_SMPL	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	CHI_SMPL	straße	STRASSE	straße	Straße	Straße
+X	CHI_SMPL	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	CHI_SMPL	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	CHI_SMPL	ﬁn	FIN	ﬁn	FIn	FIn
+X	CHI_SMPL	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	CHI_SMPL	ŉ	ʼN	ŉ	ʼN	ʼN
+X	CHI_SMPL	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	KOREAN	ko
+N	KOREAN	44	46	45	48
+B	KOREAN	1	1609
+B	KOREAN	2	2075
+B	KOREAN	3	178
+B	KOREAN	4	243
+B	KOREAN	5	235
+B	KOREAN	6	67
+B	KOREAN	7	148
+B	KOREAN	8	49
+B	KOREAN	9	376
+H	KOREAN	1	2108709745	15
+H	KOREAN	2	1659274148	24
+H	KOREAN	3	1361284866	0
+H	KOREAN	4	476254769	5
+H	KOREAN	5	1407363692	0
+H	KOREAN	6	-372126926	0
+H	KOREAN	7	-491410229	0
+H	KOREAN	8	1416824892	0
+H	KOREAN	9	1629400268	16
+E	KOREAN	actors.mobs.rat.name	주머니쥐
+E	KOREAN	scenes.titlescene.play	시작
+E	KOREAN	windows.wndsettings$langstab.title	언어 설정
+E	KOREAN	items.weapon.melee.wornshortsword.name	낡은 소검
+E	KOREAN	ui.toolbar.examine_prompt	다시 눌러서 주변 탐색\n타일을 눌러서 정보 보기
+E	KOREAN	journal.document.adventurers_guide.title	던전 숙련 지침서
+Q	KOREAN	%,d	i:1234567	1,234,567
+Q	KOREAN	%,d	i:-1234567	-1,234,567
+Q	KOREAN	%.2f	f:1150963712	1234.50
+Q	KOREAN	%.1f	f:-1090519040	-0.5
+Q	KOREAN	%d	i:-42	-42
+Q	KOREAN	%5.1f%%	f:1094975488	 12.3%
+Q	KOREAN	%,.2f	f:1234613311	1,234,567.88
+Q	KOREAN	%s: %,d	s:a|i:98765	a: 98,765
+Y	KOREAN	3fe0000000000000	0.5
+Y	KOREAN	c0934a456d5cfaad	-1234.57
+Y	KOREAN	4028b0a3d70a3d71	12.35
+Y	KOREAN	4059000000000000	100
+Y	KOREAN	bf70624dd2f1a9fc	-0
+Y	KOREAN	4132d687e4189375	1234567.89
+Y	KOREAN	3fc0000000000000	0.12
+C	KOREAN	-1140944242	1906514318	-1056894450	-1056894450	3707
+X	KOREAN	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	KOREAN	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	KOREAN	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	KOREAN	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	KOREAN	straße	STRASSE	straße	Straße	Straße
+X	KOREAN	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	KOREAN	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	KOREAN	ﬁn	FIN	ﬁn	FIn	FIn
+X	KOREAN	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	KOREAN	ŉ	ʼN	ŉ	ʼN	ʼN
+X	KOREAN	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	RUSSIAN	ru
+N	RUSSIAN	160	44	45	48
+B	RUSSIAN	1	1609
+B	RUSSIAN	2	2075
+B	RUSSIAN	3	178
+B	RUSSIAN	4	243
+B	RUSSIAN	5	235
+B	RUSSIAN	6	67
+B	RUSSIAN	7	148
+B	RUSSIAN	8	49
+B	RUSSIAN	9	392
+H	RUSSIAN	1	-1732953212	9
+H	RUSSIAN	2	-644915021	2
+H	RUSSIAN	3	-1394942064	0
+H	RUSSIAN	4	-1077040904	5
+H	RUSSIAN	5	385123313	1
+H	RUSSIAN	6	880379413	0
+H	RUSSIAN	7	882053084	0
+H	RUSSIAN	8	1507470246	0
+H	RUSSIAN	9	-1353176784	7
+E	RUSSIAN	actors.mobs.rat.name	сумчатая крыса
+E	RUSSIAN	scenes.titlescene.play	Играть
+E	RUSSIAN	windows.wndsettings$langstab.title	Настройки языка
+E	RUSSIAN	items.weapon.melee.wornshortsword.name	изношенный короткий меч
+E	RUSSIAN	ui.toolbar.examine_prompt	Нажмите ещё раз для поиска\nНажмите на клетку для осмотра
+E	RUSSIAN	journal.document.adventurers_guide.title	Альманах Путешественника
+Q	RUSSIAN	%,d	i:1234567	1 234 567
+Q	RUSSIAN	%,d	i:-1234567	-1 234 567
+Q	RUSSIAN	%.2f	f:1150963712	1234,50
+Q	RUSSIAN	%.1f	f:-1090519040	-0,5
+Q	RUSSIAN	%d	i:-42	-42
+Q	RUSSIAN	%5.1f%%	f:1094975488	 12,3%
+Q	RUSSIAN	%,.2f	f:1234613311	1 234 567,88
+Q	RUSSIAN	%s: %,d	s:a|i:98765	a: 98 765
+Y	RUSSIAN	3fe0000000000000	0,5
+Y	RUSSIAN	c0934a456d5cfaad	-1234,57
+Y	RUSSIAN	4028b0a3d70a3d71	12,35
+Y	RUSSIAN	4059000000000000	100
+Y	RUSSIAN	bf70624dd2f1a9fc	-0
+Y	RUSSIAN	4132d687e4189375	1234567,89
+Y	RUSSIAN	3fc0000000000000	0,12
+C	RUSSIAN	520380666	-1562104694	-1774660694	-1774660694	3070
+X	RUSSIAN	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	RUSSIAN	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	RUSSIAN	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	RUSSIAN	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	RUSSIAN	straße	STRASSE	straße	Straße	Straße
+X	RUSSIAN	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	RUSSIAN	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	RUSSIAN	ﬁn	FIN	ﬁn	FIn	FIn
+X	RUSSIAN	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	RUSSIAN	ŉ	ʼN	ŉ	ʼN	ʼN
+X	RUSSIAN	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	SPANISH	es
+N	SPANISH	46	44	45	48
+B	SPANISH	1	1609
+B	SPANISH	2	2075
+B	SPANISH	3	178
+B	SPANISH	4	243
+B	SPANISH	5	235
+B	SPANISH	6	67
+B	SPANISH	7	148
+B	SPANISH	8	49
+B	SPANISH	9	392
+H	SPANISH	1	439190115	26
+H	SPANISH	2	1485669141	35
+H	SPANISH	3	1412105493	0
+H	SPANISH	4	-110340965	5
+H	SPANISH	5	1464983367	0
+H	SPANISH	6	1593868497	0
+H	SPANISH	7	-5032668	5
+H	SPANISH	8	924231342	0
+H	SPANISH	9	1684888879	12
+E	SPANISH	actors.mobs.rat.name	rata marsupial
+E	SPANISH	scenes.titlescene.play	Jugar
+E	SPANISH	windows.wndsettings$langstab.title	Opciones de idioma
+E	SPANISH	items.weapon.melee.wornshortsword.name	espada corta desgastada
+E	SPANISH	ui.toolbar.examine_prompt	Presiona de nuevo para buscar\nPresiona una casilla para examinar
+E	SPANISH	journal.document.adventurers_guide.title	Tomo de la Maestría de Mazmorras
+Q	SPANISH	%,d	i:1234567	1.234.567
+Q	SPANISH	%,d	i:-1234567	-1.234.567
+Q	SPANISH	%.2f	f:1150963712	1234,50
+Q	SPANISH	%.1f	f:-1090519040	-0,5
+Q	SPANISH	%d	i:-42	-42
+Q	SPANISH	%5.1f%%	f:1094975488	 12,3%
+Q	SPANISH	%,.2f	f:1234613311	1.234.567,88
+Q	SPANISH	%s: %,d	s:a|i:98765	a: 98.765
+Y	SPANISH	3fe0000000000000	0,5
+Y	SPANISH	c0934a456d5cfaad	-1234,57
+Y	SPANISH	4028b0a3d70a3d71	12,35
+Y	SPANISH	4059000000000000	100
+Y	SPANISH	bf70624dd2f1a9fc	-0
+Y	SPANISH	4132d687e4189375	1234567,89
+Y	SPANISH	3fc0000000000000	0,12
+C	SPANISH	1779690434	-18349950	-207387678	-207387678	3029
+X	SPANISH	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	SPANISH	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	SPANISH	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	SPANISH	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	SPANISH	straße	STRASSE	straße	Straße	Straße
+X	SPANISH	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	SPANISH	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	SPANISH	ﬁn	FIN	ﬁn	FIn	FIn
+X	SPANISH	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	SPANISH	ŉ	ʼN	ŉ	ʼN	ʼN
+X	SPANISH	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	PORTUGUESE	pt
+N	PORTUGUESE	46	44	45	48
+B	PORTUGUESE	1	1609
+B	PORTUGUESE	2	2075
+B	PORTUGUESE	3	178
+B	PORTUGUESE	4	243
+B	PORTUGUESE	5	235
+B	PORTUGUESE	6	67
+B	PORTUGUESE	7	148
+B	PORTUGUESE	8	49
+B	PORTUGUESE	9	392
+H	PORTUGUESE	1	-439763312	18
+H	PORTUGUESE	2	-574636835	11
+H	PORTUGUESE	3	-732122130	0
+H	PORTUGUESE	4	71882372	2
+H	PORTUGUESE	5	-1384354686	2
+H	PORTUGUESE	6	2060227819	0
+H	PORTUGUESE	7	-471656573	5
+H	PORTUGUESE	8	1930044555	1
+H	PORTUGUESE	9	-1968882683	12
+E	PORTUGUESE	actors.mobs.rat.name	rato marsupial
+E	PORTUGUESE	scenes.titlescene.play	Jogar
+E	PORTUGUESE	windows.wndsettings$langstab.title	Configurações de Idioma
+E	PORTUGUESE	items.weapon.melee.wornshortsword.name	espada curta desgastada
+E	PORTUGUESE	ui.toolbar.examine_prompt	Pressione novamente para procurar\nPressione em algo para examinar
+E	PORTUGUESE	journal.document.adventurers_guide.title	Tomo da Maestria de Masmorras
+Q	PORTUGUESE	%,d	i:1234567	1.234.567
+Q	PORTUGUESE	%,d	i:-1234567	-1.234.567
+Q	PORTUGUESE	%.2f	f:1150963712	1234,50
+Q	PORTUGUESE	%.1f	f:-1090519040	-0,5
+Q	PORTUGUESE	%d	i:-42	-42
+Q	PORTUGUESE	%5.1f%%	f:1094975488	 12,3%
+Q	PORTUGUESE	%,.2f	f:1234613311	1.234.567,88
+Q	PORTUGUESE	%s: %,d	s:a|i:98765	a: 98.765
+Y	PORTUGUESE	3fe0000000000000	0,5
+Y	PORTUGUESE	c0934a456d5cfaad	-1234,57
+Y	PORTUGUESE	4028b0a3d70a3d71	12,35
+Y	PORTUGUESE	4059000000000000	100
+Y	PORTUGUESE	bf70624dd2f1a9fc	-0
+Y	PORTUGUESE	4132d687e4189375	1234567,89
+Y	PORTUGUESE	3fc0000000000000	0,12
+C	PORTUGUESE	1195173103	1403744879	-1078305713	-1078305713	3038
+X	PORTUGUESE	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	PORTUGUESE	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	PORTUGUESE	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	PORTUGUESE	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	PORTUGUESE	straße	STRASSE	straße	Straße	Straße
+X	PORTUGUESE	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	PORTUGUESE	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	PORTUGUESE	ﬁn	FIN	ﬁn	FIn	FIn
+X	PORTUGUESE	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	PORTUGUESE	ŉ	ʼN	ŉ	ʼN	ʼN
+X	PORTUGUESE	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	FRENCH	fr
+N	FRENCH	8239	44	45	48
+B	FRENCH	1	1609
+B	FRENCH	2	2075
+B	FRENCH	3	178
+B	FRENCH	4	243
+B	FRENCH	5	235
+B	FRENCH	6	67
+B	FRENCH	7	148
+B	FRENCH	8	49
+B	FRENCH	9	392
+H	FRENCH	1	1411528915	28
+H	FRENCH	2	1417938954	12
+H	FRENCH	3	-2079678951	4
+H	FRENCH	4	1786143503	3
+H	FRENCH	5	-945358226	0
+H	FRENCH	6	1013774511	1
+H	FRENCH	7	-690102084	3
+H	FRENCH	8	-1809811993	0
+H	FRENCH	9	-275153463	17
+E	FRENCH	actors.mobs.rat.name	rat marsupial
+E	FRENCH	scenes.titlescene.play	Jouer
+E	FRENCH	windows.wndsettings$langstab.title	Paramètres de langage
+E	FRENCH	items.weapon.melee.wornshortsword.name	épée courte usée
+E	FRENCH	ui.toolbar.examine_prompt	Appuyer à nouveau pour chercher\nSélectionner une case à examiner
+E	FRENCH	journal.document.adventurers_guide.title	Livre de maîtrise du donjon
+Q	FRENCH	%,d	i:1234567	1 234 567
+Q	FRENCH	%,d	i:-1234567	-1 234 567
+Q	FRENCH	%.2f	f:1150963712	1234,50
+Q	FRENCH	%.1f	f:-1090519040	-0,5
+Q	FRENCH	%d	i:-42	-42
+Q	FRENCH	%5.1f%%	f:1094975488	 12,3%
+Q	FRENCH	%,.2f	f:1234613311	1 234 567,88
+Q	FRENCH	%s: %,d	s:a|i:98765	a: 98 765
+Y	FRENCH	3fe0000000000000	0,5
+Y	FRENCH	c0934a456d5cfaad	-1234,57
+Y	FRENCH	4028b0a3d70a3d71	12,35
+Y	FRENCH	4059000000000000	100
+Y	FRENCH	bf70624dd2f1a9fc	-0
+Y	FRENCH	4132d687e4189375	1234567,89
+Y	FRENCH	3fc0000000000000	0,12
+C	FRENCH	446983712	1000221862	1541162882	1541162882	3010
+X	FRENCH	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	FRENCH	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	FRENCH	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	FRENCH	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	FRENCH	straße	STRASSE	straße	Straße	Straße
+X	FRENCH	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	FRENCH	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	FRENCH	ﬁn	FIN	ﬁn	FIn	FIn
+X	FRENCH	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	FRENCH	ŉ	ʼN	ŉ	ʼN	ʼN
+X	FRENCH	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	GERMAN	de
+N	GERMAN	46	44	45	48
+B	GERMAN	1	1609
+B	GERMAN	2	2075
+B	GERMAN	3	178
+B	GERMAN	4	243
+B	GERMAN	5	235
+B	GERMAN	6	67
+B	GERMAN	7	148
+B	GERMAN	8	49
+B	GERMAN	9	376
+H	GERMAN	1	1391217043	17
+H	GERMAN	2	-604027600	25
+H	GERMAN	3	-395335535	1
+H	GERMAN	4	-392509447	6
+H	GERMAN	5	667463868	1
+H	GERMAN	6	334789469	0
+H	GERMAN	7	-984614220	4
+H	GERMAN	8	-1127883290	0
+H	GERMAN	9	1083536120	19
+E	GERMAN	actors.mobs.rat.name	Beutelratte
+E	GERMAN	scenes.titlescene.play	Spielen
+E	GERMAN	windows.wndsettings$langstab.title	Spracheinstellungen
+E	GERMAN	items.weapon.melee.wornshortsword.name	abgenutztes Kurzschwert
+E	GERMAN	ui.toolbar.examine_prompt	Drücke erneut, um dich umzuschauen\nDrücke auf ein Feld zum Untersuchen
+E	GERMAN	journal.document.adventurers_guide.title	Abenteurer-Handbuch
+Q	GERMAN	%,d	i:1234567	1.234.567
+Q	GERMAN	%,d	i:-1234567	-1.234.567
+Q	GERMAN	%.2f	f:1150963712	1234,50
+Q	GERMAN	%.1f	f:-1090519040	-0,5
+Q	GERMAN	%d	i:-42	-42
+Q	GERMAN	%5.1f%%	f:1094975488	 12,3%
+Q	GERMAN	%,.2f	f:1234613311	1.234.567,88
+Q	GERMAN	%s: %,d	s:a|i:98765	a: 98.765
+Y	GERMAN	3fe0000000000000	0,5
+Y	GERMAN	c0934a456d5cfaad	-1234,57
+Y	GERMAN	4028b0a3d70a3d71	12,35
+Y	GERMAN	4059000000000000	100
+Y	GERMAN	bf70624dd2f1a9fc	-0
+Y	GERMAN	4132d687e4189375	1234567,89
+Y	GERMAN	3fc0000000000000	0,12
+C	GERMAN	-1749290693	-512225322	-1109253514	-1109253514	2938
+X	GERMAN	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	GERMAN	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	GERMAN	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	GERMAN	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	GERMAN	straße	STRASSE	straße	Straße	Straße
+X	GERMAN	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	GERMAN	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	GERMAN	ﬁn	FIN	ﬁn	FIn	FIn
+X	GERMAN	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	GERMAN	ŉ	ʼN	ŉ	ʼN	ʼN
+X	GERMAN	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	CHI_TRAD	zh-hant
+N	CHI_TRAD	44	46	45	48
+B	CHI_TRAD	1	1609
+B	CHI_TRAD	2	2075
+B	CHI_TRAD	3	178
+B	CHI_TRAD	4	243
+B	CHI_TRAD	5	235
+B	CHI_TRAD	6	67
+B	CHI_TRAD	7	148
+B	CHI_TRAD	8	49
+B	CHI_TRAD	9	392
+H	CHI_TRAD	1	-1765306435	9
+H	CHI_TRAD	2	81656347	2
+H	CHI_TRAD	3	369532842	0
+H	CHI_TRAD	4	-201330398	1
+H	CHI_TRAD	5	-1513204649	0
+H	CHI_TRAD	6	-890594021	0
+H	CHI_TRAD	7	-1267008733	0
+H	CHI_TRAD	8	-1285163035	0
+H	CHI_TRAD	9	-1363318313	0
+E	CHI_TRAD	actors.mobs.rat.name	老鼠
+E	CHI_TRAD	scenes.titlescene.play	開始
+E	CHI_TRAD	windows.wndsettings$langstab.title	語言設置
+E	CHI_TRAD	items.weapon.melee.wornshortsword.name	破損的短劍
+E	CHI_TRAD	ui.toolbar.examine_prompt	再點擊一次來搜尋周圍\n點選地格以獲得其資訊
+E	CHI_TRAD	journal.document.adventurers_guide.title	地城探索指南
+Q	CHI_TRAD	%,d	i:1234567	1,234,567
+Q	CHI_TRAD	%,d	i:-1234567	-1,234,567
+Q	CHI_TRAD	%.2f	f:1150963712	1234.50
+Q	CHI_TRAD	%.1f	f:-1090519040	-0.5
+Q	CHI_TRAD	%d	i:-42	-42
+Q	CHI_TRAD	%5.1f%%	f:1094975488	 12.3%
+Q	CHI_TRAD	%,.2f	f:1234613311	1,234,567.88
+Q	CHI_TRAD	%s: %,d	s:a|i:98765	a: 98,765
+Y	CHI_TRAD	3fe0000000000000	0.5
+Y	CHI_TRAD	c0934a456d5cfaad	-1234.57
+Y	CHI_TRAD	4028b0a3d70a3d71	12.35
+Y	CHI_TRAD	4059000000000000	100
+Y	CHI_TRAD	bf70624dd2f1a9fc	-0
+Y	CHI_TRAD	4132d687e4189375	1234567.89
+Y	CHI_TRAD	3fc0000000000000	0.12
+C	CHI_TRAD	500088026	776557914	1371774394	1371774394	4124
+X	CHI_TRAD	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	CHI_TRAD	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	CHI_TRAD	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	CHI_TRAD	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	CHI_TRAD	straße	STRASSE	straße	Straße	Straße
+X	CHI_TRAD	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	CHI_TRAD	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	CHI_TRAD	ﬁn	FIN	ﬁn	FIn	FIn
+X	CHI_TRAD	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	CHI_TRAD	ŉ	ʼN	ŉ	ʼN	ʼN
+X	CHI_TRAD	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	JAPANESE	ja
+N	JAPANESE	44	46	45	48
+B	JAPANESE	1	1609
+B	JAPANESE	2	2075
+B	JAPANESE	3	178
+B	JAPANESE	4	243
+B	JAPANESE	5	235
+B	JAPANESE	6	67
+B	JAPANESE	7	148
+B	JAPANESE	8	49
+B	JAPANESE	9	392
+H	JAPANESE	1	-1110331103	6
+H	JAPANESE	2	422109184	2
+H	JAPANESE	3	360123951	0
+H	JAPANESE	4	1667842817	1
+H	JAPANESE	5	-1798377225	0
+H	JAPANESE	6	2043930650	0
+H	JAPANESE	7	1554871450	0
+H	JAPANESE	8	808055739	0
+H	JAPANESE	9	1769479249	0
+E	JAPANESE	actors.mobs.rat.name	袋鼠
+E	JAPANESE	scenes.titlescene.play	プレイ
+E	JAPANESE	windows.wndsettings$langstab.title	言語設定
+E	JAPANESE	items.weapon.melee.wornshortsword.name	古びた短剣
+E	JAPANESE	ui.toolbar.examine_prompt	探索：再度タップ\n調査：対象マスをタップ
+E	JAPANESE	journal.document.adventurers_guide.title	ダンジョン勝利の大著
+Q	JAPANESE	%,d	i:1234567	1,234,567
+Q	JAPANESE	%,d	i:-1234567	-1,234,567
+Q	JAPANESE	%.2f	f:1150963712	1234.50
+Q	JAPANESE	%.1f	f:-1090519040	-0.5
+Q	JAPANESE	%d	i:-42	-42
+Q	JAPANESE	%5.1f%%	f:1094975488	 12.3%
+Q	JAPANESE	%,.2f	f:1234613311	1,234,567.88
+Q	JAPANESE	%s: %,d	s:a|i:98765	a: 98,765
+Y	JAPANESE	3fe0000000000000	0.5
+Y	JAPANESE	c0934a456d5cfaad	-1234.57
+Y	JAPANESE	4028b0a3d70a3d71	12.35
+Y	JAPANESE	4059000000000000	100
+Y	JAPANESE	bf70624dd2f1a9fc	-0
+Y	JAPANESE	4132d687e4189375	1234567.89
+Y	JAPANESE	3fc0000000000000	0.12
+C	JAPANESE	662381864	-1136695768	-998165656	-998165656	3878
+X	JAPANESE	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	JAPANESE	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	JAPANESE	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	JAPANESE	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	JAPANESE	straße	STRASSE	straße	Straße	Straße
+X	JAPANESE	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	JAPANESE	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	JAPANESE	ﬁn	FIN	ﬁn	FIn	FIn
+X	JAPANESE	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	JAPANESE	ŉ	ʼN	ŉ	ʼN	ʼN
+X	JAPANESE	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	POLISH	pl
+N	POLISH	160	44	45	48
+B	POLISH	1	1609
+B	POLISH	2	2075
+B	POLISH	3	178
+B	POLISH	4	243
+B	POLISH	5	235
+B	POLISH	6	67
+B	POLISH	7	148
+B	POLISH	8	49
+B	POLISH	9	376
+H	POLISH	1	235739503	18
+H	POLISH	2	898222558	25
+H	POLISH	3	-1397316328	0
+H	POLISH	4	649459324	5
+H	POLISH	5	1851545112	1
+H	POLISH	6	-346978052	0
+H	POLISH	7	-1613973187	1
+H	POLISH	8	988741102	0
+H	POLISH	9	1997426243	17
+E	POLISH	actors.mobs.rat.name	wielki szczur
+E	POLISH	scenes.titlescene.play	Graj
+E	POLISH	windows.wndsettings$langstab.title	Ustawienia Języka
+E	POLISH	items.weapon.melee.wornshortsword.name	wysłużony miecz krótki
+E	POLISH	ui.toolbar.examine_prompt	Naciśnij ponownie, by szukać\nNaciśnij pole, by się mu przyjrzeć
+E	POLISH	journal.document.adventurers_guide.title	Księga "Jak przezwyciężyć lochy"
+Q	POLISH	%,d	i:1234567	1 234 567
+Q	POLISH	%,d	i:-1234567	-1 234 567
+Q	POLISH	%.2f	f:1150963712	1234,50
+Q	POLISH	%.1f	f:-1090519040	-0,5
+Q	POLISH	%d	i:-42	-42
+Q	POLISH	%5.1f%%	f:1094975488	 12,3%
+Q	POLISH	%,.2f	f:1234613311	1 234 567,88
+Q	POLISH	%s: %,d	s:a|i:98765	a: 98 765
+Y	POLISH	3fe0000000000000	0,5
+Y	POLISH	c0934a456d5cfaad	-1234,57
+Y	POLISH	4028b0a3d70a3d71	12,35
+Y	POLISH	4059000000000000	100
+Y	POLISH	bf70624dd2f1a9fc	-0
+Y	POLISH	4132d687e4189375	1234567,89
+Y	POLISH	3fc0000000000000	0,12
+C	POLISH	-506875647	896990136	1985587771	1985587771	3096
+X	POLISH	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	POLISH	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	POLISH	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	POLISH	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	POLISH	straße	STRASSE	straße	Straße	Straße
+X	POLISH	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	POLISH	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	POLISH	ﬁn	FIN	ﬁn	FIn	FIn
+X	POLISH	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	POLISH	ŉ	ʼN	ŉ	ʼN	ʼN
+X	POLISH	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	ITALIAN	it
+N	ITALIAN	46	44	45	48
+B	ITALIAN	1	1609
+B	ITALIAN	2	2075
+B	ITALIAN	3	178
+B	ITALIAN	4	243
+B	ITALIAN	5	235
+B	ITALIAN	6	67
+B	ITALIAN	7	148
+B	ITALIAN	8	49
+B	ITALIAN	9	392
+H	ITALIAN	1	-367798635	25
+H	ITALIAN	2	13335262	18
+H	ITALIAN	3	1458524042	1
+H	ITALIAN	4	1948983223	1
+H	ITALIAN	5	-435514429	0
+H	ITALIAN	6	-1066137418	0
+H	ITALIAN	7	-1411329861	2
+H	ITALIAN	8	1629513842	0
+H	ITALIAN	9	884064614	6
+E	ITALIAN	actors.mobs.rat.name	ratto marsupiale
+E	ITALIAN	scenes.titlescene.play	Gioca
+E	ITALIAN	windows.wndsettings$langstab.title	Impostazioni Lingua
+E	ITALIAN	items.weapon.melee.wornshortsword.name	spada corta logora
+E	ITALIAN	ui.toolbar.examine_prompt	Premi di nuovo per ricercare\nTocca una casella da esaminare
+E	ITALIAN	journal.document.adventurers_guide.title	Il Tomo sulla Padronanza del Dungeon
+Q	ITALIAN	%,d	i:1234567	1.234.567
+Q	ITALIAN	%,d	i:-1234567	-1.234.567
+Q	ITALIAN	%.2f	f:1150963712	1234,50
+Q	ITALIAN	%.1f	f:-1090519040	-0,5
+Q	ITALIAN	%d	i:-42	-42
+Q	ITALIAN	%5.1f%%	f:1094975488	 12,3%
+Q	ITALIAN	%,.2f	f:1234613311	1.234.567,88
+Q	ITALIAN	%s: %,d	s:a|i:98765	a: 98.765
+Y	ITALIAN	3fe0000000000000	0,5
+Y	ITALIAN	c0934a456d5cfaad	-1234,57
+Y	ITALIAN	4028b0a3d70a3d71	12,35
+Y	ITALIAN	4059000000000000	100
+Y	ITALIAN	bf70624dd2f1a9fc	-0
+Y	ITALIAN	4132d687e4189375	1234567,89
+Y	ITALIAN	3fc0000000000000	0,12
+C	ITALIAN	-843828722	-1627541618	1982174222	1982174222	3038
+X	ITALIAN	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	ITALIAN	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	ITALIAN	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	ITALIAN	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	ITALIAN	straße	STRASSE	straße	Straße	Straße
+X	ITALIAN	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	ITALIAN	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	ITALIAN	ﬁn	FIN	ﬁn	FIn	FIn
+X	ITALIAN	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	ITALIAN	ŉ	ʼN	ŉ	ʼN	ʼN
+X	ITALIAN	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	TURKISH	tr
+N	TURKISH	46	44	45	48
+B	TURKISH	1	1609
+B	TURKISH	2	2075
+B	TURKISH	3	178
+B	TURKISH	4	243
+B	TURKISH	5	235
+B	TURKISH	6	67
+B	TURKISH	7	148
+B	TURKISH	8	49
+B	TURKISH	9	392
+H	TURKISH	1	1572635009	22
+H	TURKISH	2	-1851178295	11
+H	TURKISH	3	359263953	0
+H	TURKISH	4	-1358023843	4
+H	TURKISH	5	-1418838677	0
+H	TURKISH	6	426871250	0
+H	TURKISH	7	-2018899478	0
+H	TURKISH	8	-520028453	0
+H	TURKISH	9	-2111584441	1
+E	TURKISH	actors.mobs.rat.name	keseli sıçan
+E	TURKISH	scenes.titlescene.play	Oyna
+E	TURKISH	windows.wndsettings$langstab.title	Dil Ayarları
+E	TURKISH	items.weapon.melee.wornshortsword.name	yıpranmış kısa kılıç
+E	TURKISH	ui.toolbar.examine_prompt	Aramak için tekrar bas\nİncelemek için bir kareye tıkla
+E	TURKISH	journal.document.adventurers_guide.title	Zindan Ustalığı Kitabı
+Q	TURKISH	%,d	i:1234567	1.234.567
+Q	TURKISH	%,d	i:-1234567	-1.234.567
+Q	TURKISH	%.2f	f:1150963712	1234,50
+Q	TURKISH	%.1f	f:-1090519040	-0,5
+Q	TURKISH	%d	i:-42	-42
+Q	TURKISH	%5.1f%%	f:1094975488	 12,3%
+Q	TURKISH	%,.2f	f:1234613311	1.234.567,88
+Q	TURKISH	%s: %,d	s:a|i:98765	a: 98.765
+Y	TURKISH	3fe0000000000000	0,5
+Y	TURKISH	c0934a456d5cfaad	-1234,57
+Y	TURKISH	4028b0a3d70a3d71	12,35
+Y	TURKISH	4059000000000000	100
+Y	TURKISH	bf70624dd2f1a9fc	-0
+Y	TURKISH	4132d687e4189375	1234567,89
+Y	TURKISH	3fc0000000000000	0,12
+C	TURKISH	-520007625	-1270437749	-1712418415	-1712418415	3147
+X	TURKISH	istanbul ılık	İSTANBUL ILIK	istanbul ılık	İstanbul ılık	İstanbul ılık
+X	TURKISH	İSTANBUL IŞIK	İSTANBUL IŞIK	istanbul ışık	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	TURKISH	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	TURKISH	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	TURKISH	straße	STRASSE	straße	Straße	Straße
+X	TURKISH	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	TURKISH	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	TURKISH	ﬁn	FIN	ﬁn	FIn	FIn
+X	TURKISH	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	TURKISH	ŉ	ʼN	ŉ	ʼN	ʼN
+X	TURKISH	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	VIETNAMESE	vi
+N	VIETNAMESE	46	44	45	48
+B	VIETNAMESE	1	1609
+B	VIETNAMESE	2	2075
+B	VIETNAMESE	3	178
+B	VIETNAMESE	4	243
+B	VIETNAMESE	5	235
+B	VIETNAMESE	6	67
+B	VIETNAMESE	7	148
+B	VIETNAMESE	8	49
+B	VIETNAMESE	9	392
+H	VIETNAMESE	1	-1687977498	20
+H	VIETNAMESE	2	-41428174	11
+H	VIETNAMESE	3	-729846200	0
+H	VIETNAMESE	4	2057192802	1
+H	VIETNAMESE	5	-1076946555	1
+H	VIETNAMESE	6	-1864432366	0
+H	VIETNAMESE	7	-373331799	0
+H	VIETNAMESE	8	1115885710	0
+H	VIETNAMESE	9	1775793584	1
+E	VIETNAMESE	actors.mobs.rat.name	chuột có túi
+E	VIETNAMESE	scenes.titlescene.play	Chơi
+E	VIETNAMESE	windows.wndsettings$langstab.title	Cài đặt ngôn ngữ
+E	VIETNAMESE	items.weapon.melee.wornshortsword.name	kiếm ngắn cùn
+E	VIETNAMESE	ui.toolbar.examine_prompt	Nhấn thêm lần nữa để tìm kiếm\nNhấn vào một ô để xem xét
+E	VIETNAMESE	journal.document.adventurers_guide.title	Sách thành thạo hầm ngục
+Q	VIETNAMESE	%,d	i:1234567	1.234.567
+Q	VIETNAMESE	%,d	i:-1234567	-1.234.567
+Q	VIETNAMESE	%.2f	f:1150963712	1234,50
+Q	VIETNAMESE	%.1f	f:-1090519040	-0,5
+Q	VIETNAMESE	%d	i:-42	-42
+Q	VIETNAMESE	%5.1f%%	f:1094975488	 12,3%
+Q	VIETNAMESE	%,.2f	f:1234613311	1.234.567,88
+Q	VIETNAMESE	%s: %,d	s:a|i:98765	a: 98.765
+Y	VIETNAMESE	3fe0000000000000	0,5
+Y	VIETNAMESE	c0934a456d5cfaad	-1234,57
+Y	VIETNAMESE	4028b0a3d70a3d71	12,35
+Y	VIETNAMESE	4059000000000000	100
+Y	VIETNAMESE	bf70624dd2f1a9fc	-0
+Y	VIETNAMESE	4132d687e4189375	1234567,89
+Y	VIETNAMESE	3fc0000000000000	0,12
+C	VIETNAMESE	1103594963	-1697591423	1249700484	1249700484	2998
+X	VIETNAMESE	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	VIETNAMESE	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	VIETNAMESE	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	VIETNAMESE	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	VIETNAMESE	straße	STRASSE	straße	Straße	Straße
+X	VIETNAMESE	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	VIETNAMESE	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	VIETNAMESE	ﬁn	FIN	ﬁn	FIn	FIn
+X	VIETNAMESE	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	VIETNAMESE	ŉ	ʼN	ŉ	ʼN	ʼN
+X	VIETNAMESE	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	UKRANIAN	uk
+N	UKRANIAN	160	44	45	48
+B	UKRANIAN	1	1609
+B	UKRANIAN	2	2075
+B	UKRANIAN	3	178
+B	UKRANIAN	4	243
+B	UKRANIAN	5	235
+B	UKRANIAN	6	67
+B	UKRANIAN	7	148
+B	UKRANIAN	8	49
+B	UKRANIAN	9	376
+H	UKRANIAN	1	-1986059954	11
+H	UKRANIAN	2	-962346715	23
+H	UKRANIAN	3	1490478389	0
+H	UKRANIAN	4	-1745014805	5
+H	UKRANIAN	5	706793387	0
+H	UKRANIAN	6	-1969609843	0
+H	UKRANIAN	7	-2075113740	0
+H	UKRANIAN	8	-2023851278	0
+H	UKRANIAN	9	-2028029178	16
+E	UKRANIAN	actors.mobs.rat.name	Сумчастий щур
+E	UKRANIAN	scenes.titlescene.play	Грати
+E	UKRANIAN	windows.wndsettings$langstab.title	Мова
+E	UKRANIAN	items.weapon.melee.wornshortsword.name	зношений короткий меч
+E	UKRANIAN	ui.toolbar.examine_prompt	Натисніть ще раз для пошуку\nНатисніть на щось для аналізу.
+E	UKRANIAN	journal.document.adventurers_guide.title	Книга підземного майстра
+Q	UKRANIAN	%,d	i:1234567	1 234 567
+Q	UKRANIAN	%,d	i:-1234567	-1 234 567
+Q	UKRANIAN	%.2f	f:1150963712	1234,50
+Q	UKRANIAN	%.1f	f:-1090519040	-0,5
+Q	UKRANIAN	%d	i:-42	-42
+Q	UKRANIAN	%5.1f%%	f:1094975488	 12,3%
+Q	UKRANIAN	%,.2f	f:1234613311	1 234 567,88
+Q	UKRANIAN	%s: %,d	s:a|i:98765	a: 98 765
+Y	UKRANIAN	3fe0000000000000	0,5
+Y	UKRANIAN	c0934a456d5cfaad	-1234,57
+Y	UKRANIAN	4028b0a3d70a3d71	12,35
+Y	UKRANIAN	4059000000000000	100
+Y	UKRANIAN	bf70624dd2f1a9fc	-0
+Y	UKRANIAN	4132d687e4189375	1234567,89
+Y	UKRANIAN	3fc0000000000000	0,12
+C	UKRANIAN	1596761973	-1331080972	1982056309	1982056309	3092
+X	UKRANIAN	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	UKRANIAN	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	UKRANIAN	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	UKRANIAN	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	UKRANIAN	straße	STRASSE	straße	Straße	Straße
+X	UKRANIAN	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	UKRANIAN	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	UKRANIAN	ﬁn	FIN	ﬁn	FIn	FIn
+X	UKRANIAN	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	UKRANIAN	ŉ	ʼN	ŉ	ʼN	ʼN
+X	UKRANIAN	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	INDONESIAN	id
+N	INDONESIAN	46	44	45	48
+B	INDONESIAN	1	1609
+B	INDONESIAN	2	2075
+B	INDONESIAN	3	178
+B	INDONESIAN	4	243
+B	INDONESIAN	5	235
+B	INDONESIAN	6	67
+B	INDONESIAN	7	148
+B	INDONESIAN	8	49
+B	INDONESIAN	9	392
+H	INDONESIAN	1	-1635486607	23
+H	INDONESIAN	2	-1258253005	20
+H	INDONESIAN	3	-510639116	1
+H	INDONESIAN	4	-846235752	1
+H	INDONESIAN	5	2045502152	0
+H	INDONESIAN	6	-676873133	2
+H	INDONESIAN	7	1265033055	3
+H	INDONESIAN	8	1860048639	1
+H	INDONESIAN	9	-1650126557	6
+E	INDONESIAN	actors.mobs.rat.name	tikus marsupial
+E	INDONESIAN	scenes.titlescene.play	Main
+E	INDONESIAN	windows.wndsettings$langstab.title	Pengaturan Bahasa
+E	INDONESIAN	items.weapon.melee.wornshortsword.name	pedang pendek usang
+E	INDONESIAN	ui.toolbar.examine_prompt	Tekan lagi untuk mencari\nTekan sebuah petak untuk memeriksa
+E	INDONESIAN	journal.document.adventurers_guide.title	Kitab Penguasaan Terungku
+Q	INDONESIAN	%,d	i:1234567	1.234.567
+Q	INDONESIAN	%,d	i:-1234567	-1.234.567
+Q	INDONESIAN	%.2f	f:1150963712	1234,50
+Q	INDONESIAN	%.1f	f:-1090519040	-0,5
+Q	INDONESIAN	%d	i:-42	-42
+Q	INDONESIAN	%5.1f%%	f:1094975488	 12,3%
+Q	INDONESIAN	%,.2f	f:1234613311	1.234.567,88
+Q	INDONESIAN	%s: %,d	s:a|i:98765	a: 98.765
+Y	INDONESIAN	3fe0000000000000	0,5
+Y	INDONESIAN	c0934a456d5cfaad	-1234,57
+Y	INDONESIAN	4028b0a3d70a3d71	12,35
+Y	INDONESIAN	4059000000000000	100
+Y	INDONESIAN	bf70624dd2f1a9fc	-0
+Y	INDONESIAN	4132d687e4189375	1234567,89
+Y	INDONESIAN	3fc0000000000000	0,12
+C	INDONESIAN	1016998730	1182735082	1257267658	1257267658	3063
+X	INDONESIAN	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	INDONESIAN	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	INDONESIAN	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	INDONESIAN	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	INDONESIAN	straße	STRASSE	straße	Straße	Straße
+X	INDONESIAN	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	INDONESIAN	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	INDONESIAN	ﬁn	FIN	ﬁn	FIn	FIn
+X	INDONESIAN	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	INDONESIAN	ŉ	ʼN	ŉ	ʼN	ʼN
+X	INDONESIAN	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	CZECH	cs
+N	CZECH	160	44	45	48
+B	CZECH	1	1609
+B	CZECH	2	2075
+B	CZECH	3	178
+B	CZECH	4	243
+B	CZECH	5	235
+B	CZECH	6	67
+B	CZECH	7	148
+B	CZECH	8	49
+B	CZECH	9	392
+H	CZECH	1	1022613114	12
+H	CZECH	2	321698872	2
+H	CZECH	3	-1974807187	0
+H	CZECH	4	-603072492	1
+H	CZECH	5	-746186292	0
+H	CZECH	6	354844748	0
+H	CZECH	7	1473213910	1
+H	CZECH	8	-1752894951	0
+H	CZECH	9	2139674838	2
+E	CZECH	actors.mobs.rat.name	Krysa
+E	CZECH	scenes.titlescene.play	Hra
+E	CZECH	windows.wndsettings$langstab.title	Nastavení jazyka
+E	CZECH	items.weapon.melee.wornshortsword.name	Opotřebený meč
+E	CZECH	ui.toolbar.examine_prompt	Stiskni znovu pro hledání\nVyber místo pro prozkoumání
+E	CZECH	journal.document.adventurers_guide.title	Kniha Mistrů Podzemí
+Q	CZECH	%,d	i:1234567	1 234 567
+Q	CZECH	%,d	i:-1234567	-1 234 567
+Q	CZECH	%.2f	f:1150963712	1234,50
+Q	CZECH	%.1f	f:-1090519040	-0,5
+Q	CZECH	%d	i:-42	-42
+Q	CZECH	%5.1f%%	f:1094975488	 12,3%
+Q	CZECH	%,.2f	f:1234613311	1 234 567,88
+Q	CZECH	%s: %,d	s:a|i:98765	a: 98 765
+Y	CZECH	3fe0000000000000	0,5
+Y	CZECH	c0934a456d5cfaad	-1234,57
+Y	CZECH	4028b0a3d70a3d71	12,35
+Y	CZECH	4059000000000000	100
+Y	CZECH	bf70624dd2f1a9fc	-0
+Y	CZECH	4132d687e4189375	1234567,89
+Y	CZECH	3fc0000000000000	0,12
+C	CZECH	1986766879	305916608	-11610595	-11610595	3179
+X	CZECH	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	CZECH	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	CZECH	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	CZECH	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	CZECH	straße	STRASSE	straße	Straße	Straße
+X	CZECH	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	CZECH	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	CZECH	ﬁn	FIN	ﬁn	FIn	FIn
+X	CZECH	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	CZECH	ŉ	ʼN	ŉ	ʼN	ʼN
+X	CZECH	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	ARABIC	en
+N	ARABIC	44	46	45	48
+B	ARABIC	1	1609
+B	ARABIC	2	2075
+B	ARABIC	3	178
+B	ARABIC	4	243
+B	ARABIC	5	235
+B	ARABIC	6	67
+B	ARABIC	7	148
+B	ARABIC	8	49
+B	ARABIC	9	392
+H	ARABIC	1	-193710824	8
+H	ARABIC	2	-537556890	3
+H	ARABIC	3	-1218314557	0
+H	ARABIC	4	-141286856	1
+H	ARABIC	5	763428401	0
+H	ARABIC	6	-1363987860	0
+H	ARABIC	7	-954119720	0
+H	ARABIC	8	-781334881	0
+H	ARABIC	9	806733878	0
+E	ARABIC	actors.mobs.rat.name	جرذ كيسي
+E	ARABIC	scenes.titlescene.play	لعب
+E	ARABIC	windows.wndsettings$langstab.title	اعدادات اللغه
+E	ARABIC	items.weapon.melee.wornshortsword.name	سيف قصير متهالك
+E	ARABIC	ui.toolbar.examine_prompt	اضغط مجددًا للبحث\nاضغط على مربع لفحصه
+E	ARABIC	journal.document.adventurers_guide.title	مجلّد إتقان الدهليز
+Q	ARABIC	%,d	i:1234567	1,234,567
+Q	ARABIC	%,d	i:-1234567	-1,234,567
+Q	ARABIC	%.2f	f:1150963712	1234.50
+Q	ARABIC	%.1f	f:-1090519040	-0.5
+Q	ARABIC	%d	i:-42	-42
+Q	ARABIC	%5.1f%%	f:1094975488	 12.3%
+Q	ARABIC	%,.2f	f:1234613311	1,234,567.88
+Q	ARABIC	%s: %,d	s:a|i:98765	a: 98,765
+Y	ARABIC	3fe0000000000000	0.5
+Y	ARABIC	c0934a456d5cfaad	-1234.57
+Y	ARABIC	4028b0a3d70a3d71	12.35
+Y	ARABIC	4059000000000000	100
+Y	ARABIC	bf70624dd2f1a9fc	-0
+Y	ARABIC	4132d687e4189375	1234567.89
+Y	ARABIC	3fc0000000000000	0.12
+C	ARABIC	405296766	1516664094	-1464089442	-1464089442	3321
+X	ARABIC	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	ARABIC	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	ARABIC	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	ARABIC	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	ARABIC	straße	STRASSE	straße	Straße	Straße
+X	ARABIC	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	ARABIC	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	ARABIC	ﬁn	FIN	ﬁn	FIn	FIn
+X	ARABIC	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	ARABIC	ŉ	ʼN	ŉ	ʼN	ʼN
+X	ARABIC	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	DUTCH	nl
+N	DUTCH	46	44	45	48
+B	DUTCH	1	1609
+B	DUTCH	2	2075
+B	DUTCH	3	178
+B	DUTCH	4	243
+B	DUTCH	5	235
+B	DUTCH	6	67
+B	DUTCH	7	148
+B	DUTCH	8	49
+B	DUTCH	9	392
+H	DUTCH	1	-108897436	27
+H	DUTCH	2	1965747804	19
+H	DUTCH	3	-807142444	0
+H	DUTCH	4	-890082527	4
+H	DUTCH	5	1384108316	1
+H	DUTCH	6	1217557356	1
+H	DUTCH	7	-1628605503	1
+H	DUTCH	8	-1405695467	1
+H	DUTCH	9	838421091	10
+E	DUTCH	actors.mobs.rat.name	buidelrat
+E	DUTCH	scenes.titlescene.play	Speel
+E	DUTCH	windows.wndsettings$langstab.title	Taalinstellingen
+E	DUTCH	items.weapon.melee.wornshortsword.name	versleten kortzwaard
+E	DUTCH	ui.toolbar.examine_prompt	Druk opnieuw om te zoeken\nKies een vakje om te bestuderen
+E	DUTCH	journal.document.adventurers_guide.title	Boek van Kerker Meesterschap
+Q	DUTCH	%,d	i:1234567	1.234.567
+Q	DUTCH	%,d	i:-1234567	-1.234.567
+Q	DUTCH	%.2f	f:1150963712	1234,50
+Q	DUTCH	%.1f	f:-1090519040	-0,5
+Q	DUTCH	%d	i:-42	-42
+Q	DUTCH	%5.1f%%	f:1094975488	 12,3%
+Q	DUTCH	%,.2f	f:1234613311	1.234.567,88
+Q	DUTCH	%s: %,d	s:a|i:98765	a: 98.765
+Y	DUTCH	3fe0000000000000	0,5
+Y	DUTCH	c0934a456d5cfaad	-1234,57
+Y	DUTCH	4028b0a3d70a3d71	12,35
+Y	DUTCH	4059000000000000	100
+Y	DUTCH	bf70624dd2f1a9fc	-0
+Y	DUTCH	4132d687e4189375	1234567,89
+Y	DUTCH	3fc0000000000000	0,12
+C	DUTCH	-1480834617	1262357223	-1745596537	-1745596537	3026
+X	DUTCH	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	DUTCH	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	DUTCH	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	DUTCH	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	DUTCH	straße	STRASSE	straße	Straße	Straße
+X	DUTCH	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	DUTCH	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	DUTCH	ﬁn	FIN	ﬁn	FIn	FIn
+X	DUTCH	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	DUTCH	ŉ	ʼN	ŉ	ʼN	ʼN
+X	DUTCH	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	SWEDISH	sv
+N	SWEDISH	160	44	8722	48
+B	SWEDISH	1	1609
+B	SWEDISH	2	2075
+B	SWEDISH	3	178
+B	SWEDISH	4	243
+B	SWEDISH	5	235
+B	SWEDISH	6	67
+B	SWEDISH	7	148
+B	SWEDISH	8	49
+B	SWEDISH	9	376
+H	SWEDISH	1	1527197661	77
+H	SWEDISH	2	-672135893	134
+H	SWEDISH	3	-630570453	1
+H	SWEDISH	4	1263998834	8
+H	SWEDISH	5	151707184	0
+H	SWEDISH	6	1554744629	1
+H	SWEDISH	7	48489065	2
+H	SWEDISH	8	-1343165157	0
+H	SWEDISH	9	1903451353	25
+E	SWEDISH	actors.mobs.rat.name	kloakråtta
+E	SWEDISH	scenes.titlescene.play	Spela
+E	SWEDISH	windows.wndsettings$langstab.title	Språkinställningar
+E	SWEDISH	items.weapon.melee.wornshortsword.name	slitet kortsvärd
+E	SWEDISH	ui.toolbar.examine_prompt	Tryck igen för att söka\nTryck på en bricka för att undersöka
+E	SWEDISH	journal.document.adventurers_guide.title	Tome of Dungeon Mastery
+Q	SWEDISH	%,d	i:1234567	1 234 567
+Q	SWEDISH	%,d	i:-1234567	-1 234 567
+Q	SWEDISH	%.2f	f:1150963712	1234,50
+Q	SWEDISH	%.1f	f:-1090519040	-0,5
+Q	SWEDISH	%d	i:-42	-42
+Q	SWEDISH	%5.1f%%	f:1094975488	 12,3%
+Q	SWEDISH	%,.2f	f:1234613311	1 234 567,88
+Q	SWEDISH	%s: %,d	s:a|i:98765	a: 98 765
+Y	SWEDISH	3fe0000000000000	0,5
+Y	SWEDISH	c0934a456d5cfaad	−1234,57
+Y	SWEDISH	4028b0a3d70a3d71	12,35
+Y	SWEDISH	4059000000000000	100
+Y	SWEDISH	bf70624dd2f1a9fc	−0
+Y	SWEDISH	4132d687e4189375	1234567,89
+Y	SWEDISH	3fc0000000000000	0,12
+C	SWEDISH	-771464729	-1203546137	-477635289	-477635289	3084
+X	SWEDISH	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	SWEDISH	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	SWEDISH	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	SWEDISH	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	SWEDISH	straße	STRASSE	straße	Straße	Straße
+X	SWEDISH	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	SWEDISH	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	SWEDISH	ﬁn	FIN	ﬁn	FIn	FIn
+X	SWEDISH	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	SWEDISH	ŉ	ʼN	ŉ	ʼN	ʼN
+X	SWEDISH	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	HUNGARIAN	hu
+N	HUNGARIAN	160	44	45	48
+B	HUNGARIAN	1	1609
+B	HUNGARIAN	2	2075
+B	HUNGARIAN	3	178
+B	HUNGARIAN	4	243
+B	HUNGARIAN	5	235
+B	HUNGARIAN	6	67
+B	HUNGARIAN	7	148
+B	HUNGARIAN	8	49
+B	HUNGARIAN	9	392
+H	HUNGARIAN	1	-983970665	11
+H	HUNGARIAN	2	-1577432273	8
+H	HUNGARIAN	3	-1183256710	0
+H	HUNGARIAN	4	2117727318	2
+H	HUNGARIAN	5	54395687	0
+H	HUNGARIAN	6	-171941910	0
+H	HUNGARIAN	7	-587551527	0
+H	HUNGARIAN	8	-746731323	0
+H	HUNGARIAN	9	897970519	0
+E	HUNGARIAN	actors.mobs.rat.name	erszényes patkány
+E	HUNGARIAN	scenes.titlescene.play	Játék
+E	HUNGARIAN	windows.wndsettings$langstab.title	Nyelvi beállítások
+E	HUNGARIAN	items.weapon.melee.wornshortsword.name	viseltes rövidkard
+E	HUNGARIAN	ui.toolbar.examine_prompt	Érintsd újra a kereséshez\nÉrints meg egy mezőt, hogy megvizsgáld
+E	HUNGARIAN	journal.document.adventurers_guide.title	A Kazamatamesterség kódexe
+Q	HUNGARIAN	%,d	i:1234567	1 234 567
+Q	HUNGARIAN	%,d	i:-1234567	-1 234 567
+Q	HUNGARIAN	%.2f	f:1150963712	1234,50
+Q	HUNGARIAN	%.1f	f:-1090519040	-0,5
+Q	HUNGARIAN	%d	i:-42	-42
+Q	HUNGARIAN	%5.1f%%	f:1094975488	 12,3%
+Q	HUNGARIAN	%,.2f	f:1234613311	1 234 567,88
+Q	HUNGARIAN	%s: %,d	s:a|i:98765	a: 98 765
+Y	HUNGARIAN	3fe0000000000000	0,5
+Y	HUNGARIAN	c0934a456d5cfaad	-1234,57
+Y	HUNGARIAN	4028b0a3d70a3d71	12,35
+Y	HUNGARIAN	4059000000000000	100
+Y	HUNGARIAN	bf70624dd2f1a9fc	-0
+Y	HUNGARIAN	4132d687e4189375	1234567,89
+Y	HUNGARIAN	3fc0000000000000	0,12
+C	HUNGARIAN	-519362173	1932539438	1749766926	1749766926	3064
+X	HUNGARIAN	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	HUNGARIAN	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	HUNGARIAN	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	HUNGARIAN	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	HUNGARIAN	straße	STRASSE	straße	Straße	Straße
+X	HUNGARIAN	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	HUNGARIAN	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	HUNGARIAN	ﬁn	FIN	ﬁn	FIn	FIn
+X	HUNGARIAN	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	HUNGARIAN	ŉ	ʼN	ŉ	ʼN	ʼN
+X	HUNGARIAN	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	GREEK	el
+N	GREEK	46	44	45	48
+B	GREEK	1	1609
+B	GREEK	2	2075
+B	GREEK	3	178
+B	GREEK	4	243
+B	GREEK	5	235
+B	GREEK	6	67
+B	GREEK	7	148
+B	GREEK	8	49
+B	GREEK	9	376
+H	GREEK	1	-1748407494	47
+H	GREEK	2	-549628146	37
+H	GREEK	3	-1494198502	0
+H	GREEK	4	-561142528	9
+H	GREEK	5	1223961743	1
+H	GREEK	6	557362369	0
+H	GREEK	7	-1515771967	0
+H	GREEK	8	1887243535	0
+H	GREEK	9	-1849237269	16
+E	GREEK	actors.mobs.rat.name	μαρσιποφόρος αρουραίος
+E	GREEK	scenes.titlescene.play	Παίξε
+E	GREEK	windows.wndsettings$langstab.title	Ρυθμίσεις γλώσσας
+E	GREEK	items.weapon.melee.wornshortsword.name	φθαρμένο ξίφος
+E	GREEK	ui.toolbar.examine_prompt	Πάτα ξανά για αναζήτηση\nΠάτα ένα τετράγωνο για να το εξετάσεις
+E	GREEK	journal.document.adventurers_guide.title	Τόμος της κατακομβικής κυριαρχίας
+Q	GREEK	%,d	i:1234567	1.234.567
+Q	GREEK	%,d	i:-1234567	-1.234.567
+Q	GREEK	%.2f	f:1150963712	1234,50
+Q	GREEK	%.1f	f:-1090519040	-0,5
+Q	GREEK	%d	i:-42	-42
+Q	GREEK	%5.1f%%	f:1094975488	 12,3%
+Q	GREEK	%,.2f	f:1234613311	1.234.567,88
+Q	GREEK	%s: %,d	s:a|i:98765	a: 98.765
+Y	GREEK	3fe0000000000000	0,5
+Y	GREEK	c0934a456d5cfaad	-1234,57
+Y	GREEK	4028b0a3d70a3d71	12,35
+Y	GREEK	4059000000000000	100
+Y	GREEK	bf70624dd2f1a9fc	-0
+Y	GREEK	4132d687e4189375	1234567,89
+Y	GREEK	3fc0000000000000	0,12
+C	GREEK	456485415	792568688	2039802874	2039802874	3016
+X	GREEK	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	GREEK	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	GREEK	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	GREEK	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	GREEK	straße	STRASSE	straße	Straße	Straße
+X	GREEK	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	GREEK	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	GREEK	ﬁn	FIN	ﬁn	FIn	FIn
+X	GREEK	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	GREEK	ŉ	ʼN	ŉ	ʼN	ʼN
+X	GREEK	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	BELARUSIAN	be
+N	BELARUSIAN	160	44	45	48
+B	BELARUSIAN	1	1609
+B	BELARUSIAN	2	2075
+B	BELARUSIAN	3	178
+B	BELARUSIAN	4	241
+B	BELARUSIAN	5	235
+B	BELARUSIAN	6	67
+B	BELARUSIAN	7	148
+B	BELARUSIAN	8	49
+B	BELARUSIAN	9	376
+H	BELARUSIAN	1	573882275	387
+H	BELARUSIAN	2	-1343002375	288
+H	BELARUSIAN	3	-1846721876	14
+H	BELARUSIAN	4	735642559	46
+H	BELARUSIAN	5	-1805892059	29
+H	BELARUSIAN	6	-1005899575	0
+H	BELARUSIAN	7	852093395	12
+H	BELARUSIAN	8	-1139800957	0
+H	BELARUSIAN	9	-163525666	53
+E	BELARUSIAN	actors.mobs.rat.name	сумчаты пацук
+E	BELARUSIAN	scenes.titlescene.play	Граць
+E	BELARUSIAN	windows.wndsettings$langstab.title	Налады мовы
+E	BELARUSIAN	items.weapon.melee.wornshortsword.name	зношаны меч
+E	BELARUSIAN	ui.toolbar.examine_prompt	Націсніце яшчэ раз для пошуку\nНацісніце на клетку для агляду
+E	BELARUSIAN	journal.document.adventurers_guide.title	Фаліянт Падзямельнага Майстэрства
+Q	BELARUSIAN	%,d	i:1234567	1 234 567
+Q	BELARUSIAN	%,d	i:-1234567	-1 234 567
+Q	BELARUSIAN	%.2f	f:1150963712	1234,50
+Q	BELARUSIAN	%.1f	f:-1090519040	-0,5
+Q	BELARUSIAN	%d	i:-42	-42
+Q	BELARUSIAN	%5.1f%%	f:1094975488	 12,3%
+Q	BELARUSIAN	%,.2f	f:1234613311	1 234 567,88
+Q	BELARUSIAN	%s: %,d	s:a|i:98765	a: 98 765
+Y	BELARUSIAN	3fe0000000000000	0,5
+Y	BELARUSIAN	c0934a456d5cfaad	-1234,57
+Y	BELARUSIAN	4028b0a3d70a3d71	12,35
+Y	BELARUSIAN	4059000000000000	100
+Y	BELARUSIAN	bf70624dd2f1a9fc	-0
+Y	BELARUSIAN	4132d687e4189375	1234567,89
+Y	BELARUSIAN	3fc0000000000000	0,12
+C	BELARUSIAN	-727547807	-1898266031	1680323489	1680323489	3128
+X	BELARUSIAN	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	BELARUSIAN	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	BELARUSIAN	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	BELARUSIAN	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	BELARUSIAN	straße	STRASSE	straße	Straße	Straße
+X	BELARUSIAN	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	BELARUSIAN	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	BELARUSIAN	ﬁn	FIN	ﬁn	FIn	FIn
+X	BELARUSIAN	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	BELARUSIAN	ŉ	ʼN	ŉ	ʼN	ʼN
+X	BELARUSIAN	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́
+U	ESPERANTO	eo
+N	ESPERANTO	160	44	45	48
+B	ESPERANTO	1	1609
+B	ESPERANTO	2	2075
+B	ESPERANTO	3	178
+B	ESPERANTO	4	243
+B	ESPERANTO	5	235
+B	ESPERANTO	6	67
+B	ESPERANTO	7	148
+B	ESPERANTO	8	49
+B	ESPERANTO	9	392
+H	ESPERANTO	1	-1300517594	7
+H	ESPERANTO	2	-686150183	2
+H	ESPERANTO	3	-2709686	0
+H	ESPERANTO	4	-1075119853	1
+H	ESPERANTO	5	-44316441	0
+H	ESPERANTO	6	42265463	0
+H	ESPERANTO	7	641283707	0
+H	ESPERANTO	8	-1027309313	0
+H	ESPERANTO	9	335391014	0
+E	ESPERANTO	actors.mobs.rat.name	kangureca rato
+E	ESPERANTO	scenes.titlescene.play	Ludi
+E	ESPERANTO	windows.wndsettings$langstab.title	Lingvo
+E	ESPERANTO	items.weapon.melee.wornshortsword.name	eluzita glaveto
+E	ESPERANTO	ui.toolbar.examine_prompt	Retuŝu por priserĉi ĉirkaŭe\nTuŝu kahelon por ekzameni
+E	ESPERANTO	journal.document.adventurers_guide.title	Gvidlibro pri labirintado
+Q	ESPERANTO	%,d	i:1234567	1 234 567
+Q	ESPERANTO	%,d	i:-1234567	-1 234 567
+Q	ESPERANTO	%.2f	f:1150963712	1234,50
+Q	ESPERANTO	%.1f	f:-1090519040	-0,5
+Q	ESPERANTO	%d	i:-42	-42
+Q	ESPERANTO	%5.1f%%	f:1094975488	 12,3%
+Q	ESPERANTO	%,.2f	f:1234613311	1 234 567,88
+Q	ESPERANTO	%s: %,d	s:a|i:98765	a: 98 765
+Y	ESPERANTO	3fe0000000000000	0,5
+Y	ESPERANTO	c0934a456d5cfaad	-1234,57
+Y	ESPERANTO	4028b0a3d70a3d71	12,35
+Y	ESPERANTO	4059000000000000	100
+Y	ESPERANTO	bf70624dd2f1a9fc	-0
+Y	ESPERANTO	4132d687e4189375	1234567,89
+Y	ESPERANTO	3fc0000000000000	0,12
+C	ESPERANTO	793515861	-1691073754	346319475	346319475	3126
+X	ESPERANTO	istanbul ılık	ISTANBUL ILIK	istanbul ılık	Istanbul ılık	Istanbul ılık
+X	ESPERANTO	İSTANBUL IŞIK	İSTANBUL IŞIK	i̇stanbul işik	İSTANBUL IŞIK	İSTANBUL IŞIK
+X	ESPERANTO	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	οδυσσεας και σοφος.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.	ΟΔΥΣΣΕΑΣ ΚΑΙ ΣΟΦΟΣ.
+X	ESPERANTO	σοφός σοφός	ΣΟΦΌΣ ΣΟΦΌΣ	σοφός σοφός	Σοφός σοφός	Σοφός σοφός
+X	ESPERANTO	straße	STRASSE	straße	Straße	Straße
+X	ESPERANTO	ǆungla	ǄUNGLA	ǆungla	Ǆungla	Ǆungla
+X	ESPERANTO	éte à l'école	ÉTE À L'ÉCOLE	éte à l'école	Éte à l'école	Éte à l'école
+X	ESPERANTO	ﬁn	FIN	ﬁn	FIn	FIn
+X	ESPERANTO	ёлка	ЁЛКА	ёлка	Ёлка	Ёлка
+X	ESPERANTO	ŉ	ʼN	ŉ	ʼN	ʼN
+X	ESPERANTO	ΐ	Ϊ́	ΐ	Ϊ́	Ϊ́

@@ -1,0 +1,41 @@
+# ShuffleOracle: Shattered Pixel Dungeon 4.0.3 headless, JDK 17.0.20.1
+ALLIES 1 1 23:true:true 129 860
+ALLIES 1 2 23:true:true,17:true:true 129 860
+ALLIES 1 3 23:true:true,17:true:true,32:true:true 129 860
+ALLIES 2 1 23:true:true 894 366
+ALLIES 2 2 23:true:true,18:true:true 894 366
+ALLIES 2 3 23:true:true,18:true:true,32:true:true 894 366
+ALLIES 3 1 16:true:true 431 560
+ALLIES 3 2 16:true:true,18:true:true 431 560
+ALLIES 3 3 16:true:true,18:true:true,23:true:true 431 560
+ALLIES 7 1 30:true:true 179 196
+ALLIES 7 2 30:true:true,32:true:true 179 196
+ALLIES 7 3 30:true:true,32:true:true,16:true:true 179 196
+ALLIES 42 1 23:true:true 699 526
+ALLIES 42 2 23:true:true,30:true:true 699 526
+ALLIES 42 3 23:true:true,30:true:true,16:true:true 699 526
+ALLIES 101 1 23:true:true 400 606
+ALLIES 101 2 23:true:true,31:true:true 400 606
+ALLIES 101 3 23:true:true,31:true:true,17:true:true 400 606
+ALLIES 202 1 18:true:true 364 837
+ALLIES 202 2 18:true:true,16:true:true 364 837
+ALLIES 202 3 18:true:true,16:true:true,23:true:true 364 837
+ALLIES 5429503678975 1 32:true:true 657 737
+ALLIES 5429503678975 2 32:true:true,30:true:true 657 737
+ALLIES 5429503678975 3 32:true:true,30:true:true,23:true:true 657 737
+DEATH 1 kit sprite 23:Food:1 4 129 643
+DEATH 1 empty end - 0 129 274
+DEATH 2 kit sprite 23:ThrowingStone:3 4 894 141
+DEATH 2 empty end - 0 894 130
+DEATH 3 kit sprite 16:Waterskin:1 4 431 133
+DEATH 3 empty end - 0 431 594
+DEATH 7 kit sprite 30:Waterskin:1 4 179 949
+DEATH 7 empty end - 0 179 408
+DEATH 42 kit sprite 23:VelvetPouch:1 4 699 867
+DEATH 42 empty end - 0 699 281
+DEATH 101 kit sprite 23:VelvetPouch:1 4 400 389
+DEATH 101 empty end - 0 400 214
+DEATH 202 kit sprite 18:VelvetPouch:1 4 364 355
+DEATH 202 empty end - 0 364 959
+DEATH 5429503678975 kit sprite 32:Food:1 4 657 535
+DEATH 5429503678975 empty end - 0 657 183

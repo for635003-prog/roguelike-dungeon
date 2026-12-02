@@ -1,0 +1,1342 @@
+IS POTION_HOLDER 10
+IS SCROLL_HOLDER 12
+IS STONE_HOLDER 13
+IS SCROLL_KAUNAN 304
+IS SCROLL_SOWILO 305
+IS SCROLL_LAGUZ 306
+IS SCROLL_YNGVI 307
+IS SCROLL_GYFU 308
+IS SCROLL_RAIDO 309
+IS SCROLL_ISAZ 310
+IS SCROLL_MANNAZ 311
+IS SCROLL_NAUDIZ 312
+IS SCROLL_BERKANAN 313
+IS SCROLL_ODAL 314
+IS SCROLL_TIWAZ 315
+IS STONE_AGGRESSION 336
+IS STONE_AUGMENTATION 337
+IS STONE_FEAR 338
+IS STONE_BLAST 339
+IS STONE_BLINK 340
+IS STONE_CLAIRVOYANCE 341
+IS STONE_SLEEP 342
+IS STONE_DETECT 343
+IS STONE_ENCHANT 344
+IS STONE_FLOCK 345
+IS STONE_INTUITION 346
+IS STONE_SHOCK 347
+IS POTION_CRIMSON 352
+IS POTION_AMBER 353
+IS POTION_GOLDEN 354
+IS POTION_JADE 355
+IS POTION_TURQUOISE 356
+IS POTION_AZURE 357
+IS POTION_INDIGO 358
+IS POTION_MAGENTA 359
+IS POTION_BISTRE 360
+IS POTION_CHARCOAL 361
+IS POTION_SILVER 362
+IS POTION_IVORY 363
+IC SCROLL_UPGRADE 32
+IC SCROLL_IDENTIFY 33
+IC SCROLL_REMCURSE 34
+IC SCROLL_MIRRORIMG 35
+IC SCROLL_RECHARGE 36
+IC SCROLL_TELEPORT 37
+IC SCROLL_LULLABY 38
+IC SCROLL_MAGICMAP 39
+IC SCROLL_RAGE 40
+IC SCROLL_RETRIB 41
+IC SCROLL_TERROR 42
+IC SCROLL_TRANSMUTE 43
+IC SCROLL_ENCHANT 48
+IC SCROLL_DIVINATE 49
+IC SCROLL_ANTIMAGIC 50
+IC SCROLL_PRISIMG 51
+IC SCROLL_MYSTENRG 52
+IC SCROLL_PASSAGE 53
+IC SCROLL_SIREN 54
+IC SCROLL_FORESIGHT 55
+IC SCROLL_CHALLENGE 56
+IC SCROLL_PSIBLAST 57
+IC SCROLL_DREAD 58
+IC SCROLL_METAMORPH 59
+IC POTION_STRENGTH 80
+IC POTION_HEALING 81
+IC POTION_MINDVIS 82
+IC POTION_FROST 83
+IC POTION_LIQFLAME 84
+IC POTION_TOXICGAS 85
+IC POTION_HASTE 86
+IC POTION_INVIS 87
+IC POTION_LEVITATE 88
+IC POTION_PARAGAS 89
+IC POTION_PURITY 90
+IC POTION_EXP 91
+IC POTION_MASTERY 96
+IC POTION_SHIELDING 97
+IC POTION_MAGISIGHT 98
+IC POTION_SNAPFREEZ 99
+IC POTION_DRGBREATH 100
+IC POTION_CORROGAS 101
+IC POTION_STAMINA 102
+IC POTION_SHROUDFOG 103
+IC POTION_STRMCLOUD 104
+IC POTION_EARTHARMR 105
+IC POTION_CLEANSE 106
+IC POTION_DIVINE 107
+L 1 items.potions.PotionOfStrength jade 355 jade potion
+L 1 items.potions.PotionOfHealing azure 357 azure potion
+L 1 items.potions.PotionOfMindVision crimson 352 crimson potion
+L 1 items.potions.PotionOfFrost golden 354 golden potion
+L 1 items.potions.PotionOfLiquidFlame ivory 363 ivory potion
+L 1 items.potions.PotionOfToxicGas bistre 360 bistre potion
+L 1 items.potions.PotionOfHaste silver 362 silver potion
+L 1 items.potions.PotionOfInvisibility indigo 358 indigo potion
+L 1 items.potions.PotionOfLevitation turquoise 356 turquoise potion
+L 1 items.potions.PotionOfParalyticGas charcoal 361 charcoal potion
+L 1 items.potions.PotionOfPurity amber 353 amber potion
+L 1 items.potions.PotionOfExperience magenta 359 magenta potion
+L 1 items.scrolls.ScrollOfUpgrade ODAL 314 scroll of ODAL
+L 1 items.scrolls.ScrollOfIdentify ISAZ 310 scroll of ISAZ
+L 1 items.scrolls.ScrollOfRemoveCurse YNGVI 307 scroll of YNGVI
+L 1 items.scrolls.ScrollOfMirrorImage NAUDIZ 312 scroll of NAUDIZ
+L 1 items.scrolls.ScrollOfRecharging TIWAZ 315 scroll of TIWAZ
+L 1 items.scrolls.ScrollOfTeleportation BERKANAN 313 scroll of BERKANAN
+L 1 items.scrolls.ScrollOfLullaby SOWILO 305 scroll of SOWILO
+L 1 items.scrolls.ScrollOfMagicMapping RAIDO 309 scroll of RAIDO
+L 1 items.scrolls.ScrollOfRage KAUNAN 304 scroll of KAUNAN
+L 1 items.scrolls.ScrollOfRetribution MANNAZ 311 scroll of MANNAZ
+L 1 items.scrolls.ScrollOfTerror GYFU 308 scroll of GYFU
+L 1 items.scrolls.ScrollOfTransmutation LAGUZ 306 scroll of LAGUZ
+L 2 items.potions.PotionOfStrength charcoal 361 charcoal potion
+L 2 items.potions.PotionOfHealing indigo 358 indigo potion
+L 2 items.potions.PotionOfMindVision silver 362 silver potion
+L 2 items.potions.PotionOfFrost bistre 360 bistre potion
+L 2 items.potions.PotionOfLiquidFlame golden 354 golden potion
+L 2 items.potions.PotionOfToxicGas ivory 363 ivory potion
+L 2 items.potions.PotionOfHaste magenta 359 magenta potion
+L 2 items.potions.PotionOfInvisibility crimson 352 crimson potion
+L 2 items.potions.PotionOfLevitation amber 353 amber potion
+L 2 items.potions.PotionOfParalyticGas turquoise 356 turquoise potion
+L 2 items.potions.PotionOfPurity jade 355 jade potion
+L 2 items.potions.PotionOfExperience azure 357 azure potion
+L 2 items.scrolls.ScrollOfUpgrade GYFU 308 scroll of GYFU
+L 2 items.scrolls.ScrollOfIdentify TIWAZ 315 scroll of TIWAZ
+L 2 items.scrolls.ScrollOfRemoveCurse YNGVI 307 scroll of YNGVI
+L 2 items.scrolls.ScrollOfMirrorImage MANNAZ 311 scroll of MANNAZ
+L 2 items.scrolls.ScrollOfRecharging ISAZ 310 scroll of ISAZ
+L 2 items.scrolls.ScrollOfTeleportation LAGUZ 306 scroll of LAGUZ
+L 2 items.scrolls.ScrollOfLullaby BERKANAN 313 scroll of BERKANAN
+L 2 items.scrolls.ScrollOfMagicMapping SOWILO 305 scroll of SOWILO
+L 2 items.scrolls.ScrollOfRage ODAL 314 scroll of ODAL
+L 2 items.scrolls.ScrollOfRetribution NAUDIZ 312 scroll of NAUDIZ
+L 2 items.scrolls.ScrollOfTerror KAUNAN 304 scroll of KAUNAN
+L 2 items.scrolls.ScrollOfTransmutation RAIDO 309 scroll of RAIDO
+L 42 items.potions.PotionOfStrength crimson 352 crimson potion
+L 42 items.potions.PotionOfHealing charcoal 361 charcoal potion
+L 42 items.potions.PotionOfMindVision silver 362 silver potion
+L 42 items.potions.PotionOfFrost jade 355 jade potion
+L 42 items.potions.PotionOfLiquidFlame turquoise 356 turquoise potion
+L 42 items.potions.PotionOfToxicGas magenta 359 magenta potion
+L 42 items.potions.PotionOfHaste golden 354 golden potion
+L 42 items.potions.PotionOfInvisibility bistre 360 bistre potion
+L 42 items.potions.PotionOfLevitation azure 357 azure potion
+L 42 items.potions.PotionOfParalyticGas amber 353 amber potion
+L 42 items.potions.PotionOfPurity indigo 358 indigo potion
+L 42 items.potions.PotionOfExperience ivory 363 ivory potion
+L 42 items.scrolls.ScrollOfUpgrade NAUDIZ 312 scroll of NAUDIZ
+L 42 items.scrolls.ScrollOfIdentify GYFU 308 scroll of GYFU
+L 42 items.scrolls.ScrollOfRemoveCurse KAUNAN 304 scroll of KAUNAN
+L 42 items.scrolls.ScrollOfMirrorImage SOWILO 305 scroll of SOWILO
+L 42 items.scrolls.ScrollOfRecharging RAIDO 309 scroll of RAIDO
+L 42 items.scrolls.ScrollOfTeleportation YNGVI 307 scroll of YNGVI
+L 42 items.scrolls.ScrollOfLullaby BERKANAN 313 scroll of BERKANAN
+L 42 items.scrolls.ScrollOfMagicMapping LAGUZ 306 scroll of LAGUZ
+L 42 items.scrolls.ScrollOfRage TIWAZ 315 scroll of TIWAZ
+L 42 items.scrolls.ScrollOfRetribution ODAL 314 scroll of ODAL
+L 42 items.scrolls.ScrollOfTerror MANNAZ 311 scroll of MANNAZ
+L 42 items.scrolls.ScrollOfTransmutation ISAZ 310 scroll of ISAZ
+L 5429503678975 items.potions.PotionOfStrength charcoal 361 charcoal potion
+L 5429503678975 items.potions.PotionOfHealing turquoise 356 turquoise potion
+L 5429503678975 items.potions.PotionOfMindVision ivory 363 ivory potion
+L 5429503678975 items.potions.PotionOfFrost azure 357 azure potion
+L 5429503678975 items.potions.PotionOfLiquidFlame jade 355 jade potion
+L 5429503678975 items.potions.PotionOfToxicGas magenta 359 magenta potion
+L 5429503678975 items.potions.PotionOfHaste amber 353 amber potion
+L 5429503678975 items.potions.PotionOfInvisibility indigo 358 indigo potion
+L 5429503678975 items.potions.PotionOfLevitation golden 354 golden potion
+L 5429503678975 items.potions.PotionOfParalyticGas crimson 352 crimson potion
+L 5429503678975 items.potions.PotionOfPurity silver 362 silver potion
+L 5429503678975 items.potions.PotionOfExperience bistre 360 bistre potion
+L 5429503678975 items.scrolls.ScrollOfUpgrade GYFU 308 scroll of GYFU
+L 5429503678975 items.scrolls.ScrollOfIdentify KAUNAN 304 scroll of KAUNAN
+L 5429503678975 items.scrolls.ScrollOfRemoveCurse SOWILO 305 scroll of SOWILO
+L 5429503678975 items.scrolls.ScrollOfMirrorImage NAUDIZ 312 scroll of NAUDIZ
+L 5429503678975 items.scrolls.ScrollOfRecharging BERKANAN 313 scroll of BERKANAN
+L 5429503678975 items.scrolls.ScrollOfTeleportation MANNAZ 311 scroll of MANNAZ
+L 5429503678975 items.scrolls.ScrollOfLullaby ODAL 314 scroll of ODAL
+L 5429503678975 items.scrolls.ScrollOfMagicMapping LAGUZ 306 scroll of LAGUZ
+L 5429503678975 items.scrolls.ScrollOfRage RAIDO 309 scroll of RAIDO
+L 5429503678975 items.scrolls.ScrollOfRetribution YNGVI 307 scroll of YNGVI
+L 5429503678975 items.scrolls.ScrollOfTerror TIWAZ 315 scroll of TIWAZ
+L 5429503678975 items.scrolls.ScrollOfTransmutation ISAZ 310 scroll of ISAZ
+S items.potions.PotionOfExperience u 353 91 true DRINK false true false false 1073741824 1065353216 90 18
+SN items.potions.PotionOfExperience u amber potion
+ST items.potions.PotionOfExperience u amber potion x3
+SD items.potions.PotionOfExperience u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfExperience u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfExperience u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfExperience","kept_lost":false}}
+S items.potions.PotionOfExperience k 353 91 true DRINK false true false true 1073741824 1065353216 150 30
+SN items.potions.PotionOfExperience k potion of experience
+ST items.potions.PotionOfExperience k potion of experience x3
+SD items.potions.PotionOfExperience k The storied experiences of multitudes of battles reduced to liquid form, this draught will instantly raise your experience level.
+SI items.potions.PotionOfExperience k The storied experiences of multitudes of battles reduced to liquid form, this draught will instantly raise your experience level.
+SB items.potions.PotionOfExperience k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfExperience","kept_lost":false}}
+S items.potions.PotionOfFrost u 363 83 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfFrost u ivory potion
+ST items.potions.PotionOfFrost u ivory potion x3
+SD items.potions.PotionOfFrost u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfFrost u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfFrost u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfFrost","kept_lost":false}}
+S items.potions.PotionOfFrost k 363 83 true THROW false false false true 1065353216 1065353216 90 18
+SN items.potions.PotionOfFrost k potion of frost
+ST items.potions.PotionOfFrost k potion of frost x3
+SD items.potions.PotionOfFrost k The chemical contained in this potion will evaporate into a freezing cloud upon exposure to open air.
+SI items.potions.PotionOfFrost k The chemical contained in this potion will evaporate into a freezing cloud upon exposure to open air.
+SB items.potions.PotionOfFrost k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfFrost","kept_lost":false}}
+S items.potions.PotionOfHaste u 358 86 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfHaste u indigo potion
+ST items.potions.PotionOfHaste u indigo potion x3
+SD items.potions.PotionOfHaste u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfHaste u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfHaste u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfHaste","kept_lost":false}}
+S items.potions.PotionOfHaste k 358 86 true DRINK false false false true 1065353216 1065353216 120 18
+SN items.potions.PotionOfHaste k potion of haste
+ST items.potions.PotionOfHaste k potion of haste x3
+SD items.potions.PotionOfHaste k Drinking this oddly sweet liquid will imbue you with tremendous energy for a short time, allowing you to run at high speeds.
+SI items.potions.PotionOfHaste k Drinking this oddly sweet liquid will imbue you with tremendous energy for a short time, allowing you to run at high speeds.
+SB items.potions.PotionOfHaste k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfHaste","kept_lost":false}}
+S items.potions.PotionOfHealing u 354 81 true DRINK false true false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfHealing u golden potion
+ST items.potions.PotionOfHealing u golden potion x3
+SD items.potions.PotionOfHealing u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfHealing u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfHealing u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfHealing","kept_lost":false}}
+S items.potions.PotionOfHealing k 354 81 true DRINK false true false true 1065353216 1065353216 90 18
+SN items.potions.PotionOfHealing k potion of healing
+ST items.potions.PotionOfHealing k potion of healing x3
+SD items.potions.PotionOfHealing k This elixir will rapidly restore your health and instantly cure many ailments.
+SI items.potions.PotionOfHealing k This elixir will rapidly restore your health and instantly cure many ailments.
+SB items.potions.PotionOfHealing k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfHealing","kept_lost":false}}
+S items.potions.PotionOfInvisibility u 355 87 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfInvisibility u jade potion
+ST items.potions.PotionOfInvisibility u jade potion x3
+SD items.potions.PotionOfInvisibility u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfInvisibility u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfInvisibility u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfInvisibility","kept_lost":false}}
+S items.potions.PotionOfInvisibility k 355 87 true DRINK false false false true 1065353216 1065353216 120 18
+SN items.potions.PotionOfInvisibility k potion of invisibility
+ST items.potions.PotionOfInvisibility k potion of invisibility x3
+SD items.potions.PotionOfInvisibility k Drinking this potion will render you temporarily invisible. While invisible, enemies will be unable to see you. Physical attacks and magical effects (such as scrolls and wands) will immediately cancel invisibility.
+SI items.potions.PotionOfInvisibility k Drinking this potion will render you temporarily invisible. While invisible, enemies will be unable to see you. Physical attacks and magical effects (such as scrolls and wands) will immediately cancel invisibility.
+SB items.potions.PotionOfInvisibility k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfInvisibility","kept_lost":false}}
+S items.potions.PotionOfLevitation u 362 88 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfLevitation u silver potion
+ST items.potions.PotionOfLevitation u silver potion x3
+SD items.potions.PotionOfLevitation u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfLevitation u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfLevitation u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfLevitation","kept_lost":false}}
+S items.potions.PotionOfLevitation k 362 88 true CHOOSE false false false true 1065353216 1065353216 120 18
+SN items.potions.PotionOfLevitation k potion of levitation
+ST items.potions.PotionOfLevitation k potion of levitation x3
+SD items.potions.PotionOfLevitation k Drinking this curious liquid will cause you to hover in the air, able to drift effortlessly over traps and pits. Throwing this potion will create a cloud of unrefined gas, disorienting anything caught in it.
+SI items.potions.PotionOfLevitation k Drinking this curious liquid will cause you to hover in the air, able to drift effortlessly over traps and pits. Throwing this potion will create a cloud of unrefined gas, disorienting anything caught in it.
+SB items.potions.PotionOfLevitation k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfLevitation","kept_lost":false}}
+S items.potions.PotionOfLiquidFlame u 352 84 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfLiquidFlame u crimson potion
+ST items.potions.PotionOfLiquidFlame u crimson potion x3
+SD items.potions.PotionOfLiquidFlame u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfLiquidFlame u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfLiquidFlame u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfLiquidFlame","kept_lost":false}}
+S items.potions.PotionOfLiquidFlame k 352 84 true THROW false false false true 1065353216 1065353216 90 18
+SN items.potions.PotionOfLiquidFlame k potion of liquid flame
+ST items.potions.PotionOfLiquidFlame k potion of liquid flame x3
+SD items.potions.PotionOfLiquidFlame k This flask contains an unstable compound which will burst violently into flame upon exposure to open air.
+SI items.potions.PotionOfLiquidFlame k This flask contains an unstable compound which will burst violently into flame upon exposure to open air.
+SB items.potions.PotionOfLiquidFlame k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfLiquidFlame","kept_lost":false}}
+S items.potions.PotionOfMindVision u 359 82 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfMindVision u magenta potion
+ST items.potions.PotionOfMindVision u magenta potion x3
+SD items.potions.PotionOfMindVision u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfMindVision u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfMindVision u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfMindVision","kept_lost":false}}
+S items.potions.PotionOfMindVision k 359 82 true DRINK false false false true 1065353216 1065353216 90 18
+SN items.potions.PotionOfMindVision k potion of mind vision
+ST items.potions.PotionOfMindVision k potion of mind vision x3
+SD items.potions.PotionOfMindVision k After drinking this, your mind will become attuned to the psychic signature of distant creatures, enabling you to sense biological presences through walls. Also this potion will permit you to see through nearby walls and doors.
+SI items.potions.PotionOfMindVision k After drinking this, your mind will become attuned to the psychic signature of distant creatures, enabling you to sense biological presences through walls. Also this potion will permit you to see through nearby walls and doors.
+SB items.potions.PotionOfMindVision k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfMindVision","kept_lost":false}}
+S items.potions.PotionOfParalyticGas u 360 89 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfParalyticGas u bistre potion
+ST items.potions.PotionOfParalyticGas u bistre potion x3
+SD items.potions.PotionOfParalyticGas u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfParalyticGas u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfParalyticGas u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfParalyticGas","kept_lost":false}}
+S items.potions.PotionOfParalyticGas k 360 89 true THROW false false false true 1065353216 1065353216 120 18
+SN items.potions.PotionOfParalyticGas k potion of paralytic gas
+ST items.potions.PotionOfParalyticGas k potion of paralytic gas x3
+SD items.potions.PotionOfParalyticGas k Upon exposure to open air, the liquid in this flask will vaporize into a numbing yellow haze. Anyone who inhales the cloud will be paralyzed instantly, unable to move for some time after the cloud dissipates. This item can be thrown at distant enemies to catch them within the effect of the gas.
+SI items.potions.PotionOfParalyticGas k Upon exposure to open air, the liquid in this flask will vaporize into a numbing yellow haze. Anyone who inhales the cloud will be paralyzed instantly, unable to move for some time after the cloud dissipates. This item can be thrown at distant enemies to catch them within the effect of the gas.
+SB items.potions.PotionOfParalyticGas k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfParalyticGas","kept_lost":false}}
+S items.potions.PotionOfPurity u 357 90 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfPurity u azure potion
+ST items.potions.PotionOfPurity u azure potion x3
+SD items.potions.PotionOfPurity u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfPurity u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfPurity u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfPurity","kept_lost":false}}
+S items.potions.PotionOfPurity k 357 90 true CHOOSE false false false true 1065353216 1065353216 120 18
+SN items.potions.PotionOfPurity k potion of purity
+ST items.potions.PotionOfPurity k potion of purity x3
+SD items.potions.PotionOfPurity k This magical reagent will quickly neutralize all harmful area-bound effects in a large area. This includes gasses, fire, arcing electricity, frost, and gripping plants or webs. Drinking it will envelop you in a protective film, giving you temporary immunity to such effects.
+SI items.potions.PotionOfPurity k This magical reagent will quickly neutralize all harmful area-bound effects in a large area. This includes gasses, fire, arcing electricity, frost, and gripping plants or webs. Drinking it will envelop you in a protective film, giving you temporary immunity to such effects.
+SB items.potions.PotionOfPurity k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfPurity","kept_lost":false}}
+S items.potions.PotionOfStrength u 356 80 true DRINK true false false false 1073741824 1065353216 90 18
+SN items.potions.PotionOfStrength u turquoise potion
+ST items.potions.PotionOfStrength u turquoise potion x3
+SD items.potions.PotionOfStrength u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfStrength u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfStrength u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfStrength","kept_lost":false}}
+S items.potions.PotionOfStrength k 356 80 true DRINK true false false true 1073741824 1065353216 150 30
+SN items.potions.PotionOfStrength k potion of strength
+ST items.potions.PotionOfStrength k potion of strength x3
+SD items.potions.PotionOfStrength k This powerful liquid will course through your muscles, permanently increasing your strength by one point.
+SI items.potions.PotionOfStrength k This powerful liquid will course through your muscles, permanently increasing your strength by one point.
+SB items.potions.PotionOfStrength k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfStrength","kept_lost":false}}
+S items.potions.PotionOfToxicGas u 361 85 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.PotionOfToxicGas u charcoal potion
+ST items.potions.PotionOfToxicGas u charcoal potion x3
+SD items.potions.PotionOfToxicGas u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.PotionOfToxicGas u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SB items.potions.PotionOfToxicGas u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfToxicGas","kept_lost":false}}
+S items.potions.PotionOfToxicGas k 361 85 true THROW false false false true 1065353216 1065353216 90 18
+SN items.potions.PotionOfToxicGas k potion of toxic gas
+ST items.potions.PotionOfToxicGas k potion of toxic gas x3
+SD items.potions.PotionOfToxicGas k Uncorking or shattering this pressurized glass will cause its contents to explode into a deadly cloud of toxic green gas. You might choose to fling this potion at distant enemies instead of uncorking it by hand.
+SI items.potions.PotionOfToxicGas k Uncorking or shattering this pressurized glass will cause its contents to explode into a deadly cloud of toxic green gas. You might choose to fling this potion at distant enemies instead of uncorking it by hand.
+SB items.potions.PotionOfToxicGas k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfToxicGas","kept_lost":false}}
+S items.potions.Potion$PlaceHolder u 10 -1 true DRINK false false false false 1065353216 1065353216 90 18
+SN items.potions.Potion$PlaceHolder u crimson potion
+ST items.potions.Potion$PlaceHolder u crimson potion x3
+SD items.potions.Potion$PlaceHolder u This flask contains a swirling colorful liquid. Who knows what it will do when drunk or thrown?
+SI items.potions.Potion$PlaceHolder u 
+SB items.potions.Potion$PlaceHolder u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.Potion$PlaceHolder","kept_lost":false}}
+S items.potions.Potion$PlaceHolder k 10 -1 true DRINK false false false true 1065353216 1065353216 90 18
+SN items.potions.Potion$PlaceHolder k potion
+ST items.potions.Potion$PlaceHolder k potion x3
+SD items.potions.Potion$PlaceHolder k !!!NO TEXT FOUND!!!
+SI items.potions.Potion$PlaceHolder k 
+SB items.potions.Potion$PlaceHolder k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.Potion$PlaceHolder","kept_lost":false}}
+S items.scrolls.ScrollOfIdentify u 307 33 true READ false true false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfIdentify u scroll of YNGVI
+ST items.scrolls.ScrollOfIdentify u scroll of YNGVI x3
+SD items.scrolls.ScrollOfIdentify u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfIdentify u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfIdentify u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfIdentify","kept_lost":false}}
+S items.scrolls.ScrollOfIdentify k 307 33 true READ false true false true 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfIdentify k scroll of identify
+ST items.scrolls.ScrollOfIdentify k scroll of identify x3
+SD items.scrolls.ScrollOfIdentify k This scroll permanently reveals all of the secrets of a single item.
+SI items.scrolls.ScrollOfIdentify k This scroll permanently reveals all of the secrets of a single item.
+SB items.scrolls.ScrollOfIdentify k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfIdentify","kept_lost":false}}
+S items.scrolls.ScrollOfLullaby u 304 38 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfLullaby u scroll of KAUNAN
+ST items.scrolls.ScrollOfLullaby u scroll of KAUNAN x3
+SD items.scrolls.ScrollOfLullaby u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfLullaby u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfLullaby u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfLullaby","kept_lost":false}}
+S items.scrolls.ScrollOfLullaby k 304 38 true READ false false false true 1065353216 1065353216 120 18
+SN items.scrolls.ScrollOfLullaby k scroll of lullaby
+ST items.scrolls.ScrollOfLullaby k scroll of lullaby x3
+SD items.scrolls.ScrollOfLullaby k Reading this scroll emits a soothing melody which will lull all who hear it into a deep magical sleep. For the reader and their allies the sleep is restorative.
+SI items.scrolls.ScrollOfLullaby k Reading this scroll emits a soothing melody which will lull all who hear it into a deep magical sleep. For the reader and their allies the sleep is restorative.
+SB items.scrolls.ScrollOfLullaby k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfLullaby","kept_lost":false}}
+S items.scrolls.ScrollOfMagicMapping u 309 39 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfMagicMapping u scroll of RAIDO
+ST items.scrolls.ScrollOfMagicMapping u scroll of RAIDO x3
+SD items.scrolls.ScrollOfMagicMapping u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfMagicMapping u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfMagicMapping u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfMagicMapping","kept_lost":false}}
+S items.scrolls.ScrollOfMagicMapping k 309 39 true READ false false false true 1065353216 1065353216 120 18
+SN items.scrolls.ScrollOfMagicMapping k scroll of magic mapping
+ST items.scrolls.ScrollOfMagicMapping k scroll of magic mapping x3
+SD items.scrolls.ScrollOfMagicMapping k When this scroll is read, an image of crystal clarity will be etched into your memory, alerting you to the precise layout of the level and revealing all hidden secrets. The locations of items and creatures will remain unknown.
+SI items.scrolls.ScrollOfMagicMapping k When this scroll is read, an image of crystal clarity will be etched into your memory, alerting you to the precise layout of the level and revealing all hidden secrets. The locations of items and creatures will remain unknown.
+SB items.scrolls.ScrollOfMagicMapping k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfMagicMapping","kept_lost":false}}
+S items.scrolls.ScrollOfMirrorImage u 308 35 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfMirrorImage u scroll of GYFU
+ST items.scrolls.ScrollOfMirrorImage u scroll of GYFU x3
+SD items.scrolls.ScrollOfMirrorImage u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfMirrorImage u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfMirrorImage u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfMirrorImage","kept_lost":false}}
+S items.scrolls.ScrollOfMirrorImage k 308 35 true READ false false false true 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfMirrorImage k scroll of mirror image
+ST items.scrolls.ScrollOfMirrorImage k scroll of mirror image x3
+SD items.scrolls.ScrollOfMirrorImage k The incantation on this scroll will create two illusory twins of the reader. These mirror images act as weaker clones of the reader, and will chase down their enemies. They have no durability however, and will fade upon taking damage.
+SI items.scrolls.ScrollOfMirrorImage k The incantation on this scroll will create two illusory twins of the reader. These mirror images act as weaker clones of the reader, and will chase down their enemies. They have no durability however, and will fade upon taking damage.
+SB items.scrolls.ScrollOfMirrorImage k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfMirrorImage","kept_lost":false}}
+S items.scrolls.ScrollOfRage u 314 40 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfRage u scroll of ODAL
+ST items.scrolls.ScrollOfRage u scroll of ODAL x3
+SD items.scrolls.ScrollOfRage u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfRage u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfRage u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRage","kept_lost":false}}
+S items.scrolls.ScrollOfRage k 314 40 true READ false false false true 1065353216 1065353216 120 18
+SN items.scrolls.ScrollOfRage k scroll of rage
+ST items.scrolls.ScrollOfRage k scroll of rage x3
+SD items.scrolls.ScrollOfRage k When read aloud, this scroll will unleash a great roar that draws all enemies to the reader, and enrages nearby ones.
+SI items.scrolls.ScrollOfRage k When read aloud, this scroll will unleash a great roar that draws all enemies to the reader, and enrages nearby ones.
+SB items.scrolls.ScrollOfRage k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRage","kept_lost":false}}
+S items.scrolls.ScrollOfRecharging u 313 36 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfRecharging u scroll of BERKANAN
+ST items.scrolls.ScrollOfRecharging u scroll of BERKANAN x3
+SD items.scrolls.ScrollOfRecharging u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfRecharging u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfRecharging u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRecharging","kept_lost":false}}
+S items.scrolls.ScrollOfRecharging k 313 36 true READ false false false true 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfRecharging k scroll of recharging
+ST items.scrolls.ScrollOfRecharging k scroll of recharging x3
+SD items.scrolls.ScrollOfRecharging k The raw magical power bound up in this parchment will charge up all the user's wands over time when released.
+SI items.scrolls.ScrollOfRecharging k The raw magical power bound up in this parchment will charge up all the user's wands over time when released.
+SB items.scrolls.ScrollOfRecharging k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRecharging","kept_lost":false}}
+S items.scrolls.ScrollOfRemoveCurse u 315 34 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfRemoveCurse u scroll of TIWAZ
+ST items.scrolls.ScrollOfRemoveCurse u scroll of TIWAZ x3
+SD items.scrolls.ScrollOfRemoveCurse u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfRemoveCurse u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfRemoveCurse u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRemoveCurse","kept_lost":false}}
+S items.scrolls.ScrollOfRemoveCurse k 315 34 true READ false false false true 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfRemoveCurse k scroll of remove curse
+ST items.scrolls.ScrollOfRemoveCurse k scroll of remove curse x3
+SD items.scrolls.ScrollOfRemoveCurse k The incantation on this scroll will instantly strip any curses from a single weapon, ring, wand, armor, or artifact.
+SI items.scrolls.ScrollOfRemoveCurse k The incantation on this scroll will instantly strip any curses from a single weapon, ring, wand, armor, or artifact.
+SB items.scrolls.ScrollOfRemoveCurse k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRemoveCurse","kept_lost":false}}
+S items.scrolls.ScrollOfRetribution u 310 41 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfRetribution u scroll of ISAZ
+ST items.scrolls.ScrollOfRetribution u scroll of ISAZ x3
+SD items.scrolls.ScrollOfRetribution u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfRetribution u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfRetribution u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRetribution","kept_lost":false}}
+S items.scrolls.ScrollOfRetribution k 310 41 true READ false false false true 1065353216 1065353216 120 18
+SN items.scrolls.ScrollOfRetribution k scroll of retribution
+ST items.scrolls.ScrollOfRetribution k scroll of retribution x3
+SD items.scrolls.ScrollOfRetribution k This scroll contains destructive energy which channels the reader's suffering outward into a blast of power. The weaker the reader is, the more damage they will deal. At very low health this scroll can kill most enemies instantly.\n\nUsing the scroll takes a toll on the user however, blinding and weakening them.
+SI items.scrolls.ScrollOfRetribution k This scroll contains destructive energy which channels the reader's suffering outward into a blast of power. The weaker the reader is, the more damage they will deal. At very low health this scroll can kill most enemies instantly.\n\nUsing the scroll takes a toll on the user however, blinding and weakening them.
+SB items.scrolls.ScrollOfRetribution k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRetribution","kept_lost":false}}
+S items.scrolls.ScrollOfTeleportation u 305 37 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfTeleportation u scroll of SOWILO
+ST items.scrolls.ScrollOfTeleportation u scroll of SOWILO x3
+SD items.scrolls.ScrollOfTeleportation u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfTeleportation u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfTeleportation u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfTeleportation","kept_lost":false}}
+S items.scrolls.ScrollOfTeleportation k 305 37 true READ false false false true 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfTeleportation k scroll of teleportation
+ST items.scrolls.ScrollOfTeleportation k scroll of teleportation x3
+SD items.scrolls.ScrollOfTeleportation k The spell on this parchment instantly transports the reader to a different location on the dungeon level. The scroll prioritizes areas the reader hasn't been to before, though it is not able to teleport past locked doors or barricades. It can, however, reveal hidden doors that lead to new areas.
+SI items.scrolls.ScrollOfTeleportation k The spell on this parchment instantly transports the reader to a different location on the dungeon level. The scroll prioritizes areas the reader hasn't been to before, though it is not able to teleport past locked doors or barricades. It can, however, reveal hidden doors that lead to new areas.
+SB items.scrolls.ScrollOfTeleportation k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfTeleportation","kept_lost":false}}
+S items.scrolls.ScrollOfTerror u 312 42 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.ScrollOfTerror u scroll of NAUDIZ
+ST items.scrolls.ScrollOfTerror u scroll of NAUDIZ x3
+SD items.scrolls.ScrollOfTerror u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfTerror u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfTerror u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfTerror","kept_lost":false}}
+S items.scrolls.ScrollOfTerror k 312 42 true READ false false false true 1065353216 1065353216 120 18
+SN items.scrolls.ScrollOfTerror k scroll of terror
+ST items.scrolls.ScrollOfTerror k scroll of terror x3
+SD items.scrolls.ScrollOfTerror k When read, this scroll will emit a flash of red light that will overwhelm all enemies in your field of view with terror, and they will turn and flee. Attacking a fleeing enemy will shorten the effect.
+SI items.scrolls.ScrollOfTerror k When read, this scroll will emit a flash of red light that will overwhelm all enemies in your field of view with terror, and they will turn and flee. Attacking a fleeing enemy will shorten the effect.
+SB items.scrolls.ScrollOfTerror k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfTerror","kept_lost":false}}
+S items.scrolls.ScrollOfTransmutation u 306 43 true READ false true false false 1073741824 1065353216 90 18
+SN items.scrolls.ScrollOfTransmutation u scroll of LAGUZ
+ST items.scrolls.ScrollOfTransmutation u scroll of LAGUZ x3
+SD items.scrolls.ScrollOfTransmutation u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfTransmutation u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfTransmutation u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfTransmutation","kept_lost":false}}
+S items.scrolls.ScrollOfTransmutation k 306 43 true READ false true false true 1073741824 1065353216 150 30
+SN items.scrolls.ScrollOfTransmutation k scroll of transmutation
+ST items.scrolls.ScrollOfTransmutation k scroll of transmutation x3
+SD items.scrolls.ScrollOfTransmutation k This scroll contains powerful transmutation magic. When used on an eligible item it will transform it into a different item of the same type. The magic will even preserve upgrades, enchantments, and glyphs. Scrolls and potions will be transmuted into their exotic equivalent, and vice-versa.
+SI items.scrolls.ScrollOfTransmutation k This scroll contains powerful transmutation magic. When used on an eligible item it will transform it into a different item of the same type. The magic will even preserve upgrades, enchantments, and glyphs. Scrolls and potions will be transmuted into their exotic equivalent, and vice-versa.
+SB items.scrolls.ScrollOfTransmutation k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfTransmutation","kept_lost":false}}
+S items.scrolls.ScrollOfUpgrade u 311 32 true READ true false false false 1073741824 1065353216 90 18
+SN items.scrolls.ScrollOfUpgrade u scroll of MANNAZ
+ST items.scrolls.ScrollOfUpgrade u scroll of MANNAZ x3
+SD items.scrolls.ScrollOfUpgrade u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.ScrollOfUpgrade u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SB items.scrolls.ScrollOfUpgrade u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfUpgrade","kept_lost":false}}
+S items.scrolls.ScrollOfUpgrade k 311 32 true READ true false false true 1073741824 1065353216 150 30
+SN items.scrolls.ScrollOfUpgrade k scroll of upgrade
+ST items.scrolls.ScrollOfUpgrade k scroll of upgrade x3
+SD items.scrolls.ScrollOfUpgrade k This scroll will upgrade a single item or set of thrown weapons. Wands will increase in power and number of charges, weapons and armor will deal and block more damage, thrown weapon sets will be fully repaired and more durable, and the effects of rings will intensify.\n\nIt can even weaken or sometimes totally dispel curses, though it is not as potent as a scroll of remove curse. Unfortunately, the upgrading magic can also erase enchantments or glyphs on higher level gear.
+SI items.scrolls.ScrollOfUpgrade k This scroll will upgrade a single item or set of thrown weapons. Wands will increase in power and number of charges, weapons and armor will deal and block more damage, thrown weapon sets will be fully repaired and more durable, and the effects of rings will intensify.\n\nIt can even weaken or sometimes totally dispel curses, though it is not as potent as a scroll of remove curse. Unfortunately, the upgrading magic can also erase enchantments or glyphs on higher level gear.
+SB items.scrolls.ScrollOfUpgrade k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfUpgrade","kept_lost":false}}
+S items.scrolls.Scroll$PlaceHolder u 12 -1 true READ false false false false 1065353216 1065353216 90 18
+SN items.scrolls.Scroll$PlaceHolder u scroll of KAUNAN
+ST items.scrolls.Scroll$PlaceHolder u scroll of KAUNAN x3
+SD items.scrolls.Scroll$PlaceHolder u An indecipherable magical rune is written on this parchment. Who knows what it will do when read aloud?
+SI items.scrolls.Scroll$PlaceHolder u 
+SB items.scrolls.Scroll$PlaceHolder u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.Scroll$PlaceHolder","kept_lost":false}}
+S items.scrolls.Scroll$PlaceHolder k 12 -1 true READ false false false true 1065353216 1065353216 90 18
+SN items.scrolls.Scroll$PlaceHolder k scroll
+ST items.scrolls.Scroll$PlaceHolder k scroll x3
+SD items.scrolls.Scroll$PlaceHolder k !!!NO TEXT FOUND!!!
+SI items.scrolls.Scroll$PlaceHolder k 
+SB items.scrolls.Scroll$PlaceHolder k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.Scroll$PlaceHolder","kept_lost":false}}
+S items.stones.StoneOfAggression k 336 -1 true THROW false false false true - - 45 9
+SN items.stones.StoneOfAggression k stone of aggression
+ST items.stones.StoneOfAggression k stone of aggression x3
+SD items.stones.StoneOfAggression k When this stone is thrown at an ally or enemy, all nearby enemies will prefer to attack that character for a short time.\n\nBoss enemies cannot be targeted by this effect directly, but it does work on their minions.
+SI items.stones.StoneOfAggression k When this stone is thrown at an ally or enemy, all nearby enemies will prefer to attack that character for a short time.\n\nBoss enemies cannot be targeted by this effect directly, but it does work on their minions.
+SB items.stones.StoneOfAggression k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfAggression","kept_lost":false}}
+S items.stones.StoneOfAugmentation k 337 -1 true USE false false false true - - 90 15
+SN items.stones.StoneOfAugmentation k stone of augmentation
+ST items.stones.StoneOfAugmentation k stone of augmentation x3
+SD items.stones.StoneOfAugmentation k This runestone possesses potent magic which can augment equipment to enhance one property at the cost of another.\n\nUsing on a weapon will allow you to enhance either speed or damage. Thrown weapons will also gain or lose durability in proportion with their speed.\n\nUsing on armor will allow you to enhance either defense or evasion.
+SI items.stones.StoneOfAugmentation k This runestone possesses potent magic which can augment equipment to enhance one property at the cost of another.\n\nUsing on a weapon will allow you to enhance either speed or damage. Thrown weapons will also gain or lose durability in proportion with their speed.\n\nUsing on armor will allow you to enhance either defense or evasion.
+SB items.stones.StoneOfAugmentation k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfAugmentation","kept_lost":false}}
+S items.stones.StoneOfBlast k 339 -1 true THROW false false false true - - 45 9
+SN items.stones.StoneOfBlast k stone of blast
+ST items.stones.StoneOfBlast k stone of blast x3
+SD items.stones.StoneOfBlast k This runestone will instantly explode at the location it is thrown to. Just like a bomb, the explosion will deal damage to anything nearby.
+SI items.stones.StoneOfBlast k This runestone will instantly explode at the location it is thrown to. Just like a bomb, the explosion will deal damage to anything nearby.
+SB items.stones.StoneOfBlast k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfBlast","kept_lost":false}}
+S items.stones.StoneOfBlink k 340 -1 true THROW false false false true - - 45 9
+SN items.stones.StoneOfBlink k stone of blink
+ST items.stones.StoneOfBlink k stone of blink x3
+SD items.stones.StoneOfBlink k This runestone will teleport the user to the location it is thrown to.
+SI items.stones.StoneOfBlink k This runestone will teleport the user to the location it is thrown to.
+SB items.stones.StoneOfBlink k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfBlink","kept_lost":false}}
+S items.stones.StoneOfClairvoyance k 341 -1 true THROW false false false true - - 45 9
+SN items.stones.StoneOfClairvoyance k stone of clairvoyance
+ST items.stones.StoneOfClairvoyance k stone of clairvoyance x3
+SD items.stones.StoneOfClairvoyance k This stone will instantly reveal all tiles in a very wide area around where it is thrown. Its effect will even reach through walls.
+SI items.stones.StoneOfClairvoyance k This stone will instantly reveal all tiles in a very wide area around where it is thrown. Its effect will even reach through walls.
+SB items.stones.StoneOfClairvoyance k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfClairvoyance","kept_lost":false}}
+S items.stones.StoneOfDeepSleep k 342 -1 true THROW false false false true - - 45 9
+SN items.stones.StoneOfDeepSleep k stone of deep sleep
+ST items.stones.StoneOfDeepSleep k stone of deep sleep x3
+SD items.stones.StoneOfDeepSleep k When this stone is thrown at an enemy, it will put them into a deep magical sleep. Magically slept enemies will sleep forever until disturbed.
+SI items.stones.StoneOfDeepSleep k When this stone is thrown at an enemy, it will put them into a deep magical sleep. Magically slept enemies will sleep forever until disturbed.
+SB items.stones.StoneOfDeepSleep k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfDeepSleep","kept_lost":false}}
+S items.stones.StoneOfDetectMagic k 343 -1 true USE false false false true - - 45 9
+SN items.stones.StoneOfDetectMagic k stone of detect magic
+ST items.stones.StoneOfDetectMagic k stone of detect magic x3
+SD items.stones.StoneOfDetectMagic k This runestone is able to detect magic affecting an item. Using this stone on an unidentified item will tell you if it is affected by a malevolent curse and whether it is affected by positive magic such as an enchantment or upgrades.
+SI items.stones.StoneOfDetectMagic k This runestone is able to detect magic affecting an item. Using this stone on an unidentified item will tell you if it is affected by a malevolent curse and whether it is affected by positive magic such as an enchantment or upgrades.
+SB items.stones.StoneOfDetectMagic k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfDetectMagic","kept_lost":false}}
+S items.stones.StoneOfEnchantment k 344 -1 true USE true false false true - - 90 15
+SN items.stones.StoneOfEnchantment k stone of enchantment
+ST items.stones.StoneOfEnchantment k stone of enchantment x3
+SD items.stones.StoneOfEnchantment k This runestone possesses enchanting magic. Unlike a scroll of upgrade, it will not increase the direct power of an item, but will instead imbue a weapon or armor with an enchantment, granting it a new power.
+SI items.stones.StoneOfEnchantment k This runestone possesses enchanting magic. Unlike a scroll of upgrade, it will not increase the direct power of an item, but will instead imbue a weapon or armor with an enchantment, granting it a new power.
+SB items.stones.StoneOfEnchantment k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfEnchantment","kept_lost":false}}
+S items.stones.StoneOfFear k 338 -1 true THROW false false false true - - 45 9
+SN items.stones.StoneOfFear k stone of fear
+ST items.stones.StoneOfFear k stone of fear x3
+SD items.stones.StoneOfFear k When this stone is thrown onto a character they will be overwhelmed with terror, and will turn and flee. Attacking a fleeing character will shorten the effect.
+SI items.stones.StoneOfFear k When this stone is thrown onto a character they will be overwhelmed with terror, and will turn and flee. Attacking a fleeing character will shorten the effect.
+SB items.stones.StoneOfFear k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfFear","kept_lost":false}}
+S items.stones.StoneOfFlock k 345 -1 true THROW false false false true - - 45 9
+SN items.stones.StoneOfFlock k stone of flock
+ST items.stones.StoneOfFlock k stone of flock x3
+SD items.stones.StoneOfFlock k This runestone summons magical sheep for a short time around the location it is thrown to.
+SI items.stones.StoneOfFlock k This runestone summons magical sheep for a short time around the location it is thrown to.
+SB items.stones.StoneOfFlock k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfFlock","kept_lost":false}}
+S items.stones.StoneOfIntuition k 346 -1 true USE false false false true - - 45 9
+SN items.stones.StoneOfIntuition k stone of intuition
+ST items.stones.StoneOfIntuition k stone of intuition x3
+SD items.stones.StoneOfIntuition k This runestone holds a weaker version of the magic found in scrolls of identification. Rather than directly identifying an item, it will work on your intuition, allowing you to attempt to identify the type of a potion, scroll, or ring by guessing.\n\nYou can use stones of intuition twice before one breaks, _your next use won't consume a stone_.
+SI items.stones.StoneOfIntuition k This runestone holds a weaker version of the magic found in scrolls of identification. Rather than directly identifying an item, it will work on your intuition, allowing you to attempt to identify the type of a potion, scroll, or ring by guessing.\n\nYou can use stones of intuition twice before one breaks, _your next use won't consume a stone_.
+SB items.stones.StoneOfIntuition k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfIntuition","kept_lost":false}}
+S items.stones.StoneOfShock k 347 -1 true THROW false false false true - - 45 9
+SN items.stones.StoneOfShock k stone of shock
+ST items.stones.StoneOfShock k stone of shock x3
+SD items.stones.StoneOfShock k This runestone unleashes a blast of electrical energy which briefly stuns all nearby targets, and grants the thrower wand charge for each target hit.
+SI items.stones.StoneOfShock k This runestone unleashes a blast of electrical energy which briefly stuns all nearby targets, and grants the thrower wand charge for each target hit.
+SB items.stones.StoneOfShock k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfShock","kept_lost":false}}
+S items.stones.Runestone$PlaceHolder k 13 -1 true THROW false false false true - - 45 9
+SN items.stones.Runestone$PlaceHolder k runestone
+ST items.stones.Runestone$PlaceHolder k runestone x3
+SD items.stones.Runestone$PlaceHolder k !!!NO TEXT FOUND!!!
+SI items.stones.Runestone$PlaceHolder k 
+SB items.stones.Runestone$PlaceHolder k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.Runestone$PlaceHolder","kept_lost":false}}
+S items.potions.PotionOfHaste a 10 86 true DRINK false false false true 1065353216 1065353216 40 6
+SN items.potions.PotionOfHaste a potion of haste
+ST items.potions.PotionOfHaste a potion of haste
+SD items.potions.PotionOfHaste a Drinking this oddly sweet liquid will imbue you with tremendous energy for a short time, allowing you to run at high speeds.
+SI items.potions.PotionOfHaste a Drinking this oddly sweet liquid will imbue you with tremendous energy for a short time, allowing you to run at high speeds.
+SB items.potions.PotionOfHaste a {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.potions.PotionOfHaste","kept_lost":false}}
+S items.scrolls.ScrollOfRage a 12 40 true READ false false false true 1065353216 1065353216 40 6
+SN items.scrolls.ScrollOfRage a scroll of rage
+ST items.scrolls.ScrollOfRage a scroll of rage
+SD items.scrolls.ScrollOfRage a When read aloud, this scroll will unleash a great roar that draws all enemies to the reader, and enrages nearby ones.
+SI items.scrolls.ScrollOfRage a When read aloud, this scroll will unleash a great roar that draws all enemies to the reader, and enrages nearby ones.
+SB items.scrolls.ScrollOfRage a {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.ScrollOfRage","kept_lost":false}}
+S items.stones.StoneOfBlink a 13 -1 true THROW false false false true - - 15 3
+SN items.stones.StoneOfBlink a stone of blink
+ST items.stones.StoneOfBlink a stone of blink
+SD items.stones.StoneOfBlink a This runestone will teleport the user to the location it is thrown to.
+SI items.stones.StoneOfBlink a This runestone will teleport the user to the location it is thrown to.
+SB items.stones.StoneOfBlink a {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfBlink","kept_lost":false}}
+SD items.stones.StoneOfIntuition tracked This runestone holds a weaker version of the magic found in scrolls of identification. Rather than directly identifying an item, it will work on your intuition, allowing you to attempt to identify the type of a potion, scroll, or ring by guessing.\n\nYou've used a stone of intuition previously, so _your next use will consume a stone_.
+SB IntuitionUseTracker - {"buff":{"__className":"com.shatteredpixel.shatteredpixeldungeon.items.stones.StoneOfIntuition$IntuitionUseTracker","time":0,"id":3}}
+H 1 14 1048576000 0
+EL H1 glog ++ Your wounds begin to close.
+H 20 30 1048576000 0
+EL H20 glog ++ Your wounds begin to close.
+H 22 31 1048576000 0
+EL H22 glog ++ Your wounds begin to close.
+H 37 43 1048576000 0
+EL H37 glog ++ Your wounds begin to close.
+H 100 94 1048576000 0
+EL H100 glog ++ Your wounds begin to close.
+H 999 813 1048576000 0
+EL H999 glog ++ Your wounds begin to close.
+HP 1 1082130432 true
+HP 2 1084227584 true
+HP 7 1088421888 true
+HP 30 1100480512 true
+STR 10 11 true
+EL STR10 status 1
+EL STR10 glog ++ Newfound strength surges through your body, you now have 11 strength!
+STR 12 13 true
+EL STR12 status 1
+EL STR12 glog ++ Newfound strength surges through your body, you now have 13 strength!
+STR 17 18 true
+EL STR17 status 1
+EL STR17 glog ++ Newfound strength surges through your body, you now have 18 strength!
+XP 1 10 2 0 true
+XPS 1 status 10
+XP 4 25 5 0 true
+XPS 4 status 25
+XP 29 150 30 0 true
+XPS 29 status 150
+UB sword 1 items.weapon.melee.WornShortsword 0 false true true 1 -
+U sword 1 items.weapon.melee.WornShortsword 1 false true true 1 - true -1437310513
+UB sword 2 items.weapon.melee.WornShortsword 0 false true true 1 -
+U sword 2 items.weapon.melee.WornShortsword 1 false true true 1 - true 522367045
+UB sword 3 items.weapon.melee.WornShortsword 0 false true true 1 -
+U sword 3 items.weapon.melee.WornShortsword 1 false true true 1 - true 248199665
+UB sword 4 items.weapon.melee.WornShortsword 0 false true true 1 -
+U sword 4 items.weapon.melee.WornShortsword 1 false true true 1 - true -1513385693
+UB sword 5 items.weapon.melee.WornShortsword 0 false true true 1 -
+U sword 5 items.weapon.melee.WornShortsword 1 false true true 1 - true -1830615752
+UB sword 6 items.weapon.melee.WornShortsword 0 false true true 1 -
+U sword 6 items.weapon.melee.WornShortsword 1 false true true 1 - true 1401408895
+UB cursedsword 1 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.curses.Annoying
+U cursedsword 1 items.weapon.melee.WornShortsword 1 false true false 1 items.weapon.curses.Annoying true 216451286
+EL Ucursedsword1 glog ++ The scroll of upgrade weakens the curse on your item.
+UB cursedsword 2 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.curses.Annoying
+U cursedsword 2 items.weapon.melee.WornShortsword 1 false true false 1 - true -1172151460
+EL Ucursedsword2 glog ++ The scroll of upgrade cleanses the curse on your item!
+UB cursedsword 3 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.curses.Annoying
+U cursedsword 3 items.weapon.melee.WornShortsword 1 false true false 1 items.weapon.curses.Annoying true 21850156
+EL Ucursedsword3 glog ++ The scroll of upgrade weakens the curse on your item.
+UB cursedsword 4 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.curses.Annoying
+U cursedsword 4 items.weapon.melee.WornShortsword 1 false true false 1 items.weapon.curses.Annoying true 449549361
+EL Ucursedsword4 glog ++ The scroll of upgrade weakens the curse on your item.
+UB cursedsword 5 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.curses.Annoying
+U cursedsword 5 items.weapon.melee.WornShortsword 1 false true false 1 items.weapon.curses.Annoying true 779249569
+EL Ucursedsword5 glog ++ The scroll of upgrade weakens the curse on your item.
+UB cursedsword 6 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.curses.Annoying
+U cursedsword 6 items.weapon.melee.WornShortsword 1 false true false 1 - true -1352597901
+EL Ucursedsword6 glog ++ The scroll of upgrade cleanses the curse on your item!
+UB hiddencurse 1 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.curses.Annoying
+U hiddencurse 1 items.weapon.melee.WornShortsword 1 false false false 1 items.weapon.curses.Annoying true 1214152548
+UB hiddencurse 2 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.curses.Annoying
+U hiddencurse 2 items.weapon.melee.WornShortsword 1 false false false 1 - true 1635316446
+UB hiddencurse 3 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.curses.Annoying
+U hiddencurse 3 items.weapon.melee.WornShortsword 1 false false false 1 items.weapon.curses.Annoying true 1084505107
+UB hiddencurse 4 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.curses.Annoying
+U hiddencurse 4 items.weapon.melee.WornShortsword 1 false false false 1 items.weapon.curses.Annoying true 400755204
+UB hiddencurse 5 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.curses.Annoying
+U hiddencurse 5 items.weapon.melee.WornShortsword 1 false false false 1 items.weapon.curses.Annoying true -1530113855
+UB hiddencurse 6 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.curses.Annoying
+U hiddencurse 6 items.weapon.melee.WornShortsword 1 false false false 1 - true 1831335858
+UB blazing5 1 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing
+U blazing5 1 items.weapon.melee.WornShortsword 6 false true true 1 items.weapon.enchantments.Blazing true 1214152548
+UB blazing5 2 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing
+U blazing5 2 items.weapon.melee.WornShortsword 6 false true true 1 - true 1635316446
+EL Ublazing52 glog ** Interaction of different types of magic has negated the enchantment on this weapon!
+UB blazing5 3 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing
+U blazing5 3 items.weapon.melee.WornShortsword 6 false true true 1 - true 1084505107
+EL Ublazing53 glog ** Interaction of different types of magic has negated the enchantment on this weapon!
+UB blazing5 4 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing
+U blazing5 4 items.weapon.melee.WornShortsword 6 false true true 1 items.weapon.enchantments.Blazing true 400755204
+UB blazing5 5 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing
+U blazing5 5 items.weapon.melee.WornShortsword 6 false true true 1 items.weapon.enchantments.Blazing true -1530113855
+UB blazing5 6 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing
+U blazing5 6 items.weapon.melee.WornShortsword 6 false true true 1 items.weapon.enchantments.Blazing true 1831335858
+UB cursedarmor 1 items.armor.ClothArmor 0 true true false 1 items.armor.curses.AntiEntropy
+U cursedarmor 1 items.armor.ClothArmor 1 false true false 1 items.armor.curses.AntiEntropy true 216451286
+EL Ucursedarmor1 glog ++ The scroll of upgrade weakens the curse on your item.
+UB cursedarmor 2 items.armor.ClothArmor 0 true true false 1 items.armor.curses.AntiEntropy
+U cursedarmor 2 items.armor.ClothArmor 1 false true false 1 - true -1172151460
+EL Ucursedarmor2 glog ++ The scroll of upgrade cleanses the curse on your item!
+UB cursedarmor 3 items.armor.ClothArmor 0 true true false 1 items.armor.curses.AntiEntropy
+U cursedarmor 3 items.armor.ClothArmor 1 false true false 1 items.armor.curses.AntiEntropy true 21850156
+EL Ucursedarmor3 glog ++ The scroll of upgrade weakens the curse on your item.
+UB cursedarmor 4 items.armor.ClothArmor 0 true true false 1 items.armor.curses.AntiEntropy
+U cursedarmor 4 items.armor.ClothArmor 1 false true false 1 items.armor.curses.AntiEntropy true 449549361
+EL Ucursedarmor4 glog ++ The scroll of upgrade weakens the curse on your item.
+UB cursedarmor 5 items.armor.ClothArmor 0 true true false 1 items.armor.curses.AntiEntropy
+U cursedarmor 5 items.armor.ClothArmor 1 false true false 1 items.armor.curses.AntiEntropy true 779249569
+EL Ucursedarmor5 glog ++ The scroll of upgrade weakens the curse on your item.
+UB cursedarmor 6 items.armor.ClothArmor 0 true true false 1 items.armor.curses.AntiEntropy
+U cursedarmor 6 items.armor.ClothArmor 1 false true false 1 - true -1352597901
+EL Ucursedarmor6 glog ++ The scroll of upgrade cleanses the curse on your item!
+UB glyph6 1 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation
+U glyph6 1 items.armor.ClothArmor 7 false true true 1 items.armor.glyphs.Obfuscation true 1214152548
+UB glyph6 2 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation
+U glyph6 2 items.armor.ClothArmor 7 false true true 1 - true 1635316446
+EL Uglyph62 glog ** Interaction of different types of magic has erased the glyph on this armor!
+UB glyph6 3 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation
+U glyph6 3 items.armor.ClothArmor 7 false true true 1 - true 1084505107
+EL Uglyph63 glog ** Interaction of different types of magic has erased the glyph on this armor!
+UB glyph6 4 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation
+U glyph6 4 items.armor.ClothArmor 7 false true true 1 items.armor.glyphs.Obfuscation true 400755204
+UB glyph6 5 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation
+U glyph6 5 items.armor.ClothArmor 7 false true true 1 items.armor.glyphs.Obfuscation true -1530113855
+UB glyph6 6 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation
+U glyph6 6 items.armor.ClothArmor 7 false true true 1 - true 1831335858
+EL Uglyph66 glog ** Interaction of different types of magic has erased the glyph on this armor!
+UB stones 1 items.weapon.missiles.ThrowingStone 0 false true true 2 -
+U stones 1 items.weapon.missiles.ThrowingStone 1 false true true 3 - true -1437310513
+UB stones 2 items.weapon.missiles.ThrowingStone 0 false true true 2 -
+U stones 2 items.weapon.missiles.ThrowingStone 1 false true true 3 - true 522367045
+UB stones 3 items.weapon.missiles.ThrowingStone 0 false true true 2 -
+U stones 3 items.weapon.missiles.ThrowingStone 1 false true true 3 - true 248199665
+UB stones 4 items.weapon.missiles.ThrowingStone 0 false true true 2 -
+U stones 4 items.weapon.missiles.ThrowingStone 1 false true true 3 - true -1513385693
+UB stones 5 items.weapon.missiles.ThrowingStone 0 false true true 2 -
+U stones 5 items.weapon.missiles.ThrowingStone 1 false true true 3 - true -1830615752
+UB stones 6 items.weapon.missiles.ThrowingStone 0 false true true 2 -
+U stones 6 items.weapon.missiles.ThrowingStone 1 false true true 3 - true 1401408895
+UB food 1 items.food.Food 0 false false false 1 -
+U food 1 items.food.Food 1 false false false 1 - true -1437310513
+UB food 2 items.food.Food 0 false false false 1 -
+U food 2 items.food.Food 1 false false false 1 - true 522367045
+UB food 3 items.food.Food 0 false false false 1 -
+U food 3 items.food.Food 1 false false false 1 - true 248199665
+UB food 4 items.food.Food 0 false false false 1 -
+U food 4 items.food.Food 1 false false false 1 - true -1513385693
+UB food 5 items.food.Food 0 false false false 1 -
+U food 5 items.food.Food 1 false false false 1 - true -1830615752
+UB food 6 items.food.Food 0 false false false 1 -
+U food 6 items.food.Food 1 false false false 1 - true 1401408895
+UC 48
+RU sword false
+RU sword-unknown true
+RU cursedsword true
+RU hiddencurse true
+RU blazing5 false
+RU cursedarmor true
+RU glyph6 false
+RU stones false
+RU stones-unknown true
+RU food false
+RU sword-checked false false
+RU potion false
+R sword false items.weapon.melee.WornShortsword 0 false true true 1 -
+R cursedsword true items.weapon.melee.WornShortsword 0 false true false 1 -
+R hiddencurse true items.weapon.melee.WornShortsword 0 false true false 1 -
+R blazing5 false items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing
+R cursedarmor true items.armor.ClothArmor 0 false true false 1 -
+R glyph6 false items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation
+R stones false items.weapon.missiles.ThrowingStone 0 false true true 2 -
+R food false items.food.Food 0 false true false 1 -
+RM true items.weapon.melee.WornShortsword 0 false true true 1 - items.armor.ClothArmor 0 false true false 1 - items.weapon.melee.WornShortsword 0 false true false 1 -
+RN true
+TU items.weapon.melee.WornShortsword true
+TU items.weapon.missiles.ThrowingStone true
+TU items.potions.PotionOfHealing true
+TU items.scrolls.ScrollOfRage true
+TU items.scrolls.ScrollOfTransmutation false
+TU items.stones.StoneOfBlink true
+TU items.food.Food false
+TU items.armor.ClothArmor false
+TU self2 true
+T sword0 1 1 items.weapon.melee.Gloves 0 false true true 1 - NONE 1103574009
+T sword0 1 2 items.weapon.melee.Gloves 0 false true true 1 - NONE -1276573765
+T sword0 1 3 items.weapon.melee.Cudgel 0 false true true 1 - NONE -1600306737
+T sword0 1 4 items.weapon.melee.Gloves 0 false true true 1 - NONE -454478315
+T sword2 1 1 items.weapon.melee.Gloves 2 false true true 1 items.weapon.enchantments.Blazing NONE 1103574009
+T sword2 1 2 items.weapon.melee.Gloves 2 false true true 1 items.weapon.enchantments.Blazing NONE -1276573765
+T sword2 1 3 items.weapon.melee.Cudgel 2 false true true 1 items.weapon.enchantments.Blazing NONE -1600306737
+T sword2 1 4 items.weapon.melee.Gloves 2 false true true 1 items.weapon.enchantments.Blazing NONE -454478315
+T stone 1 1 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 1103574009
+T stone 1 2 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 -1276573765
+T stone 1 3 items.weapon.missiles.ThrowingSpike 0 false false false 3 - 1116471296 -1600306737
+T stone 1 4 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 -454478315
+T items.stones.StoneOfAggression 1 0 items.stones.StoneOfFear 0 false false false 1 - - 1417846022
+T items.stones.StoneOfAugmentation 1 0 items.stones.StoneOfFlock 0 false false false 1 - - -268536660
+T items.stones.StoneOfBlast 1 0 items.stones.StoneOfBlink 0 false false false 1 - - 211364089
+T items.stones.StoneOfBlink 1 0 items.stones.StoneOfIntuition 0 false false false 1 - - 917340672
+T items.stones.StoneOfClairvoyance 1 0 items.stones.StoneOfFlock 0 false false false 1 - - -268536660
+T items.stones.StoneOfDeepSleep 1 0 items.stones.StoneOfClairvoyance 0 false false false 1 - - 1239566200
+T items.stones.StoneOfDetectMagic 1 0 items.stones.StoneOfDeepSleep 0 false false false 1 - - -878338388
+T items.stones.StoneOfEnchantment 1 0 items.stones.StoneOfDeepSleep 0 false false false 1 - - -878338388
+T items.stones.StoneOfFear 1 0 items.stones.StoneOfClairvoyance 0 false false false 1 - - 1417049968
+T items.stones.StoneOfFlock 1 0 items.stones.StoneOfBlink 0 false false false 1 - - 211364089
+T items.stones.StoneOfIntuition 1 0 items.stones.StoneOfClairvoyance 0 false false false 1 - - 1239566200
+T items.stones.StoneOfShock 1 0 items.stones.StoneOfBlink 0 false false false 1 - - 211364089
+T sword0 2 1 items.weapon.melee.Dagger 0 false true true 1 - NONE 1525019935
+T sword0 2 2 items.weapon.melee.Dagger 0 false true true 1 - NONE -1935837377
+T sword0 2 3 items.weapon.melee.Rapier 0 false true true 1 - NONE -414235502
+T sword0 2 4 items.weapon.melee.Gloves 0 false true true 1 - NONE -334560726
+T sword2 2 1 items.weapon.melee.Dagger 2 false true true 1 items.weapon.enchantments.Blazing NONE 1525019935
+T sword2 2 2 items.weapon.melee.Dagger 2 false true true 1 items.weapon.enchantments.Blazing NONE -1935837377
+T sword2 2 3 items.weapon.melee.Rapier 2 false true true 1 items.weapon.enchantments.Blazing NONE -414235502
+T sword2 2 4 items.weapon.melee.Gloves 2 false true true 1 items.weapon.enchantments.Blazing NONE -334560726
+T stone 2 1 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 1525019935
+T stone 2 2 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 1516594710
+T stone 2 3 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 -414235502
+T stone 2 4 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 -334560726
+T items.stones.StoneOfAggression 2 0 items.stones.StoneOfFear 0 false false false 1 - - 2143621259
+T items.stones.StoneOfAugmentation 2 0 items.stones.StoneOfFear 0 false false false 1 - - 133628373
+T items.stones.StoneOfBlast 2 0 items.stones.StoneOfAggression 0 false false false 1 - - -1513903193
+T items.stones.StoneOfBlink 2 0 items.stones.StoneOfAggression 0 false false false 1 - - -1513903193
+T items.stones.StoneOfClairvoyance 2 0 items.stones.StoneOfFear 0 false false false 1 - - 133628373
+T items.stones.StoneOfDeepSleep 2 0 items.stones.StoneOfFlock 0 false false false 1 - - -895587465
+T items.stones.StoneOfDetectMagic 2 0 items.stones.StoneOfFlock 0 false false false 1 - - 1432877486
+T items.stones.StoneOfEnchantment 2 0 items.stones.StoneOfFlock 0 false false false 1 - - 1432877486
+T items.stones.StoneOfFear 2 0 items.stones.StoneOfDeepSleep 0 false false false 1 - - -616521041
+T items.stones.StoneOfFlock 2 0 items.stones.StoneOfAggression 0 false false false 1 - - -1513903193
+T items.stones.StoneOfIntuition 2 0 items.stones.StoneOfFlock 0 false false false 1 - - -895587465
+T items.stones.StoneOfShock 2 0 items.stones.StoneOfAggression 0 false false false 1 - - -1513903193
+T sword0 3 1 items.weapon.melee.Gloves 0 false true true 1 - NONE -1383415119
+T sword0 3 2 items.weapon.melee.Dagger 0 false true true 1 - NONE -635897304
+T sword0 3 3 items.weapon.melee.Rapier 0 false true true 1 - NONE -1728482399
+T sword0 3 4 items.weapon.melee.Dagger 0 false true true 1 - NONE 1661369092
+T sword2 3 1 items.weapon.melee.Gloves 2 false true true 1 items.weapon.enchantments.Blazing NONE -1383415119
+T sword2 3 2 items.weapon.melee.Dagger 2 false true true 1 items.weapon.enchantments.Blazing NONE -635897304
+T sword2 3 3 items.weapon.melee.Rapier 2 false true true 1 items.weapon.enchantments.Blazing NONE -1728482399
+T sword2 3 4 items.weapon.melee.Dagger 2 false true true 1 items.weapon.enchantments.Blazing NONE -1548258925
+T stone 3 1 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 -1383415119
+T stone 3 2 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 -635897304
+T stone 3 3 items.weapon.missiles.ThrowingSpike 0 false false false 3 - 1116471296 -1728482399
+T stone 3 4 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 -2063752835
+T items.stones.StoneOfAggression 3 0 items.stones.StoneOfBlast 0 false false false 1 - - -1864003367
+T items.stones.StoneOfAugmentation 3 0 items.stones.StoneOfIntuition 0 false false false 1 - - 1449770022
+T items.stones.StoneOfBlast 3 0 items.stones.StoneOfFlock 0 false false false 1 - - -294334049
+T items.stones.StoneOfBlink 3 0 items.stones.StoneOfFlock 0 false false false 1 - - -294334049
+T items.stones.StoneOfClairvoyance 3 0 items.stones.StoneOfIntuition 0 false false false 1 - - 1449770022
+T items.stones.StoneOfDeepSleep 3 0 items.stones.StoneOfFear 0 false false false 1 - - 35613548
+T items.stones.StoneOfDetectMagic 3 0 items.stones.StoneOfDeepSleep 0 false false false 1 - - 1495481811
+T items.stones.StoneOfEnchantment 3 0 items.stones.StoneOfDeepSleep 0 false false false 1 - - 1495481811
+T items.stones.StoneOfFear 3 0 items.stones.StoneOfDeepSleep 0 false false false 1 - - -545744196
+T items.stones.StoneOfFlock 3 0 items.stones.StoneOfFear 0 false false false 1 - - 1738884853
+T items.stones.StoneOfIntuition 3 0 items.stones.StoneOfFear 0 false false false 1 - - 35613548
+T items.stones.StoneOfShock 3 0 items.stones.StoneOfFlock 0 false false false 1 - - -294334049
+T sword0 42 1 items.weapon.melee.Cudgel 0 false true true 1 - NONE -1632480962
+T sword0 42 2 items.weapon.melee.Gloves 0 false true true 1 - NONE -1706175900
+T sword0 42 3 items.weapon.melee.Rapier 0 false true true 1 - NONE -2143305722
+T sword0 42 4 items.weapon.melee.Rapier 0 false true true 1 - NONE -900119256
+T sword2 42 1 items.weapon.melee.Cudgel 2 false true true 1 items.weapon.enchantments.Blazing NONE -1632480962
+T sword2 42 2 items.weapon.melee.Gloves 2 false true true 1 items.weapon.enchantments.Blazing NONE -1706175900
+T sword2 42 3 items.weapon.melee.Rapier 2 false true true 1 items.weapon.enchantments.Blazing NONE -2143305722
+T sword2 42 4 items.weapon.melee.Rapier 2 false true true 1 items.weapon.enchantments.Blazing NONE -900119256
+T stone 42 1 items.weapon.missiles.ThrowingSpike 0 false false false 3 - 1116471296 -1632480962
+T stone 42 2 items.weapon.missiles.ThrowingKnife 0 false false false 3 - 1116471296 -1706175900
+T stone 42 3 items.weapon.missiles.ThrowingSpike 0 false false false 3 - 1116471296 -2143305722
+T stone 42 4 items.weapon.missiles.ThrowingSpike 0 false false false 3 - 1116471296 -900119256
+T items.stones.StoneOfAggression 42 0 items.stones.StoneOfShock 0 false false false 1 - - 1899674978
+T items.stones.StoneOfAugmentation 42 0 items.stones.StoneOfFlock 0 false false false 1 - - 839300023
+T items.stones.StoneOfBlast 42 0 items.stones.StoneOfBlink 0 false false false 1 - - -1587441324
+T items.stones.StoneOfBlink 42 0 items.stones.StoneOfClairvoyance 0 false false false 1 - - 36834659
+T items.stones.StoneOfClairvoyance 42 0 items.stones.StoneOfFlock 0 false false false 1 - - 839300023
+T items.stones.StoneOfDeepSleep 42 0 items.stones.StoneOfFear 0 false false false 1 - - 1043642675
+T items.stones.StoneOfDetectMagic 42 0 items.stones.StoneOfFear 0 false false false 1 - - 888671931
+T items.stones.StoneOfEnchantment 42 0 items.stones.StoneOfFear 0 false false false 1 - - 888671931
+T items.stones.StoneOfFear 42 0 items.stones.StoneOfShock 0 false false false 1 - - -869608602
+T items.stones.StoneOfFlock 42 0 items.stones.StoneOfBlink 0 false false false 1 - - -1587441324
+T items.stones.StoneOfIntuition 42 0 items.stones.StoneOfFear 0 false false false 1 - - 1043642675
+T items.stones.StoneOfShock 42 0 items.stones.StoneOfBlink 0 false false false 1 - - -1587441324
+M rooms 24 14 4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,4,4,4,5,4,4,4,4,4,4,4,10,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+TP unseen 0 1 true 87 1214152548 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen01 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen01 place 87
+TP unseen 0 2 true 134 1635316446 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen02 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen02 place 134
+TP unseen 0 3 true 87 1084505107 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen03 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen03 place 87
+TP unseen 0 4 true 87 400755204 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen04 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen04 place 87
+TP unseen 0 5 true 159 -1530113855 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen05 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen05 place 159
+TP unseen 0 6 true 87 1831335858 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen06 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen06 place 87
+TP unseen 1 1 true 39 1214152548 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen11 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen11 place 39
+TP unseen 1 2 true 134 1635316446 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen12 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen12 place 134
+TP unseen 1 3 true 135 1084505107 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen13 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen13 place 135
+TP unseen 1 4 true 63 400755204 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen14 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen14 place 63
+TP unseen 1 5 true 159 -1530113855 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen15 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen15 place 159
+TP unseen 1 6 true 63 1831335858 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPunseen16 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen16 place 63
+TP unseen 2 1 true 37 -498826895 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TPunseen21 place 37
+EL TPunseen21 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen21 interrupt
+TP unseen 2 2 true 36 -1837692270 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TPunseen22 place 36
+EL TPunseen22 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen22 interrupt
+TP unseen 2 3 true 111 -919394004 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TPunseen23 place 111
+EL TPunseen23 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen23 interrupt
+TP unseen 2 4 true 154 -949529736 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TPunseen24 place 154
+EL TPunseen24 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen24 interrupt
+TP unseen 2 5 true 156 624046773 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TPunseen25 place 156
+EL TPunseen25 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen25 interrupt
+TP unseen 2 6 true 61 2060006942 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TPunseen26 place 61
+EL TPunseen26 glog In a blink of an eye you were teleported to another location of the level.
+EL TPunseen26 interrupt
+TP char00 0 1 true 37 -498826895 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar001 place 37
+EL TPchar001 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar001 interrupt
+TP char00 0 2 true 36 -1837692270 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar002 place 36
+EL TPchar002 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar002 interrupt
+TP char00 0 3 true 111 -919394004 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar003 place 111
+EL TPchar003 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar003 interrupt
+TP char00 0 4 true 154 -949529736 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar004 place 154
+EL TPchar004 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar004 interrupt
+TP char01 0 1 true 87 1214152548 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar011 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar011 place 87
+TP char01 0 2 true 134 1635316446 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar012 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar012 place 134
+TP char01 0 3 true 87 1084505107 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar013 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar013 place 87
+TP char01 0 4 true 87 400755204 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar014 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar014 place 87
+TP char10 0 1 true 91 1214152548 111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar101 place 91
+EL TPchar101 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar101 interrupt
+TP char10 0 2 true 93 1635316446 111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar102 place 93
+EL TPchar102 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar102 interrupt
+TP char10 0 3 true 84 1084505107 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar103 place 84
+EL TPchar103 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar103 interrupt
+TP char10 0 4 true 61 400755204 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar104 place 61
+EL TPchar104 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar104 interrupt
+TP char11 0 1 true 198 1214152548 111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000
+EL TPchar111 place 198
+EL TPchar111 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar111 interrupt
+TP char11 0 2 true 219 1635316446 111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000
+EL TPchar112 place 219
+EL TPchar112 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar112 interrupt
+TP char11 0 3 true 198 1084505107 111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000111111111110000000000000
+EL TPchar113 place 198
+EL TPchar113 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar113 interrupt
+TP char11 0 4 true 163 400755204 111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111111111111111100011111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TPchar114 place 163
+EL TPchar114 glog In a blink of an eye you were teleported to another location of the level.
+EL TPchar114 interrupt
+TL 125 true 125
+EL TL125 place 125
+TL 60 true 60
+EL TL60 place 60
+TL 0 false 75
+EL TL0 glog ** You can't teleport there.
+TL 260 false 75
+EL TL260 glog ** You can't teleport there.
+TL 75 true 75
+EL TL75 place 75
+RS entrance 1 105 -1577561530
+RS entrance 2 106 -1648245336
+RS entrance 3 111 2068435172
+RS entrance 4 155 -871339614
+RS entrance 5 156 264695700
+RS entrance 6 61 -249205065
+RS exit2 1 -1 708250185
+RS exit2 2 -1 -989230240
+RS exit2 3 -1 -2020974102
+RS exit2 4 -1 874658124
+RS exit2 5 -1 -199136679
+RS exit2 6 -1 1518444515
+RS large 1 105 -1577561530
+RS large 2 26 -773511014
+RS large 3 111 2068435172
+RS large 4 123 -421309719
+RS large 5 156 264695700
+RS large 6 50 -830356923
+RS boss 1 151 -1437310513
+RS boss 2 30 522367045
+RS boss 3 149 248199665
+RS boss 4 78 -1513385693
+RS boss 5 49 -1830615752
+RS boss 6 26 1401408895
+RS bosslarge 1 151 -1437310513
+RS bosslarge 2 30 522367045
+RS bosslarge 3 149 248199665
+RS bosslarge 4 78 -1513385693
+RS bosslarge 5 49 -1830615752
+RS bosslarge 6 26 1401408895
+TR full char 1 false 75 5 -1542527239 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullchar1 glog ** The teleportation magic fails.
+TR full char 2 false 75 5 -1657011840 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullchar2 glog ** The teleportation magic fails.
+TR full char 3 false 75 5 -1086869365 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullchar3 glog ** The teleportation magic fails.
+TR full char 4 false 75 5 2004344434 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullchar4 glog ** The teleportation magic fails.
+TR full char 5 false 75 5 -1515001254 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullchar5 glog ** The teleportation magic fails.
+TR full char 6 false 75 5 1671823676 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullchar6 glog ** The teleportation magic fails.
+TR full unseen 1 false 75 5 -1542527239 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullunseen1 glog ** The teleportation magic fails.
+TR full unseen 2 false 75 5 -1657011840 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullunseen2 glog ** The teleportation magic fails.
+TR full unseen 3 false 75 5 -1086869365 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullunseen3 glog ** The teleportation magic fails.
+TR full unseen 4 false 75 5 2004344434 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullunseen4 glog ** The teleportation magic fails.
+TR full unseen 5 false 75 5 -1515001254 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullunseen5 glog ** The teleportation magic fails.
+TR full unseen 6 false 75 5 1671823676 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRfullunseen6 glog ** The teleportation magic fails.
+TR secret unseen 1 true 109 16 1214152548 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen1 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen1 place 109
+TR secret unseen 2 true 87 16 1635316446 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen2 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen2 place 87
+TR secret unseen 3 true 87 16 1084505107 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen3 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen3 place 87
+TR secret unseen 4 true 63 16 400755204 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen4 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen4 place 63
+TR secret unseen 5 true 159 16 -1530113855 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen5 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen5 place 159
+TR secret unseen 6 true 87 16 1831335858 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen6 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen6 place 87
+TR secret unseen 7 true 87 16 -1588596480 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen7 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen7 place 87
+TR secret unseen 8 true 85 16 -131586924 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen8 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen8 place 85
+TR secret unseen 9 true 87 16 -920356454 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen9 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen9 place 87
+TR secret unseen 10 true 86 16 -1973490298 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen10 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen10 place 86
+TR secret unseen 11 true 87 16 2013763077 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen11 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen11 place 87
+TR secret unseen 12 true 109 16 2134021730 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen12 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen12 place 109
+TR secret unseen 13 true 87 16 -1821200392 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen13 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen13 place 87
+TR secret unseen 14 true 147 5 -1561480319 111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen14 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen14 place 147
+TR secret unseen 15 true 110 16 27569157 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen15 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen15 place 110
+TR secret unseen 16 true 87 16 1559358764 111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000111111111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen16 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen16 place 87
+TR secret unseen 17 true 147 5 1392768502 111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen17 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen17 place 147
+TR secret unseen 18 true 147 5 -1279473107 111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000111111111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRsecretunseen18 glog In a blink of an eye you were teleported to another location of the level.
+EL TRsecretunseen18 place 147
+TR exit1 char 1 false 75 5 -1542527239 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit1char1 glog ** The teleportation magic fails.
+TR exit1 char 2 false 75 5 -1657011840 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit1char2 glog ** The teleportation magic fails.
+TR exit1 char 3 false 75 5 -1086869365 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit1char3 glog ** The teleportation magic fails.
+TR exit1 char 4 false 75 5 2004344434 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit1char4 glog ** The teleportation magic fails.
+TR exit1 char 5 false 75 5 -1515001254 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit1char5 glog ** The teleportation magic fails.
+TR exit1 char 6 false 75 5 1671823676 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit1char6 glog ** The teleportation magic fails.
+TR exit2 char 1 true 134 5 -84189067 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit2char1 place 134
+EL TRexit2char1 glog In a blink of an eye you were teleported to another location of the level.
+EL TRexit2char1 interrupt
+TR exit2 char 2 true 134 5 -141770115 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit2char2 place 134
+EL TRexit2char2 glog In a blink of an eye you were teleported to another location of the level.
+EL TRexit2char2 interrupt
+TR exit2 char 3 true 134 5 -2052470190 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit2char3 place 134
+EL TRexit2char3 glog In a blink of an eye you were teleported to another location of the level.
+EL TRexit2char3 interrupt
+TR exit2 char 4 true 134 5 -436295668 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit2char4 place 134
+EL TRexit2char4 glog In a blink of an eye you were teleported to another location of the level.
+EL TRexit2char4 interrupt
+TR exit2 char 5 true 134 5 23210370 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit2char5 place 134
+EL TRexit2char5 glog In a blink of an eye you were teleported to another location of the level.
+EL TRexit2char5 interrupt
+TR exit2 char 6 true 134 5 1934813924 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRexit2char6 place 134
+EL TRexit2char6 glog In a blink of an eye you were teleported to another location of the level.
+EL TRexit2char6 interrupt
+TR entrance char 1 true 105 5 1030305667 000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRentrancechar1 place 105
+EL TRentrancechar1 glog In a blink of an eye you were teleported to another location of the level.
+EL TRentrancechar1 interrupt
+TR entrance char 2 true 106 5 1045266266 000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRentrancechar2 place 106
+EL TRentrancechar2 glog In a blink of an eye you were teleported to another location of the level.
+EL TRentrancechar2 interrupt
+TR entrance char 3 true 111 5 -919394004 000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRentrancechar3 place 111
+EL TRentrancechar3 glog In a blink of an eye you were teleported to another location of the level.
+EL TRentrancechar3 interrupt
+TR entrance char 4 true 155 5 1652551869 000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRentrancechar4 place 155
+EL TRentrancechar4 glog In a blink of an eye you were teleported to another location of the level.
+EL TRentrancechar4 interrupt
+TR entrance char 5 true 156 5 624046773 000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRentrancechar5 place 156
+EL TRentrancechar5 glog In a blink of an eye you were teleported to another location of the level.
+EL TRentrancechar5 interrupt
+TR entrance char 6 true 61 5 2060006942 000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000001111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+EL TRentrancechar6 place 61
+EL TRentrancechar6 glog In a blink of an eye you were teleported to another location of the level.
+EL TRentrancechar6 interrupt
+TR boss char 1 true 151 5 1214152548 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbosschar1 place 151
+EL TRbosschar1 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbosschar1 interrupt
+TR boss char 2 true 30 5 1635316446 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbosschar2 place 30
+EL TRbosschar2 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbosschar2 interrupt
+TR boss char 3 true 149 5 1084505107 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbosschar3 place 149
+EL TRbosschar3 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbosschar3 interrupt
+TR boss char 4 true 78 5 400755204 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbosschar4 place 78
+EL TRbosschar4 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbosschar4 interrupt
+TR boss char 5 true 49 5 -1530113855 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbosschar5 place 49
+EL TRbosschar5 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbosschar5 interrupt
+TR boss char 6 true 26 5 1831335858 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbosschar6 place 26
+EL TRbosschar6 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbosschar6 interrupt
+TR boss unseen 1 true 151 5 1214152548 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbossunseen1 place 151
+EL TRbossunseen1 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbossunseen1 interrupt
+TR boss unseen 2 true 30 5 1635316446 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbossunseen2 place 30
+EL TRbossunseen2 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbossunseen2 interrupt
+TR boss unseen 3 true 149 5 1084505107 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbossunseen3 place 149
+EL TRbossunseen3 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbossunseen3 interrupt
+TR boss unseen 4 true 78 5 400755204 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbossunseen4 place 78
+EL TRbossunseen4 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbossunseen4 interrupt
+TR boss unseen 5 true 49 5 -1530113855 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbossunseen5 place 49
+EL TRbossunseen5 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbossunseen5 interrupt
+TR boss unseen 6 true 26 5 1831335858 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+EL TRbossunseen6 place 26
+EL TRbossunseen6 glog In a blink of an eye you were teleported to another location of the level.
+EL TRbossunseen6 interrupt
+M secrets 24 14 4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,1,4,1,1,1,16,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,4,4,4,16,4,4,4,4,4,4,4,10,4,4,4,4,4,4,4,4,4,16,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,16,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+MM 4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,1,4,1,1,1,5,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,4,4,4,5,4,4,4,4,4,4,4,10,4,4,4,4,4,4,4,4,4,5,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,5,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111 true
+EL MM glog You are now aware of the level layout.
+EL MM readAnimation
+CV 75 4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,1,4,1,1,1,5,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,4,4,4,5,4,4,4,4,4,4,4,10,4,4,4,4,4,4,4,4,4,5,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,5,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4 111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110111111111111111111111110111111111111111111111110111111111111111111111110111111111111111111111100111111111111111111111100
+CV 260 4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,1,4,1,1,1,5,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,4,4,4,5,4,4,4,4,4,4,4,10,4,4,4,4,4,4,4,4,4,5,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,5,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4 001111111111111111111111001111111111111111111111011111111111111111111111011111111111111111111111011111111111111111111111011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+CV 0 4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,1,4,1,1,1,5,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,4,4,4,5,4,4,4,4,4,4,4,10,4,4,4,4,4,4,4,4,4,16,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,5,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4 111111111111111111111000111111111111111111111000111111111111111111111000111111111111111111111000111111111111111111111000111111111111111111110000111111111111111111110000111111111111111111110000111111111111111111110000111111111111111111100000111111111111111111100000111111111111111111000000111111111111111110000000111111111111111110000000
+CV 335 4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,1,4,1,1,1,5,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,5,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,4,1,1,1,1,1,1,4,4,4,4,4,5,4,4,4,4,4,4,4,10,4,4,4,4,4,4,4,4,4,5,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,1,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,1,16,1,1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1,1,1,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4 000000011111111111111111000000011111111111111111000000111111111111111111000001111111111111111111000001111111111111111111000011111111111111111111000011111111111111111111000011111111111111111111000011111111111111111111000111111111111111111111000111111111111111111111000111111111111111111111000111111111111111111111000111111111111111111111
+SH 0 -
+SH 1 100
+SH 2 100,125,79
+SH 3 -
+SH 4 124
+ID sword items.weapon.melee.WornShortsword 0 false true true 1 -
+EL IDsword glog Your item has been identified: worn shortsword.
+ID cursedsword items.weapon.melee.WornShortsword 0 true true true 1 items.weapon.curses.Annoying
+EL IDcursedsword glog Your item has been identified: annoying worn shortsword.
+ID hiddencurse items.weapon.melee.WornShortsword 0 true true true 1 items.weapon.curses.Annoying
+EL IDhiddencurse glog Your item has been identified: annoying worn shortsword.
+ID blazing5 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing
+EL IDblazing5 glog Your item has been identified: blazing worn shortsword +5.
+ID cursedarmor items.armor.ClothArmor 0 true true true 1 items.armor.curses.AntiEntropy
+EL IDcursedarmor glog Your item has been identified: cloth armor of anti-entropy.
+ID glyph6 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation
+EL IDglyph6 glog Your item has been identified: cloth armor of obfuscation +6.
+ID stones items.weapon.missiles.ThrowingStone 0 false true true 2 -
+EL IDstones glog Your item has been identified: throwing stone x2.
+ID food items.food.Food 0 false true true 1 -
+EL IDfood glog Your item has been identified: ration of food.
+DU sword false
+DM sword items.weapon.melee.WornShortsword 0 false true true 1 - 1065353216
+EL DMsword operate 0
+EL DMsword glog You don't detect any magic affecting this item.
+DU cursedsword true
+DM cursedsword items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.curses.Annoying 1065353216
+EL DMcursedsword operate 0
+EL DMcursedsword glog ** You detect malevolent magic affecting this item!
+DU hiddencurse true
+DM hiddencurse items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.curses.Annoying 1065353216
+EL DMhiddencurse operate 0
+EL DMhiddencurse glog ** You detect malevolent magic affecting this item!
+DU blazing5 false
+DM blazing5 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blazing 1065353216
+EL DMblazing5 operate 0
+EL DMblazing5 glog ++ You detect positive magic affecting this item!
+DU cursedarmor true
+DM cursedarmor items.armor.ClothArmor 0 true true false 1 items.armor.curses.AntiEntropy 1065353216
+EL DMcursedarmor operate 0
+EL DMcursedarmor glog ** You detect malevolent magic affecting this item!
+DU glyph6 false
+DM glyph6 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Obfuscation 1065353216
+EL DMglyph6 operate 0
+EL DMglyph6 glog ++ You detect positive magic affecting this item!
+DU stones false
+DM stones items.weapon.missiles.ThrowingStone 0 false true true 2 - 1065353216
+EL DMstones operate 0
+EL DMstones glog You don't detect any magic affecting this item.
+DU food false
+DM food items.food.Food 0 false true false 1 - 1065353216
+EL DMfood operate 0
+EL DMfood glog You don't detect any magic affecting this item.
+EN sword 1 items.weapon.melee.WornShortsword 0 false true true 1 items.weapon.enchantments.Projecting 216451286
+EL ENsword1 glog ++ Your weapon glows in the darkness!
+EL ENsword1 operate 0
+EN sword 2 items.weapon.melee.WornShortsword 0 false true true 1 items.weapon.enchantments.Blocking -1172151460
+EL ENsword2 glog ++ Your weapon glows in the darkness!
+EL ENsword2 operate 0
+EN sword 3 items.weapon.melee.WornShortsword 0 false true true 1 items.weapon.enchantments.Kinetic 21850156
+EL ENsword3 glog ++ Your weapon glows in the darkness!
+EL ENsword3 operate 0
+EN cursedsword 1 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.enchantments.Projecting 216451286
+EL ENcursedsword1 glog ++ Your weapon glows in the darkness!
+EL ENcursedsword1 operate 0
+EN cursedsword 2 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.enchantments.Blocking -1172151460
+EL ENcursedsword2 glog ++ Your weapon glows in the darkness!
+EL ENcursedsword2 operate 0
+EN cursedsword 3 items.weapon.melee.WornShortsword 0 true true false 1 items.weapon.enchantments.Kinetic 21850156
+EL ENcursedsword3 glog ++ Your weapon glows in the darkness!
+EL ENcursedsword3 operate 0
+EN hiddencurse 1 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.enchantments.Projecting 216451286
+EL ENhiddencurse1 glog ++ Your weapon glows in the darkness!
+EL ENhiddencurse1 operate 0
+EN hiddencurse 2 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.enchantments.Blocking -1172151460
+EL ENhiddencurse2 glog ++ Your weapon glows in the darkness!
+EL ENhiddencurse2 operate 0
+EN hiddencurse 3 items.weapon.melee.WornShortsword 0 true false false 1 items.weapon.enchantments.Kinetic 21850156
+EL ENhiddencurse3 glog ++ Your weapon glows in the darkness!
+EL ENhiddencurse3 operate 0
+EN blazing5 1 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Projecting 216451286
+EL ENblazing51 glog ++ Your weapon glows in the darkness!
+EL ENblazing51 operate 0
+EN blazing5 2 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Blocking -1172151460
+EL ENblazing52 glog ++ Your weapon glows in the darkness!
+EL ENblazing52 operate 0
+EN blazing5 3 items.weapon.melee.WornShortsword 5 false true true 1 items.weapon.enchantments.Chilling 21850156
+EL ENblazing53 glog ++ Your weapon glows in the darkness!
+EL ENblazing53 operate 0
+EN cursedarmor 1 items.armor.ClothArmor 0 true true false 1 items.armor.glyphs.Stone 216451286
+EL ENcursedarmor1 glog ++ Your armor glows in the darkness!
+EL ENcursedarmor1 operate 0
+EN cursedarmor 2 items.armor.ClothArmor 0 true true false 1 items.armor.glyphs.Brimstone -1172151460
+EL ENcursedarmor2 glog ++ Your armor glows in the darkness!
+EL ENcursedarmor2 operate 0
+EN cursedarmor 3 items.armor.ClothArmor 0 true true false 1 items.armor.glyphs.Obfuscation 21850156
+EL ENcursedarmor3 glog ++ Your armor glows in the darkness!
+EL ENcursedarmor3 operate 0
+EN glyph6 1 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Stone 216451286
+EL ENglyph61 glog ++ Your armor glows in the darkness!
+EL ENglyph61 operate 0
+EN glyph6 2 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Brimstone -1172151460
+EL ENglyph62 glog ++ Your armor glows in the darkness!
+EL ENglyph62 operate 0
+EN glyph6 3 items.armor.ClothArmor 6 false true true 1 items.armor.glyphs.Potential 21850156
+EL ENglyph63 glog ++ Your armor glows in the darkness!
+EL ENglyph63 operate 0
+EN stones 1 items.weapon.missiles.ThrowingStone 0 false true true 2 items.weapon.enchantments.Projecting 216451286
+EL ENstones1 glog ++ Your weapon glows in the darkness!
+EL ENstones1 operate 0
+EN stones 2 items.weapon.missiles.ThrowingStone 0 false true true 2 items.weapon.enchantments.Blocking -1172151460
+EL ENstones2 glog ++ Your weapon glows in the darkness!
+EL ENstones2 operate 0
+EN stones 3 items.weapon.missiles.ThrowingStone 0 false true true 2 items.weapon.enchantments.Kinetic 21850156
+EL ENstones3 glog ++ Your weapon glows in the darkness!
+EL ENstones3 operate 0
+EU food 1 false
+EU food 2 false
+EU food 3 false
+AG 100 1101004800 0 NEGATIVE true
+AG 25 1101004800 0 NEGATIVE true
+AG 150 - - - -

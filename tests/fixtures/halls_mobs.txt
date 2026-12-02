@@ -1,0 +1,793 @@
+mob 1 Succubus HP=80 HT=80 def=25 EXP=12 maxLvl=25 lootChance=0.33000001311302185 loot=cat:SCROLL props=DEMONIC imm=Charm res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=SuccubusSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"blink_cd":0,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":25,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Eye HP=100 HT=100 def=20 EXP=13 maxLvl=26 lootChance=1.0 loot=item:Dewdrop props=DEMONIC imm= res=DeathGaze,DisintegrationTrap,WandOfDisintegration baseSpeed=1.0 flying=true state=SLEEPING view=6 weight=1.0 sprite=EyeSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":26,"pos":0,"using_stealth":false,"beamTarget":-1,"beamCooldown":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING","beamCharged":false}
+mob 1 Scorpio HP=110 HT=110 def=24 EXP=14 maxLvl=27 lootChance=0.5 loot=cat:POTION props=DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=ScorpioSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":27,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 Acidic HP=110 HT=110 def=24 EXP=14 maxLvl=27 lootChance=1.0 loot=cls:PotionOfExperience props=ACIDIC,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=AcidicSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":27,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 DemonSpawner HP=120 HT=120 def=0 EXP=15 maxLvl=29 lootChance=1.0 loot=cls:PotionOfHealing props=DEMONIC,IMMOVABLE,MINIBOSS,STATIC imm= res= baseSpeed=1.0 flying=false state=PASSIVE view=8 weight=1.0 sprite=SpawnerSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":120,"HT":120,"seen":false,"target":-1,"max_lvl":29,"pos":0,"spawn_cooldown":0,"using_stealth":false,"spawn_recorded":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 1 RipperDemon HP=60 HT=60 def=22 EXP=9 maxLvl=-2 lootChance=0.0 loot=null props=DEMONIC,UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=0.0 sprite=RipperSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":60,"HT":60,"leap_pos":-1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","leap_cd":0}
+mob 1 Larva HP=20 HT=20 def=12 EXP=5 maxLvl=-2 lootChance=0.0 loot=null props=BOSS_MINION,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=LarvaSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 1 YogRipper HP=60 HT=60 def=22 EXP=9 maxLvl=-2 lootChance=0.0 loot=null props=BOSS_MINION,DEMONIC,UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=0.0 sprite=RipperSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":60,"HT":60,"leap_pos":-1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","leap_cd":0}
+mob 1 YogEye HP=100 HT=100 def=20 EXP=13 maxLvl=-2 lootChance=1.0 loot=item:Dewdrop props=BOSS_MINION,DEMONIC imm= res=DeathGaze,DisintegrationTrap,WandOfDisintegration baseSpeed=1.0 flying=true state=SLEEPING view=6 weight=1.0 sprite=EyeSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"beamTarget":-1,"beamCooldown":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING","beamCharged":false}
+mob 1 YogScorpio HP=110 HT=110 def=24 EXP=14 maxLvl=-2 lootChance=0.5 loot=cat:POTION props=BOSS_MINION,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=ScorpioSprite next=860 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Succubus HP=80 HT=80 def=25 EXP=12 maxLvl=25 lootChance=0.33000001311302185 loot=cat:SCROLL props=DEMONIC imm=Charm res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=SuccubusSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"blink_cd":0,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":25,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Eye HP=100 HT=100 def=20 EXP=13 maxLvl=26 lootChance=1.0 loot=item:Dewdrop props=DEMONIC imm= res=DeathGaze,DisintegrationTrap,WandOfDisintegration baseSpeed=1.0 flying=true state=SLEEPING view=6 weight=1.0 sprite=EyeSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":26,"pos":0,"using_stealth":false,"beamTarget":-1,"beamCooldown":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING","beamCharged":false}
+mob 2 Scorpio HP=110 HT=110 def=24 EXP=14 maxLvl=27 lootChance=0.5 loot=cat:POTION props=DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=ScorpioSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":27,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 Acidic HP=110 HT=110 def=24 EXP=14 maxLvl=27 lootChance=1.0 loot=cls:PotionOfExperience props=ACIDIC,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=AcidicSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":27,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 DemonSpawner HP=120 HT=120 def=0 EXP=15 maxLvl=29 lootChance=1.0 loot=cls:PotionOfHealing props=DEMONIC,IMMOVABLE,MINIBOSS,STATIC imm= res= baseSpeed=1.0 flying=false state=PASSIVE view=8 weight=1.0 sprite=SpawnerSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":120,"HT":120,"seen":false,"target":-1,"max_lvl":29,"pos":0,"spawn_cooldown":0,"using_stealth":false,"spawn_recorded":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 2 RipperDemon HP=60 HT=60 def=22 EXP=9 maxLvl=-2 lootChance=0.0 loot=null props=DEMONIC,UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=0.0 sprite=RipperSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":60,"HT":60,"leap_pos":-1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","leap_cd":0}
+mob 2 Larva HP=20 HT=20 def=12 EXP=5 maxLvl=-2 lootChance=0.0 loot=null props=BOSS_MINION,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=LarvaSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 2 YogRipper HP=60 HT=60 def=22 EXP=9 maxLvl=-2 lootChance=0.0 loot=null props=BOSS_MINION,DEMONIC,UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=0.0 sprite=RipperSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":60,"HT":60,"leap_pos":-1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","leap_cd":0}
+mob 2 YogEye HP=100 HT=100 def=20 EXP=13 maxLvl=-2 lootChance=1.0 loot=item:Dewdrop props=BOSS_MINION,DEMONIC imm= res=DeathGaze,DisintegrationTrap,WandOfDisintegration baseSpeed=1.0 flying=true state=SLEEPING view=6 weight=1.0 sprite=EyeSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"beamTarget":-1,"beamCooldown":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING","beamCharged":false}
+mob 2 YogScorpio HP=110 HT=110 def=24 EXP=14 maxLvl=-2 lootChance=0.5 loot=cat:POTION props=BOSS_MINION,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=ScorpioSprite next=366 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Succubus HP=80 HT=80 def=25 EXP=12 maxLvl=25 lootChance=0.33000001311302185 loot=cat:SCROLL props=DEMONIC imm=Charm res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=SuccubusSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"blink_cd":0,"prev_pos":-1,"HP":80,"HT":80,"seen":false,"target":-1,"max_lvl":25,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Eye HP=100 HT=100 def=20 EXP=13 maxLvl=26 lootChance=1.0 loot=item:Dewdrop props=DEMONIC imm= res=DeathGaze,DisintegrationTrap,WandOfDisintegration baseSpeed=1.0 flying=true state=SLEEPING view=6 weight=1.0 sprite=EyeSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":26,"pos":0,"using_stealth":false,"beamTarget":-1,"beamCooldown":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING","beamCharged":false}
+mob 3 Scorpio HP=110 HT=110 def=24 EXP=14 maxLvl=27 lootChance=0.5 loot=cat:POTION props=DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=ScorpioSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":27,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 Acidic HP=110 HT=110 def=24 EXP=14 maxLvl=27 lootChance=1.0 loot=cls:PotionOfExperience props=ACIDIC,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=AcidicSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":27,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 DemonSpawner HP=120 HT=120 def=0 EXP=15 maxLvl=29 lootChance=1.0 loot=cls:PotionOfHealing props=DEMONIC,IMMOVABLE,MINIBOSS,STATIC imm= res= baseSpeed=1.0 flying=false state=PASSIVE view=8 weight=1.0 sprite=SpawnerSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":120,"HT":120,"seen":false,"target":-1,"max_lvl":29,"pos":0,"spawn_cooldown":0,"using_stealth":false,"spawn_recorded":false,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+mob 3 RipperDemon HP=60 HT=60 def=22 EXP=9 maxLvl=-2 lootChance=0.0 loot=null props=DEMONIC,UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=0.0 sprite=RipperSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":60,"HT":60,"leap_pos":-1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","leap_cd":0}
+mob 3 Larva HP=20 HT=20 def=12 EXP=5 maxLvl=-2 lootChance=0.0 loot=null props=BOSS_MINION,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=LarvaSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":20,"HT":20,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+mob 3 YogRipper HP=60 HT=60 def=22 EXP=9 maxLvl=-2 lootChance=0.0 loot=null props=BOSS_MINION,DEMONIC,UNDEAD imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=0.0 sprite=RipperSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":-1,"prev_pos":-1,"HP":60,"HT":60,"leap_pos":-1,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","leap_cd":0}
+mob 3 YogEye HP=100 HT=100 def=20 EXP=13 maxLvl=-2 lootChance=1.0 loot=item:Dewdrop props=BOSS_MINION,DEMONIC imm= res=DeathGaze,DisintegrationTrap,WandOfDisintegration baseSpeed=1.0 flying=true state=SLEEPING view=6 weight=1.0 sprite=EyeSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":100,"HT":100,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"beamTarget":-1,"beamCooldown":0,"time":0,"id":0,"buffs":[],"state":"SLEEPING","beamCharged":false}
+mob 3 YogScorpio HP=110 HT=110 def=24 EXP=14 maxLvl=-2 lootChance=0.5 loot=cat:POTION props=BOSS_MINION,DEMONIC imm= res= baseSpeed=1.0 flying=false state=SLEEPING view=6 weight=1.0 sprite=ScorpioSprite next=560 bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":110,"HT":110,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+roll 7 Succubus dmg=28,28,28,26,26 acc=40 dr=4,4,3,4,6 delay=1.0 next=123
+roll 7 Eye dmg=25,25,26,22,21 acc=30 dr=4,4,3,4,6 delay=1.0 next=123
+roll 7 Scorpio dmg=35,35,36,32,31 acc=36 dr=6,7,5,7,10 delay=1.0 next=123
+roll 7 Acidic dmg=35,35,36,32,31 acc=36 dr=6,7,5,7,10 delay=1.0 next=123
+roll 7 DemonSpawner dmg=1,1,1,1,1 acc=0 dr=6,2,4,9,1 delay=1.0 next=967
+roll 7 RipperDemon dmg=20,20,21,17,16 acc=30 dr=1,2,1,2,3 delay=0.5 next=123
+roll 7 Larva dmg=20,20,21,17,16 acc=30 dr=1,2,1,2,3 delay=1.0 next=123
+roll 7 YogRipper dmg=20,20,21,17,16 acc=30 dr=1,2,1,2,3 delay=0.5 next=123
+roll 7 YogEye dmg=25,25,26,22,21 acc=30 dr=4,4,3,4,6 delay=1.0 next=123
+roll 7 YogScorpio dmg=35,35,36,32,31 acc=36 dr=6,7,5,7,10 delay=1.0 next=123
+roll 8 Succubus dmg=27,29,26,27,28 acc=40 dr=4,6,3,8,1 delay=1.0 next=463
+roll 8 Eye dmg=23,28,22,25,25 acc=30 dr=4,6,3,8,1 delay=1.0 next=463
+roll 8 Scorpio dmg=33,38,32,35,35 acc=36 dr=6,9,4,13,2 delay=1.0 next=463
+roll 8 Acidic dmg=33,38,32,35,35 acc=36 dr=6,9,4,13,2 delay=1.0 next=463
+roll 8 DemonSpawner dmg=1,1,1,1,1 acc=0 dr=9,6,2,8,2 delay=1.0 next=562
+roll 8 RipperDemon dmg=18,23,17,20,20 acc=30 dr=1,2,1,3,0 delay=0.5 next=463
+roll 8 Larva dmg=18,23,17,20,20 acc=30 dr=1,2,1,3,0 delay=1.0 next=463
+roll 8 YogRipper dmg=18,23,17,20,20 acc=30 dr=1,2,1,3,0 delay=0.5 next=463
+roll 8 YogEye dmg=23,28,22,25,25 acc=30 dr=4,6,3,8,1 delay=1.0 next=463
+roll 8 YogScorpio dmg=33,38,32,35,35 acc=36 dr=6,9,4,13,2 delay=1.0 next=463
+roll 9 Succubus dmg=27,29,27,29,28 acc=40 dr=6,3,3,5,9 delay=1.0 next=2
+roll 9 Eye dmg=25,27,25,28,25 acc=30 dr=6,3,3,5,9 delay=1.0 next=2
+roll 9 Scorpio dmg=35,37,35,38,35 acc=36 dr=10,4,5,8,14 delay=1.0 next=2
+roll 9 Acidic dmg=35,37,35,38,35 acc=36 dr=10,4,5,8,14 delay=1.0 next=2
+roll 9 DemonSpawner dmg=1,1,1,1,1 acc=0 dr=9,9,7,3,8 delay=1.0 next=676
+roll 9 RipperDemon dmg=20,22,20,23,20 acc=30 dr=3,1,1,2,4 delay=0.5 next=2
+roll 9 Larva dmg=20,22,20,23,20 acc=30 dr=3,1,1,2,4 delay=1.0 next=2
+roll 9 YogRipper dmg=20,22,20,23,20 acc=30 dr=3,1,1,2,4 delay=0.5 next=2
+roll 9 YogEye dmg=25,27,25,28,25 acc=30 dr=6,3,3,5,9 delay=1.0 next=2
+roll 9 YogScorpio dmg=35,37,35,38,35 acc=36 dr=10,4,5,8,14 delay=1.0 next=2
+chance Succubus lootChance=0.33000001311302185
+chance Eye lootChance=1.0
+chance Scorpio lootChance=0.5
+chance Acidic lootChance=1.0
+chance DemonSpawner lootChance=1.0
+chance RipperDemon lootChance=0.0
+chance Larva lootChance=0.0
+chance YogRipper lootChance=0.0
+chance YogEye lootChance=1.0
+chance YogScorpio lootChance=0.5
+loot 11 Succubus item=ScrollOfRemoveCurse qty=1 [] next=484
+loot 11 Eye item=Seed qty=1 [] next=484
+loot 11 Scorpio item=PotionOfMindVision qty=1 [] next=484
+loot 11 Acidic item=PotionOfExperience qty=1 [] next=9
+loot 11 DemonSpawner item=PotionOfHealing qty=1 [] next=546
+loot 11 YogEye item=Seed qty=1 [] next=484
+loot 11 YogScorpio item=PotionOfMindVision qty=1 [] next=484
+loot 12 Succubus item=ScrollOfLullaby qty=1 [] next=775
+loot 12 Eye item=Dewdrop qty=1 [drop Dewdropx1 106;sprite drop 105] next=46
+loot 12 Scorpio item=PotionOfHaste qty=1 [] next=775
+loot 12 Acidic item=PotionOfExperience qty=1 [] next=426
+loot 12 DemonSpawner item=PotionOfHealing qty=1 [] next=775
+loot 12 YogEye item=Dewdrop qty=1 [drop Dewdropx1 106;sprite drop 105] next=46
+loot 12 YogScorpio item=PotionOfHaste qty=1 [] next=775
+loot 13 Succubus item=ScrollOfMagicMapping qty=1 [] next=797
+loot 13 Eye item=Dewdrop qty=1 [drop Dewdropx1 125;sprite drop 105] next=376
+loot 13 Scorpio item=PotionOfInvisibility qty=1 [] next=797
+loot 13 Acidic item=PotionOfExperience qty=1 [] next=571
+loot 13 DemonSpawner item=PotionOfHealing qty=1 [] next=797
+loot 13 YogEye item=Dewdrop qty=1 [drop Dewdropx1 125;sprite drop 105] next=376
+loot 13 YogScorpio item=PotionOfInvisibility qty=1 [] next=797
+loot 14 Succubus item=ScrollOfRetribution qty=1 [] next=462
+loot 14 Eye item=Dewdrop qty=1 [drop Dewdropx1 124;sprite drop 105] next=478
+loot 14 Scorpio item=PotionOfParalyticGas qty=1 [] next=462
+loot 14 Acidic item=PotionOfExperience qty=1 [] next=605
+loot 14 DemonSpawner item=PotionOfHealing qty=1 [] next=462
+loot 14 YogEye item=Dewdrop qty=1 [drop Dewdropx1 124;sprite drop 105] next=478
+loot 14 YogScorpio item=PotionOfParalyticGas qty=1 [] next=462
+loot 15 Succubus item=ScrollOfTransmutation qty=1 [] next=299
+loot 15 Eye item=Seed qty=1 [] next=299
+loot 15 Scorpio item=PotionOfExperience qty=1 [] next=299
+loot 15 Acidic item=PotionOfExperience qty=1 [] next=945
+loot 15 DemonSpawner item=PotionOfHealing qty=1 [] next=527
+loot 15 YogEye item=Seed qty=1 [] next=299
+loot 15 YogScorpio item=PotionOfExperience qty=1 [] next=299
+loot 16 Succubus item=ScrollOfMagicMapping qty=1 [] next=517
+loot 16 Eye item=Dewdrop qty=1 [drop Dewdropx1 124;sprite drop 105] next=79
+loot 16 Scorpio item=PotionOfInvisibility qty=1 [] next=517
+loot 16 Acidic item=PotionOfExperience qty=1 [] next=309
+loot 16 DemonSpawner item=PotionOfHealing qty=1 [] next=804
+loot 16 YogEye item=Dewdrop qty=1 [drop Dewdropx1 124;sprite drop 105] next=79
+loot 16 YogScorpio item=PotionOfInvisibility qty=1 [] next=517
+loot 17 Succubus item=ScrollOfMirrorImage qty=1 [] next=68
+loot 17 Eye item=StoneOfShock qty=1 [] next=439
+loot 17 Scorpio item=PotionOfFrost qty=1 [] next=68
+loot 17 Acidic item=PotionOfExperience qty=1 [] next=67
+loot 17 DemonSpawner item=PotionOfHealing qty=1 [] next=68
+loot 17 YogEye item=StoneOfShock qty=1 [] next=439
+loot 17 YogScorpio item=PotionOfFrost qty=1 [] next=68
+loot 18 Succubus item=ScrollOfRecharging qty=1 [] next=400
+loot 18 Eye item=Dewdrop qty=1 [drop Dewdropx1 106;sprite drop 105] next=400
+loot 18 Scorpio item=PotionOfLiquidFlame qty=1 [] next=400
+loot 18 Acidic item=PotionOfExperience qty=1 [] next=481
+loot 18 DemonSpawner item=PotionOfHealing qty=1 [] next=488
+loot 18 YogEye item=Dewdrop qty=1 [drop Dewdropx1 106;sprite drop 105] next=400
+loot 18 YogScorpio item=PotionOfLiquidFlame qty=1 [] next=400
+drop 31 Succubus lvl=1 [drop ScrollOfRetributionx1 105;sprite drop] next=802
+drop 31 Succubus lvl=30 [] next=723
+drop 31 Eye lvl=1 [drop StoneOfFearx1 105;sprite drop] next=813
+drop 31 Eye lvl=30 [] next=723
+drop 31 Scorpio lvl=1 [drop PotionOfParalyticGasx1 105;sprite drop] next=802
+drop 31 Scorpio lvl=30 [] next=723
+drop 31 Acidic lvl=1 [drop PotionOfExperiencex1 105;sprite drop] next=117
+drop 31 Acidic lvl=30 [] next=723
+drop 31 DemonSpawner lvl=1 [drop PotionOfHealingx1 105;sprite drop] next=802
+drop 31 DemonSpawner lvl=30 [drop PotionOfHealingx1 105;sprite drop] next=802
+drop 31 RipperDemon lvl=1 [] next=723
+drop 31 RipperDemon lvl=30 [] next=723
+drop 31 Larva lvl=1 [] next=723
+drop 31 Larva lvl=30 [] next=723
+drop 31 YogRipper lvl=1 [] next=723
+drop 31 YogRipper lvl=30 [] next=723
+drop 31 YogEye lvl=1 [] next=723
+drop 31 YogEye lvl=30 [] next=723
+drop 31 YogScorpio lvl=1 [] next=723
+drop 31 YogScorpio lvl=30 [] next=723
+drop 32 Succubus lvl=1 [drop ScrollOfRetributionx1 105;sprite drop] next=166
+drop 32 Succubus lvl=30 [] next=670
+drop 32 Eye lvl=1 [drop Seedx1 105;sprite drop] next=889
+drop 32 Eye lvl=30 [] next=670
+drop 32 Scorpio lvl=1 [drop PotionOfParalyticGasx1 105;sprite drop] next=166
+drop 32 Scorpio lvl=30 [] next=670
+drop 32 Acidic lvl=1 [drop PotionOfExperiencex1 105;sprite drop] next=301
+drop 32 Acidic lvl=30 [] next=670
+drop 32 DemonSpawner lvl=1 [drop PotionOfHealingx1 105;sprite drop] next=166
+drop 32 DemonSpawner lvl=30 [drop PotionOfHealingx1 105;sprite drop] next=166
+drop 32 RipperDemon lvl=1 [] next=670
+drop 32 RipperDemon lvl=30 [] next=670
+drop 32 Larva lvl=1 [] next=670
+drop 32 Larva lvl=30 [] next=670
+drop 32 YogRipper lvl=1 [] next=670
+drop 32 YogRipper lvl=30 [] next=670
+drop 32 YogEye lvl=1 [] next=670
+drop 32 YogEye lvl=30 [] next=670
+drop 32 YogScorpio lvl=1 [] next=670
+drop 32 YogScorpio lvl=30 [] next=670
+drop 33 Succubus lvl=1 [] next=137
+drop 33 Succubus lvl=30 [] next=706
+drop 33 Eye lvl=1 [drop Seedx1 105;sprite drop] next=823
+drop 33 Eye lvl=30 [] next=706
+drop 33 Scorpio lvl=1 [drop PotionOfToxicGasx1 105;sprite drop] next=823
+drop 33 Scorpio lvl=30 [] next=706
+drop 33 Acidic lvl=1 [drop PotionOfExperiencex1 105;sprite drop] next=137
+drop 33 Acidic lvl=30 [] next=706
+drop 33 DemonSpawner lvl=1 [drop PotionOfHealingx1 105;sprite drop] next=77
+drop 33 DemonSpawner lvl=30 [drop PotionOfHealingx1 105;sprite drop] next=77
+drop 33 RipperDemon lvl=1 [] next=706
+drop 33 RipperDemon lvl=30 [] next=706
+drop 33 Larva lvl=1 [] next=706
+drop 33 Larva lvl=30 [] next=706
+drop 33 YogRipper lvl=1 [] next=706
+drop 33 YogRipper lvl=30 [] next=706
+drop 33 YogEye lvl=1 [] next=706
+drop 33 YogEye lvl=30 [] next=706
+drop 33 YogScorpio lvl=1 [] next=706
+drop 33 YogScorpio lvl=30 [] next=706
+drop 34 Succubus lvl=1 [] next=855
+drop 34 Succubus lvl=30 [] next=607
+drop 34 Eye lvl=1 [drop Dewdropx1 124;sprite drop 105;drop Dewdropx1 105;sprite drop] next=219
+drop 34 Eye lvl=30 [] next=607
+drop 34 Scorpio lvl=1 [] next=855
+drop 34 Scorpio lvl=30 [] next=607
+drop 34 Acidic lvl=1 [drop PotionOfExperiencex1 105;sprite drop] next=855
+drop 34 Acidic lvl=30 [] next=607
+drop 34 DemonSpawner lvl=1 [drop PotionOfHealingx1 105;sprite drop] next=431
+drop 34 DemonSpawner lvl=30 [drop PotionOfHealingx1 105;sprite drop] next=431
+drop 34 RipperDemon lvl=1 [] next=607
+drop 34 RipperDemon lvl=30 [] next=607
+drop 34 Larva lvl=1 [] next=607
+drop 34 Larva lvl=30 [] next=607
+drop 34 YogRipper lvl=1 [] next=607
+drop 34 YogRipper lvl=30 [] next=607
+drop 34 YogEye lvl=1 [] next=607
+drop 34 YogEye lvl=30 [] next=607
+drop 34 YogScorpio lvl=1 [] next=607
+drop 34 YogScorpio lvl=30 [] next=607
+restore Succubus bundle={"swarm_time":3.4028234663852886E38,"blink_cd":4,"prev_pos":-1,"HP":3,"HT":80,"seen":false,"target":-1,"max_lvl":25,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Eye bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":100,"seen":false,"target":-1,"max_lvl":26,"pos":0,"using_stealth":false,"beamTarget":77,"beamCooldown":2,"time":0,"id":0,"buffs":[],"state":"SLEEPING","beamCharged":true}
+restore Scorpio bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":110,"seen":false,"target":-1,"max_lvl":27,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore Acidic bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":110,"seen":false,"target":-1,"max_lvl":27,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore DemonSpawner bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":120,"seen":false,"target":-1,"max_lvl":29,"pos":0,"spawn_cooldown":12.5,"using_stealth":false,"spawn_recorded":true,"time":0,"id":0,"buffs":[],"state":"PASSIVE"}
+restore RipperDemon bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":55,"prev_pos":-1,"HP":3,"HT":60,"leap_pos":66,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","leap_cd":1.5}
+restore Larva bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":20,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+restore YogRipper bundle={"swarm_time":3.4028234663852886E38,"last_enemy_pos":55,"prev_pos":-1,"HP":3,"HT":60,"leap_pos":66,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING","leap_cd":1.5}
+restore YogEye bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":100,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"beamTarget":77,"beamCooldown":2,"time":0,"id":0,"buffs":[],"state":"SLEEPING","beamCharged":true}
+restore YogScorpio bundle={"swarm_time":3.4028234663852886E38,"prev_pos":-1,"HP":3,"HT":110,"seen":false,"target":-1,"max_lvl":-2,"pos":0,"using_stealth":false,"time":0,"id":0,"buffs":[],"state":"SLEEPING"}
+succ 41 charmed=false hp=80 dmg=5 ret=5 HP=80 shield=0 buffs= [] next=907
+succ 41 charmed=false hp=80 dmg=30 ret=30 HP=80 shield=0 buffs= [] next=907
+succ 41 charmed=false hp=60 dmg=5 ret=5 HP=60 shield=0 buffs= [] next=907
+succ 41 charmed=false hp=60 dmg=30 ret=30 HP=60 shield=0 buffs= [] next=907
+succ 41 charmed=false hp=30 dmg=5 ret=5 HP=30 shield=0 buffs= [] next=907
+succ 41 charmed=false hp=30 dmg=30 ret=30 HP=30 shield=0 buffs= [] next=907
+succ 41 charmed=true hp=80 dmg=5 ret=5 HP=80 shield=10 buffs=Charm:500 [status 10] next=177
+succ 41 charmed=true hp=80 dmg=30 ret=30 HP=80 shield=35 buffs=Charm:500 [status 35] next=177
+succ 41 charmed=true hp=60 dmg=5 ret=5 HP=70 shield=0 buffs=Charm:500 [status 5] next=177
+succ 41 charmed=true hp=60 dmg=30 ret=30 HP=80 shield=15 buffs=Charm:500 [status 15] next=177
+succ 41 charmed=true hp=30 dmg=5 ret=5 HP=40 shield=0 buffs=Charm:500 [status 5] next=177
+succ 41 charmed=true hp=30 dmg=30 ret=30 HP=65 shield=0 buffs=Charm:500 [status 5] next=177
+succ 42 charmed=false hp=80 dmg=5 ret=5 HP=80 shield=0 buffs= [] next=390
+succ 42 charmed=false hp=80 dmg=30 ret=30 HP=80 shield=0 buffs= [] next=390
+succ 42 charmed=false hp=60 dmg=5 ret=5 HP=60 shield=0 buffs= [] next=390
+succ 42 charmed=false hp=60 dmg=30 ret=30 HP=60 shield=0 buffs= [] next=390
+succ 42 charmed=false hp=30 dmg=5 ret=5 HP=30 shield=0 buffs= [] next=390
+succ 42 charmed=false hp=30 dmg=30 ret=30 HP=30 shield=0 buffs= [] next=390
+succ 42 charmed=true hp=80 dmg=5 ret=5 HP=80 shield=10 buffs=Charm:500 [status 10] next=526
+succ 42 charmed=true hp=80 dmg=30 ret=30 HP=80 shield=35 buffs=Charm:500 [status 35] next=526
+succ 42 charmed=true hp=60 dmg=5 ret=5 HP=70 shield=0 buffs=Charm:500 [status 5] next=526
+succ 42 charmed=true hp=60 dmg=30 ret=30 HP=80 shield=15 buffs=Charm:500 [status 15] next=526
+succ 42 charmed=true hp=30 dmg=5 ret=5 HP=40 shield=0 buffs=Charm:500 [status 5] next=526
+succ 42 charmed=true hp=30 dmg=30 ret=30 HP=65 shield=0 buffs=Charm:500 [status 5] next=526
+succ 43 charmed=false hp=80 dmg=5 ret=5 HP=80 shield=0 buffs= [] next=482
+succ 43 charmed=false hp=80 dmg=30 ret=30 HP=80 shield=0 buffs= [] next=482
+succ 43 charmed=false hp=60 dmg=5 ret=5 HP=60 shield=0 buffs= [] next=482
+succ 43 charmed=false hp=60 dmg=30 ret=30 HP=60 shield=0 buffs= [] next=482
+succ 43 charmed=false hp=30 dmg=5 ret=5 HP=30 shield=0 buffs= [] next=482
+succ 43 charmed=false hp=30 dmg=30 ret=30 HP=30 shield=0 buffs= [] next=482
+succ 43 charmed=true hp=80 dmg=5 ret=5 HP=80 shield=10 buffs=Charm:500 [status 10] next=296
+succ 43 charmed=true hp=80 dmg=30 ret=30 HP=80 shield=35 buffs=Charm:500 [status 35] next=296
+succ 43 charmed=true hp=60 dmg=5 ret=5 HP=70 shield=0 buffs=Charm:500 [status 5] next=296
+succ 43 charmed=true hp=60 dmg=30 ret=30 HP=80 shield=15 buffs=Charm:500 [status 15] next=296
+succ 43 charmed=true hp=30 dmg=5 ret=5 HP=40 shield=0 buffs=Charm:500 [status 5] next=296
+succ 43 charmed=true hp=30 dmg=30 ret=30 HP=65 shield=0 buffs=Charm:500 [status 5] next=296
+succ 44 charmed=false hp=80 dmg=5 ret=5 HP=80 shield=0 buffs= [] next=487
+succ 44 charmed=false hp=80 dmg=30 ret=30 HP=80 shield=0 buffs= [] next=487
+succ 44 charmed=false hp=60 dmg=5 ret=5 HP=60 shield=0 buffs= [] next=487
+succ 44 charmed=false hp=60 dmg=30 ret=30 HP=60 shield=0 buffs= [] next=487
+succ 44 charmed=false hp=30 dmg=5 ret=5 HP=30 shield=0 buffs= [] next=487
+succ 44 charmed=false hp=30 dmg=30 ret=30 HP=30 shield=0 buffs= [] next=487
+succ 44 charmed=true hp=80 dmg=5 ret=5 HP=80 shield=10 buffs=Charm:500 [status 10] next=822
+succ 44 charmed=true hp=80 dmg=30 ret=30 HP=80 shield=35 buffs=Charm:500 [status 35] next=822
+succ 44 charmed=true hp=60 dmg=5 ret=5 HP=70 shield=0 buffs=Charm:500 [status 5] next=822
+succ 44 charmed=true hp=60 dmg=30 ret=30 HP=80 shield=15 buffs=Charm:500 [status 15] next=822
+succ 44 charmed=true hp=30 dmg=5 ret=5 HP=40 shield=0 buffs=Charm:500 [status 5] next=822
+succ 44 charmed=true hp=30 dmg=30 ret=30 HP=65 shield=0 buffs=Charm:500 [status 5] next=822
+blink 51 to=12,5 what=rat walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=851
+blink 51 to=12,5 what=rat walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=12,5 what=rat walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=851
+blink 51 to=12,5 what=rat walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=12,5 what=empty walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=851
+blink 51 to=12,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=12,5 what=empty walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=851
+blink 51 to=12,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=12,5 what=chasm walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=851
+blink 51 to=12,5 what=chasm walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=12,5 what=chasm walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=851
+blink 51 to=12,5 what=chasm walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=6,5 what=rat walls=none cd=0 ret=false pos=105 after=-1 time=0 [] next=851
+blink 51 to=6,5 what=rat walls=none cd=2 ret=false pos=105 after=1 time=0 [] next=851
+blink 51 to=6,5 what=rat walls=col9 cd=0 ret=false pos=105 after=-1 time=0 [] next=851
+blink 51 to=6,5 what=rat walls=col9 cd=2 ret=false pos=105 after=1 time=0 [] next=851
+blink 51 to=6,5 what=empty walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=851
+blink 51 to=6,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=6,5 what=empty walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=851
+blink 51 to=6,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=6,5 what=chasm walls=none cd=0 ret=false pos=105 after=-1 time=0 [] next=851
+blink 51 to=6,5 what=chasm walls=none cd=2 ret=false pos=105 after=1 time=0 [] next=851
+blink 51 to=6,5 what=chasm walls=col9 cd=0 ret=false pos=105 after=-1 time=0 [] next=851
+blink 51 to=6,5 what=chasm walls=col9 cd=2 ret=false pos=105 after=1 time=0 [] next=851
+blink 51 to=12,12 what=rat walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=851
+blink 51 to=12,12 what=rat walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=851
+blink 51 to=12,12 what=rat walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=851
+blink 51 to=12,12 what=rat walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=851
+blink 51 to=12,12 what=empty walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=851
+blink 51 to=12,12 what=empty walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=851
+blink 51 to=12,12 what=empty walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=851
+blink 51 to=12,12 what=empty walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=851
+blink 51 to=12,12 what=chasm walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=851
+blink 51 to=12,12 what=chasm walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=851
+blink 51 to=12,12 what=chasm walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=851
+blink 51 to=12,12 what=chasm walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=851
+blink 51 to=8,5 what=rat walls=none cd=0 ret=true pos=107 after=6 time=-100 [place 107] next=726
+blink 51 to=8,5 what=rat walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=8,5 what=rat walls=col9 cd=0 ret=true pos=107 after=6 time=-100 [place 107] next=726
+blink 51 to=8,5 what=rat walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=8,5 what=empty walls=none cd=0 ret=true pos=108 after=6 time=-100 [place 108] next=726
+blink 51 to=8,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=8,5 what=empty walls=col9 cd=0 ret=true pos=108 after=6 time=-100 [place 108] next=726
+blink 51 to=8,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=8,5 what=chasm walls=none cd=0 ret=true pos=127 after=6 time=-100 [place 127] next=254
+blink 51 to=8,5 what=chasm walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 51 to=8,5 what=chasm walls=col9 cd=0 ret=true pos=88 after=6 time=-100 [place 88] next=254
+blink 51 to=8,5 what=chasm walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=851
+blink 52 to=12,5 what=rat walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=464
+blink 52 to=12,5 what=rat walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=12,5 what=rat walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=464
+blink 52 to=12,5 what=rat walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=12,5 what=empty walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=464
+blink 52 to=12,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=12,5 what=empty walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=464
+blink 52 to=12,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=12,5 what=chasm walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=464
+blink 52 to=12,5 what=chasm walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=12,5 what=chasm walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=464
+blink 52 to=12,5 what=chasm walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=6,5 what=rat walls=none cd=0 ret=false pos=105 after=-1 time=0 [] next=464
+blink 52 to=6,5 what=rat walls=none cd=2 ret=false pos=105 after=1 time=0 [] next=464
+blink 52 to=6,5 what=rat walls=col9 cd=0 ret=false pos=105 after=-1 time=0 [] next=464
+blink 52 to=6,5 what=rat walls=col9 cd=2 ret=false pos=105 after=1 time=0 [] next=464
+blink 52 to=6,5 what=empty walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=464
+blink 52 to=6,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=6,5 what=empty walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=464
+blink 52 to=6,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=6,5 what=chasm walls=none cd=0 ret=false pos=105 after=-1 time=0 [] next=464
+blink 52 to=6,5 what=chasm walls=none cd=2 ret=false pos=105 after=1 time=0 [] next=464
+blink 52 to=6,5 what=chasm walls=col9 cd=0 ret=false pos=105 after=-1 time=0 [] next=464
+blink 52 to=6,5 what=chasm walls=col9 cd=2 ret=false pos=105 after=1 time=0 [] next=464
+blink 52 to=12,12 what=rat walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=464
+blink 52 to=12,12 what=rat walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=464
+blink 52 to=12,12 what=rat walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=464
+blink 52 to=12,12 what=rat walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=464
+blink 52 to=12,12 what=empty walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=464
+blink 52 to=12,12 what=empty walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=464
+blink 52 to=12,12 what=empty walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=464
+blink 52 to=12,12 what=empty walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=464
+blink 52 to=12,12 what=chasm walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=464
+blink 52 to=12,12 what=chasm walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=464
+blink 52 to=12,12 what=chasm walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=464
+blink 52 to=12,12 what=chasm walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=464
+blink 52 to=8,5 what=rat walls=none cd=0 ret=true pos=107 after=6 time=-100 [place 107] next=307
+blink 52 to=8,5 what=rat walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=8,5 what=rat walls=col9 cd=0 ret=true pos=107 after=6 time=-100 [place 107] next=307
+blink 52 to=8,5 what=rat walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=8,5 what=empty walls=none cd=0 ret=true pos=108 after=6 time=-100 [place 108] next=307
+blink 52 to=8,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=8,5 what=empty walls=col9 cd=0 ret=true pos=108 after=6 time=-100 [place 108] next=307
+blink 52 to=8,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=8,5 what=chasm walls=none cd=0 ret=true pos=89 after=6 time=-100 [place 89] next=195
+blink 52 to=8,5 what=chasm walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 52 to=8,5 what=chasm walls=col9 cd=0 ret=true pos=128 after=6 time=-100 [place 128] next=195
+blink 52 to=8,5 what=chasm walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=464
+blink 53 to=12,5 what=rat walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=497
+blink 53 to=12,5 what=rat walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=12,5 what=rat walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=497
+blink 53 to=12,5 what=rat walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=12,5 what=empty walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=497
+blink 53 to=12,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=12,5 what=empty walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=497
+blink 53 to=12,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=12,5 what=chasm walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=497
+blink 53 to=12,5 what=chasm walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=12,5 what=chasm walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=497
+blink 53 to=12,5 what=chasm walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=6,5 what=rat walls=none cd=0 ret=false pos=105 after=-1 time=0 [] next=497
+blink 53 to=6,5 what=rat walls=none cd=2 ret=false pos=105 after=1 time=0 [] next=497
+blink 53 to=6,5 what=rat walls=col9 cd=0 ret=false pos=105 after=-1 time=0 [] next=497
+blink 53 to=6,5 what=rat walls=col9 cd=2 ret=false pos=105 after=1 time=0 [] next=497
+blink 53 to=6,5 what=empty walls=none cd=0 ret=true pos=106 after=-1 time=0 [] next=497
+blink 53 to=6,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=6,5 what=empty walls=col9 cd=0 ret=true pos=106 after=-1 time=0 [] next=497
+blink 53 to=6,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=6,5 what=chasm walls=none cd=0 ret=false pos=105 after=-1 time=0 [] next=497
+blink 53 to=6,5 what=chasm walls=none cd=2 ret=false pos=105 after=1 time=0 [] next=497
+blink 53 to=6,5 what=chasm walls=col9 cd=0 ret=false pos=105 after=-1 time=0 [] next=497
+blink 53 to=6,5 what=chasm walls=col9 cd=2 ret=false pos=105 after=1 time=0 [] next=497
+blink 53 to=12,12 what=rat walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=497
+blink 53 to=12,12 what=rat walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=497
+blink 53 to=12,12 what=rat walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=497
+blink 53 to=12,12 what=rat walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=497
+blink 53 to=12,12 what=empty walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=497
+blink 53 to=12,12 what=empty walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=497
+blink 53 to=12,12 what=empty walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=497
+blink 53 to=12,12 what=empty walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=497
+blink 53 to=12,12 what=chasm walls=none cd=0 ret=true pos=126 after=-1 time=0 [] next=497
+blink 53 to=12,12 what=chasm walls=none cd=2 ret=true pos=126 after=1 time=0 [] next=497
+blink 53 to=12,12 what=chasm walls=col9 cd=0 ret=true pos=126 after=-1 time=0 [] next=497
+blink 53 to=12,12 what=chasm walls=col9 cd=2 ret=true pos=126 after=1 time=0 [] next=497
+blink 53 to=8,5 what=rat walls=none cd=0 ret=true pos=107 after=6 time=-100 [place 107] next=887
+blink 53 to=8,5 what=rat walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=8,5 what=rat walls=col9 cd=0 ret=true pos=107 after=6 time=-100 [place 107] next=887
+blink 53 to=8,5 what=rat walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=8,5 what=empty walls=none cd=0 ret=true pos=108 after=6 time=-100 [place 108] next=887
+blink 53 to=8,5 what=empty walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=8,5 what=empty walls=col9 cd=0 ret=true pos=108 after=6 time=-100 [place 108] next=887
+blink 53 to=8,5 what=empty walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=8,5 what=chasm walls=none cd=0 ret=true pos=129 after=4 time=-100 [place 129] next=748
+blink 53 to=8,5 what=chasm walls=none cd=2 ret=true pos=106 after=1 time=0 [] next=497
+blink 53 to=8,5 what=chasm walls=col9 cd=0 ret=true pos=107 after=4 time=-100 [place 107] next=748
+blink 53 to=8,5 what=chasm walls=col9 cd=2 ret=true pos=106 after=1 time=0 [] next=497
+eyeaim 5,6 walls=none cd=0 charged=false ret=true target=125
+eyeaim 5,6 walls=none cd=0 charged=true ret=true target=125
+eyeaim 5,6 walls=none cd=1 charged=false ret=true target=-1
+eyeaim 5,6 walls=none cd=1 charged=true ret=true target=-1
+eyeaim 5,9 walls=none cd=0 charged=false ret=true target=185
+eyeaim 5,9 walls=none cd=0 charged=true ret=true target=185
+eyeaim 5,9 walls=none cd=1 charged=false ret=false target=-1
+eyeaim 5,9 walls=none cd=1 charged=true ret=false target=-1
+eyeaim 9,9 walls=none cd=0 charged=false ret=true target=189
+eyeaim 9,9 walls=none cd=0 charged=true ret=true target=189
+eyeaim 9,9 walls=none cd=1 charged=false ret=false target=-1
+eyeaim 9,9 walls=none cd=1 charged=true ret=false target=-1
+eyeaim 8,6 walls=none cd=0 charged=false ret=true target=128
+eyeaim 8,6 walls=none cd=0 charged=true ret=true target=128
+eyeaim 8,6 walls=none cd=1 charged=false ret=false target=-1
+eyeaim 8,6 walls=none cd=1 charged=true ret=false target=-1
+eyeaim 12,5 walls=none cd=0 charged=false ret=false target=-1
+eyeaim 12,5 walls=none cd=0 charged=true ret=true target=-1
+eyeaim 12,5 walls=none cd=1 charged=false ret=false target=-1
+eyeaim 12,5 walls=none cd=1 charged=true ret=false target=-1
+eyeaim 3,12 walls=none cd=0 charged=false ret=false target=-1
+eyeaim 3,12 walls=none cd=0 charged=true ret=true target=-1
+eyeaim 3,12 walls=none cd=1 charged=false ret=false target=-1
+eyeaim 3,12 walls=none cd=1 charged=true ret=false target=-1
+eyeaim 5,6 walls=5,7 cd=0 charged=false ret=true target=125
+eyeaim 5,6 walls=5,7 cd=0 charged=true ret=true target=125
+eyeaim 5,6 walls=5,7 cd=1 charged=false ret=true target=-1
+eyeaim 5,6 walls=5,7 cd=1 charged=true ret=true target=-1
+eyeaim 5,9 walls=5,7 cd=0 charged=false ret=false target=-1
+eyeaim 5,9 walls=5,7 cd=0 charged=true ret=true target=-1
+eyeaim 5,9 walls=5,7 cd=1 charged=false ret=false target=-1
+eyeaim 5,9 walls=5,7 cd=1 charged=true ret=false target=-1
+eyeaim 9,9 walls=5,7 cd=0 charged=false ret=true target=189
+eyeaim 9,9 walls=5,7 cd=0 charged=true ret=true target=189
+eyeaim 9,9 walls=5,7 cd=1 charged=false ret=false target=-1
+eyeaim 9,9 walls=5,7 cd=1 charged=true ret=false target=-1
+eyeaim 8,6 walls=5,7 cd=0 charged=false ret=true target=128
+eyeaim 8,6 walls=5,7 cd=0 charged=true ret=true target=128
+eyeaim 8,6 walls=5,7 cd=1 charged=false ret=false target=-1
+eyeaim 8,6 walls=5,7 cd=1 charged=true ret=false target=-1
+eyeaim 12,5 walls=5,7 cd=0 charged=false ret=false target=-1
+eyeaim 12,5 walls=5,7 cd=0 charged=true ret=true target=-1
+eyeaim 12,5 walls=5,7 cd=1 charged=false ret=false target=-1
+eyeaim 12,5 walls=5,7 cd=1 charged=true ret=false target=-1
+eyeaim 3,12 walls=5,7 cd=0 charged=false ret=false target=-1
+eyeaim 3,12 walls=5,7 cd=0 charged=true ret=true target=-1
+eyeaim 3,12 walls=5,7 cd=1 charged=false ret=false target=-1
+eyeaim 3,12 walls=5,7 cd=1 charged=true ret=false target=-1
+eyeaim 5,6 walls=7,7+6,5 cd=0 charged=false ret=true target=125
+eyeaim 5,6 walls=7,7+6,5 cd=0 charged=true ret=true target=125
+eyeaim 5,6 walls=7,7+6,5 cd=1 charged=false ret=true target=-1
+eyeaim 5,6 walls=7,7+6,5 cd=1 charged=true ret=true target=-1
+eyeaim 5,9 walls=7,7+6,5 cd=0 charged=false ret=true target=185
+eyeaim 5,9 walls=7,7+6,5 cd=0 charged=true ret=true target=185
+eyeaim 5,9 walls=7,7+6,5 cd=1 charged=false ret=false target=-1
+eyeaim 5,9 walls=7,7+6,5 cd=1 charged=true ret=false target=-1
+eyeaim 9,9 walls=7,7+6,5 cd=0 charged=false ret=false target=-1
+eyeaim 9,9 walls=7,7+6,5 cd=0 charged=true ret=true target=-1
+eyeaim 9,9 walls=7,7+6,5 cd=1 charged=false ret=false target=-1
+eyeaim 9,9 walls=7,7+6,5 cd=1 charged=true ret=false target=-1
+eyeaim 8,6 walls=7,7+6,5 cd=0 charged=false ret=false target=-1
+eyeaim 8,6 walls=7,7+6,5 cd=0 charged=true ret=true target=-1
+eyeaim 8,6 walls=7,7+6,5 cd=1 charged=false ret=false target=-1
+eyeaim 8,6 walls=7,7+6,5 cd=1 charged=true ret=false target=-1
+eyeaim 12,5 walls=7,7+6,5 cd=0 charged=false ret=false target=-1
+eyeaim 12,5 walls=7,7+6,5 cd=0 charged=true ret=true target=-1
+eyeaim 12,5 walls=7,7+6,5 cd=1 charged=false ret=false target=-1
+eyeaim 12,5 walls=7,7+6,5 cd=1 charged=true ret=false target=-1
+eyeaim 3,12 walls=7,7+6,5 cd=0 charged=false ret=false target=-1
+eyeaim 3,12 walls=7,7+6,5 cd=0 charged=true ret=true target=-1
+eyeaim 3,12 walls=7,7+6,5 cd=1 charged=false ret=false target=-1
+eyeaim 3,12 walls=7,7+6,5 cd=1 charged=true ret=false target=-1
+eye 61 dy=1 charged=false cd=0 grass=false ret=true HP=500,500 now=true after=0 target=125 time=200 map=1 [charge 125] next=522
+eye 61 dy=1 charged=false cd=0 grass=true ret=true HP=500,500 now=true after=0 target=125 time=200 map=2 [charge 125] next=522
+eye 61 dy=1 charged=false cd=2 grass=false ret=true HP=475,500 now=false after=2 target=125 time=100 map=1 [status 25] next=95
+eye 61 dy=1 charged=false cd=2 grass=true ret=true HP=475,500 now=false after=2 target=125 time=100 map=2 [status 25] next=95
+eye 61 dy=1 charged=true cd=0 grass=false ret=true HP=453,453 now=false after=6 target=-1 time=100 map=1 [idle;status 47;status 47] next=863
+eye 61 dy=1 charged=true cd=0 grass=true ret=true HP=453,453 now=false after=6 target=-1 time=100 map=9 [idle;status 47;status 47] next=863
+eye 61 dy=1 charged=true cd=2 grass=false ret=true HP=475,500 now=true after=2 target=125 time=100 map=1 [status 25] next=95
+eye 61 dy=1 charged=true cd=2 grass=true ret=true HP=475,500 now=true after=2 target=125 time=100 map=2 [status 25] next=95
+eye 61 dy=3 charged=false cd=0 grass=false ret=true HP=500,500 now=true after=0 target=165 time=200 map=1 [charge 165] next=522
+eye 61 dy=3 charged=false cd=0 grass=true ret=true HP=500,500 now=true after=0 target=165 time=200 map=2 [charge 165] next=522
+eye 61 dy=3 charged=false cd=2 grass=false ret=true HP=475,500 now=false after=2 target=165 time=100 map=1 [status 25] next=95
+eye 61 dy=3 charged=false cd=2 grass=true ret=true HP=475,500 now=false after=2 target=165 time=100 map=2 [status 25] next=95
+eye 61 dy=3 charged=true cd=0 grass=false ret=true HP=453,453 now=false after=6 target=-1 time=100 map=1 [idle;status 47;status 47] next=863
+eye 61 dy=3 charged=true cd=0 grass=true ret=true HP=453,453 now=false after=6 target=-1 time=100 map=9 [idle;status 47;status 47] next=863
+eye 61 dy=3 charged=true cd=2 grass=false ret=true HP=475,500 now=true after=2 target=165 time=100 map=1 [status 25] next=95
+eye 61 dy=3 charged=true cd=2 grass=true ret=true HP=475,500 now=true after=2 target=165 time=100 map=2 [status 25] next=95
+eye 62 dy=1 charged=false cd=0 grass=false ret=true HP=500,500 now=true after=0 target=125 time=200 map=1 [charge 125] next=960
+eye 62 dy=1 charged=false cd=0 grass=true ret=true HP=500,500 now=true after=0 target=125 time=200 map=2 [charge 125] next=960
+eye 62 dy=1 charged=false cd=2 grass=false ret=true HP=479,500 now=false after=2 target=125 time=100 map=1 [status 21] next=723
+eye 62 dy=1 charged=false cd=2 grass=true ret=true HP=479,500 now=false after=2 target=125 time=100 map=2 [status 21] next=723
+eye 62 dy=1 charged=true cd=0 grass=false ret=true HP=458,462 now=false after=5 target=-1 time=100 map=1 [idle;status 42;status 38] next=701
+eye 62 dy=1 charged=true cd=0 grass=true ret=true HP=458,462 now=false after=5 target=-1 time=100 map=9 [idle;status 42;status 38] next=701
+eye 62 dy=1 charged=true cd=2 grass=false ret=true HP=479,500 now=true after=2 target=125 time=100 map=1 [status 21] next=723
+eye 62 dy=1 charged=true cd=2 grass=true ret=true HP=479,500 now=true after=2 target=125 time=100 map=2 [status 21] next=723
+eye 62 dy=3 charged=false cd=0 grass=false ret=true HP=500,500 now=true after=0 target=165 time=200 map=1 [charge 165] next=960
+eye 62 dy=3 charged=false cd=0 grass=true ret=true HP=500,500 now=true after=0 target=165 time=200 map=2 [charge 165] next=960
+eye 62 dy=3 charged=false cd=2 grass=false ret=true HP=479,500 now=false after=2 target=165 time=100 map=1 [status 21] next=723
+eye 62 dy=3 charged=false cd=2 grass=true ret=true HP=479,500 now=false after=2 target=165 time=100 map=2 [status 21] next=723
+eye 62 dy=3 charged=true cd=0 grass=false ret=true HP=458,462 now=false after=5 target=-1 time=100 map=1 [idle;status 42;status 38] next=701
+eye 62 dy=3 charged=true cd=0 grass=true ret=true HP=458,462 now=false after=5 target=-1 time=100 map=9 [idle;status 42;status 38] next=701
+eye 62 dy=3 charged=true cd=2 grass=false ret=true HP=479,500 now=true after=2 target=165 time=100 map=1 [status 21] next=723
+eye 62 dy=3 charged=true cd=2 grass=true ret=true HP=479,500 now=true after=2 target=165 time=100 map=2 [status 21] next=723
+eye 63 dy=1 charged=false cd=0 grass=false ret=true HP=500,500 now=true after=0 target=125 time=200 map=1 [charge 125] next=64
+eye 63 dy=1 charged=false cd=0 grass=true ret=true HP=500,500 now=true after=0 target=125 time=200 map=2 [charge 125] next=64
+eye 63 dy=1 charged=false cd=2 grass=false ret=true HP=479,500 now=false after=2 target=125 time=100 map=1 [status 21] next=708
+eye 63 dy=1 charged=false cd=2 grass=true ret=true HP=479,500 now=false after=2 target=125 time=100 map=2 [status 21] next=708
+eye 63 dy=1 charged=true cd=0 grass=false ret=true HP=463,465 now=false after=6 target=-1 time=100 map=1 [idle;status 37;status 35] next=317
+eye 63 dy=1 charged=true cd=0 grass=true ret=true HP=463,465 now=false after=6 target=-1 time=100 map=9 [idle;status 37;status 35] next=317
+eye 63 dy=1 charged=true cd=2 grass=false ret=true HP=479,500 now=true after=2 target=125 time=100 map=1 [status 21] next=708
+eye 63 dy=1 charged=true cd=2 grass=true ret=true HP=479,500 now=true after=2 target=125 time=100 map=2 [status 21] next=708
+eye 63 dy=3 charged=false cd=0 grass=false ret=true HP=500,500 now=true after=0 target=165 time=200 map=1 [charge 165] next=64
+eye 63 dy=3 charged=false cd=0 grass=true ret=true HP=500,500 now=true after=0 target=165 time=200 map=2 [charge 165] next=64
+eye 63 dy=3 charged=false cd=2 grass=false ret=true HP=479,500 now=false after=2 target=165 time=100 map=1 [status 21] next=708
+eye 63 dy=3 charged=false cd=2 grass=true ret=true HP=479,500 now=false after=2 target=165 time=100 map=2 [status 21] next=708
+eye 63 dy=3 charged=true cd=0 grass=false ret=true HP=463,465 now=false after=6 target=-1 time=100 map=1 [idle;status 37;status 35] next=317
+eye 63 dy=3 charged=true cd=0 grass=true ret=true HP=463,465 now=false after=6 target=-1 time=100 map=9 [idle;status 37;status 35] next=317
+eye 63 dy=3 charged=true cd=2 grass=false ret=true HP=479,500 now=true after=2 target=165 time=100 map=1 [status 21] next=708
+eye 63 dy=3 charged=true cd=2 grass=true ret=true HP=479,500 now=true after=2 target=165 time=100 map=2 [status 21] next=708
+eye 64 dy=1 charged=false cd=0 grass=false ret=true HP=500,500 now=true after=0 target=125 time=200 map=1 [charge 125] next=359
+eye 64 dy=1 charged=false cd=0 grass=true ret=true HP=500,500 now=true after=0 target=125 time=200 map=2 [charge 125] next=359
+eye 64 dy=1 charged=false cd=2 grass=false ret=true HP=474,500 now=false after=2 target=125 time=100 map=1 [status 26] next=686
+eye 64 dy=1 charged=false cd=2 grass=true ret=true HP=474,500 now=false after=2 target=125 time=100 map=2 [status 26] next=686
+eye 64 dy=1 charged=true cd=0 grass=false ret=true HP=456,464 now=false after=5 target=-1 time=100 map=1 [idle;status 44;status 36] next=313
+eye 64 dy=1 charged=true cd=0 grass=true ret=true HP=456,464 now=false after=5 target=-1 time=100 map=9 [idle;status 44;status 36] next=313
+eye 64 dy=1 charged=true cd=2 grass=false ret=true HP=474,500 now=true after=2 target=125 time=100 map=1 [status 26] next=686
+eye 64 dy=1 charged=true cd=2 grass=true ret=true HP=474,500 now=true after=2 target=125 time=100 map=2 [status 26] next=686
+eye 64 dy=3 charged=false cd=0 grass=false ret=true HP=500,500 now=true after=0 target=165 time=200 map=1 [charge 165] next=359
+eye 64 dy=3 charged=false cd=0 grass=true ret=true HP=500,500 now=true after=0 target=165 time=200 map=2 [charge 165] next=359
+eye 64 dy=3 charged=false cd=2 grass=false ret=true HP=474,500 now=false after=2 target=165 time=100 map=1 [status 26] next=686
+eye 64 dy=3 charged=false cd=2 grass=true ret=true HP=474,500 now=false after=2 target=165 time=100 map=2 [status 26] next=686
+eye 64 dy=3 charged=true cd=0 grass=false ret=true HP=456,464 now=false after=5 target=-1 time=100 map=1 [idle;status 44;status 36] next=313
+eye 64 dy=3 charged=true cd=0 grass=true ret=true HP=456,464 now=false after=5 target=-1 time=100 map=9 [idle;status 44;status 36] next=313
+eye 64 dy=3 charged=true cd=2 grass=false ret=true HP=474,500 now=true after=2 target=165 time=100 map=1 [status 26] next=686
+eye 64 dy=3 charged=true cd=2 grass=true ret=true HP=474,500 now=true after=2 target=165 time=100 map=2 [status 26] next=686
+eyedmg charged=false dmg=3 HP=97
+eyedmg charged=false dmg=40 HP=60
+eyedmg charged=false dmg=41 HP=59
+eyedmg charged=true dmg=3 HP=100
+eyedmg charged=true dmg=40 HP=90
+eyedmg charged=true dmg=41 HP=90
+eyehunt 65 fov=false ret=true HP=469 now=false seen=false [idle;status 31] next=779
+eyehunt 65 fov=true ret=true HP=469 now=false seen=true [idle;status 31] next=779
+eyehunt 66 fov=false ret=true HP=456 now=false seen=false [idle;status 44] next=560
+eyehunt 66 fov=true ret=true HP=456 now=false seen=true [idle;status 44] next=560
+eyehunt 67 fov=false ret=true HP=455 now=false seen=false [idle;status 45] next=653
+eyehunt 67 fov=true ret=true HP=455 now=false seen=true [idle;status 45] next=653
+scaim 5,6 walls=none ret=false
+scaim 6,6 walls=none ret=false
+scaim 9,5 walls=none ret=true
+scaim 12,9 walls=none ret=true
+scaim 5,14 walls=none ret=true
+scaim 5,6 walls=7,5 ret=false
+scaim 6,6 walls=7,5 ret=false
+scaim 9,5 walls=7,5 ret=false
+scaim 12,9 walls=7,5 ret=true
+scaim 5,14 walls=7,5 ret=true
+sccloser 71 dx=1 seen=false state=HUNTING ret=false pos=168 [] next=377
+sccloser 71 dx=1 seen=false state=WANDERING ret=false pos=168 [] next=377
+sccloser 71 dx=1 seen=true state=HUNTING ret=true pos=188 [] next=377
+sccloser 71 dx=1 seen=true state=WANDERING ret=false pos=168 [] next=377
+sccloser 71 dx=4 seen=false state=HUNTING ret=false pos=168 [] next=377
+sccloser 71 dx=4 seen=false state=WANDERING ret=true pos=169 [] next=377
+sccloser 71 dx=4 seen=true state=HUNTING ret=true pos=167 [] next=377
+sccloser 71 dx=4 seen=true state=WANDERING ret=true pos=169 [] next=377
+sccloser 72 dx=1 seen=false state=HUNTING ret=false pos=168 [] next=173
+sccloser 72 dx=1 seen=false state=WANDERING ret=false pos=168 [] next=173
+sccloser 72 dx=1 seen=true state=HUNTING ret=true pos=188 [] next=173
+sccloser 72 dx=1 seen=true state=WANDERING ret=false pos=168 [] next=173
+sccloser 72 dx=4 seen=false state=HUNTING ret=false pos=168 [] next=173
+sccloser 72 dx=4 seen=false state=WANDERING ret=true pos=169 [] next=173
+sccloser 72 dx=4 seen=true state=HUNTING ret=true pos=167 [] next=173
+sccloser 72 dx=4 seen=true state=WANDERING ret=true pos=169 [] next=173
+scaggro fov=false enemy=false
+scaggro fov=true enemy=true
+acid what=attack dx=1 ret=10 buffs=Ooze:0 next=772
+acid what=attack dx=3 ret=10 buffs=Ooze:0 next=772
+acid what=defense dx=1 ret=10 buffs=Ooze:0 next=559
+acid what=defense dx=3 ret=10 buffs= next=559
+spawner 81 depth=21 cd=0.0 asc=false blocked=false ret=true after=59.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=21 cd=0.0 asc=true blocked=false ret=true after=59.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=21 cd=1.0 asc=false blocked=false ret=true after=60.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=21 cd=1.0 asc=true blocked=false ret=true after=60.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=21 cd=25.0 asc=false blocked=false ret=true after=24.0 alive=1 time=100 mobs=- [] next=299
+spawner 81 depth=21 cd=25.0 asc=true blocked=false ret=true after=19.0 alive=1 time=100 mobs=- [] next=299
+spawner 81 depth=21 cd=-30.0 asc=false blocked=false ret=true after=40.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=21 cd=-30.0 asc=true blocked=false ret=true after=40.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=22 cd=0.0 asc=false blocked=false ret=true after=52.33000183105469 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=22 cd=0.0 asc=false blocked=true ret=true after=-1.0 alive=1 time=100 mobs=Rat@104:SLEEPING,Rat@106:SLEEPING,Rat@124:SLEEPING,Rat@125:SLEEPING,Rat@126:SLEEPING,Rat@84:SLEEPING,Rat@85:SLEEPING,Rat@86:SLEEPING [] next=299
+spawner 81 depth=22 cd=0.0 asc=true blocked=false ret=true after=52.33000183105469 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=22 cd=1.0 asc=false blocked=false ret=true after=53.33000183105469 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=22 cd=1.0 asc=false blocked=true ret=true after=0.0 alive=1 time=100 mobs=Rat@104:SLEEPING,Rat@106:SLEEPING,Rat@124:SLEEPING,Rat@125:SLEEPING,Rat@126:SLEEPING,Rat@84:SLEEPING,Rat@85:SLEEPING,Rat@86:SLEEPING [] next=299
+spawner 81 depth=22 cd=1.0 asc=true blocked=false ret=true after=53.33000183105469 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=22 cd=25.0 asc=false blocked=false ret=true after=24.0 alive=1 time=100 mobs=- [] next=299
+spawner 81 depth=22 cd=25.0 asc=false blocked=true ret=true after=24.0 alive=1 time=100 mobs=Rat@104:SLEEPING,Rat@106:SLEEPING,Rat@124:SLEEPING,Rat@125:SLEEPING,Rat@126:SLEEPING,Rat@84:SLEEPING,Rat@85:SLEEPING,Rat@86:SLEEPING [] next=299
+spawner 81 depth=22 cd=25.0 asc=true blocked=false ret=true after=19.0 alive=1 time=100 mobs=- [] next=299
+spawner 81 depth=22 cd=-30.0 asc=false blocked=false ret=true after=33.33000183105469 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=22 cd=-30.0 asc=false blocked=true ret=true after=-20.0 alive=1 time=100 mobs=Rat@104:SLEEPING,Rat@106:SLEEPING,Rat@124:SLEEPING,Rat@125:SLEEPING,Rat@126:SLEEPING,Rat@84:SLEEPING,Rat@85:SLEEPING,Rat@86:SLEEPING [] next=299
+spawner 81 depth=22 cd=-30.0 asc=true blocked=false ret=true after=33.33000183105469 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=23 cd=0.0 asc=false blocked=false ret=true after=45.65999984741211 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=23 cd=0.0 asc=true blocked=false ret=true after=45.65999984741211 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=23 cd=1.0 asc=false blocked=false ret=true after=46.65999984741211 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=23 cd=1.0 asc=true blocked=false ret=true after=46.65999984741211 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=23 cd=25.0 asc=false blocked=false ret=true after=24.0 alive=1 time=100 mobs=- [] next=299
+spawner 81 depth=23 cd=25.0 asc=true blocked=false ret=true after=19.0 alive=1 time=100 mobs=- [] next=299
+spawner 81 depth=23 cd=-30.0 asc=false blocked=false ret=true after=26.65999984741211 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=23 cd=-30.0 asc=true blocked=false ret=true after=26.65999984741211 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=24 cd=0.0 asc=false blocked=false ret=true after=39.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=24 cd=0.0 asc=true blocked=false ret=true after=39.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=24 cd=1.0 asc=false blocked=false ret=true after=40.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=24 cd=1.0 asc=true blocked=false ret=true after=40.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=24 cd=25.0 asc=false blocked=false ret=true after=24.0 alive=1 time=100 mobs=- [] next=299
+spawner 81 depth=24 cd=25.0 asc=true blocked=false ret=true after=19.0 alive=1 time=100 mobs=- [] next=299
+spawner 81 depth=24 cd=-30.0 asc=false blocked=false ret=true after=20.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 81 depth=24 cd=-30.0 asc=true blocked=false ret=true after=20.0 alive=1 time=100 mobs=RipperDemon@84:HUNTING [] next=128
+spawner 82 depth=21 cd=0.0 asc=false blocked=false ret=true after=59.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=21 cd=0.0 asc=true blocked=false ret=true after=59.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=21 cd=1.0 asc=false blocked=false ret=true after=60.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=21 cd=1.0 asc=true blocked=false ret=true after=60.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=21 cd=25.0 asc=false blocked=false ret=true after=24.0 alive=1 time=100 mobs=- [] next=927
+spawner 82 depth=21 cd=25.0 asc=true blocked=false ret=true after=19.0 alive=1 time=100 mobs=- [] next=927
+spawner 82 depth=21 cd=-30.0 asc=false blocked=false ret=true after=40.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=21 cd=-30.0 asc=true blocked=false ret=true after=40.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=22 cd=0.0 asc=false blocked=false ret=true after=52.33000183105469 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=22 cd=0.0 asc=false blocked=true ret=true after=-1.0 alive=1 time=100 mobs=Rat@104:SLEEPING,Rat@106:SLEEPING,Rat@124:SLEEPING,Rat@125:SLEEPING,Rat@126:SLEEPING,Rat@84:SLEEPING,Rat@85:SLEEPING,Rat@86:SLEEPING [] next=927
+spawner 82 depth=22 cd=0.0 asc=true blocked=false ret=true after=52.33000183105469 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=22 cd=1.0 asc=false blocked=false ret=true after=53.33000183105469 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=22 cd=1.0 asc=false blocked=true ret=true after=0.0 alive=1 time=100 mobs=Rat@104:SLEEPING,Rat@106:SLEEPING,Rat@124:SLEEPING,Rat@125:SLEEPING,Rat@126:SLEEPING,Rat@84:SLEEPING,Rat@85:SLEEPING,Rat@86:SLEEPING [] next=927
+spawner 82 depth=22 cd=1.0 asc=true blocked=false ret=true after=53.33000183105469 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=22 cd=25.0 asc=false blocked=false ret=true after=24.0 alive=1 time=100 mobs=- [] next=927
+spawner 82 depth=22 cd=25.0 asc=false blocked=true ret=true after=24.0 alive=1 time=100 mobs=Rat@104:SLEEPING,Rat@106:SLEEPING,Rat@124:SLEEPING,Rat@125:SLEEPING,Rat@126:SLEEPING,Rat@84:SLEEPING,Rat@85:SLEEPING,Rat@86:SLEEPING [] next=927
+spawner 82 depth=22 cd=25.0 asc=true blocked=false ret=true after=19.0 alive=1 time=100 mobs=- [] next=927
+spawner 82 depth=22 cd=-30.0 asc=false blocked=false ret=true after=33.33000183105469 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=22 cd=-30.0 asc=false blocked=true ret=true after=-20.0 alive=1 time=100 mobs=Rat@104:SLEEPING,Rat@106:SLEEPING,Rat@124:SLEEPING,Rat@125:SLEEPING,Rat@126:SLEEPING,Rat@84:SLEEPING,Rat@85:SLEEPING,Rat@86:SLEEPING [] next=927
+spawner 82 depth=22 cd=-30.0 asc=true blocked=false ret=true after=33.33000183105469 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=23 cd=0.0 asc=false blocked=false ret=true after=45.65999984741211 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=23 cd=0.0 asc=true blocked=false ret=true after=45.65999984741211 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=23 cd=1.0 asc=false blocked=false ret=true after=46.65999984741211 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=23 cd=1.0 asc=true blocked=false ret=true after=46.65999984741211 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=23 cd=25.0 asc=false blocked=false ret=true after=24.0 alive=1 time=100 mobs=- [] next=927
+spawner 82 depth=23 cd=25.0 asc=true blocked=false ret=true after=19.0 alive=1 time=100 mobs=- [] next=927
+spawner 82 depth=23 cd=-30.0 asc=false blocked=false ret=true after=26.65999984741211 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=23 cd=-30.0 asc=true blocked=false ret=true after=26.65999984741211 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=24 cd=0.0 asc=false blocked=false ret=true after=39.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=24 cd=0.0 asc=true blocked=false ret=true after=39.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=24 cd=1.0 asc=false blocked=false ret=true after=40.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=24 cd=1.0 asc=true blocked=false ret=true after=40.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=24 cd=25.0 asc=false blocked=false ret=true after=24.0 alive=1 time=100 mobs=- [] next=927
+spawner 82 depth=24 cd=25.0 asc=true blocked=false ret=true after=19.0 alive=1 time=100 mobs=- [] next=927
+spawner 82 depth=24 cd=-30.0 asc=false blocked=false ret=true after=20.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spawner 82 depth=24 cd=-30.0 asc=true blocked=false ret=true after=20.0 alive=1 time=100 mobs=RipperDemon@86:HUNTING [] next=945
+spdmg dmg=5 HP=495 cd=-5.0
+spdmg dmg=19 HP=481 cd=-19.0
+spdmg dmg=20 HP=480 cd=-20.0
+spdmg dmg=22 HP=479 cd=-21.0
+spdmg dmg=40 HP=475 cd=-25.0
+spdmg dmg=85 HP=470 cd=-30.0
+spdmg dmg=200 HP=463 cd=-37.0
+ripper 91 dx=1 moved=false cd=0.0 walls=0 ret=true pos=105 leap=-1 after=0.0 time=50 [status 19] next=179
+ripper 91 dx=1 moved=false cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=50 [status 19] next=179
+ripper 91 dx=1 moved=false cd=2.0 walls=0 ret=true pos=105 leap=-1 after=2.0 time=50 [status 19] next=179
+ripper 91 dx=1 moved=false cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=50 [status 19] next=179
+ripper 91 dx=1 moved=true cd=0.0 walls=0 ret=true pos=105 leap=-1 after=0.0 time=50 [status 19] next=179
+ripper 91 dx=1 moved=true cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=50 [status 19] next=179
+ripper 91 dx=1 moved=true cd=2.0 walls=0 ret=true pos=105 leap=-1 after=2.0 time=50 [status 19] next=179
+ripper 91 dx=1 moved=true cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=50 [status 19] next=179
+ripper 91 dx=3 moved=false cd=0.0 walls=0 ret=true pos=105 leap=108 after=0.0 time=50 [] next=208
+ripper 91 dx=3 moved=false cd=0.0 walls=1 ret=true pos=105 leap=108 after=0.0 time=50 [] next=208
+ripper 91 dx=3 moved=false cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=208
+ripper 91 dx=3 moved=false cd=2.0 walls=1 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=208
+ripper 91 dx=3 moved=true cd=0.0 walls=0 ret=true pos=105 leap=88 after=0.0 time=50 [] next=208
+ripper 91 dx=3 moved=true cd=0.0 walls=1 ret=true pos=105 leap=88 after=0.0 time=50 [] next=208
+ripper 91 dx=3 moved=true cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=208
+ripper 91 dx=3 moved=true cd=2.0 walls=1 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=208
+ripper 91 dx=6 moved=false cd=0.0 walls=0 ret=true pos=105 leap=111 after=0.0 time=50 [] next=208
+ripper 91 dx=6 moved=false cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=100 [lost] next=938
+ripper 91 dx=6 moved=false cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=208
+ripper 91 dx=6 moved=false cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=100 [lost] next=938
+ripper 91 dx=6 moved=true cd=0.0 walls=0 ret=true pos=105 leap=91 after=0.0 time=50 [] next=208
+ripper 91 dx=6 moved=true cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=100 [lost] next=938
+ripper 91 dx=6 moved=true cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=208
+ripper 91 dx=6 moved=true cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=100 [lost] next=938
+leap 91 at=185 what=rat rooted=false ret=false pos=165 leap=-1 after=2.0 HP=500 buffs=Bleeding:0 [jump 105 185;status Bleeding] next=179
+leap 91 at=185 what=rat rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=185 what=boxed rooted=false ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=185 what=boxed rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=185 what=empty rooted=false ret=false pos=185 leap=-1 after=2.0 HP=500 buffs= [jump 105 185] next=938
+leap 91 at=185 what=empty rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=189 what=rat rooted=false ret=false pos=168 leap=-1 after=2.0 HP=500 buffs=Bleeding:0 [jump 105 189;status Bleeding] next=179
+leap 91 at=189 what=rat rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=189 what=boxed rooted=false ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=189 what=boxed rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=189 what=empty rooted=false ret=false pos=189 leap=-1 after=2.0 HP=500 buffs= [jump 105 189] next=938
+leap 91 at=189 what=empty rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=25 what=rat rooted=false ret=false pos=45 leap=-1 after=2.0 HP=500 buffs=Bleeding:0 [jump 105 25;status Bleeding] next=179
+leap 91 at=25 what=rat rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=25 what=boxed rooted=false ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=25 what=boxed rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+leap 91 at=25 what=empty rooted=false ret=false pos=25 leap=-1 after=2.0 HP=500 buffs= [jump 105 25] next=938
+leap 91 at=25 what=empty rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=938
+ripper 92 dx=1 moved=false cd=0.0 walls=0 ret=true pos=105 leap=-1 after=0.0 time=50 [status 19] next=991
+ripper 92 dx=1 moved=false cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=50 [status 19] next=991
+ripper 92 dx=1 moved=false cd=2.0 walls=0 ret=true pos=105 leap=-1 after=2.0 time=50 [status 19] next=991
+ripper 92 dx=1 moved=false cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=50 [status 19] next=991
+ripper 92 dx=1 moved=true cd=0.0 walls=0 ret=true pos=105 leap=-1 after=0.0 time=50 [status 19] next=991
+ripper 92 dx=1 moved=true cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=50 [status 19] next=991
+ripper 92 dx=1 moved=true cd=2.0 walls=0 ret=true pos=105 leap=-1 after=2.0 time=50 [status 19] next=991
+ripper 92 dx=1 moved=true cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=50 [status 19] next=991
+ripper 92 dx=3 moved=false cd=0.0 walls=0 ret=true pos=105 leap=108 after=0.0 time=50 [] next=196
+ripper 92 dx=3 moved=false cd=0.0 walls=1 ret=true pos=105 leap=108 after=0.0 time=50 [] next=196
+ripper 92 dx=3 moved=false cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=196
+ripper 92 dx=3 moved=false cd=2.0 walls=1 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=196
+ripper 92 dx=3 moved=true cd=0.0 walls=0 ret=true pos=105 leap=88 after=0.0 time=50 [] next=196
+ripper 92 dx=3 moved=true cd=0.0 walls=1 ret=true pos=105 leap=88 after=0.0 time=50 [] next=196
+ripper 92 dx=3 moved=true cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=196
+ripper 92 dx=3 moved=true cd=2.0 walls=1 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=196
+ripper 92 dx=6 moved=false cd=0.0 walls=0 ret=true pos=105 leap=111 after=0.0 time=50 [] next=196
+ripper 92 dx=6 moved=false cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=100 [lost] next=521
+ripper 92 dx=6 moved=false cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=196
+ripper 92 dx=6 moved=false cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=100 [lost] next=521
+ripper 92 dx=6 moved=true cd=0.0 walls=0 ret=true pos=105 leap=91 after=0.0 time=50 [] next=196
+ripper 92 dx=6 moved=true cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=100 [lost] next=521
+ripper 92 dx=6 moved=true cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=196
+ripper 92 dx=6 moved=true cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=100 [lost] next=521
+leap 92 at=185 what=rat rooted=false ret=false pos=165 leap=-1 after=3.0 HP=500 buffs=Bleeding:0 [jump 105 185;status Bleeding] next=991
+leap 92 at=185 what=rat rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=185 what=boxed rooted=false ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=185 what=boxed rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=185 what=empty rooted=false ret=false pos=185 leap=-1 after=3.0 HP=500 buffs= [jump 105 185] next=521
+leap 92 at=185 what=empty rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=189 what=rat rooted=false ret=false pos=168 leap=-1 after=3.0 HP=500 buffs=Bleeding:0 [jump 105 189;status Bleeding] next=991
+leap 92 at=189 what=rat rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=189 what=boxed rooted=false ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=189 what=boxed rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=189 what=empty rooted=false ret=false pos=189 leap=-1 after=3.0 HP=500 buffs= [jump 105 189] next=521
+leap 92 at=189 what=empty rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=25 what=rat rooted=false ret=false pos=45 leap=-1 after=3.0 HP=500 buffs=Bleeding:0 [jump 105 25;status Bleeding] next=991
+leap 92 at=25 what=rat rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=25 what=boxed rooted=false ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=25 what=boxed rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+leap 92 at=25 what=empty rooted=false ret=false pos=25 leap=-1 after=3.0 HP=500 buffs= [jump 105 25] next=521
+leap 92 at=25 what=empty rooted=true ret=true pos=105 leap=-1 after=3.0 HP=500 buffs= [] next=521
+ripper 93 dx=1 moved=false cd=0.0 walls=0 ret=true pos=105 leap=-1 after=0.0 time=50 [status 23] next=104
+ripper 93 dx=1 moved=false cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=50 [status 23] next=104
+ripper 93 dx=1 moved=false cd=2.0 walls=0 ret=true pos=105 leap=-1 after=2.0 time=50 [status 23] next=104
+ripper 93 dx=1 moved=false cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=50 [status 23] next=104
+ripper 93 dx=1 moved=true cd=0.0 walls=0 ret=true pos=105 leap=-1 after=0.0 time=50 [status 23] next=104
+ripper 93 dx=1 moved=true cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=50 [status 23] next=104
+ripper 93 dx=1 moved=true cd=2.0 walls=0 ret=true pos=105 leap=-1 after=2.0 time=50 [status 23] next=104
+ripper 93 dx=1 moved=true cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=50 [status 23] next=104
+ripper 93 dx=3 moved=false cd=0.0 walls=0 ret=true pos=105 leap=108 after=0.0 time=50 [] next=406
+ripper 93 dx=3 moved=false cd=0.0 walls=1 ret=true pos=105 leap=108 after=0.0 time=50 [] next=406
+ripper 93 dx=3 moved=false cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=406
+ripper 93 dx=3 moved=false cd=2.0 walls=1 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=406
+ripper 93 dx=3 moved=true cd=0.0 walls=0 ret=true pos=105 leap=88 after=0.0 time=50 [] next=406
+ripper 93 dx=3 moved=true cd=0.0 walls=1 ret=true pos=105 leap=88 after=0.0 time=50 [] next=406
+ripper 93 dx=3 moved=true cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=406
+ripper 93 dx=3 moved=true cd=2.0 walls=1 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=406
+ripper 93 dx=6 moved=false cd=0.0 walls=0 ret=true pos=105 leap=111 after=0.0 time=50 [] next=406
+ripper 93 dx=6 moved=false cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=100 [lost] next=1
+ripper 93 dx=6 moved=false cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=406
+ripper 93 dx=6 moved=false cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=100 [lost] next=1
+ripper 93 dx=6 moved=true cd=0.0 walls=0 ret=true pos=105 leap=91 after=0.0 time=50 [] next=406
+ripper 93 dx=6 moved=true cd=0.0 walls=1 ret=true pos=105 leap=-1 after=0.0 time=100 [lost] next=1
+ripper 93 dx=6 moved=true cd=2.0 walls=0 ret=true pos=106 leap=-1 after=2.0 time=100 [place 106] next=406
+ripper 93 dx=6 moved=true cd=2.0 walls=1 ret=true pos=105 leap=-1 after=2.0 time=100 [lost] next=1
+leap 93 at=185 what=rat rooted=false ret=false pos=165 leap=-1 after=2.0 HP=500 buffs=Bleeding:0 [jump 105 185;status Bleeding] next=104
+leap 93 at=185 what=rat rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=185 what=boxed rooted=false ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=185 what=boxed rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=185 what=empty rooted=false ret=false pos=185 leap=-1 after=2.0 HP=500 buffs= [jump 105 185] next=371
+leap 93 at=185 what=empty rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=189 what=rat rooted=false ret=false pos=168 leap=-1 after=2.0 HP=500 buffs=Bleeding:0 [jump 105 189;status Bleeding] next=104
+leap 93 at=189 what=rat rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=189 what=boxed rooted=false ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=189 what=boxed rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=189 what=empty rooted=false ret=false pos=189 leap=-1 after=2.0 HP=500 buffs= [jump 105 189] next=371
+leap 93 at=189 what=empty rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=25 what=rat rooted=false ret=false pos=45 leap=-1 after=2.0 HP=500 buffs=Bleeding:0 [jump 105 25;status Bleeding] next=104
+leap 93 at=25 what=rat rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=25 what=boxed rooted=false ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=25 what=boxed rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371
+leap 93 at=25 what=empty rooted=false ret=false pos=25 leap=-1 after=2.0 HP=500 buffs= [jump 105 25] next=371
+leap 93 at=25 what=empty rooted=true ret=true pos=105 leap=-1 after=2.0 HP=500 buffs= [] next=371

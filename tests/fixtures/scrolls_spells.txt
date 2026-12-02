@@ -1,0 +1,592 @@
+RE items.scrolls.ScrollOfUpgrade items.scrolls.exotic.ScrollOfEnchantment
+RE items.scrolls.ScrollOfIdentify items.scrolls.exotic.ScrollOfDivination
+RE items.scrolls.ScrollOfRemoveCurse items.scrolls.exotic.ScrollOfAntiMagic
+RE items.scrolls.ScrollOfMirrorImage items.scrolls.exotic.ScrollOfPrismaticImage
+RE items.scrolls.ScrollOfRecharging items.scrolls.exotic.ScrollOfMysticalEnergy
+RE items.scrolls.ScrollOfTeleportation items.scrolls.exotic.ScrollOfPassage
+RE items.scrolls.ScrollOfLullaby items.scrolls.exotic.ScrollOfSirensSong
+RE items.scrolls.ScrollOfMagicMapping items.scrolls.exotic.ScrollOfForesight
+RE items.scrolls.ScrollOfRage items.scrolls.exotic.ScrollOfChallenge
+RE items.scrolls.ScrollOfRetribution items.scrolls.exotic.ScrollOfPsionicBlast
+RE items.scrolls.ScrollOfTerror items.scrolls.exotic.ScrollOfDread
+RE items.scrolls.ScrollOfTransmutation items.scrolls.exotic.ScrollOfMetamorphosis
+ER items.scrolls.exotic.ScrollOfEnchantment items.scrolls.ScrollOfUpgrade
+ER items.scrolls.exotic.ScrollOfDivination items.scrolls.ScrollOfIdentify
+ER items.scrolls.exotic.ScrollOfAntiMagic items.scrolls.ScrollOfRemoveCurse
+ER items.scrolls.exotic.ScrollOfPrismaticImage items.scrolls.ScrollOfMirrorImage
+ER items.scrolls.exotic.ScrollOfMysticalEnergy items.scrolls.ScrollOfRecharging
+ER items.scrolls.exotic.ScrollOfPassage items.scrolls.ScrollOfTeleportation
+ER items.scrolls.exotic.ScrollOfSirensSong items.scrolls.ScrollOfLullaby
+ER items.scrolls.exotic.ScrollOfForesight items.scrolls.ScrollOfMagicMapping
+ER items.scrolls.exotic.ScrollOfChallenge items.scrolls.ScrollOfRage
+ER items.scrolls.exotic.ScrollOfPsionicBlast items.scrolls.ScrollOfRetribution
+ER items.scrolls.exotic.ScrollOfDread items.scrolls.ScrollOfTerror
+ER items.scrolls.exotic.ScrollOfMetamorphosis items.scrolls.ScrollOfTransmutation
+S items.scrolls.exotic.ScrollOfAntiMagic u 331 50 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfAntiMagic u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfAntiMagic u exotic scroll of TIWAZ
+SD items.scrolls.exotic.ScrollOfAntiMagic u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfAntiMagic u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfAntiMagic u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfAntiMagic","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfAntiMagic k 331 50 true READ false false false true 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfAntiMagic k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfAntiMagic k scroll of anti-magic
+SD items.scrolls.exotic.ScrollOfAntiMagic k The incantation on this scroll will surround you with a magical aura that temporarily blocks all magical effects, harmful or helpful. This includes most magical item effects such as wands, scrolls, rings, artifacts, enchantments, and curses. Heroic armor abilities are strong enough to work regardless however.
+SI items.scrolls.exotic.ScrollOfAntiMagic k The incantation on this scroll will surround you with a magical aura that temporarily blocks all magical effects, harmful or helpful. This includes most magical item effects such as wands, scrolls, rings, artifacts, enchantments, and curses. Heroic armor abilities are strong enough to work regardless however.
+SB items.scrolls.exotic.ScrollOfAntiMagic k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfAntiMagic","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfChallenge u 330 56 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfChallenge u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfChallenge u exotic scroll of ODAL
+SD items.scrolls.exotic.ScrollOfChallenge u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfChallenge u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfChallenge u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfChallenge","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfChallenge k 330 56 true READ false false false true 1065353216 1065353216 210 36 -
+SA items.scrolls.exotic.ScrollOfChallenge k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfChallenge k scroll of challenge
+SD items.scrolls.exotic.ScrollOfChallenge k When read aloud, this scroll will unleash a great roar that draws enemies to the user while simultaneously creating a small arena around them.\n\nAs long as the reader stays in this arena they will take 33% less damage from all sources (this is applied before other forms of damage reduction), and they will not lose satiety.\n\nThe size of the arena will scale with the size of the area the reader is in. It will be particularly small in some boss areas.
+SI items.scrolls.exotic.ScrollOfChallenge k When read aloud, this scroll will unleash a great roar that draws enemies to the user while simultaneously creating a small arena around them.\n\nAs long as the reader stays in this arena they will take 33% less damage from all sources (this is applied before other forms of damage reduction), and they will not lose satiety.\n\nThe size of the arena will scale with the size of the area the reader is in. It will be particularly small in some boss areas.
+SB items.scrolls.exotic.ScrollOfChallenge k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfChallenge","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfDivination u 323 49 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfDivination u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfDivination u exotic scroll of YNGVI
+SD items.scrolls.exotic.ScrollOfDivination u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfDivination u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfDivination u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfDivination","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfDivination k 323 49 true READ false false false true 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfDivination k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfDivination k scroll of divination
+SD items.scrolls.exotic.ScrollOfDivination k This scroll will randomly identify four types of item that you don't currently know. The types identified can be a potion's color, a scroll's rune, or a ring's gem. The items identified won't necessarily be ones you're carrying.
+SI items.scrolls.exotic.ScrollOfDivination k This scroll will randomly identify four types of item that you don't currently know. The types identified can be a potion's color, a scroll's rune, or a ring's gem. The items identified won't necessarily be ones you're carrying.
+SB items.scrolls.exotic.ScrollOfDivination k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfDivination","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfDread u 328 58 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfDread u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfDread u exotic scroll of NAUDIZ
+SD items.scrolls.exotic.ScrollOfDread u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfDread u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfDread u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfDread","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfDread k 328 58 true READ false false false true 1065353216 1065353216 210 36 -
+SA items.scrolls.exotic.ScrollOfDread k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfDread k scroll of dread
+SD items.scrolls.exotic.ScrollOfDread k When read, this scroll will emit a flash of red light that will instill incredible terror in all enemies in your field of view. So great is this effect that they will rapidly try to flee from the entire dungeon, never to be seen again!\n\nJust like with terror, this effect can expire with time, or if the enemy is attacked.\n\nStrong-willed enemies, such as bosses, will be inflicted with regular terror instead.
+SI items.scrolls.exotic.ScrollOfDread k When read, this scroll will emit a flash of red light that will instill incredible terror in all enemies in your field of view. So great is this effect that they will rapidly try to flee from the entire dungeon, never to be seen again!\n\nJust like with terror, this effect can expire with time, or if the enemy is attacked.\n\nStrong-willed enemies, such as bosses, will be inflicted with regular terror instead.
+SB items.scrolls.exotic.ScrollOfDread k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfDread","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfEnchantment u 327 48 true READ true false false false 1073741824 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfEnchantment u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfEnchantment u exotic scroll of MANNAZ
+SD items.scrolls.exotic.ScrollOfEnchantment u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfEnchantment u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfEnchantment u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfEnchantment","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfEnchantment k 327 48 true READ true false false true 1073741824 1065353216 240 48 -
+SA items.scrolls.exotic.ScrollOfEnchantment k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfEnchantment k scroll of enchantment
+SD items.scrolls.exotic.ScrollOfEnchantment k This scroll will infuse a weapon or armor with powerful magical energy. The reader even has some degree of control over which magic is imbued.
+SI items.scrolls.exotic.ScrollOfEnchantment k This scroll will infuse a weapon or armor with powerful magical energy. The reader even has some degree of control over which magic is imbued.
+SB items.scrolls.exotic.ScrollOfEnchantment k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfEnchantment","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfForesight u 325 55 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfForesight u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfForesight u exotic scroll of RAIDO
+SD items.scrolls.exotic.ScrollOfForesight u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfForesight u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfForesight u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfForesight","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfForesight k 325 55 true READ false false false true 1065353216 1065353216 210 36 -
+SA items.scrolls.exotic.ScrollOfForesight k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfForesight k scroll of foresight
+SD items.scrolls.exotic.ScrollOfForesight k After reading this scroll, the detail of nearby terrain will be constantly fed to the reader's mind in crystal clarity. This effect lasts for a considerable amount of time, and will reveal all hidden doors or traps, making searching unnecessary.
+SI items.scrolls.exotic.ScrollOfForesight k After reading this scroll, the detail of nearby terrain will be constantly fed to the reader's mind in crystal clarity. This effect lasts for a considerable amount of time, and will reveal all hidden doors or traps, making searching unnecessary.
+SB items.scrolls.exotic.ScrollOfForesight k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfForesight","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfMetamorphosis u 322 59 true READ false false false false 1073741824 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfMetamorphosis u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfMetamorphosis u exotic scroll of LAGUZ
+SD items.scrolls.exotic.ScrollOfMetamorphosis u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfMetamorphosis u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfMetamorphosis u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfMetamorphosis","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfMetamorphosis k 322 59 true READ false false false true 1073741824 1065353216 240 48 -
+SA items.scrolls.exotic.ScrollOfMetamorphosis k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfMetamorphosis k scroll of metamorphosis
+SD items.scrolls.exotic.ScrollOfMetamorphosis k This scroll contains powerful transmutation magic, which will apply to the caster instead of to an item. The magic of this scroll will let you select one talent, and replace it with one of five talents of the same tier from different hero classes!\n\nThis effect can only apply to class talents, not talents gained from subclasses or armor abilities. Talents that you cannot use will not be given as options.
+SI items.scrolls.exotic.ScrollOfMetamorphosis k This scroll contains powerful transmutation magic, which will apply to the caster instead of to an item. The magic of this scroll will let you select one talent, and replace it with one of five talents of the same tier from different hero classes!\n\nThis effect can only apply to class talents, not talents gained from subclasses or armor abilities. Talents that you cannot use will not be given as options.
+SB items.scrolls.exotic.ScrollOfMetamorphosis k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfMetamorphosis","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfMysticalEnergy u 329 52 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfMysticalEnergy u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfMysticalEnergy u exotic scroll of BERKANAN
+SD items.scrolls.exotic.ScrollOfMysticalEnergy u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfMysticalEnergy u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfMysticalEnergy u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfMysticalEnergy","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfMysticalEnergy k 329 52 true READ false false false true 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfMysticalEnergy k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfMysticalEnergy k scroll of mystical energy
+SD items.scrolls.exotic.ScrollOfMysticalEnergy k The raw magical power bound up in this parchment will, when released, charge a user's equipped artifacts over time.
+SI items.scrolls.exotic.ScrollOfMysticalEnergy k The raw magical power bound up in this parchment will, when released, charge a user's equipped artifacts over time.
+SB items.scrolls.exotic.ScrollOfMysticalEnergy k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfMysticalEnergy","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfPassage u 321 53 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfPassage u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfPassage u exotic scroll of SOWILO
+SD items.scrolls.exotic.ScrollOfPassage u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfPassage u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfPassage u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfPassage","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfPassage k 321 53 true READ false false false true 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfPassage k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfPassage k scroll of passage
+SD items.scrolls.exotic.ScrollOfPassage k The spell on this parchment instantly transports the reader to the nearest region first floor above them. Very handy for quickly getting to a shop.
+SI items.scrolls.exotic.ScrollOfPassage k The spell on this parchment instantly transports the reader to the nearest region first floor above them. Very handy for quickly getting to a shop.
+SB items.scrolls.exotic.ScrollOfPassage k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfPassage","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfPrismaticImage u 324 51 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfPrismaticImage u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfPrismaticImage u exotic scroll of GYFU
+SD items.scrolls.exotic.ScrollOfPrismaticImage u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfPrismaticImage u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfPrismaticImage u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfPrismaticImage","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfPrismaticImage k 324 51 true READ false false false true 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfPrismaticImage k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfPrismaticImage k scroll of prismatic image
+SD items.scrolls.exotic.ScrollOfPrismaticImage k The incantation on this scroll will create a colorful illusory twin of the reader. This prismatic image acts as a weaker clone of the reader, with similar defence but lower hp and damage.\n\nThe prismatic image will show itself when enemies are present, and will attempt to defend the reader.\n\nIf a prismatic image already exists, using this scroll will fully heal it.
+SI items.scrolls.exotic.ScrollOfPrismaticImage k The incantation on this scroll will create a colorful illusory twin of the reader. This prismatic image acts as a weaker clone of the reader, with similar defence but lower hp and damage.\n\nThe prismatic image will show itself when enemies are present, and will attempt to defend the reader.\n\nIf a prismatic image already exists, using this scroll will fully heal it.
+SB items.scrolls.exotic.ScrollOfPrismaticImage k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfPrismaticImage","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfPsionicBlast u 326 57 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfPsionicBlast u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfPsionicBlast u exotic scroll of ISAZ
+SD items.scrolls.exotic.ScrollOfPsionicBlast u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfPsionicBlast u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfPsionicBlast u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfPsionicBlast","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfPsionicBlast k 326 57 true READ false false false true 1065353216 1065353216 210 36 -
+SA items.scrolls.exotic.ScrollOfPsionicBlast k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfPsionicBlast k scroll of psionic blast
+SD items.scrolls.exotic.ScrollOfPsionicBlast k This scroll contains incredible destructive energy that can be channeled to destroy the minds of all visible creatures.\n\nThere is significant feedback however, and the reader will also be damaged, blinded, and weakened. The more targets the scroll hits, the less self-damage will be taken.
+SI items.scrolls.exotic.ScrollOfPsionicBlast k This scroll contains incredible destructive energy that can be channeled to destroy the minds of all visible creatures.\n\nThere is significant feedback however, and the reader will also be damaged, blinded, and weakened. The more targets the scroll hits, the less self-damage will be taken.
+SB items.scrolls.exotic.ScrollOfPsionicBlast k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfPsionicBlast","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfSirensSong u 320 54 true READ false false false false 1065353216 1065353216 180 36 -
+SA items.scrolls.exotic.ScrollOfSirensSong u DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfSirensSong u exotic scroll of KAUNAN
+SD items.scrolls.exotic.ScrollOfSirensSong u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SI items.scrolls.exotic.ScrollOfSirensSong u A glowing indecipherable magical rune is written on this black parchment. It seems to be foreign to this land, who knows what it will do when read aloud?
+SB items.scrolls.exotic.ScrollOfSirensSong u {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfSirensSong","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfSirensSong k 320 54 true READ false false false true 1065353216 1065353216 210 36 -
+SA items.scrolls.exotic.ScrollOfSirensSong k DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfSirensSong k scroll of siren's song
+SD items.scrolls.exotic.ScrollOfSirensSong k Reading this scroll emits an alluring melody which will enthrall a targeted enemy, permanently turning them into an ally! Other enemies who hear it will be temporarily charmed.\n\nParticularly strong enemies can resist the enthrall effect, and will be charmed instead.
+SI items.scrolls.exotic.ScrollOfSirensSong k Reading this scroll emits an alluring melody which will enthrall a targeted enemy, permanently turning them into an ally! Other enemies who hear it will be temporarily charmed.\n\nParticularly strong enemies can resist the enthrall effect, and will be charmed instead.
+SB items.scrolls.exotic.ScrollOfSirensSong k {"item":{"cursedKnown":true,"quantity":3,"levelKnown":true,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfSirensSong","kept_lost":false}}
+S items.scrolls.exotic.ScrollOfDread a 12 58 true READ false false false true 1065353216 1065353216 60 12 -
+SA items.scrolls.exotic.ScrollOfDread a DROP,THROW,READ
+SN items.scrolls.exotic.ScrollOfDread a scroll of dread
+SD items.scrolls.exotic.ScrollOfDread a When read, this scroll will emit a flash of red light that will instill incredible terror in all enemies in your field of view. So great is this effect that they will rapidly try to flee from the entire dungeon, never to be seen again!\n\nJust like with terror, this effect can expire with time, or if the enemy is attacked.\n\nStrong-willed enemies, such as bosses, will be inflicted with regular terror instead.
+SI items.scrolls.exotic.ScrollOfDread a When read, this scroll will emit a flash of red light that will instill incredible terror in all enemies in your field of view. So great is this effect that they will rapidly try to flee from the entire dungeon, never to be seen again!\n\nJust like with terror, this effect can expire with time, or if the enemy is attacked.\n\nStrong-willed enemies, such as bosses, will be inflicted with regular terror instead.
+SB items.scrolls.exotic.ScrollOfDread a {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.scrolls.exotic.ScrollOfDread","kept_lost":false}}
+S items.spells.BeaconOfReturning k 425 -1 true CAST false false false true 1065353216 1045220557 36 7 -
+SA items.spells.BeaconOfReturning k DROP,THROW,CAST
+SN items.spells.BeaconOfReturning k beacon of returning
+SD items.spells.BeaconOfReturning k This intricate spell grants the user the ability to return to a set location, regardless of distance. The spell will only be consumed by returning, it can be set as many times as you like, but it will only remember the most recent location it was set to.
+SI items.spells.BeaconOfReturning k This intricate spell grants the user the ability to return to a set location, regardless of distance. The spell will only be consumed by returning, it can be set as many times as you like, but it will only remember the most recent location it was set to.
+SB items.spells.BeaconOfReturning k {"item":{"cursedKnown":false,"quantity":3,"depth":-1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.BeaconOfReturning","branch":0,"kept_lost":false}}
+S items.spells.CurseInfusion k 420 -1 true CAST false false false true 1065353216 1048576000 45 9 -
+SA items.spells.CurseInfusion k DROP,THROW,CAST
+SN items.spells.CurseInfusion k curse infusion
+SD items.spells.CurseInfusion k This spell infuses a piece of equipment with the same powerful malignant magic present within DM-300. The item it is used on will immediately be cursed, and any enchantment or glyph it may have had will be overridden.\n\nIn the case of weapons, armor, and wands, the item will gain upgrades in addition to being cursed. Curse infusion upgrades do not stack, and the upgrades are lost if the item becomes uncursed.\n\nMultiple curse infusions can also be used to change the curse on a weapon or armor.
+SI items.spells.CurseInfusion k This spell infuses a piece of equipment with the same powerful malignant magic present within DM-300. The item it is used on will immediately be cursed, and any enchantment or glyph it may have had will be overridden.\n\nIn the case of weapons, armor, and wands, the item will gain upgrades in addition to being cursed. Curse infusion upgrades do not stack, and the upgrades are lost if the item becomes uncursed.\n\nMultiple curse infusions can also be used to change the curse on a weapon or armor.
+SB items.spells.CurseInfusion k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.CurseInfusion","kept_lost":false}}
+S items.spells.MagicalInfusion k 421 -1 true CAST true false false true 1073741824 1065353216 180 36 -
+SA items.spells.MagicalInfusion k DROP,THROW,CAST
+SN items.spells.MagicalInfusion k magical infusion
+SD items.spells.MagicalInfusion k This spell possesses the same magical power as a scroll of upgrade, but in a more stable form.\n\nIn addition to upgrading an item as normal it will never erase an enchantment, glyph, or curse.
+SI items.spells.MagicalInfusion k This spell possesses the same magical power as a scroll of upgrade, but in a more stable form.\n\nIn addition to upgrading an item as normal it will never erase an enchantment, glyph, or curse.
+SB items.spells.MagicalInfusion k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.MagicalInfusion","kept_lost":false}}
+S items.spells.PhaseShift k 417 -1 true CAST false false false true 1065353216 1042983595 30 6 -
+SA items.spells.PhaseShift k DROP,THROW,CAST
+SN items.spells.PhaseShift k phase shift
+SD items.spells.PhaseShift k This chaotic spell will teleport any character it is aimed at to a random location on the current floor, and stun them for a significant amount of time. Powerful foes will be able to resist the stunning effect. This spell can be directed at a target or at the user themselves.
+SI items.spells.PhaseShift k This chaotic spell will teleport any character it is aimed at to a random location on the current floor, and stun them for a significant amount of time. Powerful foes will be able to resist the stunning effect. This spell can be directed at a target or at the user themselves.
+SB items.spells.PhaseShift k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.PhaseShift","kept_lost":false}}
+S items.spells.ReclaimTrap k 424 -1 true CAST false false false true 1065353216 1045220557 36 7 -
+SA items.spells.ReclaimTrap k DROP,THROW,CAST
+SN items.spells.ReclaimTrap k reclaim trap
+SD items.spells.ReclaimTrap k This spell contains remnants of the mechanical energy of DM-300. When cast on an active trap, the power of the trap will become attached to you, allowing you to use the spell again to expel this power and trigger the trap's effect at any location you like.\n\nHowever, some traps may not function in all places, and only one trap can be stored at a time.
+SI items.spells.ReclaimTrap k This spell contains remnants of the mechanical energy of DM-300. When cast on an active trap, the power of the trap will become attached to you, allowing you to use the spell again to expel this power and trigger the trap's effect at any location you like.\n\nHowever, some traps may not function in all places, and only one trap can be stored at a time.
+SB items.spells.ReclaimTrap k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.ReclaimTrap","kept_lost":false}}
+S items.spells.Recycle k 423 -1 true CAST false false false true 1073741824 1034594987 15 3 -
+SA items.spells.Recycle k DROP,THROW,CAST
+SN items.spells.Recycle k recycle
+SD items.spells.Recycle k This spell contains a lesser form of transmutation magic. While it won't work on equipment, this spell will transform a scroll, potion, seed, runestone, or tipped dart into a random item of the same type.
+SI items.spells.Recycle k This spell contains a lesser form of transmutation magic. While it won't work on equipment, this spell will transform a scroll, potion, seed, runestone, or tipped dart into a random item of the same type.
+SB items.spells.Recycle k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.Recycle","kept_lost":false}}
+S items.spells.SummonElemental k 426 -1 true CAST false false false true 1065353216 1042983595 0 0 -
+SA items.spells.SummonElemental k DROP,THROW,CAST,IMBUE
+SN items.spells.SummonElemental k summon elemental
+SD items.spells.SummonElemental k This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently unimbued, and will summon a _newborn elemental_ without a ranged attack. You can imbue an identified potion of liquid flame, potion of frost, scroll of recharging, or scroll of transmutation to power the spell up, causing future summons to be a full power elemental!
+SI items.spells.SummonElemental k This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently unimbued, and will summon a _newborn elemental_ without a ranged attack. You can imbue an identified potion of liquid flame, potion of frost, scroll of recharging, or scroll of transmutation to power the spell up, causing future summons to be a full power elemental!
+SB items.spells.SummonElemental k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"summon_class":"class com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Elemental$AllyNewBornElemental","__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.SummonElemental","kept_lost":false}}
+S items.spells.TelekineticGrab k 418 -1 true CAST false false false true 1065353216 1040187392 18 3 -
+SA items.spells.TelekineticGrab k DROP,THROW,CAST
+SN items.spells.TelekineticGrab k telekinetic grab
+SD items.spells.TelekineticGrab k This spell allows the caster to remotely grab all items at a location, or all thrown weapons stuck to an enemy!\n\nIt can't be used to grab items that someone else owns, or to grab containers like chests.
+SI items.spells.TelekineticGrab k This spell allows the caster to remotely grab all items at a location, or all thrown weapons stuck to an enemy!\n\nIt can't be used to grab items that someone else owns, or to grab containers like chests.
+SB items.spells.TelekineticGrab k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.TelekineticGrab","kept_lost":false}}
+S items.spells.UnstableSpell k 419 -1 true CAST false false false true 1065353216 1065353216 120 24 -
+SA items.spells.UnstableSpell k DROP,THROW,CAST
+SN items.spells.UnstableSpell k unstable spell
+SD items.spells.UnstableSpell k This small black square crystal has shifting runic symbols on each of its surfaces.\n\nWhen activated, it will trigger the effect of a random scroll. The scroll effect will always be combat focused if there are enemies in your field of view, and will always be non-combat focused otherwise.
+SI items.spells.UnstableSpell k This small black square crystal has shifting runic symbols on each of its surfaces.\n\nWhen activated, it will trigger the effect of a random scroll. The scroll effect will always be combat focused if there are enemies in your field of view, and will always be non-combat focused otherwise.
+SB items.spells.UnstableSpell k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.UnstableSpell","kept_lost":false}}
+S items.spells.WildEnergy k 416 -1 true CAST false false false true 1065353216 1045220557 36 7 -
+SA items.spells.WildEnergy k DROP,THROW,CAST
+SN items.spells.WildEnergy k wild energy
+SD items.spells.WildEnergy k This spell contains some of the cursed energy which powered DM-300. When cast, it will recharge your wands and worn artifacts, while also triggering a random cursed wand effect. You are able to choose a direction for this cursed magic to shoot in, however.
+SI items.spells.WildEnergy k This spell contains some of the cursed energy which powered DM-300. When cast, it will recharge your wands and worn artifacts, while also triggering a random cursed wand effect. You are able to choose a direction for this cursed magic to shoot in, however.
+SB items.spells.WildEnergy k {"item":{"cursedKnown":false,"quantity":3,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.WildEnergy","kept_lost":false}}
+V items.spells.BeaconOfReturning 1 12 2
+V items.spells.BeaconOfReturning 2 24 4
+V items.spells.BeaconOfReturning 4 48 9
+V items.spells.BeaconOfReturning 5 60 12
+V items.spells.BeaconOfReturning 6 72 14
+V items.spells.BeaconOfReturning 7 84 16
+V items.spells.BeaconOfReturning 8 96 19
+V items.spells.BeaconOfReturning 11 132 26
+V items.spells.BeaconOfReturning 12 144 28
+V items.spells.BeaconOfReturning 13 156 31
+V items.spells.CurseInfusion 1 15 3
+V items.spells.CurseInfusion 2 30 6
+V items.spells.CurseInfusion 4 60 12
+V items.spells.CurseInfusion 5 75 15
+V items.spells.CurseInfusion 6 90 18
+V items.spells.CurseInfusion 7 105 21
+V items.spells.CurseInfusion 8 120 24
+V items.spells.CurseInfusion 11 165 33
+V items.spells.CurseInfusion 12 180 36
+V items.spells.CurseInfusion 13 195 39
+V items.spells.MagicalInfusion 1 60 12
+V items.spells.MagicalInfusion 2 120 24
+V items.spells.MagicalInfusion 4 240 48
+V items.spells.MagicalInfusion 5 300 60
+V items.spells.MagicalInfusion 6 360 72
+V items.spells.MagicalInfusion 7 420 84
+V items.spells.MagicalInfusion 8 480 96
+V items.spells.MagicalInfusion 11 660 132
+V items.spells.MagicalInfusion 12 720 144
+V items.spells.MagicalInfusion 13 780 156
+V items.spells.PhaseShift 1 10 2
+V items.spells.PhaseShift 2 20 4
+V items.spells.PhaseShift 4 40 8
+V items.spells.PhaseShift 5 50 10
+V items.spells.PhaseShift 6 60 12
+V items.spells.PhaseShift 7 70 14
+V items.spells.PhaseShift 8 80 16
+V items.spells.PhaseShift 11 110 22
+V items.spells.PhaseShift 12 120 24
+V items.spells.PhaseShift 13 130 26
+V items.spells.ReclaimTrap 1 12 2
+V items.spells.ReclaimTrap 2 24 4
+V items.spells.ReclaimTrap 4 48 9
+V items.spells.ReclaimTrap 5 60 12
+V items.spells.ReclaimTrap 6 72 14
+V items.spells.ReclaimTrap 7 84 16
+V items.spells.ReclaimTrap 8 96 19
+V items.spells.ReclaimTrap 11 132 26
+V items.spells.ReclaimTrap 12 144 28
+V items.spells.ReclaimTrap 13 156 31
+V items.spells.Recycle 1 5 1
+V items.spells.Recycle 2 10 2
+V items.spells.Recycle 4 20 4
+V items.spells.Recycle 5 25 5
+V items.spells.Recycle 6 30 6
+V items.spells.Recycle 7 35 7
+V items.spells.Recycle 8 40 8
+V items.spells.Recycle 11 55 11
+V items.spells.Recycle 12 60 12
+V items.spells.Recycle 13 65 13
+V items.spells.SummonElemental 1 0 0
+V items.spells.SummonElemental 2 0 0
+V items.spells.SummonElemental 4 0 0
+V items.spells.SummonElemental 5 0 0
+V items.spells.SummonElemental 6 0 0
+V items.spells.SummonElemental 7 0 0
+V items.spells.SummonElemental 8 0 0
+V items.spells.SummonElemental 11 0 0
+V items.spells.SummonElemental 12 0 0
+V items.spells.SummonElemental 13 0 0
+V items.spells.TelekineticGrab 1 6 1
+V items.spells.TelekineticGrab 2 12 2
+V items.spells.TelekineticGrab 4 25 5
+V items.spells.TelekineticGrab 5 31 6
+V items.spells.TelekineticGrab 6 37 7
+V items.spells.TelekineticGrab 7 43 8
+V items.spells.TelekineticGrab 8 50 10
+V items.spells.TelekineticGrab 11 68 13
+V items.spells.TelekineticGrab 12 75 15
+V items.spells.TelekineticGrab 13 81 16
+V items.spells.UnstableSpell 1 40 8
+V items.spells.UnstableSpell 2 80 16
+V items.spells.UnstableSpell 4 160 32
+V items.spells.UnstableSpell 5 200 40
+V items.spells.UnstableSpell 6 240 48
+V items.spells.UnstableSpell 7 280 56
+V items.spells.UnstableSpell 8 320 64
+V items.spells.UnstableSpell 11 440 88
+V items.spells.UnstableSpell 12 480 96
+V items.spells.UnstableSpell 13 520 104
+V items.spells.WildEnergy 1 12 2
+V items.spells.WildEnergy 2 24 4
+V items.spells.WildEnergy 4 48 9
+V items.spells.WildEnergy 5 60 12
+V items.spells.WildEnergy 6 72 14
+V items.spells.WildEnergy 7 84 16
+V items.spells.WildEnergy 8 96 19
+V items.spells.WildEnergy 11 132 26
+V items.spells.WildEnergy 12 144 28
+V items.spells.WildEnergy 13 156 31
+V items.scrolls.exotic.ScrollOfAntiMagic 2 120 24
+V items.scrolls.exotic.ScrollOfChallenge 2 120 24
+V items.scrolls.exotic.ScrollOfDivination 2 120 24
+V items.scrolls.exotic.ScrollOfDread 2 120 24
+V items.scrolls.exotic.ScrollOfEnchantment 2 120 24
+V items.scrolls.exotic.ScrollOfForesight 2 120 24
+V items.scrolls.exotic.ScrollOfMetamorphosis 2 120 24
+V items.scrolls.exotic.ScrollOfMysticalEnergy 2 120 24
+V items.scrolls.exotic.ScrollOfPassage 2 120 24
+V items.scrolls.exotic.ScrollOfPrismaticImage 2 120 24
+V items.scrolls.exotic.ScrollOfPsionicBlast 2 120 24
+V items.scrolls.exotic.ScrollOfSirensSong 2 120 24
+S items.spells.BeaconOfReturning tracked 425 -1 true CAST false false false true 1065353216 1045220557 12 2 16777215/1065353216
+SA items.spells.BeaconOfReturning tracked DROP,THROW,CAST
+SN items.spells.BeaconOfReturning tracked beacon of returning
+SD items.spells.BeaconOfReturning tracked This intricate spell grants the user the ability to return to a set location, regardless of distance. The spell will only be consumed by returning, it can be set as many times as you like, but it will only remember the most recent location it was set to.\n\nThis beacon was set somewhere on floor 3.
+SI items.spells.BeaconOfReturning tracked This intricate spell grants the user the ability to return to a set location, regardless of distance. The spell will only be consumed by returning, it can be set as many times as you like, but it will only remember the most recent location it was set to.\n\nThis beacon was set somewhere on floor 3.
+SB items.spells.BeaconOfReturning tracked {"item":{"cursedKnown":false,"quantity":1,"depth":-1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.BeaconOfReturning","branch":0,"kept_lost":false}}
+BB BeaconTracker {"buff":{"depth":3,"pos":77,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.BeaconOfReturning$BeaconTracker","time":0,"id":3,"branch":0}}
+RT BeaconTracker 3 0 77
+S items.spells.BeaconOfReturning legacy 425 -1 true CAST false false false true 1065353216 1045220557 12 2 -
+SA items.spells.BeaconOfReturning legacy DROP,THROW,CAST
+SN items.spells.BeaconOfReturning legacy beacon of returning
+SD items.spells.BeaconOfReturning legacy This intricate spell grants the user the ability to return to a set location, regardless of distance. The spell will only be consumed by returning, it can be set as many times as you like, but it will only remember the most recent location it was set to.\n\nThis beacon was set somewhere on floor 4.
+SI items.spells.BeaconOfReturning legacy This intricate spell grants the user the ability to return to a set location, regardless of distance. The spell will only be consumed by returning, it can be set as many times as you like, but it will only remember the most recent location it was set to.\n\nThis beacon was set somewhere on floor 4.
+SB items.spells.BeaconOfReturning legacy {"item":{"cursedKnown":false,"quantity":1,"depth":4,"levelKnown":false,"cursed":false,"level":0,"pos":12,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.BeaconOfReturning","branch":1,"kept_lost":false}}
+RT BeaconOfReturning 4 1 12
+RT BeaconOfReturning -1 0 0
+S items.spells.ReclaimTrap trap 424 -1 true CAST false false false true 1065353216 1045220557 12 2 8421504/1065353216
+SA items.spells.ReclaimTrap trap DROP,THROW,CAST
+SN items.spells.ReclaimTrap trap reclaim trap
+SD items.spells.ReclaimTrap trap This spell contains remnants of the mechanical energy of DM-300. When cast on an active trap, the power of the trap will become attached to you, allowing you to use the spell again to expel this power and trigger the trap's effect at any location you like.\n\nHowever, some traps may not function in all places, and only one trap can be stored at a time.\n\nThe spell is currently ready to trigger a _worn dart trap._
+SI items.spells.ReclaimTrap trap This spell contains remnants of the mechanical energy of DM-300. When cast on an active trap, the power of the trap will become attached to you, allowing you to use the spell again to expel this power and trigger the trap's effect at any location you like.\n\nHowever, some traps may not function in all places, and only one trap can be stored at a time.\n\nThe spell is currently ready to trigger a _worn dart trap._
+SB items.spells.ReclaimTrap trap {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.ReclaimTrap","kept_lost":false}}
+BB ReclaimedTrap {"buff":{"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.ReclaimTrap$ReclaimedTrap","time":0,"id":7,"trap":"class com.shatteredpixel.shatteredpixeldungeon.levels.traps.WornDartTrap"}}
+RT ReclaimedTrap levels.traps.WornDartTrap
+S items.spells.SummonElemental AllyNewBornElemental 426 -1 true CAST false false false true 1065353216 1042983595 0 0 -
+SA items.spells.SummonElemental AllyNewBornElemental DROP,THROW,CAST,IMBUE
+SN items.spells.SummonElemental AllyNewBornElemental summon elemental
+SD items.spells.SummonElemental AllyNewBornElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently unimbued, and will summon a _newborn elemental_ without a ranged attack. You can imbue an identified potion of liquid flame, potion of frost, scroll of recharging, or scroll of transmutation to power the spell up, causing future summons to be a full power elemental!
+SI items.spells.SummonElemental AllyNewBornElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently unimbued, and will summon a _newborn elemental_ without a ranged attack. You can imbue an identified potion of liquid flame, potion of frost, scroll of recharging, or scroll of transmutation to power the spell up, causing future summons to be a full power elemental!
+SB items.spells.SummonElemental AllyNewBornElemental {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"summon_class":"class com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Elemental$AllyNewBornElemental","__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.SummonElemental","kept_lost":false}}
+S items.spells.SummonElemental FireElemental 427 -1 true CAST false false false true 1065353216 1042983595 0 0 16759603/1065353216
+SA items.spells.SummonElemental FireElemental DROP,THROW,CAST,IMBUE
+SN items.spells.SummonElemental FireElemental summon elemental
+SD items.spells.SummonElemental FireElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently hot to the touch, it will summon a _fire elemental_. You can imbue a different item, but the spell will lose its current imbue.
+SI items.spells.SummonElemental FireElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently hot to the touch, it will summon a _fire elemental_. You can imbue a different item, but the spell will lose its current imbue.
+SB items.spells.SummonElemental FireElemental {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"summon_class":"class com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Elemental$FireElemental","__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.SummonElemental","kept_lost":false}}
+S items.spells.SummonElemental FrostElemental 428 -1 true CAST false false false true 1065353216 1042983595 0 0 9364479/1065353216
+SA items.spells.SummonElemental FrostElemental DROP,THROW,CAST,IMBUE
+SN items.spells.SummonElemental FrostElemental summon elemental
+SD items.spells.SummonElemental FrostElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently cold to the touch, it will summon a _frost elemental_. You can imbue a different item, but the spell will lose its current imbue.
+SI items.spells.SummonElemental FrostElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently cold to the touch, it will summon a _frost elemental_. You can imbue a different item, but the spell will lose its current imbue.
+SB items.spells.SummonElemental FrostElemental {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"summon_class":"class com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Elemental$FrostElemental","__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.SummonElemental","kept_lost":false}}
+S items.spells.SummonElemental ShockElemental 429 -1 true CAST false false false true 1065353216 1042983595 0 0 16777093/1065353216
+SA items.spells.SummonElemental ShockElemental DROP,THROW,CAST,IMBUE
+SN items.spells.SummonElemental ShockElemental summon elemental
+SD items.spells.SummonElemental ShockElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently radiating static energy, it will summon a _shock elemental_. You can imbue a different item, but the spell will lose its current imbue.
+SI items.spells.SummonElemental ShockElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently radiating static energy, it will summon a _shock elemental_. You can imbue a different item, but the spell will lose its current imbue.
+SB items.spells.SummonElemental ShockElemental {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"summon_class":"class com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Elemental$ShockElemental","__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.SummonElemental","kept_lost":false}}
+S items.spells.SummonElemental ChaosElemental 430 -1 true CAST false false false true 1065353216 1042983595 0 0 14935011/1056964608
+SA items.spells.SummonElemental ChaosElemental DROP,THROW,CAST,IMBUE
+SN items.spells.SummonElemental ChaosElemental summon elemental
+SD items.spells.SummonElemental ChaosElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently radiating chaotic energy, it will summon a _chaos elemental_. You can imbue a different item, but the spell will lose its current imbue.
+SI items.spells.SummonElemental ChaosElemental This spell channels the energy of the elemental embers used to make it, and will allow you to summon a friendly elemental to fight with you! Only one elemental can be summoned at a time, but the spell can be re-cast to return the elemental to you at no cost.\n\nThe spell is currently radiating chaotic energy, it will summon a _chaos elemental_. You can imbue a different item, but the spell will lose its current imbue.
+SB items.spells.SummonElemental ChaosElemental {"item":{"cursedKnown":false,"quantity":1,"levelKnown":false,"cursed":false,"level":0,"summon_class":"class com.shatteredpixel.shatteredpixeldungeon.actors.mobs.Elemental$ChaosElemental","__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.SummonElemental","kept_lost":false}}
+R items.scrolls.ScrollOfUpgrade items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfEnchantment 2
+R items.scrolls.ScrollOfUpgrade items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfEnchantment 1
+R items.scrolls.ScrollOfUpgrade items.spells.MagicalInfusion$Recipe 12 items.spells.MagicalInfusion 1
+RB items.scrolls.ScrollOfUpgrade items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfEnchantment 1 0,
+RB items.scrolls.ScrollOfUpgrade items.spells.MagicalInfusion$Recipe items.spells.MagicalInfusion 1 0,
+R items.scrolls.ScrollOfUpgradex2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfEnchantment 2
+R items.scrolls.ScrollOfUpgradex2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfEnchantment 1
+R items.scrolls.ScrollOfUpgradex2 items.spells.MagicalInfusion$Recipe 12 items.spells.MagicalInfusion 1
+RB items.scrolls.ScrollOfUpgradex2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfEnchantment 1 1,
+RB items.scrolls.ScrollOfUpgradex2 items.spells.MagicalInfusion$Recipe items.spells.MagicalInfusion 1 1,
+R items.scrolls.ScrollOfIdentify items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfIntuition 2
+R items.scrolls.ScrollOfIdentify items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfDivination 1
+RB items.scrolls.ScrollOfIdentify items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfDivination 1 0,
+R items.scrolls.ScrollOfIdentifyx2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfIntuition 2
+R items.scrolls.ScrollOfIdentifyx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfDivination 1
+RB items.scrolls.ScrollOfIdentifyx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfDivination 1 1,
+R items.scrolls.ScrollOfRemoveCurse items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfDetectMagic 2
+R items.scrolls.ScrollOfRemoveCurse items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfAntiMagic 1
+RB items.scrolls.ScrollOfRemoveCurse items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfAntiMagic 1 0,
+R items.scrolls.ScrollOfRemoveCursex2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfDetectMagic 2
+R items.scrolls.ScrollOfRemoveCursex2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfAntiMagic 1
+RB items.scrolls.ScrollOfRemoveCursex2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfAntiMagic 1 1,
+R items.scrolls.ScrollOfMirrorImage items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfFlock 2
+R items.scrolls.ScrollOfMirrorImage items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfPrismaticImage 1
+RB items.scrolls.ScrollOfMirrorImage items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfPrismaticImage 1 0,
+R items.scrolls.ScrollOfMirrorImagex2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfFlock 2
+R items.scrolls.ScrollOfMirrorImagex2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfPrismaticImage 1
+RB items.scrolls.ScrollOfMirrorImagex2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfPrismaticImage 1 1,
+R items.scrolls.ScrollOfRecharging items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfShock 2
+R items.scrolls.ScrollOfRecharging items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfMysticalEnergy 1
+RB items.scrolls.ScrollOfRecharging items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfMysticalEnergy 1 0,
+R items.scrolls.ScrollOfRechargingx2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfShock 2
+R items.scrolls.ScrollOfRechargingx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfMysticalEnergy 1
+RB items.scrolls.ScrollOfRechargingx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfMysticalEnergy 1 1,
+R items.scrolls.ScrollOfTeleportation items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfBlink 2
+R items.scrolls.ScrollOfTeleportation items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfPassage 1
+R items.scrolls.ScrollOfTeleportation items.spells.PhaseShift$Recipe 10 items.spells.PhaseShift 6
+RB items.scrolls.ScrollOfTeleportation items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfPassage 1 0,
+RB items.scrolls.ScrollOfTeleportation items.spells.PhaseShift$Recipe items.spells.PhaseShift 6 0,
+R items.scrolls.ScrollOfTeleportationx2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfBlink 2
+R items.scrolls.ScrollOfTeleportationx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfPassage 1
+R items.scrolls.ScrollOfTeleportationx2 items.spells.PhaseShift$Recipe 10 items.spells.PhaseShift 6
+RB items.scrolls.ScrollOfTeleportationx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfPassage 1 1,
+RB items.scrolls.ScrollOfTeleportationx2 items.spells.PhaseShift$Recipe items.spells.PhaseShift 6 1,
+R items.scrolls.ScrollOfLullaby items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfDeepSleep 2
+R items.scrolls.ScrollOfLullaby items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfSirensSong 1
+RB items.scrolls.ScrollOfLullaby items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfSirensSong 1 0,
+R items.scrolls.ScrollOfLullabyx2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfDeepSleep 2
+R items.scrolls.ScrollOfLullabyx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfSirensSong 1
+RB items.scrolls.ScrollOfLullabyx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfSirensSong 1 1,
+R items.scrolls.ScrollOfMagicMapping items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfClairvoyance 2
+R items.scrolls.ScrollOfMagicMapping items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfForesight 1
+RB items.scrolls.ScrollOfMagicMapping items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfForesight 1 0,
+R items.scrolls.ScrollOfMagicMappingx2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfClairvoyance 2
+R items.scrolls.ScrollOfMagicMappingx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfForesight 1
+RB items.scrolls.ScrollOfMagicMappingx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfForesight 1 1,
+R items.scrolls.ScrollOfRage items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfAggression 2
+R items.scrolls.ScrollOfRage items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfChallenge 1
+RB items.scrolls.ScrollOfRage items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfChallenge 1 0,
+R items.scrolls.ScrollOfRagex2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfAggression 2
+R items.scrolls.ScrollOfRagex2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfChallenge 1
+RB items.scrolls.ScrollOfRagex2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfChallenge 1 1,
+R items.scrolls.ScrollOfRetribution items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfBlast 2
+R items.scrolls.ScrollOfRetribution items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfPsionicBlast 1
+RB items.scrolls.ScrollOfRetribution items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfPsionicBlast 1 0,
+R items.scrolls.ScrollOfRetributionx2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfBlast 2
+R items.scrolls.ScrollOfRetributionx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfPsionicBlast 1
+RB items.scrolls.ScrollOfRetributionx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfPsionicBlast 1 1,
+R items.scrolls.ScrollOfTerror items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfFear 2
+R items.scrolls.ScrollOfTerror items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfDread 1
+RB items.scrolls.ScrollOfTerror items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfDread 1 0,
+R items.scrolls.ScrollOfTerrorx2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfFear 2
+R items.scrolls.ScrollOfTerrorx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfDread 1
+RB items.scrolls.ScrollOfTerrorx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfDread 1 1,
+R items.scrolls.ScrollOfTransmutation items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfAugmentation 2
+R items.scrolls.ScrollOfTransmutation items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfMetamorphosis 1
+R items.scrolls.ScrollOfTransmutation items.spells.Recycle$Recipe 12 items.spells.Recycle 12
+RB items.scrolls.ScrollOfTransmutation items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfMetamorphosis 1 0,
+RB items.scrolls.ScrollOfTransmutation items.spells.Recycle$Recipe items.spells.Recycle 12 0,
+R items.scrolls.ScrollOfTransmutationx2 items.scrolls.Scroll$ScrollToStone 0 items.stones.StoneOfAugmentation 2
+R items.scrolls.ScrollOfTransmutationx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic 6 items.scrolls.exotic.ScrollOfMetamorphosis 1
+R items.scrolls.ScrollOfTransmutationx2 items.spells.Recycle$Recipe 12 items.spells.Recycle 12
+RB items.scrolls.ScrollOfTransmutationx2 items.scrolls.exotic.ExoticScroll$ScrollToExotic items.scrolls.exotic.ScrollOfMetamorphosis 1 1,
+RB items.scrolls.ScrollOfTransmutationx2 items.spells.Recycle$Recipe items.spells.Recycle 12 1,
+R items.scrolls.exotic.ScrollOfAntiMagic -
+R items.scrolls.exotic.ScrollOfChallenge -
+R items.scrolls.exotic.ScrollOfDivination -
+R items.scrolls.exotic.ScrollOfDread -
+R items.scrolls.exotic.ScrollOfEnchantment -
+R items.scrolls.exotic.ScrollOfForesight -
+R items.scrolls.exotic.ScrollOfMetamorphosis -
+R items.scrolls.exotic.ScrollOfMysticalEnergy -
+R items.scrolls.exotic.ScrollOfPassage items.spells.BeaconOfReturning$Recipe 12 items.spells.BeaconOfReturning 5
+RB items.scrolls.exotic.ScrollOfPassage items.spells.BeaconOfReturning$Recipe items.spells.BeaconOfReturning 5 0,
+R items.scrolls.exotic.ScrollOfPrismaticImage -
+R items.scrolls.exotic.ScrollOfPsionicBlast -
+R items.scrolls.exotic.ScrollOfSirensSong -
+R metal10 items.spells.TelekineticGrab$Recipe 10 items.spells.TelekineticGrab 8
+RB metal10 items.spells.TelekineticGrab$Recipe items.spells.TelekineticGrab 8 0,
+R metal9 -
+R metal25 items.spells.TelekineticGrab$Recipe 10 items.spells.TelekineticGrab 8
+RB metal25 items.spells.TelekineticGrab$Recipe items.spells.TelekineticGrab 8 15,
+R embers items.spells.SummonElemental$Recipe 10 items.spells.SummonElemental 6
+RB embers items.spells.SummonElemental$Recipe items.spells.SummonElemental 6 0,
+R curse items.spells.CurseInfusion$Recipe 6 items.spells.CurseInfusion 4
+RB curse items.spells.CurseInfusion$Recipe items.spells.CurseInfusion 4 0,0,
+R reclaim items.spells.ReclaimTrap$Recipe 8 items.spells.ReclaimTrap 5
+RB reclaim items.spells.ReclaimTrap$Recipe items.spells.ReclaimTrap 5 0,0,
+R wild items.spells.WildEnergy$Recipe 4 items.spells.WildEnergy 5
+RB wild items.spells.WildEnergy$Recipe items.spells.WildEnergy 5 0,0,
+R wild2 items.spells.WildEnergy$Recipe 4 items.spells.WildEnergy 5
+RB wild2 items.spells.WildEnergy$Recipe items.spells.WildEnergy 5 1,2,
+R shardfirst items.spells.WildEnergy$Recipe 4 items.spells.WildEnergy 5
+RB shardfirst items.spells.WildEnergy$Recipe items.spells.WildEnergy 5 0,0,
+R unstable items.spells.UnstableSpell$Recipe 1 items.spells.UnstableSpell 1
+RB unstable items.spells.UnstableSpell$Recipe items.spells.UnstableSpell 1 0,0,
+R unstable_exo items.spells.UnstableSpell$Recipe 1 items.spells.UnstableSpell 1
+RB unstable_exo items.spells.UnstableSpell$Recipe items.spells.UnstableSpell 1 0,0,
+R unstable_rev items.spells.UnstableSpell$Recipe 1 items.spells.UnstableSpell 1
+RB unstable_rev items.spells.UnstableSpell$Recipe items.spells.UnstableSpell 1 1,0,
+R two_stones -
+R potion_stone -
+RC 1 items.scrolls.ScrollOfIdentify ok 78 items.scrolls.ScrollOfRagex1,items.spells.Recyclex2,
+EL RC1items.scrolls.ScrollOfIdentify glog ++ Your item was recycled into: scroll of ODAL.
+RC 1 items.scrolls.exotic.ScrollOfDivination ok 78 items.scrolls.exotic.ScrollOfChallengex1,items.spells.Recyclex2,
+EL RC1items.scrolls.exotic.ScrollOfDivination glog ++ Your item was recycled into: exotic scroll of ODAL.
+RC 1 items.potions.PotionOfHealing ok 78 items.potions.PotionOfLevitationx1,items.spells.Recyclex2,
+EL RC1items.potions.PotionOfHealing glog ++ Your item was recycled into: silver potion.
+RC 1 plants.Sungrass$Seed ok 78 plants.Earthroot$Seedx1,items.spells.Recyclex2,
+EL RC1plants.Sungrass$Seed glog ++ Your item was recycled into: seed of earthroot.
+RC 1 items.stones.StoneOfBlink ok 78 items.spells.Recyclex2,items.stones.StoneOfBlastx1,
+EL RC1items.stones.StoneOfBlink glog ++ Your item was recycled into: stone of blast.
+RC 2 items.scrolls.ScrollOfIdentify ok 484 items.scrolls.ScrollOfTerrorx1,items.spells.Recyclex2,
+EL RC2items.scrolls.ScrollOfIdentify glog ++ Your item was recycled into: scroll of NAUDIZ.
+RC 2 items.scrolls.exotic.ScrollOfDivination ok 484 items.scrolls.exotic.ScrollOfDreadx1,items.spells.Recyclex2,
+EL RC2items.scrolls.exotic.ScrollOfDivination glog ++ Your item was recycled into: exotic scroll of NAUDIZ.
+RC 2 items.potions.PotionOfHealing ok 484 items.potions.PotionOfPurityx1,items.spells.Recyclex2,
+EL RC2items.potions.PotionOfHealing glog ++ Your item was recycled into: azure potion.
+RC 2 plants.Sungrass$Seed ok 484 plants.Mageroyal$Seedx1,items.spells.Recyclex2,
+EL RC2plants.Sungrass$Seed glog ++ Your item was recycled into: seed of mageroyal.
+RC 2 items.stones.StoneOfBlink ok 484 items.spells.Recyclex2,items.stones.StoneOfFearx1,
+EL RC2items.stones.StoneOfBlink glog ++ Your item was recycled into: stone of fear.
+RC 3 items.scrolls.ScrollOfIdentify ok 760 items.scrolls.ScrollOfRechargingx1,items.spells.Recyclex2,
+EL RC3items.scrolls.ScrollOfIdentify glog ++ Your item was recycled into: scroll of BERKANAN.
+RC 3 items.scrolls.exotic.ScrollOfDivination ok 760 items.scrolls.exotic.ScrollOfMysticalEnergyx1,items.spells.Recyclex2,
+EL RC3items.scrolls.exotic.ScrollOfDivination glog ++ Your item was recycled into: exotic scroll of BERKANAN.
+RC 3 items.potions.PotionOfHealing ok 760 items.potions.PotionOfLiquidFlamex1,items.spells.Recyclex2,
+EL RC3items.potions.PotionOfHealing glog ++ Your item was recycled into: crimson potion.
+RC 3 plants.Sungrass$Seed ok 760 plants.Sorrowmoss$Seedx1,items.spells.Recyclex2,
+EL RC3plants.Sungrass$Seed glog ++ Your item was recycled into: seed of sorrowmoss.
+RC 3 items.stones.StoneOfBlink ok 920 items.spells.Recyclex2,items.stones.StoneOfShockx1,
+EL RC3items.stones.StoneOfBlink glog ++ Your item was recycled into: stone of shock.
+RC 42 items.scrolls.ScrollOfIdentify ok 93 items.scrolls.ScrollOfRechargingx1,items.spells.Recyclex2,
+EL RC42items.scrolls.ScrollOfIdentify glog ++ Your item was recycled into: scroll of BERKANAN.
+RC 42 items.scrolls.exotic.ScrollOfDivination ok 93 items.scrolls.exotic.ScrollOfMysticalEnergyx1,items.spells.Recyclex2,
+EL RC42items.scrolls.exotic.ScrollOfDivination glog ++ Your item was recycled into: exotic scroll of BERKANAN.
+RC 42 items.potions.PotionOfHealing ok 93 items.potions.PotionOfLiquidFlamex1,items.spells.Recyclex2,
+EL RC42items.potions.PotionOfHealing glog ++ Your item was recycled into: crimson potion.
+RC 42 plants.Sungrass$Seed ok 93 plants.Swiftthistle$Seedx1,items.spells.Recyclex2,
+EL RC42plants.Sungrass$Seed glog ++ Your item was recycled into: seed of swiftthistle.
+RC 42 items.stones.StoneOfBlink ok 93 items.spells.Recyclex2,items.stones.StoneOfDeepSleepx1,
+EL RC42items.stones.StoneOfBlink glog ++ Your item was recycled into: stone of deep sleep.
+RC 77 items.scrolls.ScrollOfIdentify ok 36 items.scrolls.ScrollOfMagicMappingx1,items.spells.Recyclex2,
+EL RC77items.scrolls.ScrollOfIdentify glog ++ Your item was recycled into: scroll of RAIDO.
+RC 77 items.scrolls.exotic.ScrollOfDivination ok 36 items.scrolls.exotic.ScrollOfForesightx1,items.spells.Recyclex2,
+EL RC77items.scrolls.exotic.ScrollOfDivination glog ++ Your item was recycled into: exotic scroll of RAIDO.
+RC 77 items.potions.PotionOfHealing ok 36 items.potions.PotionOfInvisibilityx1,items.spells.Recyclex2,
+EL RC77items.potions.PotionOfHealing glog ++ Your item was recycled into: jade potion.
+RC 77 plants.Sungrass$Seed ok 36 plants.Stormvine$Seedx1,items.spells.Recyclex2,
+EL RC77plants.Sungrass$Seed glog ++ Your item was recycled into: seed of stormvine.
+RC 77 items.stones.StoneOfBlink ok 36 items.spells.Recyclex2,items.stones.StoneOfAggressionx1,
+EL RC77items.stones.StoneOfBlink glog ++ Your item was recycled into: stone of aggression.
+MI 1 items.weapon.melee.WornShortsword 1 false items.armor.ClothArmor 1 true 2 274
+EL MI1 glog ++ Your item is infused with arcane energy!
+EL MI1 glog ++ Your item is infused with arcane energy!
+MI 5 items.weapon.melee.WornShortsword 1 false items.armor.ClothArmor 1 true 2 720
+EL MI5 glog ++ Your item is infused with arcane energy!
+EL MI5 glog ++ Your item is infused with arcane energy!
+WE 1 1090519040 1090519040 false 1 1065353216 274 items.spells.WildEnergyx1,
+WE 9 1090519040 1090519040 false 1 1065353216 421 items.spells.WildEnergyx1,
+BC 1 2 0 55 1065353216 1
+EL BC1 glog The beacon was set at your current location.
+EL BC1 operate 55
+BC 2 3 0 60 1073741824 1
+EL BC2 glog The beacon was set at your current location.
+EL BC2 operate 60
+S items.spells.BeaconOfReturning set 425 -1 true CAST false false false true 1065353216 1045220557 12 2 16777215/1065353216
+SA items.spells.BeaconOfReturning set DROP,THROW,CAST
+SN items.spells.BeaconOfReturning set beacon of returning
+SD items.spells.BeaconOfReturning set This intricate spell grants the user the ability to return to a set location, regardless of distance. The spell will only be consumed by returning, it can be set as many times as you like, but it will only remember the most recent location it was set to.\n\nThis beacon was set somewhere on floor 3.
+SI items.spells.BeaconOfReturning set This intricate spell grants the user the ability to return to a set location, regardless of distance. The spell will only be consumed by returning, it can be set as many times as you like, but it will only remember the most recent location it was set to.\n\nThis beacon was set somewhere on floor 3.
+SB items.spells.BeaconOfReturning set {"item":{"cursedKnown":false,"quantity":1,"depth":-1,"levelKnown":false,"cursed":false,"level":0,"__className":"com.shatteredpixel.shatteredpixeldungeon.items.spells.BeaconOfReturning","branch":0,"kept_lost":false}}

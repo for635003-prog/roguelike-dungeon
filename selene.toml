@@ -1,0 +1,5 @@
+std = "roblox"
+
+[rules]
+# UDim2.new(0, x, 0, y) is kept where neighbouring lines mix scale and offset.
+roblox_manual_fromscale_or_fromoffset = "allow"
