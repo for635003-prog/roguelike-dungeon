@@ -24,6 +24,22 @@ local function setup(w: number, h: number)
 end
 
 return {
+	["a destroyed group can still be killed, as RightClickMenu closes (#199)"] = function()
+		setup(480, 320)
+		local scene = Class.make(J.Scene)
+		local menu = Class.make(J.Group)
+		menu:add(Class.make(J.ColorBlock, 2, 2, 0xFF0000FF))
+		scene:add(menu)
+		menu:destroy()
+		menu:killAndErase()
+		check(menu.members == nil and menu.length == 0, "destroy empties the group")
+		check(not menu.exists and not menu.alive, "kill still marks it dead")
+		-- Java: destroy() cleared the parent, so killAndErase() leaves it in the scene's list,
+		-- where update and draw skip it
+		check(scene.members:get(0) == menu, "left in the parent's list")
+		scene:update()
+		frame(scene)
+	end,
 	["a fullscreen camera centres a zoomed view and truncates like Java"] = function()
 		setup(1001, 600)
 		local c = J.Camera.createFullscreen(3)

@@ -10,7 +10,8 @@
 --   have not turned notifications on and were not asked in the last 30 days (CanPromptOptInAsync).
 --
 -- A prompt waits for a calm moment: the dungeon on screen (GameScene), the hero alive, no window
--- open, and at least GAP seconds after the other prompt, so the two never come together.
+-- open, the Roblox menu closed (the first player opened it on floor 2 and got the prompt over it,
+-- issue #198), and at least GAP seconds after the other prompt, so the two never come together.
 --
 -- Everything Roblox is given to new(), so the module runs in Lune (tests/spec/social_prompts.spec):
 --   aes         AvatarEditorService (PromptSetFavorite)
@@ -18,7 +19,7 @@
 --   placeId     game.PlaceId
 --   itemType    Enum.AvatarItemType.Asset (a place is favourited as an asset)
 --   settings    GameSettings (getBoolean, put): the game's settings file
---   state       () -> { scene: string, depth: number, alive: boolean, window: boolean }
+--   state       () -> { scene: string, depth: number, alive: boolean, window: boolean, menu: boolean }
 --   spawn       task.spawn (the Roblox calls yield)
 --   event       (kind, detail) -> (), the black box's event log, optional
 --   log         warn
@@ -97,7 +98,7 @@ function SocialPrompts:tick(dt: number)
 		return
 	end
 	self.played += dt
-	if s.window then
+	if s.window or s.menu then
 		self.calm = 0
 		return
 	end

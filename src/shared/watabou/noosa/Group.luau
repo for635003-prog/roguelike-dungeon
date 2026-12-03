@@ -64,12 +64,16 @@ function Group:draw()
 end
 
 -- A killed group keeps all its members, but they get killed too
+-- (a destroyed group has no members and length 0: Java's loop never reads the list then, and
+-- RightClickMenu closes with destroy() followed by killAndErase())
 function Group:kill()
-	local a = self.members._a
-	for i = 1, self.length do
-		local g = a[i]
-		if g ~= nil and g.exists then
-			g:kill()
+	if self.length > 0 then
+		local a = self.members._a
+		for i = 1, self.length do
+			local g = a[i]
+			if g ~= nil and g.exists then
+				g:kill()
+			end
 		end
 	end
 	Gizmo.kill(self)

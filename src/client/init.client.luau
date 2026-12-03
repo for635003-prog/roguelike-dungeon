@@ -208,6 +208,7 @@ local function startGame()
 					depth = J.Dungeon.depth or 0,
 					alive = hero ~= nil and hero:isAlive(),
 					window = window,
+					menu = GuiService.MenuIsOpen,
 				}
 			end,
 			spawn = task.spawn,

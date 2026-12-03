@@ -3,7 +3,8 @@
 --
 -- - Favourites: once ever (the settings key), on floor 2 or after FAV_AFTER seconds of play.
 -- - Notifications: once a visit, on floor 3 or after OPTIN_AFTER seconds, only when Roblox allows.
--- - Only in a calm moment: the dungeon on screen, the hero alive, no window, SETTLE seconds of calm,
+-- - Only in a calm moment: the dungeon on screen, the hero alive, no window, the Roblox menu closed
+--   (#198), SETTLE seconds of calm,
 --   GAP seconds after the other prompt.
 local L = require("../lib/load")
 local SocialPrompts = L.client("Platform/SocialPrompts")
@@ -22,7 +23,7 @@ local function make(canOptIn: boolean?): any
 		optins = 0,
 		events = {},
 		values = {},
-		st = { scene = "GameScene", depth = 1, alive = true, window = false },
+		st = { scene = "GameScene", depth = 1, alive = true, window = false, menu = false },
 	}
 	w.settings = {
 		getBoolean = function(key: string, def: boolean): boolean
@@ -80,6 +81,10 @@ function spec.a_floor_two_asks_for_a_favourite_once_ever()
 	run(w, 20)
 	eq(w.favs, 0, "not over a window")
 	w.st.window = false
+	w.st.menu = true
+	run(w, 20)
+	eq(w.favs, 0, "not over the Roblox menu")
+	w.st.menu = false
 	run(w, 2)
 	eq(w.favs, 0, "not before a calm moment")
 	run(w, 4)
